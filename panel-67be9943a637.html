@@ -1098,15 +1098,16 @@ const CAL_DIAS=['Lun','Mar','Mié','Jue','Vie','Sáb','Dom'],CAL_MES=['enero','f
 function calHoy(){const d=new Date();return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`}
 function calInfo(n){const m=EM[n]||{};const E=DATA.envios[n]||{lines:[]};const u=E.lines.reduce((s,l)=>s+l.u,0);const meta=+m.meta||0;
  const byf={};E.lines.forEach(l=>l.comps.forEach(c=>{byf[c.fk]=(byf[c.fk]||0)+c.pz}));
- const hoy=calHoy();const st=!m.fecha?'':m.fecha<hoy?'s-salio':m.fecha===hoy?'s-hoy':'s-prog';
+ const hoy=calHoy();const st=!m.fecha?'':m.fecha<hoy?'s-salio':m.fecha===hoy?'s-hoy':'s-prog';const wk=calWeek(m.fecha);
  const origen=m.bod==='EDOMEX'?'Bodega Edo. Méx.':'Bodega Cuernavaca';
  const dest=m.bod==='EDOMEX'?(m.dest||''):(m.dest&&m.dest!=='Cuernavaca'?m.dest:'Full (desde Cuernavaca)');
  const tam=m.bod==='EDOMEX'?(isLargeSize(m.size)?'Grandes y extragrandes':'Chicos y medianos'):'Chicos y medianos';
- return {n,m,u,meta,byf,st,origen,dest,tam,nl:E.lines.length}}
+ return {n,m,u,meta,byf,st,wk,origen,dest,tam,nl:E.lines.length}}
+function calWeek(f){if(!f)return '';const t=new Date();if(t.getDay()===0)t.setDate(t.getDate()+1);const d0=new Date(t.getFullYear(),t.getMonth(),t.getDate()-((t.getDay()+6)%7));const d=new Date(f+'T00:00:00');const w=Math.floor((d-d0)/864e5/7);return w<0?'':w===0?'w0':w===1?'w1':'w2'}
 function calCls(I){return I.m.bod!=='EDOMEX'?'cv':isLargeSize(I.m.size)?'cg':'cp'}
 function calPop(I){const pct=I.meta?Math.min(100,Math.round(I.u/I.meta*100)):0;
  const fs=Object.entries(I.byf).sort((a,b)=>b[1]-a[1]);const top=fs.slice(0,6);
- const ST={'s-salio':'Ya salió','s-hoy':'Sale hoy','s-prog':'Programado'}[I.st]||'';
+ const ST=I.st==='s-salio'?'Ya salió':I.st==='s-hoy'?'Sale hoy':I.wk==='w0'?'Esta semana':I.wk==='w1'?'Siguiente semana':'Más adelante';
  return `<div class="calpH"><b>Envío ${esc(I.n)}</b><span class="calst ${I.st}">${ST}</span></div>
  <div class="calpD">${esc(I.m.dia||'')}</div>
  <dl class="calpL"><dt>Sale de</dt><dd>${I.origen}</dd><dt>Va a</dt><dd>${esc(I.dest)} · ${I.tam}</dd><dt>Unidades</dt><dd><b>${fmt(I.u)}</b> de ${fmt(I.meta)} (${pct}%) · ${fmt(I.nl)} publicaciones</dd></dl>
@@ -1122,12 +1123,12 @@ function calCss(){if(document.getElementById('calcss'))return;const s=document.c
 .calg{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}
 .calw{font-size:12px;font-weight:600;color:var(--muted);text-align:center;padding:2px 0}
 .cald{min-height:92px;border:1px solid var(--line);border-radius:8px;padding:4px;background:var(--bg);display:flex;flex-direction:column;gap:3px}
-.cald.out{opacity:.4}.cald.hoy{outline:2px solid var(--ink)}.cald.col{background:var(--surface)}
+.cald.out .caln{opacity:.45}.cald.hoy{outline:2px solid var(--ink)}.cald.col{background:var(--surface)}
 .caln{font-size:12px;color:var(--muted);font-weight:600}
 .cale{display:block;text-decoration:none;border-radius:6px;padding:3px 5px;font-size:12px;line-height:1.25;cursor:pointer;border:1px solid transparent}
 .cale b{font-weight:700}.cale .u{display:block;font-size:11px;opacity:.85}
 .cale.cp{background:var(--por-soft);color:var(--por)}.cale.cg{background:var(--later-soft);color:var(--later)}.cale.cv{background:var(--now-soft);color:var(--now)}
-.cale.s-salio{opacity:.55}.cale.vac{border-style:dashed;border-color:currentColor;background:transparent}
+.cale.s-salio{background:var(--next-soft);color:var(--ink);box-shadow:inset 3px 0 0 var(--now)}.cale.s-salio .u{display:block;font-weight:600;opacity:1}.cale .okc{color:var(--now)}.cale .fltc{color:var(--later)}.cale.s-salio:has(.fltc){box-shadow:inset 3px 0 0 var(--later)}.cale .cbar{display:block;height:5px;border-radius:3px;background:rgba(127,127,127,.22);margin-top:4px;overflow:hidden}.cale .cbar i{display:block;height:100%;background:currentColor;border-radius:3px}.cale.w1,.cale.w2{background:var(--surface);border-color:currentColor;border-style:dashed}.cale.vac .u{font-weight:600}
 .cale:hover,.cale:focus{border-color:var(--ink);outline:none}
 .calleg{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:8px;font-size:12.5px;color:var(--muted)}
 .calleg i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:4px;vertical-align:-1px}
@@ -1155,12 +1156,12 @@ function calBlock(bod){calCss();
  const last=new Date(Y,M,0);const offEnd=(7-((last.getDay()+6)%7)-1);const nDays=off+last.getDate()+offEnd;
  let cells='';for(let i=0;i<nDays;i++){const d=new Date(start);d.setDate(start.getDate()+i);const iso=`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
   const L=byDay[iso]||[];
-  cells+=`<div class="cald${d.getMonth()!==M-1?' out':''}${iso===hoy?' hoy':''}${L.length?' col':''}"><span class="caln">${d.getDate()}</span>${L.map(n=>{const I=calInfo(n);return `<a class="cale ${calCls(I)} ${I.st}${I.u?'':' vac'}" href="${link('e',n)}" data-cal="${esc(n)}"><b>${esc(n)}</b> ${esc(I.m.bod==='EDOMEX'?I.m.dest:'Full')}<span class="u">${fmt(I.u)}/${fmt(I.meta)} u</span></a>`}).join('')}</div>`}
+  cells+=`<div class="cald${d.getMonth()!==M-1?' out':''}${iso===hoy?' hoy':''}${L.length?' col':''}"><span class="caln">${d.getDate()}</span>${L.map(n=>{const I=calInfo(n);return `<a class="cale ${calCls(I)} ${I.st} ${I.wk}${I.u?'':' vac'}" href="${link('e',n)}" data-cal="${esc(n)}"><b>${esc(n)}</b> ${esc(I.m.bod==='EDOMEX'?I.m.dest:'Cuernavaca')}${I.st==='s-salio'?(I.u>=I.meta?`<span class="u okc">✓ Completo ${fmt(I.u)}</span>`:`<span class="u fltc">Faltaron ${fmt(I.meta-I.u)} · ${fmt(I.u)}/${fmt(I.meta)}</span>`):`<span class="u">${I.u?`${fmt(I.u)}/${fmt(I.meta)} u · ${I.meta?Math.round(I.u/I.meta*100):0}%`:`Sin mercancía · 0/${fmt(I.meta)}`}</span><span class="cbar"><i style="width:${I.meta?Math.min(100,Math.round(I.u/I.meta*100)):0}%"></i></span>`}</a>`}).join('')}</div>`}
  const mes=CAL_MES[M-1]+' '+Y;
  const meses=Object.keys(byDay).map(x=>x.slice(0,7));const minM=meses.length?meses.reduce((a,b)=>a<b?a:b):CAL_M,maxM=meses.length?meses.reduce((a,b)=>a>b?a:b):CAL_M;
  return `<div class="cal" id="calbox"><div class="calhd"><div class="calnav"><button type="button" data-calm="-1" ${CAL_M<=minM?'disabled':''} aria-label="Mes anterior">‹</button></div><h2>${mes}</h2><div class="calnav"><button type="button" data-calm="0">Hoy</button> <button type="button" data-calm="1" ${CAL_M>=maxM?'disabled':''} aria-label="Mes siguiente">›</button></div></div>
  <div class="calg">${CAL_DIAS.map(d=>`<div class="calw">${d}</div>`).join('')}${cells}</div>
- <div class="calleg">${bod==='CUERNAVACA'?'<span><i style="background:var(--now)"></i>Cuernavaca · chicos y medianos</span>':`<span><i style="background:var(--por)"></i>Chicos y medianos (MXRC03)</span><span><i style="background:var(--later)"></i>Grandes y extragrandes (MXCD05)</span>`}<span>Recuadro punteado: envío sin mercancía todavía</span><span>Pasa el cursor (o toca) un envío para ver el detalle</span></div></div>`}
+ <div class="calleg">${bod!=='EDOMEX'?'<span><i style="background:var(--now)"></i>Cuernavaca · chicos y medianos</span>':''}${bod!=='CUERNAVACA'?`<span><i style="background:var(--por)"></i>Edo. Méx. chicos y medianos (MXRC03)</span><span><i style="background:var(--later)"></i>Edo. Méx. grandes y extragrandes (MXCD05)</span>`:''}<span>Relleno de color: envíos de esta semana · Contorno punteado: siguiente semana y después · La barrita es lo armado contra la meta</span><span>Pasa el cursor (o toca) un envío para ver el detalle</span></div></div>`}
 function calWire(root,rerender){const box=root.querySelector('#calbox');if(!box)return;
  box.querySelectorAll('[data-calm]').forEach(b=>b.onclick=()=>{const v=+b.dataset.calm;if(v===0)CAL_M=calHoy().slice(0,7);else{const [y,m]=CAL_M.split('-').map(Number);const d=new Date(y,m-1+v,1);CAL_M=`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}`}calHide();rerender()});
  let pop=document.getElementById('calpop');if(!pop){pop=document.createElement('div');pop.id='calpop';pop.hidden=true;document.body.appendChild(pop);
@@ -1385,13 +1386,13 @@ function envSummary(k){const E=DATA.envios[k],M=EM[k];const fx={};let tu=0;const
 function renderEnvios(root){
  let bod='EDOMEX';try{bod=localStorage.getItem('fx-cal-bod')||'EDOMEX'}catch(e){}
  const draw=()=>{
-  const hoy=calHoy();const ks=Object.keys(DATA.envios).filter(k=>EM[k]&&EM[k].bod===bod&&/^\d+$/.test(k)&&EM[k].fecha);
+  const hoy=calHoy();const ks=Object.keys(DATA.envios).filter(k=>EM[k]&&(bod==='TODOS'||EM[k].bod===bod)&&/^\d+$/.test(k)&&EM[k].fecha);
   const prox=ks.filter(k=>EM[k].fecha>=hoy);const u=prox.reduce((s,k)=>s+DATA.envios[k].lines.reduce((a,l)=>a+l.u,0),0),meta=prox.reduce((s,k)=>s+(+EM[k].meta||0),0);
   const vac=prox.filter(k=>!DATA.envios[k].lines.length).length;
   root.innerHTML=`<div class="docHead"><div><div class="eyebrow">Envíos a Full</div><h1>Envíos</h1></div><div class="meta">Pasa el cursor (o toca) un envío para ver el detalle; "Ver más" abre el envío completo.</div></div>
-  <div class="calbod" role="group" aria-label="Bodega">${[['CUERNAVACA','Cuernavaca'],['EDOMEX','Edo. Méx.']].map(([k,t])=>`<button type="button" data-bod="${k}" aria-pressed="${k===bod}">${t}</button>`).join('')}</div>
+  <div class="calbod" role="group" aria-label="Bodega">${[['TODOS','Todos'],['CUERNAVACA','Cuernavaca'],['EDOMEX','Edo. Méx.']].map(([k,t])=>`<button type="button" data-bod="${k}" aria-pressed="${k===bod}">${t}</button>`).join('')}</div>
   <div class="calres"><span>Próximos envíos <b>${fmt(prox.length)}</b></span><span>Armado <b>${fmt(u)}</b> de ${fmt(meta)} u (${meta?Math.round(u/meta*100):0}%)</span>${vac?`<span>Sin mercancía todavía <b>${vac}</b></span>`:''}</div>
-  ${calBlock(bod)}`;
+  ${calBlock(bod==='TODOS'?'':bod)}`;
   root.querySelectorAll('[data-bod]').forEach(b=>b.onclick=()=>{bod=b.dataset.bod;try{localStorage.setItem('fx-cal-bod',bod)}catch(e){}calHide();CAL_M=null;draw()});
   calWire(root,draw);
  };
