@@ -1082,8 +1082,9 @@ function renderResumen(root){
   <div class="meta"><span>Actualizado <b>${DATA.updated}</b></span><span>Meta <b>${fmt(meta)} u.</b></span><span>Armado <b>${fmt(arm)} u. (${Math.round(arm/meta*100)}%)</b></span></div></div>
   <div class="share"><button class="btn xls" data-xk="r" data-xkey="resumen">Exportar a Excel</button><span class="mini">Esta vista es solo para oficina. Al almacén compártele el link de cada envío o factura.</span></div>
   ${alertsBlock(true)}
-  ${calBlock()}
-  <details style="margin-top:10px"><summary>Ver los envíos de esta semana como tabla</summary><div class="tbl"><table><thead><tr><th>Envío</th><th>Día</th><th>Bodega / destino</th><th style="text-align:right">Meta</th><th style="text-align:right">Armado</th><th>Avance</th><th>Estado</th><th>De qué facturas sale (u. ML)</th></tr></thead><tbody>${rowsE.join('')}</tbody></table></div></details>
+  <div class="tbl"><table><thead><tr><th>Envío</th><th>Día</th><th>Bodega / destino</th><th style="text-align:right">Meta</th><th style="text-align:right">Armado</th><th>Avance</th><th>Estado</th><th>De qué facturas sale (u. ML)</th></tr></thead><tbody>${rowsE.join('')}</tbody></table></div>
+  <h2 style="margin-top:22px">Siguientes envíos (ya apartados)</h2>
+  <div class="legend" style="margin-top:8px">${NX.map(n=>`<a class="chip c-later" href="${link('e',n)}">Envío ${n} · ${EM[n].dia} · ${EM[n].dest} <span class="n">${fmt(DATA.envios[n].lines.reduce((s,l)=>s+l.u,0))} u</span></a>`).join('')}</div>
   <h2 style="margin-top:22px">Ya llegó</h2>
   <div class="tbl" style="margin-top:8px"><table style="min-width:1250px"><thead><tr><th>Llegó</th><th>Bodega</th><th>Pedido</th><th>Proveedor · documento</th><th style="text-align:right">Piezas</th><th style="text-align:right">Ya salió</th><th style="text-align:right">Envíos de esta semana</th><th style="text-align:right">Otros envíos / reservas</th><th style="text-align:right">Se queda en bodega</th><th style="text-align:right">Bodega medianos</th><th style="text-align:right">Bodega grandes</th><th>Reparto por envío (piezas)</th></tr></thead><tbody>${arr.map(a=>a.html).join('')}
    <tr><td>Mar 07 oct</td><td>Cuernavaca</td><td><span class="status c-next">Pedido 53</span></td><td>${blogo('KINGMOTO')}KINGMOTO · cotización 29782</td><td class="n">785</td><td class="n">762</td><td class="n">—</td><td class="n">—</td><td class="n">23</td><td class="n">—</td><td class="n">—</td><td><span class="status c-next">Vie 09 · envío 239 · 762</span><span class="status c-stay">Bodega · 23</span></td></tr>
@@ -1091,7 +1092,6 @@ function renderResumen(root){
   <h2 style="margin-top:22px">Falta por llegar</h2>
   <div class="tbl" style="margin-top:8px"><table style="min-width:640px"><thead><tr><th>Pedido</th><th>Bodega</th><th>Proveedor · documento</th><th style="text-align:right">Piezas</th><th>Cómo va</th></tr></thead><tbody>${DATA.pend.map(r=>`<tr><td><span class="status ${r[0]==='53'?'c-next':'c-later'}">Pedido ${r[0]}</span></td><td>${r[1]}</td><td>${blogo(r[2])}${r[2]}</td><td class="n">${r[3]==null?'—':fmt(r[3])}</td><td>${r[4]}</td></tr>`).join('')}</tbody></table></div>
   <div class="note" style="border-left-color:var(--stay)"><b>Se queda en bodega:</b> cada factura lo marca en morado y por bodega. Eso no sale en ningún envío.</div>`;
- const calRe=()=>{const b=root.querySelector("#calbox");if(b){b.outerHTML=calBlock();calWire(root,calRe)}};calWire(root,calRe);
 }
 /* ---------- calendario de envíos (28-nov-2026) ---------- */
 const CAL_DIAS=['Lun','Mar','Mié','Jue','Vie','Sáb','Dom'],CAL_MES=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
@@ -1139,11 +1139,15 @@ function calCss(){if(document.getElementById('calcss'))return;const s=document.c
 .calpN{font-size:12.5px;background:var(--bg);border-radius:6px;padding:5px 7px;margin:6px 0}
 .calpF{margin-top:6px;font-size:13px}.calfr{display:flex;justify-content:space-between;gap:8px;padding:2px 0}.calfr span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.calfr .blogo{height:14px;margin-right:4px;vertical-align:-2px}
 .calmore{display:block;text-align:center;margin-top:10px;text-decoration:none}
+.calbod{display:inline-flex;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:3px;gap:2px}
+.calbod button{font:inherit;font-weight:600;font-size:14px;border:0;background:transparent;color:var(--muted);border-radius:999px;padding:6px 16px;cursor:pointer}
+.calbod button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+.calres{display:flex;flex-wrap:wrap;gap:6px 18px;margin:10px 0 0;color:var(--muted);font-size:14px}.calres b{color:var(--ink)}
 @media (max-width:700px){.cald{min-height:70px}.cale .u{display:none}.calw{font-size:11px}}
 `;document.head.appendChild(s)}
 let CAL_M=null;
-function calBlock(){calCss();
- const ks=Object.keys(EM).filter(k=>EM[k]&&EM[k].fecha&&/^\d+$/.test(k)&&DATA.envios[k]!==undefined);
+function calBlock(bod){calCss();
+ const ks=Object.keys(EM).filter(k=>EM[k]&&EM[k].fecha&&/^\d+$/.test(k)&&DATA.envios[k]!==undefined&&(!bod||EM[k].bod===bod));
  const byDay={};ks.forEach(k=>{(byDay[EM[k].fecha]=byDay[EM[k].fecha]||[]).push(k)});
  Object.values(byDay).forEach(L=>L.sort((a,b)=>{const A=EM[a],B=EM[b];return (A.bod>B.bod?1:A.bod<B.bod?-1:0)||(+a-+b)}));
  const hoy=calHoy();if(!CAL_M)CAL_M=hoy.slice(0,7);
@@ -1151,18 +1155,18 @@ function calBlock(){calCss();
  const last=new Date(Y,M,0);const offEnd=(7-((last.getDay()+6)%7)-1);const nDays=off+last.getDate()+offEnd;
  let cells='';for(let i=0;i<nDays;i++){const d=new Date(start);d.setDate(start.getDate()+i);const iso=`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
   const L=byDay[iso]||[];
-  cells+=`<div class="cald${d.getMonth()!==M-1?' out':''}${iso===hoy?' hoy':''}${L.length?' col':''}"><span class="caln">${d.getDate()}</span>${L.map(n=>{const I=calInfo(n);return `<a class="cale ${calCls(I)} ${I.st}${I.u?'':' vac'}" href="${link('e',n)}" data-cal="${esc(n)}"><b>${esc(n)}</b> ${esc(I.m.bod==="EDOMEX"?I.m.dest:"Cuernavaca")}<span class="u">${fmt(I.u)}/${fmt(I.meta)} u</span></a>`}).join('')}</div>`}
+  cells+=`<div class="cald${d.getMonth()!==M-1?' out':''}${iso===hoy?' hoy':''}${L.length?' col':''}"><span class="caln">${d.getDate()}</span>${L.map(n=>{const I=calInfo(n);return `<a class="cale ${calCls(I)} ${I.st}${I.u?'':' vac'}" href="${link('e',n)}" data-cal="${esc(n)}"><b>${esc(n)}</b> ${esc(I.m.bod==='EDOMEX'?I.m.dest:'Full')}<span class="u">${fmt(I.u)}/${fmt(I.meta)} u</span></a>`}).join('')}</div>`}
  const mes=CAL_MES[M-1]+' '+Y;
  const meses=Object.keys(byDay).map(x=>x.slice(0,7));const minM=meses.length?meses.reduce((a,b)=>a<b?a:b):CAL_M,maxM=meses.length?meses.reduce((a,b)=>a>b?a:b):CAL_M;
  return `<div class="cal" id="calbox"><div class="calhd"><div class="calnav"><button type="button" data-calm="-1" ${CAL_M<=minM?'disabled':''} aria-label="Mes anterior">‹</button></div><h2>${mes}</h2><div class="calnav"><button type="button" data-calm="0">Hoy</button> <button type="button" data-calm="1" ${CAL_M>=maxM?'disabled':''} aria-label="Mes siguiente">›</button></div></div>
  <div class="calg">${CAL_DIAS.map(d=>`<div class="calw">${d}</div>`).join('')}${cells}</div>
- <div class="calleg"><span><i style="background:var(--por)"></i>Edo. Méx. chicos y medianos (MXRC03)</span><span><i style="background:var(--later)"></i>Edo. Méx. grandes (MXCD05)</span><span><i style="background:var(--now)"></i>Cuernavaca</span><span>Recuadro punteado: envío sin mercancía todavía</span><span>Pasa el cursor (o toca) un envío para ver el detalle</span></div></div>`}
+ <div class="calleg">${bod==='CUERNAVACA'?'<span><i style="background:var(--now)"></i>Cuernavaca · chicos y medianos</span>':`<span><i style="background:var(--por)"></i>Chicos y medianos (MXRC03)</span><span><i style="background:var(--later)"></i>Grandes y extragrandes (MXCD05)</span>`}<span>Recuadro punteado: envío sin mercancía todavía</span><span>Pasa el cursor (o toca) un envío para ver el detalle</span></div></div>`}
 function calWire(root,rerender){const box=root.querySelector('#calbox');if(!box)return;
  box.querySelectorAll('[data-calm]').forEach(b=>b.onclick=()=>{const v=+b.dataset.calm;if(v===0)CAL_M=calHoy().slice(0,7);else{const [y,m]=CAL_M.split('-').map(Number);const d=new Date(y,m-1+v,1);CAL_M=`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}`}calHide();rerender()});
  let pop=document.getElementById('calpop');if(!pop){pop=document.createElement('div');pop.id='calpop';pop.hidden=true;document.body.appendChild(pop);
   pop.addEventListener('mouseenter',()=>clearTimeout(pop._t));pop.addEventListener('mouseleave',()=>{pop._t=setTimeout(calHide,200)});
   document.addEventListener('click',e=>{if(!pop.hidden&&!pop.contains(e.target)&&!e.target.closest('[data-cal]'))calHide()});
-  addEventListener('scroll',()=>calHide(),{passive:true})}
+  addEventListener('scroll',()=>calHide(),{passive:true});addEventListener('hashchange',()=>calHide())}
  const show=a=>{clearTimeout(pop._t);pop.innerHTML=calPop(calInfo(a.dataset.cal));pop.hidden=false;const r=a.getBoundingClientRect();const w=pop.offsetWidth,h=pop.offsetHeight;
   let x=r.right+8;if(x+w>innerWidth-8)x=r.left-w-8;if(x<8)x=Math.max(8,Math.min(innerWidth-w-8,r.left));let y=r.top;if(y+h>innerHeight-8)y=Math.max(8,innerHeight-h-8);
   if(r.left-w-8<8&&r.right+8+w>innerWidth-8){y=r.bottom+6;if(y+h>innerHeight-8)y=Math.max(8,r.top-h-6)}pop.style.left=x+'px';pop.style.top=y+'px'};
@@ -1379,12 +1383,19 @@ function envSummary(k){const E=DATA.envios[k],M=EM[k];const fx={};let tu=0;const
  ${sh?'<p class="mini">Una publicación con piezas de dos facturas se cuenta una sola vez, con la factura donde salen sus etiquetas.</p>':''}
  <a class="btn primary" href="${link('e',k)}">Abrir envío ${k}</a>`}
 function renderEnvios(root){
- const all=Object.keys(DATA.envios).sort(dateOrder);const _t=new Date(),TODAY=_t.getFullYear()+'-'+String(_t.getMonth()+1).padStart(2,'0')+'-'+String(_t.getDate()).padStart(2,'0');const ks=all.filter(k=>dateKey(k)>=TODAY);const past=all.filter(k=>dateKey(k)<TODAY).reverse();let sel=ks[0]||all[0];
- root.innerHTML=`<div class="docHead"><div><div class="eyebrow">Envíos a Full</div><h1>Envíos</h1></div><div class="meta">Toca un envío para ver de qué facturas se compone.</div></div><div class="elay"><div>`+['CUERNAVACA','EDOMEX'].map(b=>`<div class="group"><h2>${b==='EDOMEX'?'Edo. Méx.':'Cuernavaca'}</h2></div><div class="legend">${ks.filter(k=>EM[k].bod===b).map(k=>{const nc=DATA.envios[k].lines.filter(l=>l.tp!=='I').length;return `<a class="chip ${PCLS[phase(k)]}" data-k="${k}" href="${link('e',k)}">Envío ${k} · ${EM[k].dia} · ${EM[k].dest} <span class="n">${fmt(DATA.envios[k].lines.reduce((s,l)=>s+l.u,0))} u</span>${nc?` <span class="ttag tc">${nc} esp.</span>`:''}</a>`}).join('')}</div>`).join('')+`<details style="margin-top:24px"><summary>Fechas anteriores (${past.length} envíos)</summary><div class="legend">${past.map(k=>`<a class="chip" data-k="${k}" href="${link('e',k)}">Envío ${k} · ${EM[k].dia} · ${EM[k].dest}</a>`).join('')}</div></details></div><aside class="eside"></aside></div>`;
- const side=root.querySelector('.eside');
- const show=k=>{sel=k;side.innerHTML=envSummary(k);root.querySelectorAll('.chip[data-k]').forEach(c=>c.classList.toggle('sel',c.dataset.k===k))};
- root.querySelectorAll('.chip[data-k]').forEach(c=>c.onclick=e=>{if(e.ctrlKey||e.metaKey)return;e.preventDefault();show(c.dataset.k);if(innerWidth<900)side.scrollIntoView({behavior:'smooth',block:'start'})});
- show(sel);
+ let bod='EDOMEX';try{bod=localStorage.getItem('fx-cal-bod')||'EDOMEX'}catch(e){}
+ const draw=()=>{
+  const hoy=calHoy();const ks=Object.keys(DATA.envios).filter(k=>EM[k]&&EM[k].bod===bod&&/^\d+$/.test(k)&&EM[k].fecha);
+  const prox=ks.filter(k=>EM[k].fecha>=hoy);const u=prox.reduce((s,k)=>s+DATA.envios[k].lines.reduce((a,l)=>a+l.u,0),0),meta=prox.reduce((s,k)=>s+(+EM[k].meta||0),0);
+  const vac=prox.filter(k=>!DATA.envios[k].lines.length).length;
+  root.innerHTML=`<div class="docHead"><div><div class="eyebrow">Envíos a Full</div><h1>Envíos</h1></div><div class="meta">Pasa el cursor (o toca) un envío para ver el detalle; "Ver más" abre el envío completo.</div></div>
+  <div class="calbod" role="group" aria-label="Bodega">${[['CUERNAVACA','Cuernavaca'],['EDOMEX','Edo. Méx.']].map(([k,t])=>`<button type="button" data-bod="${k}" aria-pressed="${k===bod}">${t}</button>`).join('')}</div>
+  <div class="calres"><span>Próximos envíos <b>${fmt(prox.length)}</b></span><span>Armado <b>${fmt(u)}</b> de ${fmt(meta)} u (${meta?Math.round(u/meta*100):0}%)</span>${vac?`<span>Sin mercancía todavía <b>${vac}</b></span>`:''}</div>
+  ${calBlock(bod)}`;
+  root.querySelectorAll('[data-bod]').forEach(b=>b.onclick=()=>{bod=b.dataset.bod;try{localStorage.setItem('fx-cal-bod',bod)}catch(e){}calHide();CAL_M=null;draw()});
+  calWire(root,draw);
+ };
+ draw();
 }
 /* ---------- pedido contra lo que llegó ---------- */
 function pcLine(F,i){const c=F.cmp&&F.cmp.it&&F.cmp.it[i.code];if(!c)return '';const [p,k]=c;const dif=i.qty-p;
