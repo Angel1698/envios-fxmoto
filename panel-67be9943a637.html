@@ -1082,9 +1082,8 @@ function renderResumen(root){
   <div class="meta"><span>Actualizado <b>${DATA.updated}</b></span><span>Meta <b>${fmt(meta)} u.</b></span><span>Armado <b>${fmt(arm)} u. (${Math.round(arm/meta*100)}%)</b></span></div></div>
   <div class="share"><button class="btn xls" data-xk="r" data-xkey="resumen">Exportar a Excel</button><span class="mini">Esta vista es solo para oficina. Al almacén compártele el link de cada envío o factura.</span></div>
   ${alertsBlock(true)}
-  <div class="tbl"><table><thead><tr><th>Envío</th><th>Día</th><th>Bodega / destino</th><th style="text-align:right">Meta</th><th style="text-align:right">Armado</th><th>Avance</th><th>Estado</th><th>De qué facturas sale (u. ML)</th></tr></thead><tbody>${rowsE.join('')}</tbody></table></div>
-  <h2 style="margin-top:22px">Siguientes envíos (ya apartados)</h2>
-  <div class="legend" style="margin-top:8px">${NX.map(n=>`<a class="chip c-later" href="${link('e',n)}">Envío ${n} · ${EM[n].dia} · ${EM[n].dest} <span class="n">${fmt(DATA.envios[n].lines.reduce((s,l)=>s+l.u,0))} u</span></a>`).join('')}</div>
+  ${calBlock()}
+  <details style="margin-top:10px"><summary>Ver los envíos de esta semana como tabla</summary><div class="tbl"><table><thead><tr><th>Envío</th><th>Día</th><th>Bodega / destino</th><th style="text-align:right">Meta</th><th style="text-align:right">Armado</th><th>Avance</th><th>Estado</th><th>De qué facturas sale (u. ML)</th></tr></thead><tbody>${rowsE.join('')}</tbody></table></div></details>
   <h2 style="margin-top:22px">Ya llegó</h2>
   <div class="tbl" style="margin-top:8px"><table style="min-width:1250px"><thead><tr><th>Llegó</th><th>Bodega</th><th>Pedido</th><th>Proveedor · documento</th><th style="text-align:right">Piezas</th><th style="text-align:right">Ya salió</th><th style="text-align:right">Envíos de esta semana</th><th style="text-align:right">Otros envíos / reservas</th><th style="text-align:right">Se queda en bodega</th><th style="text-align:right">Bodega medianos</th><th style="text-align:right">Bodega grandes</th><th>Reparto por envío (piezas)</th></tr></thead><tbody>${arr.map(a=>a.html).join('')}
    <tr><td>Mar 07 oct</td><td>Cuernavaca</td><td><span class="status c-next">Pedido 53</span></td><td>${blogo('KINGMOTO')}KINGMOTO · cotización 29782</td><td class="n">785</td><td class="n">762</td><td class="n">—</td><td class="n">—</td><td class="n">23</td><td class="n">—</td><td class="n">—</td><td><span class="status c-next">Vie 09 · envío 239 · 762</span><span class="status c-stay">Bodega · 23</span></td></tr>
@@ -1092,7 +1091,87 @@ function renderResumen(root){
   <h2 style="margin-top:22px">Falta por llegar</h2>
   <div class="tbl" style="margin-top:8px"><table style="min-width:640px"><thead><tr><th>Pedido</th><th>Bodega</th><th>Proveedor · documento</th><th style="text-align:right">Piezas</th><th>Cómo va</th></tr></thead><tbody>${DATA.pend.map(r=>`<tr><td><span class="status ${r[0]==='53'?'c-next':'c-later'}">Pedido ${r[0]}</span></td><td>${r[1]}</td><td>${blogo(r[2])}${r[2]}</td><td class="n">${r[3]==null?'—':fmt(r[3])}</td><td>${r[4]}</td></tr>`).join('')}</tbody></table></div>
   <div class="note" style="border-left-color:var(--stay)"><b>Se queda en bodega:</b> cada factura lo marca en morado y por bodega. Eso no sale en ningún envío.</div>`;
+ const calRe=()=>{const b=root.querySelector("#calbox");if(b){b.outerHTML=calBlock();calWire(root,calRe)}};calWire(root,calRe);
 }
+/* ---------- calendario de envíos (28-nov-2026) ---------- */
+const CAL_DIAS=['Lun','Mar','Mié','Jue','Vie','Sáb','Dom'],CAL_MES=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
+function calHoy(){const d=new Date();return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`}
+function calInfo(n){const m=EM[n]||{};const E=DATA.envios[n]||{lines:[]};const u=E.lines.reduce((s,l)=>s+l.u,0);const meta=+m.meta||0;
+ const byf={};E.lines.forEach(l=>l.comps.forEach(c=>{byf[c.fk]=(byf[c.fk]||0)+c.pz}));
+ const hoy=calHoy();const st=!m.fecha?'':m.fecha<hoy?'s-salio':m.fecha===hoy?'s-hoy':'s-prog';
+ const origen=m.bod==='EDOMEX'?'Bodega Edo. Méx.':'Bodega Cuernavaca';
+ const dest=m.bod==='EDOMEX'?(m.dest||''):(m.dest&&m.dest!=='Cuernavaca'?m.dest:'Full (desde Cuernavaca)');
+ const tam=m.bod==='EDOMEX'?(isLargeSize(m.size)?'Grandes y extragrandes':'Chicos y medianos'):'Chicos y medianos';
+ return {n,m,u,meta,byf,st,origen,dest,tam,nl:E.lines.length}}
+function calCls(I){return I.m.bod!=='EDOMEX'?'cv':isLargeSize(I.m.size)?'cg':'cp'}
+function calPop(I){const pct=I.meta?Math.min(100,Math.round(I.u/I.meta*100)):0;
+ const fs=Object.entries(I.byf).sort((a,b)=>b[1]-a[1]);const top=fs.slice(0,6);
+ const ST={'s-salio':'Ya salió','s-hoy':'Sale hoy','s-prog':'Programado'}[I.st]||'';
+ return `<div class="calpH"><b>Envío ${esc(I.n)}</b><span class="calst ${I.st}">${ST}</span></div>
+ <div class="calpD">${esc(I.m.dia||'')}</div>
+ <dl class="calpL"><dt>Sale de</dt><dd>${I.origen}</dd><dt>Va a</dt><dd>${esc(I.dest)} · ${I.tam}</dd><dt>Unidades</dt><dd><b>${fmt(I.u)}</b> de ${fmt(I.meta)} (${pct}%) · ${fmt(I.nl)} publicaciones</dd></dl>
+ <div class="prog"><i style="width:${pct}%"></i></div>
+ ${I.m.nota?`<div class="calpN">${esc(I.m.nota)}</div>`:''}
+ ${top.length?`<div class="calpF"><div class="mini">De dónde sale (piezas)</div>${top.map(([f,p])=>`<div class="calfr"><span>${blogo(ftitle(f))}${esc(ftitle(f))}</span><b>${fmt(Math.round(p))}</b></div>`).join('')}${fs.length>top.length?`<div class="mini">y ${fs.length-top.length} más</div>`:''}</div>`:'<div class="mini">Todavía sin mercancía asignada.</div>'}
+ <a class="btn pri calmore" href="${link('e',I.n)}">Ver más</a>`}
+function calCss(){if(document.getElementById('calcss'))return;const s=document.createElement('style');s.id='calcss';s.textContent=`
+.cal{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px;margin-top:10px}
+.calhd{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}
+.calhd h2{margin:0;font-size:20px;text-transform:capitalize}
+.calnav button{font:inherit;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:8px;padding:4px 10px;cursor:pointer}
+.calg{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}
+.calw{font-size:12px;font-weight:600;color:var(--muted);text-align:center;padding:2px 0}
+.cald{min-height:92px;border:1px solid var(--line);border-radius:8px;padding:4px;background:var(--bg);display:flex;flex-direction:column;gap:3px}
+.cald.out{opacity:.4}.cald.hoy{outline:2px solid var(--ink)}.cald.col{background:var(--surface)}
+.caln{font-size:12px;color:var(--muted);font-weight:600}
+.cale{display:block;text-decoration:none;border-radius:6px;padding:3px 5px;font-size:12px;line-height:1.25;cursor:pointer;border:1px solid transparent}
+.cale b{font-weight:700}.cale .u{display:block;font-size:11px;opacity:.85}
+.cale.cp{background:var(--por-soft);color:var(--por)}.cale.cg{background:var(--later-soft);color:var(--later)}.cale.cv{background:var(--now-soft);color:var(--now)}
+.cale.s-salio{opacity:.55}.cale.vac{border-style:dashed;border-color:currentColor;background:transparent}
+.cale:hover,.cale:focus{border-color:var(--ink);outline:none}
+.calleg{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:8px;font-size:12.5px;color:var(--muted)}
+.calleg i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:4px;vertical-align:-1px}
+#calpop{position:fixed;z-index:50;width:310px;max-width:calc(100vw - 16px);background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.18);padding:12px}
+.calpH{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:16px}
+.calst{font-size:12px;border-radius:999px;padding:2px 8px;background:var(--next-soft);color:var(--next)}.calst.s-hoy{background:var(--now-soft);color:var(--now)}.calst.s-prog{background:var(--later-soft);color:var(--later)}
+.calpD{color:var(--muted);font-size:13px;margin:2px 0 6px}
+.calpL{display:grid;grid-template-columns:auto 1fr;gap:2px 10px;margin:0 0 6px;font-size:13px}.calpL dt{color:var(--muted)}.calpL dd{margin:0}
+.calpN{font-size:12.5px;background:var(--bg);border-radius:6px;padding:5px 7px;margin:6px 0}
+.calpF{margin-top:6px;font-size:13px}.calfr{display:flex;justify-content:space-between;gap:8px;padding:2px 0}.calfr span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.calfr .blogo{height:14px;margin-right:4px;vertical-align:-2px}
+.calmore{display:block;text-align:center;margin-top:10px;text-decoration:none}
+@media (max-width:700px){.cald{min-height:70px}.cale .u{display:none}.calw{font-size:11px}}
+`;document.head.appendChild(s)}
+let CAL_M=null;
+function calBlock(){calCss();
+ const ks=Object.keys(EM).filter(k=>EM[k]&&EM[k].fecha&&/^\d+$/.test(k)&&DATA.envios[k]!==undefined);
+ const byDay={};ks.forEach(k=>{(byDay[EM[k].fecha]=byDay[EM[k].fecha]||[]).push(k)});
+ Object.values(byDay).forEach(L=>L.sort((a,b)=>{const A=EM[a],B=EM[b];return (A.bod>B.bod?1:A.bod<B.bod?-1:0)||(+a-+b)}));
+ const hoy=calHoy();if(!CAL_M)CAL_M=hoy.slice(0,7);
+ const [Y,M]=CAL_M.split('-').map(Number);const f1=new Date(Y,M-1,1);const off=(f1.getDay()+6)%7;const start=new Date(Y,M-1,1-off);
+ const last=new Date(Y,M,0);const offEnd=(7-((last.getDay()+6)%7)-1);const nDays=off+last.getDate()+offEnd;
+ let cells='';for(let i=0;i<nDays;i++){const d=new Date(start);d.setDate(start.getDate()+i);const iso=`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+  const L=byDay[iso]||[];
+  cells+=`<div class="cald${d.getMonth()!==M-1?' out':''}${iso===hoy?' hoy':''}${L.length?' col':''}"><span class="caln">${d.getDate()}</span>${L.map(n=>{const I=calInfo(n);return `<a class="cale ${calCls(I)} ${I.st}${I.u?'':' vac'}" href="${link('e',n)}" data-cal="${esc(n)}"><b>${esc(n)}</b> ${esc(I.m.bod==="EDOMEX"?I.m.dest:"Cuernavaca")}<span class="u">${fmt(I.u)}/${fmt(I.meta)} u</span></a>`}).join('')}</div>`}
+ const mes=CAL_MES[M-1]+' '+Y;
+ const meses=Object.keys(byDay).map(x=>x.slice(0,7));const minM=meses.length?meses.reduce((a,b)=>a<b?a:b):CAL_M,maxM=meses.length?meses.reduce((a,b)=>a>b?a:b):CAL_M;
+ return `<div class="cal" id="calbox"><div class="calhd"><div class="calnav"><button type="button" data-calm="-1" ${CAL_M<=minM?'disabled':''} aria-label="Mes anterior">‹</button></div><h2>${mes}</h2><div class="calnav"><button type="button" data-calm="0">Hoy</button> <button type="button" data-calm="1" ${CAL_M>=maxM?'disabled':''} aria-label="Mes siguiente">›</button></div></div>
+ <div class="calg">${CAL_DIAS.map(d=>`<div class="calw">${d}</div>`).join('')}${cells}</div>
+ <div class="calleg"><span><i style="background:var(--por)"></i>Edo. Méx. chicos y medianos (MXRC03)</span><span><i style="background:var(--later)"></i>Edo. Méx. grandes (MXCD05)</span><span><i style="background:var(--now)"></i>Cuernavaca</span><span>Recuadro punteado: envío sin mercancía todavía</span><span>Pasa el cursor (o toca) un envío para ver el detalle</span></div></div>`}
+function calWire(root,rerender){const box=root.querySelector('#calbox');if(!box)return;
+ box.querySelectorAll('[data-calm]').forEach(b=>b.onclick=()=>{const v=+b.dataset.calm;if(v===0)CAL_M=calHoy().slice(0,7);else{const [y,m]=CAL_M.split('-').map(Number);const d=new Date(y,m-1+v,1);CAL_M=`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}`}calHide();rerender()});
+ let pop=document.getElementById('calpop');if(!pop){pop=document.createElement('div');pop.id='calpop';pop.hidden=true;document.body.appendChild(pop);
+  pop.addEventListener('mouseenter',()=>clearTimeout(pop._t));pop.addEventListener('mouseleave',()=>{pop._t=setTimeout(calHide,200)});
+  document.addEventListener('click',e=>{if(!pop.hidden&&!pop.contains(e.target)&&!e.target.closest('[data-cal]'))calHide()});
+  addEventListener('scroll',()=>calHide(),{passive:true})}
+ const show=a=>{clearTimeout(pop._t);pop.innerHTML=calPop(calInfo(a.dataset.cal));pop.hidden=false;const r=a.getBoundingClientRect();const w=pop.offsetWidth,h=pop.offsetHeight;
+  let x=r.right+8;if(x+w>innerWidth-8)x=r.left-w-8;if(x<8)x=Math.max(8,Math.min(innerWidth-w-8,r.left));let y=r.top;if(y+h>innerHeight-8)y=Math.max(8,innerHeight-h-8);
+  if(r.left-w-8<8&&r.right+8+w>innerWidth-8){y=r.bottom+6;if(y+h>innerHeight-8)y=Math.max(8,r.top-h-6)}pop.style.left=x+'px';pop.style.top=y+'px'};
+ const touch=matchMedia('(hover: none)').matches;
+ box.querySelectorAll('[data-cal]').forEach(a=>{
+  if(touch){a.addEventListener('click',e=>{if(pop.hidden||pop.dataset.k!==a.dataset.cal){e.preventDefault();show(a);pop.dataset.k=a.dataset.cal}})}
+  else{a.addEventListener('mouseenter',()=>{show(a);pop.dataset.k=a.dataset.cal});a.addEventListener('mouseleave',()=>{pop._t=setTimeout(calHide,250)});a.addEventListener('focus',()=>show(a))}})}
+function calHide(){const p=document.getElementById('calpop');if(p){p.hidden=true;p.dataset.k=''}}
+
 /* ---------- listas ---------- */
 let _EF=null;function envsOf(fk){if(!fk)return '';if(!_EF){_EF={};for(const k of Object.keys(DATA.envios).sort(dateOrder))for(const l of DATA.envios[k].lines)for(const c of l.comps)(_EF[c.fk]=_EF[c.fk]||new Set()).add(k)}
  const es=[...(_EF[fk]||[])];return es.length?` <span class="envto">→ ${es.map(k=>`<a class="envlk" href="${link('e',k)}">Envío ${k}</a>`).join(' ')}</span>`:` <span class="envto none">→ sin envío asignado</span>`}
