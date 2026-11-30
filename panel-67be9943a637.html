@@ -780,6 +780,7 @@ function bcSVG(code){const s=String(code||'');if(!s)return '';const p=c128(s);le
 function partUrl(num,id){const u=(typeof isoUrl==='function'&&isoUrl('e:'+num))||'';return u?u+(u.includes('?')?'&':'?')+'parte='+id:''}
 
 function renderEnvio(num,root,sec){
+ try{const _m=(typeof EM!=='undefined'&&EM[num])||{};document.title='Envío '+num+' · '+(_m.dest||'')+' · FXMoto';const _h=document.querySelector('header span');if(_h&&/env[ií]o \d+/i.test(_h.textContent))_h.textContent='Almacén · envío '+num}catch(_e){}
  const PARTS=stkParts(num);let PART=null;{const pm=(location.search.match(/[?&]parte=([a-z]+-\d+)/)||[])[1];if(pm&&!sec)PART=PARTS.find(p=>p.id===pm)||null}
  const PIDX=new Map();PARTS.forEach(p=>p.lines.forEach((e,ix)=>PIDX.set(e,{p,ix})));
  const E=DATA.envios[num];const m=EM[num];let OB;const KEY='fx-e-'+num;let done=store.get(KEY);let show='all',dfil='all',tfil='all';
@@ -807,7 +808,7 @@ function renderEnvio(num,root,sec){
   ${FXX.labels()?labelsPanel(num,scopes):''}
   ${typeChips(nT)}
   ${!sec&&docs.length>1?`<div class="bar">${docs.map(d=>`<span style="width:${uOf(d)/tot*100}%;background:var(${colr(d)})"></span>`).join('')}</div>
-  <div class="legend dl"><button class="chip" data-d="all" aria-pressed="true">Todas las facturas <span class="n">${fmt(tot)} u</span></button>${docs.map(d=>`<button class="chip" data-d="${esc(d)}" aria-pressed="false"><span style="width:10px;height:10px;border-radius:3px;background:var(${colr(d)})"></span>${blogo(ftitle(d))}${esc(ftitle(d))} <span class="n">${fmt(uOf(d))} u</span></button>`).join('')}</div>`:'<div class="dl" hidden></div>'}
+  <div class="legend dl"><button class="chip" data-d="all" aria-pressed="true">Todas las facturas <span class="n">${fmt(tot)} u</span></button>${PARTS.filter(p=>env.some(e=>PIDX.has(e)&&PIDX.get(e).p===p)).map(p=>{const u=env.filter(e=>PIDX.has(e)&&PIDX.get(e).p===p).reduce((s,e)=>s+e.u,0);return `<a class="chip" href="#parte-${p.id}" onclick="var s=document.querySelector('.so');if(s&&s.value!=='pos'){s.value='pos';s.dispatchEvent(new Event('change'))}">${esc(p.name)} <span class="n">${fmt(u)} u</span></a>`}).join('')}${docs.filter(d=>!(PARTS.length&&env.some(e=>e.fk===d&&PIDX.has(e)))).map(d=>`<button class="chip" data-d="${esc(d)}" aria-pressed="false"><span style="width:10px;height:10px;border-radius:3px;background:var(${colr(d)})"></span>${blogo(ftitle(d))}${esc(ftitle(d))} <span class="n">${fmt(uOf(d))} u</span></button>`).join('')}</div>`:'<div class="dl" hidden></div>'}
   <div class="lst"></div>`;
  const q=root.querySelector('.q'),so=root.querySelector('.so'),lst=root.querySelector('.lst');
  root.querySelector('.dl').onclick=e=>{const b=e.target.closest('[data-d]');if(!b)return;dfil=b.dataset.d;root.querySelectorAll('.dl [data-d]').forEach(x=>x.setAttribute('aria-pressed',x===b));const FD=DATA.facturas[dfil];so.value=(String(num)==='248'||FD&&FD.cajas)?'caja':(sec&&DATA.facturas[sec]&&DATA.facturas[sec].cajas?'caja':'fact');draw()};
@@ -842,7 +843,7 @@ const xnote=e=>{const fks=[...new Set(e.comps.map(c=>c.fk))];if(e.tp!=='C'||fks.
   const sp=rows.filter(e=>e.tp!=='I'),ind=rows.filter(e=>e.tp==='I');let h='';
   const byBox=so.value==='caja'&&rows.some(e=>cc(e).caja);
   let partH='';if(so.value==='pos'){const stk=rows.filter(e=>PIDX.has(e));rows=rows.filter(e=>!PIDX.has(e));const sp2=rows.filter(e=>e.tp!=='I'),ind2=rows.filter(e=>e.tp==='I');sp.length=0;sp.push(...sp2);ind.length=0;ind.push(...ind2);
-   PARTS.forEach(p=>{const r=stk.filter(e=>PIDX.get(e).p===p);if(!r.length)return;const u=partUrl(num,p.id);partH+=`<div class="group part"><h2>${esc(p.name)}</h2><span class="mono">${r.length} códigos · ${fmt(r.reduce((x,e)=>x+e.u,0))} u · ubicaciones ${esc(p.desde||'—')} a ${esc(p.hasta||'—')}${u&&!PART?` · <a href="${esc(u)}" target="_blank" rel="noopener">abrir solo esta parte</a>`:''}</span></div><div class="list">${r.map(card).join('')}</div>`})}
+   PARTS.forEach(p=>{const r=stk.filter(e=>PIDX.get(e).p===p);if(!r.length)return;const u=partUrl(num,p.id);partH+=`<div class="group part" id="parte-${p.id}"><h2>${esc(p.name)}</h2><span class="mono">${r.length} códigos · ${fmt(r.reduce((x,e)=>x+e.u,0))} u · ubicaciones ${esc(p.desde||'—')} a ${esc(p.hasta||'—')}${u&&!PART?` · <a href="${esc(u)}" target="_blank" rel="noopener">abrir solo esta parte</a>`:''}</span></div><div class="list">${r.map(card).join('')}</div>`})}
   if(sp.length&&!byBox)h+=`<section class="spblock"><div class="sphead"><h2>Revisar primero</h2><span>Compuestos e individuales por / sobre</span></div>`+['C','P','S'].map(t=>{const r=sp.filter(e=>e.tp===t);if(!r.length)return '';
     return `<div class="group tg ${TPC[t]}"><h2>${TPG[t]}</h2><span class="mono">${r.length} publicaciones · ${fmt(r.reduce((x,e)=>x+e.u,0))} u</span></div><div class="list">${r.map(card).join('')}</div>`}).join('')+`</section>`;
   if(byBox){const gs=[];rows.forEach(e=>{const c=cc(e);const p=c.caja?cjParse(c.fk,c.caja):null;const gk=p?c.fk+'|'+p.g:'~'+c.fk;let G=gs.find(x=>x.k===gk);if(!G){G={k:gk,f:c.fk,p,bx:[]};gs.push(G)}const bk=cj(e);let b=G.bx.find(x=>x.c===bk);if(!b){b={c:bk,r:[]};G.bx.push(b)}b.r.push(e)});gs.sort((x,y)=>(!!y.p-!!x.p));
@@ -854,11 +855,11 @@ const xnote=e=>{const fks=[...new Set(e.comps.map(c=>c.fk))];if(e.tp!=='C'||fks.
    else if(so.value==='caja'){const gs=[];ind.forEach(e=>{const k=e.fk+'|'+cj(e);let g=gs.find(x=>x.k===k);if(!g){g={k,f:e.fk,c:cj(e),r:[]};gs.push(g)}g.r.push(e)});
     h+=gs.map(g=>`<div class="group"><h2>${g.c==='~'?blogo(ftitle(g.f))+esc(fsn(g.f))+' · sin caja':esc(cjFmt(g.f,g.c))+' · '+esc(fsn(g.f))}</h2><span class="mono">${g.r.length} publicaciones · ${fmt(g.r.reduce((x,e)=>x+e.u,0))} u</span></div><div class="list">${g.r.map(card).join('')}</div>`).join('')}
    else h+=`<div class="group"><h2>Individuales</h2><span class="mono">${ind.length} publicaciones · ${fmt(ind.reduce((x,e)=>x+e.u,0))} u</span></div><div class="list">${ind.map(card).join('')}</div>`}
-  h+=partH;lst.innerHTML=h||'<p>No hay publicaciones con ese filtro.</p>';
+  h=(partH?'<section class="bodblk"><div class="sphead"><h2>Lo que sale de bodega</h2><span>Partes de '+PARTE_N()+' códigos, en orden de ubicación en rack</span></div>'+partH+'</section>'+(h?'<div class="sphead"><h2>Facturas de proveedor</h2><span>Igual que antes</span></div>':''):'')+h;lst.innerHTML=h||'<p>No hay publicaciones con ese filtro.</p>';
  }
  lst.onchange=e=>{const k=e.target.dataset.k;if(!k)return;done[k]=e.target.checked;store.set(KEY,done);count();if(show!=='all')draw();else e.target.closest('.card').classList.toggle('done',e.target.checked)};
  OB=setupObs(root,'fx-o-e-'+num,()=>`Envío ${num} · ${m.dia} · ${m.dest}${sec?' · solo '+DATA.facturas[sec].title:''}`,()=>{const d=env.filter(e=>done[id(e)]);const u=d.reduce((s,e)=>s+e.u,0);return `Avance: ${d.length} de ${env.length} publicaciones · ${fmt(u)} de ${fmt(tot)} unidades (${tot?Math.floor(u/tot*100):0}%)`},new Set(env.map(id)),()=>draw());
- const SOL={fact:'por número de etiqueta',caja:'por caja',code:'por código de proveedor',cml:'por Código ML',qmax:'más unidades primero',qmin:'menos unidades primero'};
+ const SOL={pos:'por partes y ubicación en rack',fact:'por número de etiqueta',caja:'por caja',code:'por código de proveedor',cml:'por Código ML',qmax:'más unidades primero',qmin:'menos unidades primero'};
  const stUpd=()=>{const t=root.querySelector('.stsel');if(!t)return;t.textContent=(sec?'':(dfil==='all'?'Todas las facturas':'Factura '+fsn(dfil)))+(sec?'':' · ')+'Orden '+SOL[so.value]+(show==='pend'?' · solo pendientes':show==='done'?' · solo surtidos':'');
   root.querySelector('.stprog').textContent=root.querySelector('.dn').textContent+' de '+env.length+' surtidas · '+root.querySelector('.dp').textContent};
  const stGrp=()=>{const g=root.querySelector('.stgrp');if(!g||!root.isConnected)return;const lim=root.querySelector('.sbar').getBoundingClientRect().bottom+4;let cur='',sub='';
