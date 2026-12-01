@@ -64,7 +64,7 @@
     const E=D.envios&&D.envios[iso.key];if(!E)return false;
     const done=window.FXS.get('fx-e-'+iso.key)||{};
     document.querySelectorAll('input[type=checkbox][data-k]').forEach(x=>{const v=!!done[x.dataset.k];if(x.checked!==v){x.checked=v;const c=x.closest('.card');if(c)c.classList.toggle('done',v)}});
-    const id=e=>e.cml+'|'+e.comps.map(c=>c.code).join('+')+(e.ag?'|ag':'');
+    const id=e=>e.k||(e.cml+'|'+e.comps.map(c=>c.code).join('+')+(e.ag?'|ag':''));
     const dn=document.querySelector('.dn'),du=document.querySelector('.du'),dp=document.querySelector('.dp'),pi=document.querySelector('.dpi');
     const totEl=dn&&dn.parentNode.querySelectorAll('b')[1];
     if(!dn||!totEl||+String(totEl.textContent).replace(/\D/g,'')!==E.lines.length)return true;
