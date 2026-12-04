@@ -16,3 +16,5 @@ Pantallas: #rgp (Características del RGP), #sustitutos, #activos y, del pedido 
 4. Los envíos y repartos asignan la pieza del sustituto a la publicación de "Sustitutos para reparto"; el código de la publicación no se cambia.
 5. Consolidación: cada noche la tarea programada aplica los cambios aprobados a rgp.json (deja el registro intacto) y publica.
 6. Aprobar desde la página: el equipo de Angel se marca abriendo gestion-236ef9.html#direccion una vez. No es un candado de seguridad (la página no tiene usuarios); el candado real llega con Motofix.
+
+8. (4-dic-2026) Retiros de stock antiguo: base en gestion-data/retiros.json (retiros.py), pantalla "Retiros" de la página. Los productos de los últimos 3 retiros se piden y se mandan con mesura: con stock 0 en Full, 1 sola unidad; si no, pedido ≤ venta de 30 días y reparto ≤ 30 días de venta, sin pasadas extra, sin venta estimada por falta de stock. Los que salieron de Full van en activos_bajas.json. Cada retiro nuevo se agrega con retiros.py.

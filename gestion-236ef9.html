@@ -153,6 +153,7 @@ body.wide .wrap{max-width:none}
       <a href="#listas" id="nav-listas">Listas de precios <span class="n" id="n-lp">…</span></a>
       <a href="#reportes" id="nav-reportes">Reportes ML <span class="n" id="n-rep">…</span></a>
       <a href="#ventas" id="nav-ventas">Ventas por mes <span class="n" id="n-ven">…</span></a>
+      <a href="#retiros" id="nav-retiros">Retiros <span class="n" id="n-ret">…</span></a>
       <a href="#reglas" id="nav-reglas">Reglas</a>
       <a href="#descontinuados" id="nav-descontinuados">Descontinuados <span class="n" id="n-desc">…</span></a>
       <a href="#pedido" id="nav-pedido">Cálculo <span class="n" id="n-ped">…</span></a>
@@ -213,6 +214,24 @@ body.wide .wrap{max-width:none}
     <div class="card tbl"><table><thead><tr>
       <th>Foto</th><th>MLM</th><th>Código ML</th><th>Título</th><th>SKU</th><th>Bodega</th><th>Tamaño</th><th>Origen</th><th>Opiniones</th><th class="num">u 30 d</th><th class="num">$ 30 d</th><th class="num">u 6 m</th><th class="num">Meses</th><th>Sugerencia</th>
     </tr></thead><tbody id="act-body"></tbody></table><div class="more" id="act-more"></div></div>
+  </section>
+
+  <!-- RETIROS -->
+  <section id="v-retiros" hidden>
+    <h1>Productos retirados de Full (stock antiguo)</h1>
+    <div class="src" id="ret-src"></div>
+    <div class="note">Qué se hace con cada producto de los <b>últimos 3 retiros</b> (regla de Angel, 4-dic-2026):<br>
+      <span class="pill p-bad">Salió de Full</span> vende 1 o menos al mes y en 2 o menos de 6 meses: se da de baja en Productos activos; no se pide a proveedor ni se manda a Full.<br>
+      <span class="pill p-warn">Sigue con mesura</span> se retiró solo lo que tenía cargo: <b>pedido</b> a proveedor no más de la venta de 30 días; <b>reparto</b> solo 30 días de su venta y sin pasadas extra; <b>con stock 0 en Full se manda y se pide 1 sola unidad</b>. A estos productos no se les aplica la venta estimada por falta de stock (meses anteriores); esa regla sigue para todos los demás.<br>
+      Lo retirado regresa a bodega y entra al inventario; desde ahí el reparto lo vuelve a mandar con la misma mesura.</div>
+    <div class="tiles" id="ret-tiles"></div>
+    <div class="bar">
+      <input type="search" id="ret-q" placeholder="Buscar Código ML, MLM o título" aria-label="Buscar">
+      <select id="ret-acc" aria-label="Qué se hace"><option value="">Salen y siguen</option><option value="SALE">Salió de Full</option><option value="SIGUE">Sigue con mesura</option></select>
+    </div>
+    <div class="card tbl"><table><thead><tr>
+      <th>Retiro</th><th>Foto</th><th>Código ML</th><th>MLM</th><th>Título</th><th>Tamaño</th><th class="num">Unidades retiradas</th><th>Qué se hace</th><th class="num">u 30 d (último mes)</th><th>Nota</th>
+    </tr></thead><tbody id="ret-body"></tbody></table><div class="more" id="ret-more"></div></div>
   </section>
 
   <!-- VENTAS POR MES -->
@@ -350,12 +369,12 @@ body.wide .wrap{max-width:none}
 <script>
 const $=s=>document.querySelector(s), esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const fmt=n=>Number(n||0).toLocaleString('es-MX'), money=n=>'$'+Math.round(n||0).toLocaleString('es-MX');
-const PAGE=150;const DV='20261204a';
+const PAGE=150;const DV='20261204b';
 let RGP=null,SUS=null,ACT=null;
 const load=(u)=>fetch(u).then(r=>{if(!r.ok)throw new Error(u);return r.json()});
 
 /* ---------- Routing ---------- */
-const VIEWS=['rgp','sustitutos','activos','ventas','piezas','listas','reportes','reglas','descontinuados','pedido','aprobacion','seguimiento'];
+const VIEWS=['rgp','sustitutos','activos','ventas','piezas','listas','reportes','retiros','reglas','descontinuados','pedido','aprobacion','seguimiento'];
 function route(){const h=(location.hash||'#rgp').slice(1);const v=VIEWS.includes(h)?h:'rgp';
   VIEWS.forEach(x=>{$('#v-'+x).hidden=x!==v;const a=$('#nav-'+x);if(x===v)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
   document.body.classList.toggle('wide',v==='ventas');
@@ -370,6 +389,7 @@ function ensure(v){if(loaded[v])return;loaded[v]=1;
   if(v==='piezas')load(PD_+'piezas.json?v='+DV).then(d=>{PZD=d;initPZ()}).catch(()=>{$('#pz-src').textContent='No se pudieron cargar las piezas.'});
   if(v==='listas')initLP();
   if(v==='reportes')load(PD_+'reportes_meta.json?v='+DV).then(initREP);
+  if(v==='retiros')Promise.all([load('gestion-data/retiros.json?v='+DV),load(PD_+'piezas.json?v='+DV),load(PD_+'historia.json?v='+DV)]).then(([d,p,h])=>{RET=d;RETP=p;RETH=h;initRET()}).catch(()=>{$('#ret-src').textContent='No se pudo cargar la base de retiros.'});
   if(v==='reglas')load(PD_+'reglas.json?v='+DV).then(d=>{RGL=d;initRG()});
   if(v==='descontinuados')getPED().then(initDS);
   if(v==='pedido')getPED().then(initPD);
@@ -534,6 +554,25 @@ function renderACT(){const q=$('#act-q').value.trim().toUpperCase(),og=$('#act-o
   const show=L.slice(0,actN);
   $('#act-body').innerHTML=show.length?show.map(o=>`<tr><td>${th(o.img)}</td><td class="mono">${esc(o.mlm)}</td><td class="mono">${esc(o.codml)}</td><td class="tt">${esc(o.titulo)}</td><td class="mono">${esc(o.sku)}</td><td>${esc(o.bodega)}</td><td>${esc(o.tam)}</td><td style="white-space:nowrap">${esc(o.origen.replace(' (RGP 05-10-26)',''))}</td><td>${esc(o.clasif)}${o.opin?' · '+fmt(o.opin):''}</td><td class="num">${fmt(o.u30)}</td><td class="num">${money(o.d30)}</td><td class="num">${fmt(o.u6m)}</td><td class="num">${o.meses}</td><td><span class="pill ${SUG[o.sug]||'p-gray'}">${esc(o.sug)}</span></td></tr>`).join(''):'<tr><td colspan="14" class="empty">Nada coincide con la búsqueda.</td></tr>';
   moreBar('#act-more',show.length,L.length,()=>{actN+=PAGE*4;renderACT()});}
+
+/* ================= RETIROS ================= */
+let RET=null,RETP=null,RETH=null,retN=PAGE,retTile='';
+function initRET(){const C=RET.cols;RET.o=RET.rows.map(r=>{const o={};C.forEach((c,i)=>o[c]=r[i]);return o});
+  const ult=[...RET.retiros].sort((a,b)=>b.fecha.localeCompare(a.fecha)).slice(0,3),ids=new Set(ult.map(r=>r.retiro));
+  RET.o=RET.o.filter(o=>ids.has(o.retiro));RET.ult=ult;
+  const hn=RETH.meses.length;RET.o.forEach(o=>{const p=RETP.rows[o.codml]||[];o.img=p[7]||'';if(!o.titulo)o.titulo=p[0]||'';const h=RETH.rows[o.codml];o.u1=h?(+h[hn-1]||0):0});
+  $('#ret-src').textContent='Base: gestion-data/retiros.json · últimos 3 retiros: '+ult.map(r=>r.fecha+' ('+r.fuente+')').join(' · ')+'. Venta del último mes cerrado: '+RETH.meses[hn-1]+'.';
+  $('#n-ret').textContent=fmt(new Set(RET.o.map(o=>o.codml)).size);
+  ['#ret-q','#ret-acc'].forEach(x=>$(x).addEventListener('input',()=>{retN=PAGE;renderRET()}));renderRET();}
+function renderRET(){const q=$('#ret-q').value.trim().toUpperCase(),ac=$('#ret-acc').value;
+  const T=[['','Últimos 3 retiros',RET.o]].concat(RET.ult.map(r=>[r.retiro,r.fecha+(r.costo?' · '+money(r.costo):''),RET.o.filter(o=>o.retiro===r.retiro)]));
+  $('#ret-tiles').innerHTML=T.map(([k,l,L])=>`<button class="tile" data-k="${esc(k)}" aria-pressed="${retTile===k&&k!==''}"><div class="v">${fmt(L.length)}</div><div class="l">${esc(l)} · ${fmt(L.filter(o=>o.accion==='SALE').length)} salen · ${fmt(L.filter(o=>o.accion==='SIGUE').length)} siguen${L.some(o=>o.unidades)?' · '+fmt(L.reduce((a,o)=>a+(+o.unidades||0),0))+' u.':''}</div></button>`).join('');
+  $('#ret-tiles').querySelectorAll('.tile').forEach(b=>b.onclick=()=>{retTile=retTile===b.dataset.k?'':b.dataset.k;retN=PAGE;renderRET()});
+  let L=RET.o.filter(o=>(!retTile||o.retiro===retTile)&&(!ac||o.accion===ac)&&(!q||q.split(/\s+/).every(w=>(o.codml+' '+o.mlm+' '+o.titulo).toUpperCase().includes(w))));
+  L.sort((a,b)=>b.fecha.localeCompare(a.fecha)||(+b.unidades||0)-(+a.unidades||0));
+  const show=L.slice(0,retN);
+  $('#ret-body').innerHTML=show.length?show.map(o=>`<tr><td style="white-space:nowrap">${esc(o.fecha)}</td><td>${th(o.img)}</td><td class="mono">${esc(o.codml)}</td><td class="mono">${esc(o.mlm)}</td><td class="tt">${esc(o.titulo)}</td><td>${esc(o.tam)}</td><td class="num">${o.unidades==null?'—':fmt(o.unidades)}</td><td>${o.accion==='SALE'?'<span class="pill p-bad">Salió de Full</span>':'<span class="pill p-warn">Sigue con mesura</span>'}</td><td class="num">${fmt(o.u1)}</td><td>${esc(o.nota||'')}</td></tr>`).join(''):'<tr><td colspan="10" class="empty">Sin productos con este filtro.</td></tr>';
+  moreBar('#ret-more',show.length,L.length,()=>{retN+=PAGE*4;renderRET()});}
 
 /* ================= VENTAS POR MES ================= */
 let VEN=null,VENP=null,venN=PAGE;

@@ -55,7 +55,8 @@ _A=json.load(open(os.path.join(HERE,'..','activos.json'),encoding='utf-8')); _BA
 ACT={r[_A['cols'].index('codml')] for r in _A['rows'] if r[_A['cols'].index('codml')]}   # Productos activos (menos bajas): solo se pide lo que está aquí
 Z,REV,SEGG,SEGA,PCT,MIN6,MIN24,UPR,TOPE,SINURG=(P_['Z'],P_['revision_dias'],P_['seguridad_dias'],P_['seguridad_top_dias'],P_['pct_top'],P_['min_meses_6'],P_['min_meses_24'],P_['unidades_rescate'],P_['tope_cobertura_dias'],P_['sin_urgencia_dias'])
 PROV=REG['proveedores']; SEMANA={m for m,v in PROV.items() if v.get('semana')}
-_RT=REG.get('retiro_en_proceso') or {}; RET=set((_RT.get('codigos') or {}).keys()) if str(_RT.get('vence_regla','9999'))>=datetime.date.today().isoformat() else set()   # Angel 4-dic: códigos en retiro se piden topados a la venta de 30 días
+sys.path.insert(0,os.path.join(HERE,'..')); import retiros as _RTM
+RET=set(_RTM.ultimos_codigos(os.path.join(HERE,'..','retiros.json'),3))   # Angel 4-dic: productos de los últimos 3 retiros (pantalla Retiros de la página) se piden con mesura
 
 # ---------- listas ----------
 LIX=L('lp/index.json'); ORDEN=LIX['orden']; LP={}; LPMETA={}; EXA={}; IT={}; REN={}
@@ -220,8 +221,8 @@ for x in rows:
         if x['est']: s=max(s,x['minML']+x['d']*(x['tf']+REV))
         uml=max(0,math.ceil(s-x['full']-1e-9))
     if uml<=0 and MIN0>0 and x['full']<=0: uml=MIN0; clase='STOCK 0'   # regla de Angel 22-nov: con stock 0 en Full se pide al menos una unidad
-    if cml in RET and uml>0:
-        _cap=max(math.ceil(x['v30']-1e-9),MIN0 if x['full']<=0 else 0)
+    if cml in RET and uml>0:   # últimos 3 retiros: con stock 0 en Full solo 1; si no, no más de la venta de 30 días
+        _cap=MIN0 if x['full']<=0 else math.ceil(x['v30']-1e-9)
         if uml>_cap: RETCAP.append((cml,uml,_cap)); uml=_cap
     if uml<=0: WHY['Full ya alcanza']+=1; WHYP.append((x,'Full ya alcanza')); continue
     x.update(clase=clase,uml=uml,obj=s,h=h,top=x['d']>=umb); OUT.append(x)
@@ -438,7 +439,7 @@ def archivo(k):
 
 # ---------- verificaciones ----------
 CHK=[]
-CHK.append(['Códigos en retiro pedidos sin pasar la venta de 30 días',all(o['uml']<=max(math.ceil(o['v30']-1e-9),MIN0) for o in OUT if o['cml'] in RET),f"{sum(1 for o in OUT if o['cml'] in RET)} códigos en retiro se piden; {len(RETCAP)} topados" if RET else 'Sin retiro en proceso'])
+CHK.append(['Productos de los últimos 3 retiros pedidos con mesura (stock 0: 1; si no, ≤ venta 30 días)',all(o['uml']<=(MIN0 if o['full']<=0 else math.ceil(o['v30']-1e-9)) for o in OUT if o['cml'] in RET),f"{sum(1 for o in OUT if o['cml'] in RET)} de {len(RET)} se piden; {len(RETCAP)} topados"])
 gx=[k for k in PED if k[0]=='CUERNAVACA' and size(k)=='GRANDE-XG']
 CHK.append(['Nada grande/extragrande para Cuernavaca',not gx,(f'{len(gx)} renglones: '+'; '.join(f"{k[1]} {k[2]} ({', '.join(sorted({str(s[0]) for s in SRC.get(k,[])}))})" for k in gx[:12])) if gx else 'OK'])
 wb=[k for k in PED if k[0] not in PROV.get(k[1],{}).get('bodegas',['CUERNAVACA','EDOMEX'])]
