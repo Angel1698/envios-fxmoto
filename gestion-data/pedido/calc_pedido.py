@@ -455,6 +455,11 @@ _sinrep={k for k,f in D['facturas'].items() if not any(i.get('dest') for i in f[
 for b_,k_,c_,s_ in BSRC: _inv[('inventario '+k_) if 'STOCK' in k_ or 'CONTEO' in k_ else (('llegadas sin repartir ' if k_ in _sinrep else 'sobrante de facturas ')+b_)]+=s_
 CHK.append(['Inventario de bodega restado del pedido',True,'; '.join(f'{k}: {round(v):,} pz' for k,v in sorted(_inv.items(),key=lambda x:-x[1])) or 'nada'])
 CHK.append([f'Ventas del último mes cerrado cargadas en la página ({MES_ESPERADO})',not FALTA_MES,(f'Falta cargar {MES_ESPERADO} en Ventas por mes (último: {_HJ["meses"][-1]}); se usó la venta de 30 días del reporte en su lugar') if FALTA_MES else 'OK'])
+# 4-dic (Angel): todo integrado. Cada sustituto que usa el pedido queda en la lista de sustitutos de la página (sust.json):
+# confirmados + "para reparto" ligado a la publicación. Así el reparto y los resurtidos lo encuentran.
+import registrar_sust
+_snd,_snr,_sfalta=registrar_sust.registrar({'pedido':PEDIDO,'sust_cols':['bod','ale','marca','codigo','pz','codml','bodpub'],'sust':SUBLOG})
+CHK.append(['Sustitutos usados registrados en la lista de la página',not _sfalta,(f'{len(_sfalta)} sin registrar: '+'; '.join(f'{r[1]}→{r[3]} {r[5]}' for r in _sfalta[:10])) if _sfalta else f'{len(SUBLOG)} sustituciones; {_snd} nuevas en confirmados, {_snr} para reparto'])
 CHK.append(['Marca de piezas corregida contra listas',True,f'{len(MARCAFIX)} piezas tomadas de la lista donde sí aparecen' if MARCAFIX else 'OK'])
 
 # ---------- salida ----------
