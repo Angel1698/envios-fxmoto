@@ -1851,25 +1851,67 @@ function renderLlegadasTab(root){
  root.innerHTML=tabHead('Llegadas','Llegadas de mercancía',regBtns())+`<p class="mini" style="margin:6px 0 0">Lo que registra cada almacén en su link: proveedor, documentos, bultos, conteo de cajas, fotos y quién recibió y autorizó. Lo más reciente arriba.</p>`+llegadasAdmin();
  loadLlegadasAdmin(root)}
 function renderFacturasTab(root){
- const S0={b:'',p:'',q:''};let S;try{S=Object.assign(S0,JSON.parse(localStorage.getItem('fx-ftab')||'{}'))}catch(_){S=S0}
  const ks=Object.keys(DATA.facturas).filter(k=>(DATA.facturas[k].items||[]).length);
  const peds=[...new Set(ks.map(k=>String(DATA.facturas[k].pedido||'—')))].sort(pedOrd);
- const recientes=peds.filter(PEDNUM).slice(0,3);
- root.innerHTML=tabHead('Facturas','Facturas por pedido')+`<p class="mini" style="margin:6px 0 0">Cada factura dice cuántas piezas van a cada envío y cuántas se quedan en bodega. Al abrirla, la vista <b>Por envío</b> muestra lo que va a cada envío en códigos ML y, al final, lo que se queda en bodega con el código del proveedor.</p>
- <div class="tools" style="margin:10px 0"><label class="sel">Bodega <select class="fb"><option value="">Ambas</option><option value="CUERNAVACA">Cuernavaca</option><option value="EDOMEX">Edo. Méx.</option></select></label><label class="sel">Pedido <select class="fp"><option value="">Todos</option>${peds.map(p=>`<option value="${esc(p)}">Pedido ${esc(p)}</option>`).join('')}</select></label><input type="search" class="fq" placeholder="Buscar factura o proveedor" style="flex:1;min-width:160px;padding:8px;border:1px solid #ccc;border-radius:8px"></div><div class="flst"></div>`;
- const fb=root.querySelector('.fb'),fp=root.querySelector('.fp'),fq=root.querySelector('.fq'),out=root.querySelector('.flst');fb.value=S.b;fp.value=S.p;fq.value=S.q;
- const save=()=>{try{localStorage.setItem('fx-ftab',JSON.stringify(S))}catch(_){}};
+ const S0={b:'CUERNAVACA',p:(peds.filter(PEDNUM)[0]||peds[0]||''),e:'',v:'',q:''};let S=Object.assign({},S0);
+ try{const g=JSON.parse(localStorage.getItem('fx-ftab2')||'{}');Object.assign(S,g)}catch(_){}
+ if(S.p&&!peds.includes(S.p))S.p=S0.p;
+ const shortE=e=>{const m=EM[e];if(!m)return e;const d=String(m.dia||'').replace(/ \(.*\)/,'').split(' ');return `${e} · ${(d[0]||'').slice(0,3)} ${d[1]||''}`};
+ const docNo=F=>String(F.title||'').split(' · ').slice(1).join(' · ');
+ root.innerHTML=tabHead('Facturas','Facturas por pedido')+
+ `<style>
+ .ftb{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0}
+ .ftb input[type=search]{flex:1 1 180px;min-width:140px;font:inherit;padding:8px 10px;border-radius:8px;border:1px solid var(--line);background:var(--surface)}
+ .ftab table{min-width:980px;font-size:13px;table-layout:fixed}.ftab th,.ftab td{padding:6px 8px;vertical-align:middle}
+ .ftab td.pv{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.ftab td.pv img.blogo{height:20px;width:auto;max-width:100%;vertical-align:middle;margin:0}
+ .ftab td{overflow:hidden}.ftab td.fa a{font-weight:600}.ftab td.fa .mini{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin:0}
+ .ftab td.es{white-space:nowrap}.ftab td:last-child .status{white-space:normal;line-height:1.3}
+ .ftab td.ev{font-family:var(--mono,monospace);font-size:12px;line-height:1.5}
+ .ftab td.ev span{display:inline-block;white-space:nowrap;margin-right:10px}.ftab td.ev span b{font-weight:600}
+ .fres{margin:6px 0 14px}.fres table{min-width:720px;font-size:13px}.fres th,.fres td{padding:6px 8px;vertical-align:middle}
+ .fres tr.tot td{font-weight:700;border-top:2px solid var(--line)}
+ </style>
+ <div class="ftb">
+  <label class="sel">Pedido <select class="fp">${peds.map(p=>`<option value="${esc(p)}">Pedido ${esc(p)}</option>`).join('')}<option value="*">Todos los pedidos</option></select></label>
+  <label class="sel">Bodega <select class="fb"><option value="CUERNAVACA">Cuernavaca</option><option value="EDOMEX">Edo. Méx.</option><option value="">Ambas</option></select></label>
+  <label class="sel">Estado <select class="fe"><option value="">Todas</option><option value="ok">Ya llegaron</option><option value="pen">Pendientes de llegar</option></select></label>
+  <label class="sel">Proveedor <select class="fv"><option value="">Todos</option></select></label>
+  <input type="search" class="fq" placeholder="Buscar factura">
+ </div>
+ <div class="fres"></div><div class="flst"></div>`;
+ const $=s=>root.querySelector(s);const fp=$('.fp'),fb=$('.fb'),fe=$('.fe'),fv=$('.fv'),fq=$('.fq'),res=$('.fres'),out=$('.flst');
+ fp.value=S.p;fb.value=S.b;fe.value=S.e;fq.value=S.q;
+ const save=()=>{try{localStorage.setItem('fx-ftab2',JSON.stringify(S))}catch(_){}};
+ const base=()=>ks.filter(k=>{const F=DATA.facturas[k];return (S.p==='*'||String(F.pedido||'—')===S.p)&&(!S.b||F.bod===S.b)});
+ function fillProv(){const pv=[...new Set(base().map(k=>provOf(DATA.facturas[k])))].sort();
+  fv.innerHTML='<option value="">Todos</option>'+pv.map(p=>`<option value="${esc(p)}">${esc(p)}</option>`).join('');if(!pv.includes(S.v))S.v='';fv.value=S.v}
  function row(k){const F=DATA.facturas[k];const s=fStats(F);const envs=Object.keys(s.t).filter(e=>s.t[e]>0).sort((a,b)=>ord(a)-ord(b));
-  return `<tr><td style="white-space:nowrap">${blogo(F.title)}<b>${esc(provOf(F))}</b></td><td><a href="${link('f',k)}">${esc(String(F.title).split(' · ').slice(1).join(' · ')||k)}</a>${F.doc?`<div class="mini">${esc(String(F.doc).slice(0,110))}</div>`:''}</td><td style="white-space:nowrap">${F.encamino?'<span class="status c-later">En camino</span>':'Llegó '+esc(F.llego||'')}</td><td class="n">${fmt(s.all)}</td><td>${envs.map(e=>`<span class="chip sm ${PCLS[phase(e)]||''}" style="margin:1px">${esc(elabel(e))} <span class="n">${fmt(Math.round(s.t[e]*10)/10)}</span></span>`).join(' ')||'<span class="mini">—</span>'}</td><td class="n">${s.stay?fmt(Math.round(s.stay*10)/10):'—'}</td><td>${listaEstado(F)}</td></tr>`}
+  const det=[F.doc,!S.b?BODL(F.bod):'',S.p==='*'&&F.pedido?'pedido '+F.pedido:''].filter(Boolean).join(' · ');
+  return `<tr><td class="pv" title="${esc(provOf(F))}">${blogo(F.title)||'<b>'+esc(provOf(F))+'</b>'}</td>
+  <td class="fa"><a href="${link('f',k)}">${esc(docNo(F)||k)}</a>${det?`<span class="mini" title="${esc(det)}">${esc(det)}</span>`:''}</td>
+  <td class="es">${F.encamino?'<span class="status c-later">En camino</span>':'<span class="mini" style="margin:0">Llegó '+esc(String(F.llego||'').replace(/ 20\d\d/,''))+'</span>'}</td>
+  <td class="n">${fmt(s.all)}</td>
+  <td class="ev">${envs.map(e=>`<span title="${esc(elabel(e))}"><b>${esc(e)}</b>·${fmt(Math.round(s.t[e]*10)/10)}</span>`).join('')||'<span class="mini">—</span>'}</td>
+  <td class="n">${s.stay?fmt(Math.round(s.stay*10)/10):'—'}</td><td>${listaEstado(F)}</td></tr>`}
  function draw(){const q=S.q.trim().toLowerCase();
-  const L=ks.filter(k=>{const F=DATA.facturas[k];return (!S.b||F.bod===S.b)&&(!S.p||String(F.pedido||'—')===S.p)&&(!q||(F.title+' '+(F.doc||'')).toLowerCase().includes(q))});
-  const ps=peds.filter(p=>L.some(k=>String(DATA.facturas[k].pedido||'—')===p));
-  out.innerHTML=ps.map(p=>{const Lp=L.filter(k=>String(DATA.facturas[k].pedido||'—')===p);const open=S.p||q||recientes.includes(p);
-   return `<details class="fped" ${open?'open':''} style="margin:10px 0"><summary style="cursor:pointer"><span class="pedtag">Pedido ${esc(p)}</span> <span class="mono">${Lp.length} factura${Lp.length>1?'s':''} · ${fmt(Lp.reduce((s,k)=>s+fStats(DATA.facturas[k]).all,0))} pz</span></summary>`+
-    ['CUERNAVACA','EDOMEX'].map(b=>{const Lb=Lp.filter(k=>DATA.facturas[k].bod===b).sort((x,y)=>provOf(DATA.facturas[x]).localeCompare(provOf(DATA.facturas[y]))||x.localeCompare(y));if(!Lb.length)return '';
-     return `<h3 style="margin:10px 0 6px">${BODL(b)}</h3><div class="tbl"><table style="min-width:900px"><thead><tr><th>Proveedor</th><th>Factura</th><th>Estado</th><th style="text-align:right">Piezas</th><th>Van a envíos (pz)</th><th style="text-align:right">Se quedan</th><th>Lista de empaque</th></tr></thead><tbody>${Lb.map(row).join('')}</tbody></table></div>`}).join('')+`</details>`}).join('')||'<p class="mini">No hay facturas con ese filtro.</p>'}
- fb.onchange=()=>{S.b=fb.value;save();draw()};fp.onchange=()=>{S.p=fp.value;save();draw()};fq.oninput=()=>{S.q=fq.value;save();draw()};
- draw()}
+  const B=base();
+  const L=B.filter(k=>{const F=DATA.facturas[k];return (!S.e||(S.e==='pen'?F.encamino:!F.encamino))&&(!S.v||provOf(F)===S.v)&&(!q||(F.title+' '+(F.doc||'')).toLowerCase().includes(q))})
+   .sort((x,y)=>{const a=DATA.facturas[x],b=DATA.facturas[y];return provOf(a).localeCompare(provOf(b))||(a.bod||'').localeCompare(b.bod||'')||x.localeCompare(y)});
+  // resumen por marca (con el estado, proveedor y búsqueda aplicados)
+  const g={};L.forEach(k=>{const F=DATA.facturas[k];const p=provOf(F);const s=fStats(F);const r=g[p]=g[p]||{n:0,ok:0,pen:0,all:0,go:0,stay:0};r.n++;F.encamino?r.pen++:r.ok++;r.all+=s.all;r.go+=s.go;r.stay+=s.stay});
+  const T=Object.values(g).reduce((a,r)=>{for(const x in r)a[x]=(a[x]||0)+r[x];return a},{});
+  const tit=`${S.p==='*'?'Todos los pedidos':'Pedido '+esc(S.p)} · ${S.b?BODL(S.b):'ambas bodegas'}${S.e?' · '+(S.e==='pen'?'pendientes de llegar':'ya llegaron'):''}`;
+  res.innerHTML=L.length?`<div class="group" style="margin:4px 0 6px"><h2 style="font-size:18px">Resumen por marca</h2><span class="mono">${tit}</span></div>
+   <div class="tbl"><table><thead><tr><th>Proveedor</th><th style="text-align:right">Facturas</th><th style="text-align:right">Llegaron</th><th style="text-align:right">Pendientes</th><th style="text-align:right">Piezas</th><th style="text-align:right">A envíos</th><th style="text-align:right">En bodega</th></tr></thead><tbody>
+   ${Object.keys(g).sort().map(p=>{const r=g[p];return `<tr style="cursor:pointer" data-pv="${esc(p)}"><td style="white-space:nowrap">${blogo(p).replace('class="blogo"','class="blogo" style="height:18px;width:auto;vertical-align:middle"')}<b>${esc(p)}</b></td><td class="n">${r.n}</td><td class="n">${r.ok}</td><td class="n">${r.pen?`<span class="status c-later">${r.pen}</span>`:'—'}</td><td class="n">${fmt(r.all)}</td><td class="n">${fmt(Math.round(r.go))}</td><td class="n">${fmt(Math.round(r.stay))}</td></tr>`}).join('')}
+   <tr class="tot"><td>Total</td><td class="n">${T.n}</td><td class="n">${T.ok}</td><td class="n">${T.pen||'—'}</td><td class="n">${fmt(T.all)}</td><td class="n">${fmt(Math.round(T.go))}</td><td class="n">${fmt(Math.round(T.stay))}</td></tr></tbody></table></div>`:'';
+  out.innerHTML=L.length?`<div class="group" style="margin:14px 0 6px"><h2 style="font-size:18px">Facturas</h2><span class="mono">${L.length} factura${L.length>1?'s':''} · ${fmt(T.all)} pz</span></div>
+   <div class="tbl ftab"><table><colgroup><col style="width:110px"><col style="width:230px"><col style="width:115px"><col style="width:70px"><col style="width:250px"><col style="width:75px"><col style="width:200px"></colgroup><thead><tr><th>Proveedor</th><th>Factura</th><th>Estado</th><th style="text-align:right">Piezas</th><th>Van a envíos (pz) · pasa el mouse para la fecha</th><th style="text-align:right">Se quedan</th><th>Lista de empaque</th></tr></thead><tbody>${L.map(row).join('')}</tbody></table></div>`
+   :'<p class="mini">No hay facturas con ese filtro.</p>';
+  res.querySelectorAll('tr[data-pv]').forEach(tr=>tr.onclick=()=>{S.v=S.v===tr.dataset.pv?'':tr.dataset.pv;fv.value=S.v;save();draw()})}
+ fp.onchange=()=>{S.p=fp.value;fillProv();save();draw()};fb.onchange=()=>{S.b=fb.value;fillProv();save();draw()};
+ fe.onchange=()=>{S.e=fe.value;save();draw()};fv.onchange=()=>{S.v=fv.value;save();draw()};fq.oninput=()=>{S.q=fq.value;save();draw()};
+ fillProv();draw()}
 function pedResumen(){const ks=Object.keys(DATA.facturas).filter(k=>(DATA.facturas[k].items||[]).length&&PEDNUM(DATA.facturas[k].pedido));
  const peds=[...new Set(ks.map(k=>String(DATA.facturas[k].pedido)))].sort(pedOrd);
  return `<div class="group" style="margin-top:6px"><h2>Resumen por pedido</h2><span class="mono">documentos y piezas por bodega y proveedor</span></div>`+peds.map((p,ix)=>{const Lp=ks.filter(k=>String(DATA.facturas[k].pedido)===p);
