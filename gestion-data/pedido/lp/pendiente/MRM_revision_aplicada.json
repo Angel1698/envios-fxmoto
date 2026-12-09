@@ -1,0 +1,50 @@
+{
+"marca": "MRM",
+"archivo": "Precios__DICIEMBRE2026_ACB63A7C5010F6D76D83F06D5617EF3C.xlsx",
+"fecha": "2026-12-09",
+"revisado": "2026-12-09T15:04",
+"checks": [
+[
+"Encabezados iguales columna por columna",
+true,
+"iguales"
+],
+[
+"Columna de código y de cantidad en el mismo lugar",
+true,
+"código col 1 «CÓDIGO», cantidad col 12 «CANT.»"
+],
+[
+"Precios: ninguno vacío o en 0 en códigos que ya venían o que usamos (y menos de 2% en total)",
+false,
+"1 de los que usamos o ya venían sin precio: ['LOS PRECIOS Y PROMOCIONES EN ESTE DOCUMENTO PUEDEN CAMBIAR DURANTE EL MES, PARA CONSULTAR EL PRECIO Y DESCUENTO MÁS RECIENTE CONSULTE NUESTRO SITIO WEB: WWW.MRM.COM.MX\\n\\n*CON FINES INFORMATIVOS, EN ESTA PUBLICACIÓN SE CITAN ALGUNAS MARCAS REGISTRADAS DE MOTOCICLETAS SOLO PARA REFERENCIA DE LAS APLICACIONES DE SUS COMPONENTES: YAMAHA UNA MARCA REGISTRADA DE YAMAHA CORP., HONDA UNA MARCA REGISTRADA DE HONDA GIKEN KOGYO KABUSHIKI KAISHA, D/B/A HONDA MOTOR CO., LTD., ITALIKA UNA MARCA REGISTRADA DE ELEKTRA TRADING & CONSULTING GROUP, S.A. DE C.V., SUZUKI UNA MARCA REGISTRADA DE SUZUKI MOTOR CORPORATION, VENTO UNA MARCA REGISTRADA DE ISAAC CALDERON BIRCH, KURAZAI UNA MARCA REGISTRADA DE GRUPO FAMSA S.A.B. DE C.V., DINAMO UNA MARCA REGISTRADA DE CONSORCIO PEREDO, S.A. DE C.V., VELOCI UNA MARCA REGISTRADA DE VELOCI MOTORS S.A. DE C.V., BAJAJ UNA MARCA REGISTRADA DE BAJAJ AUTO LIMITED, TVS UNA MARCA REGISTRADA DE SUNDARAM-CLAYTON LIMITED, BMW UNA MARCA REGISTRADA DE BAYERISCHE MOTOREN WERKE AKTIENGESELLSCHAFT, HARLEY DAVISON UNA MARCA REGISTRADA DE HARLEY-DAVIDSON MOTOR COMPANY, INC., KTM UNA MARCA REGISTRADA DE KTM-SPORTMOTORCYCLE AG, ROYAL ENFIELD UNA MARCA REGISTRADA DE EICHER MOTORS LIMITED, HERO UNA MARCA REGISTRADA DE HERO CYCLES LTD.']; 1 sin precio en total"
+],
+[
+"Conserva al menos 85% de los códigos",
+true,
+"99% (105 ya no vienen, 96 nuevos)"
+],
+[
+"Número de filas sin cambio mayor a 20%",
+true,
+"7222 códigos (antes 7231, -0%)"
+],
+[
+"Cambio de precio razonable",
+true,
+"mediana +11.9%; 8% cambian más de 25%"
+],
+[
+"Códigos de nuestras publicaciones que dejan de venir",
+true,
+"4 (pasan a Descontinuados): ['19-5409-001', '21-5209-001', '48-2095-001', '48-7015-001']"
+]
+],
+"codigos_que_dejan_de_venir": [
+"19-5409-001",
+"21-5209-001",
+"48-2095-001",
+"48-7015-001"
+],
+"resultado": "PENDIENTE: no pasó la revisión; se sigue pidiendo con la lista vigente"
+}

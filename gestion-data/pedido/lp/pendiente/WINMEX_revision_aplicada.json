@@ -1,0 +1,49 @@
+{
+"marca": "WINMEX",
+"archivo": "PRECIOS_REFACCIONES_DICIEMBRE_2026_WINMEX_3EB05A56B2E66F21AE047E.xlsx",
+"fecha": "2026-12-09",
+"revisado": "2026-12-09T15:04",
+"checks": [
+[
+"Encabezados iguales columna por columna",
+false,
+"col 1: \"CLAVE\" → \"JY1000001-2\"; col 2: \"CANTIDAD\" → \"\"; col 3: \"MODELO\" → \"4 TIEMPOS\"; col 4: \"PRODUCTO\" → \"ACEITE MULTIGRADO OIL (AKRON) 1 LT\"; col 5: \"PRECIO\" → \"93.1\"; col 6: \"TOTAL\" → \"\""
+],
+[
+"Columna de código y de cantidad en el mismo lugar",
+true,
+"código col 1 «JY1000001-2», cantidad col 2 «»"
+],
+[
+"Precios: ninguno vacío o en 0 en códigos que ya venían o que usamos (y menos de 2% en total)",
+false,
+"4224 de los que usamos o ya venían sin precio: ['JY1000002-1', 'JY1000002-2', 'JY1000010-1', 'JY1000010-2', 'JY1000010-3', 'JY1000010-5']; 4275 sin precio en total"
+],
+[
+"Conserva al menos 85% de los códigos",
+true,
+"100% (19 ya no vienen, 54 nuevos)"
+],
+[
+"Número de filas sin cambio mayor a 20%",
+true,
+"4275 códigos (antes 4240, +1%)"
+],
+[
+"Cambio de precio razonable",
+true,
+"mediana +0.0%; 0% cambian más de 25%"
+],
+[
+"Códigos de nuestras publicaciones que dejan de venir",
+true,
+"3 (pasan a Descontinuados): ['F07010037-1', 'F07010037-5', 'JY1000001-2']"
+]
+],
+"codigos_que_dejan_de_venir": [
+"F07010037-1",
+"F07010037-5",
+"JY1000001-2"
+],
+"resultado": "PENDIENTE: no pasó la revisión; se sigue pidiendo con la lista vigente"
+}
