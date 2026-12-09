@@ -1,0 +1,73 @@
+{
+"marca": "TMMP",
+"archivo": "TMMP_lista_9dic.xlsx",
+"fecha": "2026-12-09",
+"revisado": "2026-12-09T15:11",
+"checks": [
+[
+"Encabezados iguales columna por columna",
+true,
+"iguales"
+],
+[
+"Columna de código y de cantidad en el mismo lugar",
+true,
+"código col 1 «CLAVE», cantidad col 4 «CANTIDAD SOLICITADA»"
+],
+[
+"Precios: ninguno vacío o en 0 en códigos que ya venían o que usamos (y menos de 2% en total)",
+true,
+"todos con precio"
+],
+[
+"Conserva al menos 85% de los códigos",
+false,
+"84% (434 ya no vienen, 298 nuevos)"
+],
+[
+"Número de filas sin cambio mayor a 20%",
+true,
+"2663 códigos (antes 2799, -5%)"
+],
+[
+"Cambio de precio razonable",
+true,
+"mediana +0.0%; 0% cambian más de 25%"
+],
+[
+"Códigos de nuestras publicaciones que dejan de venir",
+true,
+"27 (pasan a Descontinuados): ['REM1049', 'REM2253', 'REM2290', 'REM2377', 'REM2525', 'REM2590', 'REM2598', 'REM2791']"
+]
+],
+"codigos_que_dejan_de_venir": [
+"REM1049",
+"REM2253",
+"REM2290",
+"REM2377",
+"REM2525",
+"REM2590",
+"REM2598",
+"REM2791",
+"REM2797",
+"REM2843",
+"REM2845",
+"REM2892",
+"REM2911",
+"REM2968",
+"REM2995",
+"REM3014",
+"REM3197",
+"REM3220",
+"REM3238",
+"REM3322",
+"REM3588",
+"REM3657",
+"REM3660",
+"REM3725",
+"REM3733",
+"REM3894",
+"REM862"
+],
+"resultado": "PENDIENTE: no pasó la revisión; se sigue pidiendo con la lista vigente"
+}

@@ -7,8 +7,8 @@
 "marca": "ALESSIA",
 "archivo": "CUERNAVACA",
 "nombre": "1-ALESSIA-F 61 CUERNAVACA 09-12-2026.xlsm",
-"codigos": 955,
-"piezas": 7964,
+"codigos": 956,
+"piezas": 7965,
 "ok": true,
 "errores": []
 },
@@ -187,8 +187,8 @@
 "marca": "TMMP",
 "archivo": "CUERNAVACA",
 "nombre": "7-TMMP-F 61 CUERNAVACA 09-12-2026.xlsx",
-"codigos": 60,
-"piezas": 275,
+"codigos": 49,
+"piezas": 242,
 "ok": true,
 "errores": []
 },
@@ -196,8 +196,8 @@
 "marca": "TMMP",
 "archivo": "EDOMEX",
 "nombre": "7-TMMP-F 61 EDOMEX 09-12-2026.xlsx",
-"codigos": 11,
-"piezas": 126,
+"codigos": 10,
+"piezas": 65,
 "ok": true,
 "errores": []
 },
