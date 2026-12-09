@@ -186,3 +186,51 @@
  new MutationObserver(()=>run()).observe(document.documentElement,{childList:true,subtree:true});
  if(document.readyState!=='loading')setTimeout(run,0);else addEventListener('DOMContentLoaded',run);
 })();
+/* 9-dic-2026 (Angel, por Yuridia): en la página del envío, selector "Por pedido / Por factura" en los botones de facturas.
+   "Por pedido" junta en un solo botón las facturas de la misma marca y el mismo pedido (p. ej. REFACOM con 16 facturas);
+   "Por factura" deja los botones como están. No cambia el surtido, las palomitas ni las etiquetas. Se recuerda la opción. */
+(()=>{
+ if(window.__fxPorPedido)return;window.__fxPorPedido=true;
+ const g=f=>{try{return f()}catch(e){return undefined}};
+ const D=()=>g(()=>DATA),I=()=>g(()=>ISO);
+ const es=t=>String(t==null?'':t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+ const nf=n=>Number(Math.round((+n||0)*10)/10).toLocaleString('es-MX');
+ let GF=null; // facturas del pedido escogido
+ const lid=e=>e.k||(e.cml+'|'+e.comps.map(c=>c.code).join('+')+(e.ag?'|ag':''));
+ function applyFilter(){const lst=document.querySelector('main .lst');if(!lst)return;
+  const iso=I(),d=D();if(!iso||!d)return;const E=d.envios&&d.envios[iso.key];if(!E)return;
+  let ok=null;if(GF){ok=new Set(E.lines.filter(e=>GF.has(e.fk)||(e.comps||[]).some(c=>GF.has(c.fk))).map(lid))}
+  lst.querySelectorAll('.card').forEach(c=>{const x=c.querySelector('input[data-k]');const v=!ok||(x&&ok.has(x.dataset.k));c.style.display=v?'':'none'});
+  lst.querySelectorAll('.list').forEach(L=>{const vis=[...L.children].some(c=>c.style.display!=='none');const h=L.previousElementSibling;L.style.display=vis?'':'none';if(h&&h.classList.contains('group'))h.style.display=vis?'':'none'});
+  lst.querySelectorAll('section.spblock,section.bodblk').forEach(s=>{const vis=[...s.querySelectorAll('.card')].some(c=>c.style.display!=='none');s.style.display=vis?'':'none'})}
+ function mount(){const iso=I(),d=D();if(!iso||iso.k!=='e'||!d||iso.sec)return;
+  const dl=document.querySelector('main .dl');if(!dl||dl.hidden||dl.dataset.fxpp)return;
+  const chips=[...dl.querySelectorAll('[data-d]')].filter(b=>b.dataset.d!=='all');if(chips.length<2)return;
+  const grp={};chips.forEach(b=>{const F=d.facturas&&d.facturas[b.dataset.d];if(!F)return;const br=String(F.title||'').split(' · ')[0];const k=br+'|'+(F.pedido||'');(grp[k]=grp[k]||{br,ped:F.pedido||'',fs:[],chips:[]}).fs.push(b.dataset.d);grp[k].chips.push(b)});
+  const multi=Object.values(grp).filter(x=>x.fs.length>1);if(!multi.length)return;
+  dl.dataset.fxpp='1';
+  const E=d.envios[iso.key];const uOf=fs=>E.lines.filter(e=>fs.includes(e.fk)).reduce((s,e)=>s+e.u,0);
+  const sw=document.createElement('span');sw.className='fxpe-sw';sw.style.marginRight='8px';
+  sw.innerHTML='<button type="button" data-pp="pedido" aria-pressed="false">Por pedido</button><button type="button" data-pp="factura" aria-pressed="true">Por factura</button>';
+  dl.insertBefore(sw,dl.firstChild);
+  const gch=multi.map((x,i)=>{const b=document.createElement('button');b.type='button';b.className='chip';b.dataset.pg=String(i);b.setAttribute('aria-pressed','false');
+   let logo='';try{if(typeof blogo==='function')logo=blogo(x.br)}catch(_){}
+   b.innerHTML=`${logo}${es(x.br)} · pedido ${es(x.ped)} · ${x.fs.length} facturas <span class="n">${nf(uOf(x.fs))} u</span>`;b.style.display='none';
+   const after=x.chips[0];after.parentNode.insertBefore(b,after);return b});
+  let mode='factura';try{mode=localStorage.getItem('fx-eview')||'factura'}catch(_){}
+  const setMode=m=>{mode=m;try{localStorage.setItem('fx-eview',m)}catch(_){}
+   sw.querySelectorAll('[data-pp]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.pp===m));
+   gch.forEach(b=>b.style.display=m==='pedido'?'':'none');
+   multi.forEach(x=>x.chips.forEach(c=>c.style.display=m==='pedido'?'none':''));
+   if(m==='factura'&&GF){GF=null;const all=dl.querySelector('[data-d="all"]');if(all)all.click();applyFilter()}};
+  sw.addEventListener('click',e=>{const b=e.target.closest('[data-pp]');if(b){e.stopPropagation();setMode(b.dataset.pp)}},true);
+  dl.addEventListener('click',e=>{const b=e.target.closest('[data-pg]');
+   if(b){e.stopPropagation();const x=multi[+b.dataset.pg];const all=dl.querySelector('[data-d="all"]');GF=null;if(all)all.click();GF=new Set(x.fs);
+    dl.querySelectorAll('[data-d],[data-pj],[data-pg]').forEach(c=>c.setAttribute('aria-pressed',c===b));applyFilter();return}
+   if(e.target.closest('[data-d],[data-pj]')){GF=null;setTimeout(applyFilter,0)}},true);
+  const lst=document.querySelector('main .lst');if(lst)new MutationObserver(()=>{if(GF)applyFilter()}).observe(lst,{childList:true});
+  setMode(mode)}
+ const run=()=>{try{mount()}catch(e){console.error('fx por pedido',e)}};
+ new MutationObserver(()=>run()).observe(document.documentElement,{childList:true,subtree:true});
+ if(document.readyState!=='loading')setTimeout(run,0);else addEventListener('DOMContentLoaded',run);
+})();
