@@ -261,9 +261,41 @@ for pn,pp in SEG['pedidos'].items():
             for c_,q_ in items:
                 if q_>0: EC[(bod_,N(c_))]+=q_; ECSRC.append([bod_,m_,f"seguimiento {pn} {doc.get('tipo')} {doc.get('numero')}",N(c_),q_]); SEGEC.append(q_)
 NC=REG.get('bodega_no_contar',{}); AJ=REG.get('bodega_ajustes',{})
-BOD=collections.defaultdict(float); BSRC=[]; NOCU=[]
+# 9-dic (Angel, pedido 61): la bodega del pedido es la MISMA que usa el reparto (reglas.json del programa de reparto):
+#   registros de inventario_para_envios de cada bodega + sobrante de facturas que entran en inventario_sobrantes_facturas
+#   (fecha de llegada, proveedores excluidos); nunca los registros de inventario_reemplazado ni sobrantes de facturas viejas.
+#   Antes se contaba el sobrante de TODAS las facturas y todos los registros STOCK, y los conteos de nov de Cuernavaca
+#   (ya reemplazados por el reconteo 3-5 dic) se restaban otra vez.
+_IB=REG.get('inventario_bodega',{}); _RR=None
+for _p in _IB.get('reglas_reparto',[]):
+    if os.path.exists(_p): _RR=json.load(open(_p,encoding='utf-8')); _RRP=_p; break
+if _RR is None: raise SystemExit('FALLA: no se encontró reglas.json del reparto (inventario_bodega.reglas_reparto); la bodega no se puede contar igual que el reparto')
+_MESES=dict(ene=1,feb=2,mar=3,abr=4,may=5,jun=6,jul=7,ago=8,sep=9,oct=10,nov=11,dic=12)
+def _fl(s):
+    mm=re.match(r'\s*(\d{1,2}) (\w{3})\w* (\d{4})',str(s or ''))
+    return datetime.date(int(mm.group(3)),_MESES[mm.group(2).lower()],int(mm.group(1))) if mm and mm.group(2).lower() in _MESES else None
+_INVR={k for b,ks in (_RR.get('inventario_para_envios') or {}).items() if not b.startswith('_') for k in ks}
+_REEMP=set((_RR.get('inventario_reemplazado') or {}).get('registros',[]))
+_RSF={b:r for b,r in (_RR.get('inventario_sobrantes_facturas') or {}).items() if not b.startswith('_')}
+def _cuenta_bodega(k,f):
+    if k in _REEMP: return 'reemplazado por un conteo nuevo'
+    if 'STOCK' in k or 'CONTEO' in k: return None if k in _INVR else 'registro de inventario que el reparto no usa'
+    r=_RSF.get(f.get('bod'))
+    if not r: return 'bodega sin sobrante de facturas en el reparto'
+    if k.split('-')[1:2] and k.split('-')[1] in (r.get('excluir_prov') or []): return 'proveedor excluido del sobrante ('+k.split('-')[1]+')'
+    if r.get('pedido_min') is not None:
+        mm=re.match(r'\s*(\d+)',str(f.get('pedido') or ''))
+        if not (mm and int(mm.group(1))>=r['pedido_min']): return f"pedido anterior al {r['pedido_min']}"
+    if r.get('llego_despues_de'):
+        d_=_fl(f.get('llego'))
+        if not (d_ and d_>datetime.date.fromisoformat(r['llego_despues_de'])): return f"llegó antes del {r['llego_despues_de']} (ya está en el conteo)"
+    return None
+BOD=collections.defaultdict(float); BSRC=[]; NOCU=[]; BFUERA=collections.Counter()
 for k,f in D['facturas'].items():
     if f.get('encamino') in (True,'True'): continue
+    _why=_cuenta_bodega(k,f)
+    if _why:
+        BFUERA[(f.get('bod'),_why)]+=sum(max(0,(i.get('stay',0) or 0)) for i in f['items']); continue
     for i in f['items']:
         s=(i.get('stay',0) or 0)-AJ.get(k,{}).get(i['code'],0)
         if s<=0: continue
@@ -465,6 +497,7 @@ CHK.append(['En camino del seguimiento con detalle por código',not SEGSIN,('Sin
 _inv=collections.defaultdict(float)
 _sinrep={k for k,f in D['facturas'].items() if not any(i.get('dest') for i in f['items'])}   # 26-nov: factura que llegó y no se ha repartido no es sobrante
 for b_,k_,c_,s_ in BSRC: _inv[('inventario '+k_) if 'STOCK' in k_ or 'CONTEO' in k_ else (('llegadas sin repartir ' if k_ in _sinrep else 'sobrante de facturas ')+b_)]+=s_
+CHK.append(['Bodega contada igual que el reparto ('+_RRP+')',True,'; '.join(f'{b} no se cuenta ({w}): {round(v):,} pz' for (b,w),v in sorted(BFUERA.items(),key=lambda x:-x[1]) if v>0.5) or 'nada fuera'])
 CHK.append(['Inventario de bodega restado del pedido',True,'; '.join(f'{k}: {round(v):,} pz' for k,v in sorted(_inv.items(),key=lambda x:-x[1])) or 'nada'])
 CHK.append([f'Ventas del último mes cerrado cargadas en la página ({MES_ESPERADO})',not FALTA_MES,(f'Falta cargar {MES_ESPERADO} en Ventas por mes (último: {_HJ["meses"][-1]}); se usó la venta de 30 días del reporte en su lugar') if FALTA_MES else 'OK'])
 # 4-dic (Angel): todo integrado. Cada sustituto que usa el pedido queda en la lista de sustitutos de la página (sust.json):

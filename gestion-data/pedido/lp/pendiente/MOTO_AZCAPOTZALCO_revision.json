@@ -1,0 +1,47 @@
+{
+"marca": "MOTO AZCAPOTZALCO",
+"archivo": "LP_DICIEMBRE_2026_MOTO_AZCAPOTZALCO_ACED2A1114CFA43B55602382CC179117.xlsx",
+"fecha": "2026-12-02",
+"revisado": "2026-12-09T14:15",
+"checks": [
+[
+"Encabezados iguales columna por columna",
+false,
+"col 11: \"P. CON DESC MAS IVA\" → \"P. CON DESC CON IVA\"; col 12: \"P. CON DESC CON IVA\" → \"IMPORTE MAS IVA\"; col 13: \"IMPORTE MAS IVA\" → \"IMPORTE CON IVA\"; col 14: \"IMPORTE CON IVA\" → \"MARCA\"; col 15: \"MARCA\" → \"MODELO MOTOCICLETA\"; col 16: \"MODELO MOTOCICLETA\" → \"CATEGORIA\""
+],
+[
+"Columna de código y de cantidad en el mismo lugar",
+true,
+"código col 4 «CLAVE», cantidad col 3 «PZ»"
+],
+[
+"Precios: ninguno vacío o en 0 en códigos que ya venían o que usamos (y menos de 2% en total)",
+false,
+"2174 de los que usamos o ya venían sin precio: ['907-93AM4-60-00', '73-004', '73-006', '73-010', '73-035', '73-039']; 2236 sin precio en total"
+],
+[
+"Conserva al menos 85% de los códigos",
+true,
+"100% (2 ya no vienen, 62 nuevos)"
+],
+[
+"Número de filas sin cambio mayor a 20%",
+true,
+"2236 códigos (antes 2176, +3%)"
+],
+[
+"Cambio de precio razonable",
+true,
+"mediana +0.0%; 0% cambian más de 25%"
+],
+[
+"Códigos de nuestras publicaciones que dejan de venir",
+true,
+"1 (pasan a Descontinuados): ['75-625']"
+]
+],
+"codigos_que_dejan_de_venir": [
+"75-625"
+],
+"resultado": "PENDIENTE: no pasó la revisión; se sigue pidiendo con la lista vigente"
+}

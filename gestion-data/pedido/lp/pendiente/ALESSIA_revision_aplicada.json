@@ -1,8 +1,8 @@
 {
 "marca": "ALESSIA",
-"archivo": "Lista_Master_Alessia_25_Noviembre.xlsm",
-"fecha": "2026-11-25",
-"revisado": "2026-11-26T02:35",
+"archivo": "6d845a61-Lista_Master_Alessia_09_Diciembre.xlsm",
+"fecha": "2026-12-09",
+"revisado": "2026-12-09T14:14",
 "checks": [
 [
 "Encabezados iguales columna por columna",
@@ -17,33 +17,74 @@ true,
 [
 "Precios: ninguno vacío o en 0 en códigos que ya venían o que usamos (y menos de 2% en total)",
 false,
-"39 de los que usamos o ya venían sin precio: ['CAS-ABA-H053-L', 'CAS-ABA-H053-XL', 'CAS-ABA-H055-XL', 'CAS-ABA-H056-L', 'CAS-ABA-H056-S', 'CAS-ABA-H056-XL']; 49 sin precio en total"
+"12 de los que usamos o ya venían sin precio: ['CJA-006', 'CJA-033', 'CJA-035', 'CAS-CER-A003-S', 'CAS-ABA-H008-L', 'CAS-ABA-H033-XL']; 101 sin precio en total"
 ],
 [
 "Conserva al menos 85% de los códigos",
 true,
-"100% (12 ya no vienen, 114 nuevos)"
+"99% (90 ya no vienen, 309 nuevos)"
 ],
 [
 "Número de filas sin cambio mayor a 20%",
 true,
-"7906 códigos (antes 7804, +1%)"
+"8125 códigos (antes 7906, +3%)"
 ],
 [
 "Cambio de precio razonable",
 true,
-"mediana +0.0%; 0% cambian más de 25%"
+"mediana +0.0%; 1% cambian más de 25%"
 ],
 [
 "Códigos de nuestras publicaciones que dejan de venir",
 true,
-"3 (pasan a Descontinuados): ['CAS-ABA-H052-XL', 'CAS-CER-A005-M', 'CAS-CER-A005-XL']"
+"44 (pasan a Descontinuados): ['BAF-075', 'BAF-084', 'BAT-R001', 'BUJ-CR8', 'CAS-ABA-H053-L', 'CAS-ABA-H053-XL', 'CAS-ABA-H055-XL', 'CAS-ABA-H056-L']"
 ]
 ],
 "codigos_que_dejan_de_venir": [
-"CAS-ABA-H052-XL",
-"CAS-CER-A005-M",
-"CAS-CER-A005-XL"
+"BAF-075",
+"BAF-084",
+"BAT-R001",
+"BUJ-CR8",
+"CAS-ABA-H053-L",
+"CAS-ABA-H053-XL",
+"CAS-ABA-H055-XL",
+"CAS-ABA-H056-L",
+"CAS-ABA-H056-S",
+"CAS-ABA-H056-XL",
+"CAS-ABA-H057-M",
+"CAS-ABA-H059-L",
+"CAS-ABA-H060-L",
+"CAS-ABA-H061-M",
+"CAS-ABA-K003-L",
+"CAS-ABA-K003-M",
+"CAS-ABA-K003-XL",
+"CAS-ABA-K004-L",
+"CAS-ABA-K004-XL",
+"CAS-ABA-K006-M",
+"CAS-ABA-K007-L",
+"CAS-ABA-K008-L",
+"CAS-ABA-K008-XL",
+"CAS-ABA-K009-S",
+"CAS-ABA-K009-XL",
+"CAS-CER-H008-M",
+"CAS-CER-H008-XL",
+"CAS-CER-H010-XL",
+"CAS-CRO-K002-2XL",
+"CHA-H008-3XL",
+"CHA-H009-2XL",
+"CJA-008",
+"ESC-041",
+"ESP-A17",
+"ESP-A59AZ",
+"FAR-001",
+"FAR-137R",
+"GUC-010",
+"PAR-068",
+"PIC-IR27",
+"REG-025A",
+"RIN-120",
+"TAP-018",
+"TPV-002"
 ],
 "resultado": "PENDIENTE: no pasó la revisión; se sigue pidiendo con la lista vigente"
 }

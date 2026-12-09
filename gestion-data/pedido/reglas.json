@@ -188,6 +188,18 @@
    "fecha": "2026-12-04",
    "cambio": "La mesura de retiros ya no sale de reglas.json: se toma de gestion-data/retiros.json (últimos 3 retiros, pantalla Retiros). Con stock 0 en Full: 1 pieza; si no, ≤ venta de 30 días.",
    "autorizo": "Angel (chat 4-dic)"
+  },
+  {
+   "fecha": "2026-12-09",
+   "cambio": "Bodega del pedido = bodega del reparto (inventario_bodega). Antes se restaba el sobrante de todas las facturas y todos los registros STOCK, incluso los conteos de noviembre de Cuernavaca que el reconteo del 3-5 dic reemplazó (contaba doble). Ahora: Cuernavaca = reconteo 3-5 dic + sobrante de facturas que llegaron del 30-nov en adelante sin TMMP; Edo. Méx. = sobrantes y excedentes 24-nov, racks 26-nov, oficina 9-dic + sobrante de facturas que llegaron desde el 25-nov.",
+   "autorizo": "Angel (chat 9-dic 14:08)"
   }
- ]
+ ],
+ "inventario_bodega": {
+  "_que_es": "9-dic (Angel, pedido 61): la bodega que se resta del pedido es la misma que usa el reparto: inventario_para_envios + inventario_sobrantes_facturas, sin inventario_reemplazado. Se lee del reglas.json del programa de reparto (primera ruta que exista); si no hay ninguna, el cálculo se detiene.",
+  "reglas_reparto": [
+   "/home/claude/rep4dic/prog/reglas.json",
+   "/mnt/user-data/uploads/FXMOTO/reparto/reglas.json"
+  ]
+ }
 }
