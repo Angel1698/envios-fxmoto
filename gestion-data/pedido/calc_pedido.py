@@ -302,6 +302,10 @@ if REG.get('usar_sust_26nov',True) and os.path.exists(os.path.join(HERE,'sust_26
         else: SUBN[(o_['codml'],N(o_['codigo']))]=(o_['sust_marca'],N(o_['sust_codigo']))
 for c in aprob('fx-gm-sust'):
     if c.get('codigo') and c.get('sust_marca') and c.get('sust_codigo'): SUBM[N(c['codigo'])]=(c['sust_marca'],N(c['sust_codigo']),'página')
+# 9-dic (Angel): sustitutos quitados de la página (sust.json -> quitados) nunca se usan, vengan de donde vengan
+_QUIT={(N(dict(zip(SU.get('quitados_cols') or ['ale','codigo'],r))['ale']),N(dict(zip(SU.get('quitados_cols') or ['ale','codigo'],r))['codigo'])) for r in SU.get('quitados',[])}
+for _a in [a for a,v in SUBM.items() if (a,v[1]) in _QUIT]: SUST_RECH.append([_a,SUBM[_a][0],SUBM[_a][1],'quitado de la página']); SUBM.pop(_a)
+for _k in [k for k,v in SUBN.items() if (k[1],v[1]) in _QUIT]: SUST_RECH.append([_k[1],SUBN[_k][0],SUBN[_k][1],'quitado de la página']); SUBN.pop(_k)
 
 # ---------- códigos que el proveedor no surte (regla de Angel 23-nov) ----------
 # 2 o más pedidos sin surtir ni cotizar en esa bodega = ya no se le pide ahí. ALESSIA: se va al sustituto mientras esté en 0;

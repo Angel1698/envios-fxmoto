@@ -25,13 +25,15 @@ def registrar(P=None, guardar=True):
     n = P['pedido']; nota = 'pedido %s' % n
     dc, rc = S['det_cols'], S['rep_cols']
     det_par = {(N(r[dc.index('ale')]), N(r[dc.index('codigo')])) for r in S['det']}
+    _qc = S.get('quitados_cols') or ['ale', 'codigo']
+    QUIT = {(N(dict(zip(_qc, r))['ale']), N(dict(zip(_qc, r))['codigo'])) for r in S.get('quitados', [])}   # 9-dic (Angel): nunca se vuelven a registrar
     rep = [r for r in S['rep'] if str(r[rc.index('nota')] or '') != nota]
     nd = nr = 0; vistos = set()
     sc = P['sust_cols']
     for row in P['sust']:
         d = dict(zip(sc, row))
         ale, code, marca, cml = N(d['ale']), N(d['codigo']), d['marca'], str(d['codml'] or '').strip()
-        if not ale or not code or ale == code: continue
+        if not ale or not code or ale == code or (ale, code) in QUIT: continue
         pub = PZ.get(cml) or ['', '', '', 0, [], '', '', '']
         tit, img = pub[0], pub[7] if len(pub) > 7 else ''
         if (ale, code) not in det_par:
@@ -50,7 +52,7 @@ def registrar(P=None, guardar=True):
     S['fuente'] = base + ' · Sustitutos usados por el pedido %s registrados automáticamente (%s nuevos en confirmados, %s para reparto)' % (n, nd, nr)
     # verificación: todo lo que usó el pedido está en la lista
     rep_par = {(N(r[rc.index('codigo')]), str(r[rc.index('codml')])) for r in S['rep']}
-    falta = [r for r in P['sust'] if N(r[1]) != N(r[3]) and ((N(r[1]), N(r[3])) not in det_par or (N(r[3]), str(r[5])) not in rep_par)]
+    falta = [r for r in P['sust'] if N(r[1]) != N(r[3]) and (N(r[1]), N(r[3])) not in QUIT and ((N(r[1]), N(r[3])) not in det_par or (N(r[3]), str(r[5])) not in rep_par)]
     if guardar: json.dump(S, open(os.path.join(GD, 'sust.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     return nd, nr, falta
 
