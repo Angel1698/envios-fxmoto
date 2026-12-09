@@ -127,7 +127,7 @@
  const D=()=>g(()=>DATA),I=()=>g(()=>ISO),M=()=>g(()=>EM)||{};
  const es=t=>String(t==null?'':t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
  const nf=n=>Number(Math.round((+n||0)*10)/10).toLocaleString('es-MX');
- const css=`.fxpe-sw{display:inline-flex;gap:0;margin-right:6px}.fxpe-sw button{border:1px solid #ccc;background:#fff;padding:7px 12px;border-radius:999px;font:inherit;font-weight:700;cursor:pointer}.fxpe-sw button[aria-pressed=true]{background:#111;color:#fff;border-color:#111}
+ const css=`.fxpe-sw{display:inline-flex;gap:4px;margin-right:6px}.fxpe-sw button{border:1px solid #ccc;background:#fff;padding:7px 12px;border-radius:999px;font:inherit;font-weight:700;cursor:pointer}.fxpe-sw button[aria-pressed=true]{background:#111;color:#fff;border-color:#111}
  .fxpe h2.eg{margin:22px 0 4px;font-size:18px}.fxpe .em{color:#666;font-size:12.5px;margin-bottom:8px}.fxpe .ln{display:grid;grid-template-columns:72px 1fr;gap:10px;border:1px solid #e6e6e6;border-radius:12px;padding:10px;margin:8px 0;background:#fff}
  .fxpe .ln.ok{background:#F1FAF3;border-color:#BFE3C8}.fxpe .ln img.thumb{width:72px;height:72px;object-fit:contain}.fxpe .cm{font-weight:800;font-size:15px}.fxpe .no{display:inline-block;background:#111;color:#fff;border-radius:6px;padding:0 6px;margin-right:6px;font-weight:800}
  .fxpe .ti{font-size:13px;margin:2px 0 4px}.fxpe .tg{display:inline-block;padding:1px 8px;border-radius:999px;font-size:11.5px;font-weight:800;margin-right:6px;background:#FFE9D6;color:#A04A00}
@@ -168,14 +168,15 @@
   box.innerHTML=h||'<p class="mini">Esta factura no tiene piezas en envíos.</p>'}
  function mount(){const key=keyNow();if(!key)return;const d=D();if(!d||!d.facturas||!d.facturas[key])return;
   const tools=document.querySelector('main .tools');const lst=document.querySelector('main .lst');if(!tools||!lst||tools.querySelector('.fxpe-sw'))return;
-  addCss();const st={on:true,q:'',f:'all',s:'all'};
-  const sw=document.createElement('div');sw.className='fxpe-sw';sw.innerHTML='<button type="button" aria-pressed="true">Por envío</button>';tools.insertBefore(sw,tools.firstChild);
+  addCss();let pv='envio';try{pv=localStorage.getItem('fx-fview')||'envio'}catch(_){}const st={on:pv!=='producto',q:'',f:'all',s:'all'};
+  /* 9-dic-2026 (Angel, por Yuridia): botón "Por producto" para regresar a la vista anterior de la factura: cada código con su reparto por envío (día y fecha), "Ya separado" y "Observación". La vista que se escoge se recuerda. */
+  const sw=document.createElement('div');sw.className='fxpe-sw';sw.innerHTML='<button type="button" data-pv="envio" aria-pressed="true">Por envío</button><button type="button" data-pv="producto" aria-pressed="false">Por producto</button>';tools.insertBefore(sw,tools.firstChild);
   const box=document.createElement('div');box.className='fxpe';lst.parentNode.insertBefore(box,lst.nextSibling);
   const hide=['.lst','.tl','.bxsum','.boxsum'];
-  const apply=()=>{sw.firstChild.setAttribute('aria-pressed',st.on);lst.style.display=st.on?'none':'';box.style.display=st.on?'':'none';document.querySelectorAll('main .tl').forEach(x=>x.style.display=st.on?'none':'');
+  const apply=()=>{sw.querySelectorAll('[data-pv]').forEach(b=>b.setAttribute('aria-pressed',(b.dataset.pv==='envio')===st.on));try{localStorage.setItem('fx-fview',st.on?'envio':'producto')}catch(_){}lst.style.display=st.on?'none':'';box.style.display=st.on?'':'none';document.querySelectorAll('main .tl').forEach(x=>x.style.display=st.on?'none':'');
    const vw=tools.querySelector('.vw');if(vw&&st.on)vw.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed','false'));const so=tools.querySelector('label.sel');if(so)so.style.display=st.on?'none':'';
    if(st.on){render(box,key,st);const c=tools.querySelector('.cnt');if(c)c.textContent=''}};
-  sw.onclick=()=>{st.on=true;apply()};
+  sw.onclick=e=>{const b=e.target.closest('[data-pv]');if(!b)return;const on=b.dataset.pv==='envio';if(on===st.on)return;st.on=on;apply();if(!on){const v=tools.querySelector('.vw [aria-pressed]');const c=tools.querySelector('.vw [data-v="code"]');if(c&&!tools.querySelector('.vw [aria-pressed="true"]'))c.click()}};
   const vw=tools.querySelector('.vw');if(vw)vw.addEventListener('click',e=>{if(e.target.closest('[data-v]')){st.on=false;apply()}});
   const q=document.querySelector('main .q');if(q)q.addEventListener('input',()=>{st.q=q.value;if(st.on)render(box,key,st)});
   const sg=tools.querySelector('.sg');if(sg)sg.addEventListener('click',e=>{const b=e.target.closest('[data-s]');if(b){st.s=b.dataset.s;if(st.on)render(box,key,st)}});
