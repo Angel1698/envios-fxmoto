@@ -31,7 +31,7 @@ def leer(fn,c):
     rows=list(ws.iter_rows(values_only=True)); hr=c['fila_encabezado']; head=[str(x or '').strip() for x in (rows[hr-1] if len(rows)>=hr else [])]
     low=[re.sub(r'\s+','',h.lower()) for h in head]   # 26-nov: la Lista Master de ALESSIA trae "N O M B R E" espaciado
     pc=next((j for j,t in enumerate(low) if re.search(r'precio|p\.? ?unit|costo|distribuidor|mayorista',t)),None)
-    dc=next((j for j,t in enumerate(low) if re.search(r'descrip|nombre|producto',t)),None)
+    dc=next((j for j,t in enumerate(low) if re.search(r'descrip|nombre|producto|espa',t)),None)
     ec=next((j for j,t in enumerate(low) if re.search(r'existen|stock|disponib',t)),None)
     out={}
     # 26-nov: la Lista Master .xlsm de ALESSIA no trae columna de existencia: son dos columnas, "Alessia" (bodega) y "Vesta" (almacén Vesta), que se suman
