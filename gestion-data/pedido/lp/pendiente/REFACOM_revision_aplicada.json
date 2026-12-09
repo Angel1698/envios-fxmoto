@@ -1,0 +1,45 @@
+{
+"marca": "REFACOM",
+"archivo": "PRECIOS-MOTO-R-DIC-2026.xlsx",
+"fecha": "2026-12-01",
+"revisado": "2026-12-09T15:08",
+"checks": [
+[
+"Encabezados iguales columna por columna",
+true,
+"iguales"
+],
+[
+"Columna de código y de cantidad en el mismo lugar",
+true,
+"código col 3 «CÓDIGO», cantidad col 6 «CANTIDAD PEDIDO»"
+],
+[
+"Precios: ninguno vacío o en 0 en códigos que ya venían o que usamos (y menos de 2% en total)",
+true,
+"0 de los que usamos o ya venían sin precio: []; 1 sin precio en total"
+],
+[
+"Conserva al menos 85% de los códigos",
+true,
+"100% (30 ya no vienen, 118 nuevos)"
+],
+[
+"Número de filas sin cambio mayor a 20%",
+true,
+"13984 códigos (antes 13896, +1%)"
+],
+[
+"Cambio de precio razonable",
+true,
+"mediana +0.0%; 0% cambian más de 25%"
+],
+[
+"Códigos de nuestras publicaciones que dejan de venir",
+true,
+"0 (pasan a Descontinuados): []"
+]
+],
+"codigos_que_dejan_de_venir": [],
+"resultado": "VIGENTE"
+}
