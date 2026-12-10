@@ -908,7 +908,7 @@ function setupLabels(root,num,scopes){const P=root.querySelector('.labs');if(!P)
  const lotsEl=P.querySelector('.lots'),prev=P.querySelector('.lprev'),msg=P.querySelector('.lmsg'),sep=P.querySelector('.lsep');
  const starts=()=>{let s=1;return L.map(l=>{const a=s;s+=lotN(l);return a})};
  function drawLots(){L=lots(cur().lines,k);const st=starts();prev.innerHTML='';msg.textContent='';
-  lotsEl.innerHTML=L.map((l,i)=>{const n=lotN(l);const a=l[0].e.no,b=l[l.length-1].e.no;return `<div class="lot"><div><b>Lote ${i+1}</b> <span class="mono">· etiquetas ${fmt(st[i])} a ${fmt(st[i]+n-1)} · #${a}${b!==a?' a #'+b:''} · ${fmt(n)} etiq.</span></div><div class="lbtn"><button class="btn" data-a="ver" data-i="${i}">Ver</button><button class="btn pri" data-a="imp" data-i="${i}">Imprimir</button><button class="btn" data-a="zpl" data-i="${i}">Descargar ZPL</button><button class="btn" data-a="cpz" data-i="${i}">Copiar ZPL</button></div></div>`}).join('')||'<p class="mini" style="padding:8px">Sin etiquetas.</p>'}
+  lotsEl.innerHTML=L.map((l,i)=>{const n=lotN(l);const a=l[0].e.no,b=l[l.length-1].e.no;return `<div class="lot"><div><b>Lote ${i+1}</b> <span class="mono">· etiquetas ${fmt(st[i])} a ${fmt(st[i]+n-1)} · #${a}${b!==a?' a #'+b:''} · ${fmt(n)} etiq.</span></div><div class="lbtn"><button class="btn" data-a="ver" data-i="${i}">Ver</button><button class="btn pri" data-a="imp" data-i="${i}">Imprimir</button><button class="btn" data-a="pdf" data-i="${i}">Descargar PDF</button><button class="btn" data-a="zpl" data-i="${i}">Descargar ZPL</button><button class="btn" data-a="cpz" data-i="${i}">Copiar ZPL</button></div></div>`}).join('')||'<p class="mini" style="padding:8px">Sin etiquetas.</p>'}
  const sepL=i=>sepInfo(num,cur(),i,L.length,lotN(L[i]),starts()[i]);
  const zplLot=i=>(sep.checked?zplSep(sepL(i))+'\n':'')+L[i].map(zplSeg).join('\n');
  const fname=i=>`Etiquetas_Envio${num}${cur().short?'_'+cur().short.replace(/\s+/g,''):''}_lote${i+1}de${L.length}.zpl`;
@@ -919,6 +919,7 @@ function setupLabels(root,num,scopes){const P=root.querySelector('.labs');if(!P)
   if(a==='ver'){const items=[];if(sep.checked)items.push(sepSVG(sepL(i)));for(const g of L[i]){for(let s=g.from;s<=g.to&&items.length<40;s++)items.push(labelSVG(g.e,s,false));if(items.length>=40)break}
    const n=lotN(L[i])+(sep.checked?1:0);prev.innerHTML=`<div class="group" style="grid-column:1/-1;margin:0"><h3>Vista previa · lote ${i+1}</h3><span class="mono">${n>40?'primeras 40 de '+fmt(n):fmt(n)+' etiquetas'}</span></div>`+items.map(x=>`<div class="lp">${x}</div>`).join('');prev.scrollIntoView({block:'nearest',behavior:'smooth'})}
   else if(a==='imp')printLot(L[i],sep.checked?sepL(i):null,msg);
+  else if(a==='pdf'){msg.textContent=`Lote ${i+1}: generando PDF…`;try{await pdfLot(L[i],sep.checked?sepL(i):null,fname(i).replace(/\.zpl$/,'.pdf'));msg.textContent=`Lote ${i+1}: PDF descargado.`}catch(err){msg.textContent='No se pudo generar el PDF: '+(err&&err.message||err)}}
   else if(a==='zpl'){await saveText(fname(i),zplLot(i));msg.textContent=`Lote ${i+1}: archivo ZPL generado.`}
   else if(a==='cpz'){try{await navigator.clipboard.writeText(zplLot(i));msg.textContent=`Lote ${i+1}: ZPL copiado.`}catch(_){msg.textContent='No se pudo copiar; usa Descargar ZPL.'}}};
  const l1q=P.querySelector('.l1q'),l1r=P.querySelector('.l1res');const ALLL=(scopes[0]&&scopes[0].lines)||[];
@@ -938,6 +939,14 @@ function printLot(lot,sepL,msg){const pa=document.getElementById('printArea');if
  pa.innerHTML=h;const st=document.createElement('style');st.textContent='@page{size:50.8mm 25.4mm;margin:0}';document.head.appendChild(st);document.body.classList.add('plab');
  const clean=()=>{document.body.classList.remove('plab');st.remove();pa.innerHTML='';removeEventListener('afterprint',clean)};addEventListener('afterprint',clean);
  setTimeout(()=>{try{window.print()}catch(_){clean();if(msg)msg.textContent='Esta vista no permite imprimir; abre el link del envío o usa Descargar ZPL.'}},60)}
+/* 9-dic-2026 (Angel): Descargar PDF de un lote, igual que Imprimir > Guardar como PDF (2 x 1 pulg., una etiqueta por hoja). */
+let _jspdfP=null;
+function _jspdf(){if(window.jspdf)return Promise.resolve(window.jspdf);if(!_jspdfP)_jspdfP=new Promise((ok,ko)=>{const s=document.createElement('script');s.src='https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js';s.onload=()=>window.jspdf?ok(window.jspdf):ko(new Error('jsPDF no cargó'));s.onerror=()=>{_jspdfP=null;ko(new Error('sin conexión para cargar jsPDF'))};document.head.appendChild(s)});return _jspdfP}
+function _svgPng(svg,W,H){return new Promise((ok,ko)=>{const im=new Image();im.onload=()=>{const c=document.createElement('canvas');c.width=W;c.height=H;const x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,W,H);x.drawImage(im,0,0,W,H);ok(c.toDataURL('image/png'))};im.onerror=()=>ko(new Error('no se pudo dibujar la etiqueta'));im.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg.replace('<svg ','<svg width="'+W+'" height="'+H+'" '))})}
+async function pdfLot(lot,sepL,name){const {jsPDF}=await _jspdf();const pdf=new jsPDF({orientation:'landscape',unit:'mm',format:[50.8,25.4],compress:true});
+ const svgs=[];if(sepL)svgs.push(sepSVG(sepL));lot.forEach(g=>{for(let s=g.from;s<=g.to;s++)svgs.push(labelSVG(g.e,s,false))});
+ for(let i=0;i<svgs.length;i++){const png=await _svgPng(svgs[i],1200,600);if(i)pdf.addPage([50.8,25.4],'landscape');pdf.addImage(png,'PNG',0,0,50.8,25.4,undefined,'FAST')}
+ const blob=pdf.output('blob');const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},1500)}
 async function saveText(name,text){
  try{if(window.claude&&window.claude.use){const dl=await window.claude.use('downloads');if(dl){try{await dl.save({filename:name.replace(/\.zpl$/,'.txt'),data:text});return}catch(e){if(e&&e.code==='declined')return}}}}catch(_){}
  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([text],{type:'text/plain'}));a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},1000)}
