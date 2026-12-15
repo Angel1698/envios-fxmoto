@@ -234,3 +234,41 @@
  new MutationObserver(()=>run()).observe(document.documentElement,{childList:true,subtree:true});
  if(document.readyState!=='loading')setTimeout(run,0);else addEventListener('DOMContentLoaded',run);
 })();
+/* 15-dic-2026 (Angel): notas de surtido en las tarjetas de la página de cada factura.
+   1) Divisores y multiplicadores: la instrucción del SKU de la publicación en palabras (paquete de N, tomar N pz, juntar N pz).
+      Si la publicación está como individual en el RGP pero su SKU trae la instrucción, se avisa (el reparto no la aplicó).
+   2) Piezas que son parte de un compuesto: de esta factura solo se saca esta pieza; la foto es ilustrativa del compuesto armado.
+   Los datos los agrega notas_factura.py (programa de reparto) a cada pieza: comp, fotode, dest[].ins. */
+(()=>{
+ if(window.__fxNotas15)return;window.__fxNotas15=true;
+ const es=t=>String(t==null?'':t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+ const N=n=>Number(Math.round((+n||0)*10)/10).toLocaleString('es-MX');
+ const css=`.fxnf{margin:6px 0;padding:7px 9px;border-radius:9px;font-size:13px;line-height:1.35;border-left:4px solid}
+ .fxnf b{font-weight:800}.fxnf.ins{background:#E6F6F3;border-color:#0F766E;color:#0B4F4A}.fxnf.cmp{background:#FFF1E6;border-color:#C2410C;color:#7A2E07}
+ .fxnf.alr{background:#FDECEC;border-color:#B42318;color:#7A1A12}
+ @media (prefers-color-scheme:dark){.fxnf.ins{background:#0E2E2B;color:#BFF3EA}.fxnf.cmp{background:#3B1D0E;color:#FFD9BF}.fxnf.alr{background:#3A1414;color:#FFD0CC}}`;
+ function addCss(){if(document.getElementById('fxnf-css'))return;const s=document.createElement('style');s.id='fxnf-css';s.textContent=css;(document.head||document.documentElement).appendChild(s)}
+ function notas(i){
+  if(!i||!i.code)return '';const code=String(i.code).toUpperCase();let h='';const vis={};
+  (i.dest||[]).forEach(d=>{const x=d.ins;if(!x)return;
+   if(d.tp==='P'&&!d.insx)return;            // la banda "INDIVIDUAL POR" ya lo dice
+   const k=x.txt+'|'+(d.insx?1:0);if(vis[k])return;vis[k]=1;
+   h+=`<div class="fxnf ins"><b>Instrucción de la publicación ${es(d.cml)}:</b> ${es(x.txt)}</div>`;
+   if(d.insx&&x.nec&&x.nec>(x.tiene||0))h+=`<div class="fxnf alr"><b>Ojo:</b> esta publicación lleva ${N(x.n)} pz por unidad. Para ${N(x.u)} unidades se necesitan ${N(x.nec)} pz y el envío ${es(d.env)} tiene asignadas ${N(x.tiene)}. Sepáralas y avisa a oficina para corregirlo.</div>`;
+   else if(d.insx)h+=`<div class="fxnf alr">La publicación está como individual en el sistema; sigue esta instrucción al etiquetar.</div>`});
+  const dc=(i.dest||[]).filter(d=>d.tp==='C');const fo=i.fotode;const cp=(i.comp||[]);
+  const otros=cs=>[...new Set((cs||[]).filter(c=>String(c).toUpperCase()!==code))];
+  if(dc.length||(fo&&fo.tp==='C')||(!(i.dest||[]).length&&cp.length)){
+   const c0=fo&&fo.tp==='C'?fo:cp[0]||null;const w=dc.length?[...new Set(dc.flatMap(d=>d.w||[]))]:otros(c0&&c0.codes);
+   const fotoC=!!(fo&&fo.tp==='C');
+   h+=`<div class="fxnf cmp"><b>Parte de un compuesto.</b> De esta factura solo se saca esta pieza (${es(i.code)})`+
+     (w.length?`; el compuesto se arma con ${es(w.join(' + '))}`:'')+'.'+
+     (fotoC?` La foto es ilustrativa del compuesto armado${c0&&c0.tit?' ('+es(c0.tit)+')':''}: no hay foto de la pieza sola.`:'')+
+     (fotoC&&String(i.desc||'').trim()===String(fo.tit||'').trim()?' La descripción también es la del compuesto.':'')+`</div>`}
+  return h}
+ try{
+  if(typeof pcLine==='function'){const o=pcLine;window.pcLine=function(F,i){let a='';try{a=o.apply(this,arguments)}catch(e){console.error(e)}
+   let b='';try{addCss();b=notas(i)}catch(e){console.error('fx notas',e)}return a+b};
+   if(typeof route==='function'&&!document.body.classList.contains('rlbody')&&document.querySelector('article.card'))route()}
+ }catch(err){console.error('fx notas15',err)}
+})();
