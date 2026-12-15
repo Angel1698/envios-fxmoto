@@ -252,7 +252,7 @@
   if(x.k==='P'){const nec=u*n;
    return (x.say?`SAYTO: la caja puede traer varias direccionales, pero cada pieza de la factura es 1 direccional; cuenta piezas sueltas, no cajas. `:'')+`Saca ${N(pz)} pz de esta factura. Junta ${n} pz por etiqueta: <b>${N(u)} ${pl(u,'etiqueta','etiquetas')}</b> (${N(nec)} pz).`+(pz&&pz<nec?` Con lo de esta factura alcanza para ${N(Math.floor(pz/n))}; <b>faltan ${N(nec-pz)} pz</b>.`:'')}
   return es(x.txt)}
- const skuNota=t=>`<div class="fxnf sku"><b>El SKU de la publicación dice:</b> ${es(t)}. En el sistema va 1 pz de esta factura por unidad. Si lo que traes no cuadra con eso, avisa a oficina antes de etiquetar.</div>`;
+ const skuNota=(t,o,c)=>`<div class="fxnf sku"><b>Sustituto:</b> esta publicación se armaba con ${es(o||'otro código')} (${es(t)}). Ahora va ${es(c||'otra pieza')}. Revisa que la cantidad por etiqueta sea la misma que antes; si no cuadra, avisa a oficina antes de etiquetar.</div>`;
  const css=`.fxnf{margin:6px 0;padding:7px 9px;border-radius:9px;font-size:13px;line-height:1.35;border-left:4px solid}
  .fxnf b{font-weight:800}.fxnf.ins{background:#E6F6F3;border-color:#0F766E;color:#0B4F4A}.fxnf.cmp{background:#FFF1E6;border-color:#C2410C;color:#7A2E07}
  .fxnf.alr{background:#FDECEC;border-color:#B42318;color:#7A1A12}.fxnf.sku{background:#F2F4F7;border-color:#667085;color:#344054}
@@ -262,7 +262,7 @@
   if(!i||!i.code)return '';const code=String(i.code).toUpperCase();let h='';const vis={};
   (i.dest||[]).forEach(d=>{const k=d.env+'|'+d.cml;if(vis[k])return;
    if(d.ins){vis[k]=1;h+=`<div class="fxnf ins"><b>Instrucción (envío ${es(d.env)} · ${es(d.cml)}):</b> ${insTxt(d.ins,d.pz,d.ins.u)}</div>`}
-   else if(d.skuins){vis[k]=1;h+=skuNota(d.skuins)}});
+   else if(d.skuins){vis[k]=1;h+=skuNota(d.skuins,d.skuorig,i.code)}});
   const dc=(i.dest||[]).filter(d=>d.tp==='C');const fo=i.fotode;const cp=(i.comp||[]);
   const base=c=>String(c).toUpperCase().replace(/-\d{3}$/,'');const otros=cs=>[...new Set((cs||[]).filter(c=>String(c).toUpperCase()!==code&&!(/-\d{3}$/.test(code)&&base(c)===base(code))))];
   if(dc.length||(fo&&fo.tp==='C')||(!(i.dest||[]).length&&cp.length)){
@@ -278,7 +278,7 @@
   (l.comps||[]).filter(c=>c.fk===key).forEach(c=>{const i=items.find(x=>x.code===c.code);if(!i)return;
    const d=(i.dest||[]).find(x=>String(x.env)===String(env)&&x.cml===l.cml);
    if(d&&!vis[c.code]&&d.ins){vis[c.code]=1;const pzc=(l.comps||[]).filter(y=>y.fk===key&&y.code===c.code).reduce((a,y)=>a+(+y.pz||0),0);h+=`<div class="fxnf ins"><b>Instrucción:</b> ${insTxt(d.ins,pzc,l.u)}</div>`}
-   else if(d&&!vis[c.code]&&d.skuins){vis[c.code]=1;h+=skuNota(d.skuins)}
+   else if(d&&!vis[c.code]&&d.skuins){vis[c.code]=1;h+=skuNota(d.skuins,d.skuorig,c.code)}
    if(l.tp==='C'){const w=[...new Set((l.comps||[]).map(x=>x.code).filter(x=>x!==c.code))];
     h+=`<div class="fxnf cmp"><b>Parte de un compuesto.</b> De esta factura solo se saca ${es(c.code)}${w.length?'; se junta con '+es(w.join(' + ')):''}. La foto es del compuesto armado.</div>`}});
   return h}catch(e){console.error('fx nota linea',e);return ''}};
