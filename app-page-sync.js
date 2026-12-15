@@ -262,7 +262,7 @@
   (i.dest||[]).forEach(d=>{const x=d.ins;if(!x)return;
    const k=d.env+'|'+d.cml;if(vis[k])return;vis[k]=1;
    h+=`<div class="fxnf ins"><b>Instrucción (envío ${es(d.env)} · ${es(d.cml)}):</b> ${insTxt(x,d.pz,x.u)}</div>`;
-   if(d.insx&&x.nec&&x.nec>(x.tiene||0))h+=`<div class="fxnf alr"><b>Ojo:</b> esta publicación lleva ${N(x.n)} pz por unidad. Para ${N(x.u)} unidades se necesitan ${N(x.nec)} pz y el envío ${es(d.env)} tiene asignadas ${N(x.tiene)}. Sepáralas y avisa a oficina para corregirlo.</div>`;
+   if(d.insx&&x.nec&&x.nec>(x.tiene||0))h+=`<div class="fxnf alr">El sistema la tiene como individual (1 pz por unidad) y por eso le asignó menos piezas. Avisa a oficina antes de etiquetar.</div>`;
    else if(d.insx)h+=`<div class="fxnf alr">La publicación está como individual en el sistema; sigue esta instrucción al etiquetar.</div>`});
   const dc=(i.dest||[]).filter(d=>d.tp==='C');const fo=i.fotode;const cp=(i.comp||[]);
   const base=c=>String(c).toUpperCase().replace(/-\d{3}$/,'');const otros=cs=>[...new Set((cs||[]).filter(c=>String(c).toUpperCase()!==code&&!(/-\d{3}$/.test(code)&&base(c)===base(code))))];
@@ -279,7 +279,7 @@
   (l.comps||[]).filter(c=>c.fk===key).forEach(c=>{const i=items.find(x=>x.code===c.code);if(!i)return;
    const d=(i.dest||[]).find(x=>String(x.env)===String(env)&&x.cml===l.cml);
    if(d&&d.ins&&!vis[c.code]){vis[c.code]=1;const pzc=(l.comps||[]).filter(y=>y.fk===key&&y.code===c.code).reduce((a,y)=>a+(+y.pz||0),0);h+=`<div class="fxnf ins"><b>Instrucción:</b> ${insTxt(d.ins,pzc,l.u)}</div>`;
-    if(d.insx&&d.ins.nec&&d.ins.nec>(d.ins.tiene||0))h+=`<div class="fxnf alr"><b>Ojo:</b> lleva ${N(d.ins.n)} pz por unidad: para ${N(d.ins.u)} unidades se necesitan ${N(d.ins.nec)} pz y hay asignadas ${N(d.ins.tiene)}. Avisa a oficina.</div>`;
+    if(d.insx&&d.ins.nec&&d.ins.nec>(d.ins.tiene||0))h+=`<div class="fxnf alr">El sistema la tiene como individual (1 pz por unidad) y por eso le asignó menos piezas. Avisa a oficina antes de etiquetar.</div>`;
     else if(d.insx)h+=`<div class="fxnf alr">La publicación está como individual en el sistema; sigue esta instrucción al etiquetar.</div>`}
    if(l.tp==='C'){const w=[...new Set((l.comps||[]).map(x=>x.code).filter(x=>x!==c.code))];
     h+=`<div class="fxnf cmp"><b>Parte de un compuesto.</b> De esta factura solo se saca ${es(c.code)}${w.length?'; se junta con '+es(w.join(' + ')):''}. La foto es del compuesto armado.</div>`}});
