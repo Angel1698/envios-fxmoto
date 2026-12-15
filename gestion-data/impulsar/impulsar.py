@@ -4,10 +4,15 @@ Uso (desde gestion-data/impulsar):
   python3 impulsar.py lista  <stock_general_full*.xlsx> <*Cargos_por_stock_antiguo*.xlsx>
       Lee los dos reportes de ML, revisa que las listas de precios sean del mes y escribe
       base.json y leer.json (publicaciones cuyo precio hay que leer en Mercado Libre).
-  (Claude lee los precios en el listado de publicaciones de ML -> precios_ml.json)
-  (Claude busca competencia en ML -> competencia.json, opcional y por partes)
+  Claude lee en el Chrome de la cuenta FXMoto (física):
+    - precios: listado de vendedores con búsqueda de 25 MLM a la vez (la página muestra 25) -> hoja fx-imp-precios-ml
+    - competencia: listado.mercadolibre.com.mx/<título>_Envio_Full_OrderId_PRICE y _OrderId_PRICE, luego tipo + modelo -> hoja fx-imp-comp
+  python3 impulsar.py traer      baja precios_ml.json y competencia.json de la hoja compartida
   python3 impulsar.py armar
-      Calcula costo, utilidad actual y precios al 10/5/1/0 % y escribe impulsar.json (lo que lee la página).
+      Calcula costo, utilidad actual y precios al 10/6/5/3/1/0 % y escribe impulsar.json (lo que lee la página).
+  python3 impulsar.py publicar   regenera impulsar-7a3e5c.html desde pagina.tpl.html
+  Decisiones de oficina: hoja compartida fx-imp-precios {mlm: {precio, antes, util, por, fecha, estado: decidido|aplicado}}.
+  Aplicar en ML: solo con orden de Angel, en Chrome, a ritmo de persona; las publicaciones en campaña propia se cambian en la campaña.
 
 Reglas (chats del proyecto y RGP):
   utilidad = (recibes - impuestos 9.05% del precio - gastos fijos 5.4% del precio - costo) / costo
@@ -238,6 +243,20 @@ def cmd_armar():
     con = sum(1 for r in out if r.get('precio')); sc = sum(1 for r in out if r['costo'] is None)
     print(f'{len(out)} publicaciones · {con} con precio leído de ML · {sc} sin costo')
 
+def cmd_traer():
+    """Baja de la hoja compartida lo que Claude leyó en Chrome: precios (fx-imp-precios-ml) y competencia (fx-imp-comp)."""
+    import gm_rgp, urllib.request
+    with urllib.request.urlopen(gm_rgp._url() + '?since=0&keys=fx-imp-precios-ml,fx-imp-comp', timeout=120) as r: j = json.load(r)
+    P = {}; C = {}; leido = None
+    for _, k, i, v, _d in j.get('ch', []):
+        if not v: continue
+        o = json.loads(v)
+        if k == 'fx-imp-precios-ml': leido = o.get('leido'); P.update(o['p'])
+        if k == 'fx-imp-comp': C.update(o)
+    if P: W('precios_ml.json', {'leido': leido, 'p': {k: v for k, v in P.items() if v}})
+    if C: W('competencia.json', C)
+    print(f'precios {sum(1 for v in P.values() if v)} · competencia {len(C)} ({sum(1 for v in C.values() if v.get("full"))} con Full)')
+
 PAGINA = 'impulsar-7a3e5c.html'
 def cmd_publicar():
     REPO = os.path.dirname(GD)
@@ -250,6 +269,7 @@ def cmd_publicar():
 
 if __name__ == '__main__':
     if len(sys.argv) >= 2 and sys.argv[1] == 'publicar': cmd_publicar(); sys.exit()
+    if len(sys.argv) >= 2 and sys.argv[1] == 'traer': cmd_traer(); sys.exit()
     if len(sys.argv) >= 4 and sys.argv[1] == 'lista': cmd_lista(sys.argv[2], sys.argv[3])
     elif len(sys.argv) >= 2 and sys.argv[1] == 'armar': cmd_armar()
     else: print(__doc__)
