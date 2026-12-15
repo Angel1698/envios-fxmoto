@@ -225,17 +225,23 @@ def hermanas(PZ):
         if k and not any(x[0] in ('DESCONTINUADO', '') for x in k): G[k].append(c)
     return lambda c: [x for x in G.get(key(PZ.get(c)), []) if x != c] if PZ.get(c) else []
 
-def comp_rev(c, v, c2=None, v2=None, c3=None, v3=None):
+def comp_rev(c, v, c2=None, v2=None, c3=None, v3=None, cg=None, vg=None):
     """Competencia revisada por foto: solo cuentan los candidatos que Claude confirmó.
     Vuelta 1: título, tipo+modelo y sinónimo+modelo (verificacion.json); vuelta 2: búsquedas específicas para los que
     quedaron sin igual con Full (competencia2/verificacion2); vuelta 3: re-búsqueda con publicaciones propias y sinónimos
     de los que ya estaban revisados (competencia3/verificacion3). T# = publicaciones tuyas encontradas en la búsqueda."""
-    if not c and not c2 and not c3: return None
+    if not c and not c2 and not c3 and not cg: return None
     c = c or {}
     out = {'busquedas': list(c.get('busquedas', [])), 'fecha': c.get('fecha'), 'revisado': v is not None,
            'candidatos': len(c.get('full', [])) + len(c.get('nofull', [])), 'vuelta2': v2 is not None}
     pares = [(c, v), (c2, v2), (c3, v3)]
-    if all(vv is None for _, vv in pares): return out
+    if cg and vg is not None:
+        okg = [x for q, x in enumerate(cg.get('google', [])) if f'G{q + 1}' in vg]
+        if okg:
+            b = min(okg, key=lambda x: x['p'])
+            out['google'] = {'precio': b['p'], 'titulo': b['t'], 'tienda': b.get('tienda'), 'img': b.get('img'), 'iguales': len(okg)}
+        out['google_revisado'] = True
+    if all(vv is None for _, vv in pares) and vg is None: return out
     for lado, pre in (('full', 'F'), ('nofull', 'N'), ('own', 'T')):
         ok = []
         for cc, vv in pares:
@@ -256,6 +262,8 @@ def cmd_armar():
     CO = L(os.path.join(HERE, 'competencia.json')) if os.path.exists(os.path.join(HERE, 'competencia.json')) else {}
     CO2 = L(os.path.join(HERE, 'competencia2.json')) if os.path.exists(os.path.join(HERE, 'competencia2.json')) else {}
     VER2 = L(os.path.join(HERE, 'verificacion2.json')) if os.path.exists(os.path.join(HERE, 'verificacion2.json')) else {}
+    COG = L(os.path.join(HERE, 'competenciaG.json')) if os.path.exists(os.path.join(HERE, 'competenciaG.json')) else {}
+    VERG = L(os.path.join(HERE, 'verificacionG.json')) if os.path.exists(os.path.join(HERE, 'verificacionG.json')) else {}
     CO3 = L(os.path.join(HERE, 'competencia3.json')) if os.path.exists(os.path.join(HERE, 'competencia3.json')) else {}
     VER3 = L(os.path.join(HERE, 'verificacion3.json')) if os.path.exists(os.path.join(HERE, 'verificacion3.json')) else {}
     VER = L(os.path.join(HERE, 'verificacion.json')) if os.path.exists(os.path.join(HERE, 'verificacion.json')) else {}
@@ -282,7 +290,7 @@ def cmd_armar():
                  'bodega': b['bodega'], 'tam': b['tam'], 'aptas': b['aptas'], 'v30': b['v30'], 'u6m': b['u6m'], 'u_imp': b['u_imp'],
                  'u_car': b['u_car'], 'cargo_u': b['cargo_u'], 'cargo': b['cargo'], 'antig': b['antig'], 'agotar': b['agotar'],
                  'dias_vender': dias_vender, 'costo': cst, 'piezas': det, 'falta': falt, 'meta': meta_u, 'motivo': motivo,
-                 'comp': comp_rev(CO.get(mlm), VER.get(mlm), CO2.get(mlm), VER2.get(mlm), CO3.get(mlm), VER3.get(mlm))}
+                 'comp': comp_rev(CO.get(mlm), VER.get(mlm), CO2.get(mlm), VER2.get(mlm), CO3.get(mlm), VER3.get(mlm), COG.get(mlm), VERG.get(mlm))}
             # Publicaciones propias del mismo producto (mismas piezas): se compiten entre sí
             her = []
             for hc in HER(cml):
@@ -325,7 +333,7 @@ def cmd_traer():
     """Baja de la hoja compartida lo que Claude leyó en Chrome: precios (fx-imp-precios-ml) y competencia (fx-imp-comp)."""
     import gm_rgp, urllib.request
     with urllib.request.urlopen(gm_rgp._url() + '?since=0&keys=fx-imp-precios-ml,fx-imp-comp', timeout=120) as r: j = json.load(r)
-    for clave, archivo in (('fx-imp-comp2', 'competencia2.json'), ('fx-imp-comp3', 'competencia3.json')):
+    for clave, archivo in (('fx-imp-comp2', 'competencia2.json'), ('fx-imp-comp3', 'competencia3.json'), ('fx-imp-google', 'competenciaG.json')):
         with urllib.request.urlopen(gm_rgp._url() + '?since=0&keys=' + clave, timeout=120) as r: j2 = json.load(r)
         C2 = {}
         for _, k, i, v, _d in j2.get('ch', []):
