@@ -161,10 +161,10 @@
    h+=L.slice().sort((a,b)=>(+a.no||0)-(+b.no||0)).map(l=>{const dn=doneLine(n,l);const cs=(l.comps||[]).slice().sort((a,b)=>(b.fk===key)-(a.fk===key));
     return `<div class="ln${dn?' ok':''}">${im(l.img,l.tit,l.big)}<div style="min-width:0"><div class="cm"><span class="no">#${es(l.no)}</span>${es(l.cml)} · ${nf(l.u)} u. ML</div><div class="ti">${l.tp&&l.tp!=='I'?`<span class="tg">${tpn(l.tp)}${l.tp==='C'?'':es(l.nf)}</span>`:''}${es(l.tit)}</div>`+
      cs.map(c=>`<div class="pc"><span>${c.fk===key?'':`<span class="o">De ${es(ftit(c.fk))} · </span>`}<b>${es(c.code)}</b>${c.fk===key&&cajaTxt(F,c.code,c)?' · '+es(cajaTxt(F,c.code,c)):''}</span><b>${nf(c.pz)} pz</b></div>`).join('')+
-     (dn?'<span class="sv">Surtido en el envío</span>':'')+`</div></div>`}).join('')||'<p class="mini">Nada con ese filtro.</p>'});
+     (window.fxNotaLinea?window.fxNotaLinea(F,key,n,l):'')+(dn?'<span class="sv">Surtido en el envío</span>':'')+`</div></div>`}).join('')||'<p class="mini">Nada con ese filtro.</p>'});
   if(!st.f||st.f==='all'||st.f==='queda'){let Q=(F.items||[]).filter(i=>(+i.stay||0)>0);if(q)Q=Q.filter(i=>(i.code+' '+i.desc).toUpperCase().includes(q));
    if(Q.length&&st.s!=='done'){h+=`<h2 class="eg">Se queda en bodega</h2><div class="em">${Q.length} códigos · ${nf(Q.reduce((s,i)=>s+(+i.stay||0),0))} pz · por código del proveedor</div>`+
-    Q.sort((a,b)=>String(a.caja||'~').localeCompare(String(b.caja||'~'),undefined,{numeric:true})||a.code.localeCompare(b.code)).map(i=>`<div class="ln qd">${im(i.img,i.desc,i.big)}<div style="min-width:0"><div class="cm">${es(i.code)} · ${nf(i.stay)} pz</div><div class="ti">${es(i.desc)}</div>${cajaTxt(F,i.code)?`<div class="mini">${es(cajaTxt(F,i.code))}</div>`:''}</div></div>`).join('')}}
+    Q.sort((a,b)=>String(a.caja||'~').localeCompare(String(b.caja||'~'),undefined,{numeric:true})||a.code.localeCompare(b.code)).map(i=>`<div class="ln qd">${im(i.img,i.desc,i.big)}<div style="min-width:0"><div class="cm">${es(i.code)} · ${nf(i.stay)} pz</div><div class="ti">${es(i.desc)}</div>${cajaTxt(F,i.code)?`<div class="mini">${es(cajaTxt(F,i.code))}</div>`:''}${window.fxNotaQueda?window.fxNotaQueda(i):''}</div></div>`).join('')}}
   box.innerHTML=h||'<p class="mini">Esta factura no tiene piezas en envíos.</p>'}
  function mount(){const key=keyNow();if(!key)return;const d=D();if(!d||!d.facturas||!d.facturas[key])return;
   const tools=document.querySelector('main .tools');const lst=document.querySelector('main .lst');if(!tools||!lst||tools.querySelector('.fxpe-sw'))return;
@@ -266,6 +266,17 @@
      (fotoC?` La foto es ilustrativa del compuesto armado${c0&&c0.tit?' ('+es(c0.tit)+')':''}: no hay foto de la pieza sola.`:'')+
      (fotoC&&String(i.desc||'').trim()===String(fo.tit||'').trim()?' La descripción también es la del compuesto.':'')+`</div>`}
   return h}
+ /* Vista "Por envío": notas por publicación (piezas de esta factura) y por pieza que se queda en bodega. */
+ window.fxNotaLinea=function(F,key,env,l){try{addCss();const items=(F&&F.items)||[];let h='';const vis={};
+  (l.comps||[]).filter(c=>c.fk===key).forEach(c=>{const i=items.find(x=>x.code===c.code);if(!i)return;
+   const d=(i.dest||[]).find(x=>String(x.env)===String(env)&&x.cml===l.cml);
+   if(d&&d.ins&&!(d.tp==='P'&&!d.insx)&&!vis[d.ins.txt]){vis[d.ins.txt]=1;h+=`<div class="fxnf ins"><b>Instrucción:</b> ${es(d.ins.txt)}</div>`;
+    if(d.insx&&d.ins.nec&&d.ins.nec>(d.ins.tiene||0))h+=`<div class="fxnf alr"><b>Ojo:</b> lleva ${N(d.ins.n)} pz por unidad: para ${N(d.ins.u)} unidades se necesitan ${N(d.ins.nec)} pz y hay asignadas ${N(d.ins.tiene)}. Avisa a oficina.</div>`;
+    else if(d.insx)h+=`<div class="fxnf alr">La publicación está como individual en el sistema; sigue esta instrucción al etiquetar.</div>`}
+   if(l.tp==='C'){const w=[...new Set((l.comps||[]).map(x=>x.code).filter(x=>x!==c.code))];
+    h+=`<div class="fxnf cmp"><b>Parte de un compuesto.</b> De esta factura solo se saca ${es(c.code)}${w.length?'; se junta con '+es(w.join(' + ')):''}. La foto es del compuesto armado.</div>`}});
+  return h}catch(e){console.error('fx nota linea',e);return ''}};
+ window.fxNotaQueda=function(i){try{addCss();return notas(Object.assign({},i,{dest:[]}))}catch(e){return ''}};
  try{
   if(typeof pcLine==='function'){const o=pcLine;window.pcLine=function(F,i){let a='';try{a=o.apply(this,arguments)}catch(e){console.error(e)}
    let b='';try{addCss();b=notas(i)}catch(e){console.error('fx notas',e)}return a+b};
