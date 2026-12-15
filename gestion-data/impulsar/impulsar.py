@@ -198,10 +198,25 @@ def meta_piv(b):
     if d < 90: return 0.06, f'Impulsar ventas: {round(d)} días para vender', round(d)
     return 0.03, f'Impulsar ventas: {round(d)} días para vender', round(d)
 
+def comp_rev(c, v):
+    """Competencia revisada por foto: solo cuentan los candidatos que Claude confirmó (verificacion.json)."""
+    if not c: return None
+    out = {'busquedas': c.get('busquedas', []), 'fecha': c.get('fecha'), 'revisado': v is not None,
+           'candidatos': len(c.get('full', [])) + len(c.get('nofull', []))}
+    if v is None: return out
+    for lado, pre in (('full', 'F'), ('nofull', 'N')):
+        ok = [x for q, x in enumerate(c.get(lado, [])) if f'{pre}{q + 1}' in v]
+        if ok:
+            b = min(ok, key=lambda x: x['p'])
+            out[lado] = {'precio': b['p'], 'titulo': b['t'], 'url': b['u'], 'img': b.get('img'), 'vendedor': b.get('v'), 'ventas': b.get('ventas'),
+                         'iguales': len(ok)}
+    return out
+
 def cmd_armar():
     B = L(os.path.join(HERE, 'base.json')); info = B['info']
     PR = L(os.path.join(HERE, 'precios_ml.json')) if os.path.exists(os.path.join(HERE, 'precios_ml.json')) else {'leido': None, 'p': {}}
     CO = L(os.path.join(HERE, 'competencia.json')) if os.path.exists(os.path.join(HERE, 'competencia.json')) else {}
+    VER = L(os.path.join(HERE, 'verificacion.json')) if os.path.exists(os.path.join(HERE, 'verificacion.json')) else {}
     LP, meta, REN = listas(); PZ = piezas(); info['listas'] = meta
     cobro = datetime.date.fromisoformat(info['cargos'][2]) if info['cargos'][2] else None
     out = []
@@ -220,7 +235,7 @@ def cmd_armar():
                  'bodega': b['bodega'], 'tam': b['tam'], 'aptas': b['aptas'], 'v30': b['v30'], 'u6m': b['u6m'], 'u_imp': b['u_imp'],
                  'u_car': b['u_car'], 'cargo_u': b['cargo_u'], 'cargo': b['cargo'], 'antig': b['antig'], 'agotar': b['agotar'],
                  'dias_vender': dias_vender, 'costo': cst, 'piezas': det, 'falta': falt, 'meta': meta_u, 'motivo': motivo,
-                 'comp': CO.get(mlm) or CO.get(cml)}
+                 'comp': comp_rev(CO.get(mlm), VER.get(mlm))}
             if p and p.get('incompleto'):
                 r.update({'precio': p.get('precio'), 'lista': p.get('lista'), 'promo': p.get('promo'), 'full': p.get('full'),
                           'aviso_ml': 'Mercado Libre no mostró comisión o envío (publicación inactiva o con variantes)'})
@@ -229,6 +244,9 @@ def cmd_armar():
                 r.update({'precio': p['precio'], 'lista': p.get('lista'), 'tipo': p.get('tipo'), 'comision': p['comision'], 'pc': round(pc, 4),
                           'envio': p['envio'], 'envio_txt': p.get('envio_txt'), 'recibes': p['recibes'], 'promo': p.get('promo'), 'full': p.get('full')})
                 if cst:
+                    k = PAR['ml']
+                    r['gastos'] = round(p['precio'] * k['gastos_fijos'], 2); r['impuestos'] = round(p['precio'] * k['impuestos'], 2)
+                    r['costo_real'] = round(cst + r['gastos'] + r['impuestos'], 2)
                     r['util'] = round(util(p['precio'], cst, p['envio'], pc), 4)
                     r['precios'] = {str(m): precio_para(m / 100, cst, p['envio'], pc) for m in (10, 6, 5, 3, 1, 0)}
                     r['cruza299'] = any(v is not None and v < PAR['ml']['umbral_envio'] <= p['precio'] for v in r['precios'].values())
@@ -252,8 +270,11 @@ def cmd_traer():
         if not v: continue
         o = json.loads(v)
         if k == 'fx-imp-precios-ml': leido = o.get('leido'); P.update(o['p'])
-        if k == 'fx-imp-comp': C.update(o)
+        if k == 'fx-imp-comp' and i.startswith('e'): C.update({m: x for m, x in o.items() if isinstance(x.get('full'), list)})
     if P: W('precios_ml.json', {'leido': leido, 'p': {k: v for k, v in P.items() if v}})
+    for x in C.values():
+        for c in x.get('full', []) + x.get('nofull', []):
+            if c.get('u', '').startswith('/'): c['u'] = 'https://www.mercadolibre.com.mx' + c['u']
     if C: W('competencia.json', C)
     print(f'precios {sum(1 for v in P.values() if v)} · competencia {len(C)} ({sum(1 for v in C.values() if v.get("full"))} con Full)')
 
