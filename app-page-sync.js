@@ -257,7 +257,7 @@
    if(d.insx&&x.nec&&x.nec>(x.tiene||0))h+=`<div class="fxnf alr"><b>Ojo:</b> esta publicación lleva ${N(x.n)} pz por unidad. Para ${N(x.u)} unidades se necesitan ${N(x.nec)} pz y el envío ${es(d.env)} tiene asignadas ${N(x.tiene)}. Sepáralas y avisa a oficina para corregirlo.</div>`;
    else if(d.insx)h+=`<div class="fxnf alr">La publicación está como individual en el sistema; sigue esta instrucción al etiquetar.</div>`});
   const dc=(i.dest||[]).filter(d=>d.tp==='C');const fo=i.fotode;const cp=(i.comp||[]);
-  const otros=cs=>[...new Set((cs||[]).filter(c=>String(c).toUpperCase()!==code))];
+  const base=c=>String(c).toUpperCase().replace(/-\d{3}$/,'');const otros=cs=>[...new Set((cs||[]).filter(c=>String(c).toUpperCase()!==code&&!(/-\d{3}$/.test(code)&&base(c)===base(code))))];
   if(dc.length||(fo&&fo.tp==='C')||(!(i.dest||[]).length&&cp.length)){
    const c0=fo&&fo.tp==='C'?fo:cp[0]||null;const w=dc.length?[...new Set(dc.flatMap(d=>d.w||[]))]:otros(c0&&c0.codes);
    const fotoC=!!(fo&&fo.tp==='C');
