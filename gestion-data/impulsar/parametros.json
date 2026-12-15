@@ -1,0 +1,94 @@
+{
+ "_fuente": "C:\\FXMOTO\\muestras\\LP.xlsm hoja DESCUENTOS (factor = (1-desc)(1-pronto pago)(1-adicional)(1+IVA)(1+extra))",
+ "marcas": {
+  "ALESSIA": [
+   0.35,
+   0,
+   0,
+   0.16,
+   0
+  ],
+  "REFACOM": [
+   0.06,
+   0.03,
+   0.015,
+   0.16,
+   0.096
+  ],
+  "SAYTO": [
+   0.15,
+   0.03,
+   0,
+   0.16,
+   0
+  ],
+  "MRM": [
+   0.1755,
+   0,
+   0,
+   0.16,
+   0
+  ],
+  "KINGMOTO": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "WINMEX": [
+   0.23,
+   0,
+   0,
+   0.16,
+   0
+  ],
+  "TMMP": [
+   0.27,
+   0,
+   0,
+   0.16,
+   0
+  ],
+  "MOTO AZCAPOTZALCO": [
+   0.13,
+   0,
+   0,
+   0.16,
+   0
+  ],
+  "MOTOSYEQUIPOS": [
+   0.3,
+   0,
+   0,
+   0.16,
+   0
+  ],
+  "NASAKI": [
+   0.12,
+   0,
+   0,
+   0,
+   0
+  ],
+  "WINMEX ACEITE": [
+   0,
+   0,
+   0,
+   0.16,
+   0.2
+  ],
+  "ITALIKA": [
+   0.37,
+   0,
+   0,
+   0.16,
+   0
+  ]
+ },
+ "ml": {
+  "impuestos": 0.0905,
+  "gastos_fijos": 0.054,
+  "umbral_envio": 299
+ }
+}

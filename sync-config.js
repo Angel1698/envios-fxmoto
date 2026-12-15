@@ -8,6 +8,7 @@ window.FX_SYNC_URL = 'https://script.google.com/macros/s/AKfycbyiz-b-FTJ6BNg-JJF
     var w=document.querySelector('nav.tabs .wrap'); if(!w||w.querySelector('a[data-gestion]')) return;
     var a=document.createElement('a'); a.href='gestion-236ef9.html#activos'; a.setAttribute('data-gestion','1');
     a.textContent='Gestión · RGP, sustitutos y activos'; w.appendChild(document.createTextNode(' ')); w.appendChild(a);
+    var b=document.createElement('a'); b.href='impulsar-7a3e5c.html'; b.textContent='Impulsar ventas y stock antiguo'; w.appendChild(document.createTextNode(' ')); w.appendChild(b);
   }
   if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',add); else add();
 })();

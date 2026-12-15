@@ -1,0 +1,255 @@
+"""Productos para impulsar ventas y con cargos por stock antiguo (página impulsar-*.html).
+
+Uso (desde gestion-data/impulsar):
+  python3 impulsar.py lista  <stock_general_full*.xlsx> <*Cargos_por_stock_antiguo*.xlsx>
+      Lee los dos reportes de ML, revisa que las listas de precios sean del mes y escribe
+      base.json y leer.json (publicaciones cuyo precio hay que leer en Mercado Libre).
+  (Claude lee los precios en el listado de publicaciones de ML -> precios_ml.json)
+  (Claude busca competencia en ML -> competencia.json, opcional y por partes)
+  python3 impulsar.py armar
+      Calcula costo, utilidad actual y precios al 10/5/1/0 % y escribe impulsar.json (lo que lee la página).
+
+Reglas (chats del proyecto y RGP):
+  utilidad = (recibes - impuestos 9.05% del precio - gastos fijos 5.4% del precio - costo) / costo
+      recibes = precio - comisión - envío (lo da ML en el listado de publicaciones)
+  precio para utilidad m = REDONDEAR.MAS((costo*(1+m) + envío) / (1 - comisión% - 9.05% - 5.4%))
+  costo = suma de piezas: precio de lista vigente x factor de descuentos (LP.xlsm DESCUENTOS) x factor de la publicación
+  Stock antiguo (urgente, cobro el día 5): al entrar 6%; a mitad del plazo si la venta no alcanza 3%; últimos 10 días 1%.
+  Impulsar ventas por días para vender (unidades / venta diaria 30 d): <30 sin cambio; 30-60 10%; 60-90 6%; >90 o sin venta 3%.
+  Nunca abajo del costo sin Dirección.
+"""
+import json, os, sys, math, re, datetime, glob, warnings
+warnings.filterwarnings('ignore')
+HERE = os.path.dirname(os.path.abspath(__file__)); GD = os.path.dirname(HERE); PD = os.path.join(GD, 'pedido')
+sys.path.insert(0, GD)
+L = lambda p: json.load(open(p, encoding='utf-8'))
+def W(p, o): json.dump(o, open(os.path.join(HERE, p), 'w'), ensure_ascii=False, separators=(',', ':'))
+def n(x):
+    if isinstance(x, (int, float)): return float(x)
+    try: return float(str(x).replace('$', '').replace(',', '').strip())
+    except Exception: return 0.0
+HOY = datetime.date.today()
+PAR = L(os.path.join(HERE, 'parametros.json'))
+
+def N(s):
+    s = str(s or '').strip().upper()
+    if s.startswith('W-'): s = s[2:]
+    if s.endswith('-EST'): s = s[:-4]
+    if s.endswith('.0') and s[:-2].isdigit(): s = s[:-2]
+    return s
+
+# ---------------- listas de precios ----------------
+def listas():
+    ix = L(os.path.join(PD, 'lp', 'index.json')); LP = {}; meta = []; REN = {}
+    for x in ix['listas']:
+        d = L(os.path.join(PD, x['file'])); m = d['marca']
+        LP[m] = {N(r[0]): n(r[2]) for r in d['rows'] if n(r[2]) > 0}
+        if m == 'MRM': REN = d.get('equivalencias', {})
+        f = d['fecha']; mes = f[:7] == HOY.isoformat()[:7]
+        meta.append({'marca': m, 'fecha': f, 'archivo': d.get('archivo', ''), 'del_mes': mes})
+    return LP, meta, REN
+
+def factor_marca(m):
+    d = PAR['marcas'].get(m)
+    if d is None: return None
+    a, b, c, iva, ex = d
+    return (1 - a) * (1 - b) * (1 - c) * (1 + iva) * (1 + ex)
+
+# ---------------- piezas (Características de la página + cambios aprobados) ----------------
+def piezas():
+    PZ = L(os.path.join(PD, 'piezas.json'))['rows']
+    try:
+        import gm_rgp, urllib.request
+        with urllib.request.urlopen(gm_rgp._url() + '?since=0&keys=fx-gm-piezas', timeout=60) as r: j = json.load(r)
+        ch = {}
+        for _, k, i, v, _d in j.get('ch', []):
+            if k != 'fx-gm-piezas': continue
+            if v in (None, ''): ch.pop(i, None)
+            else: ch[i] = json.loads(v)
+        for c in sorted(ch.values(), key=lambda c: str(c.get('fecha'))):
+            if c.get('estado') != 'aprobado': continue
+            try: nuevo = json.loads(c['despues'])
+            except Exception: continue
+            cml = c.get('cml')
+            pz = [[N(p[0]), p[1], float(p[2] or 1), 'manual', p[1]] for p in nuevo]
+            if cml in PZ: PZ[cml][4] = pz
+            else: PZ[cml] = [c.get('titulo', ''), c.get('bodega', ''), 'C' if len(pz) > 1 else 'I', 0, pz, 'PAGINA', '', '']
+    except Exception as e:
+        print('AVISO: no se pudo leer la hoja compartida de piezas:', e)
+    return PZ
+
+def costo(cml, PZ, LP, REN):
+    """Costo de una unidad de la publicación. Devuelve (costo|None, detalle, faltantes)."""
+    v = PZ.get(cml)
+    if not v or not v[4]: return None, [], ['sin piezas en Características']
+    tot = 0.0; det = []; falt = []
+    for p in v[4]:
+        c, m, f = N(p[0]), p[1], float(p[2] or 1)
+        if c in ('', 'DESCONTINUADO', 'DESCONTINUADA', 'NONE', '-'): falt.append('pieza descontinuada'); continue
+        cc = REN.get(c, c) if m == 'MRM' else c
+        pr = LP.get(m, {}).get(cc)
+        if pr is None:   # buscar en otra lista por si cambió de marca
+            for mm, d in LP.items():
+                if cc in d: m, pr = mm, d[cc]; break
+        fm = factor_marca(m)
+        if pr is None or fm is None: falt.append(f'{c} ({m}) sin precio en lista'); continue
+        u = pr * fm * f
+        tot += u; det.append([c, m, f, round(pr, 2), round(u, 2)])
+    if falt: return None, det, falt
+    return round(tot, 2), det, []
+
+# ---------------- reportes de ML ----------------
+def leer_sg(fn):
+    if fn.endswith('.json'):   # respaldo: reportes.json de la página de gestión (hoja Para impulsar ventas ya cargada)
+        R = L(fn); a = R['archivos']['stock_general']
+        return {k: {'sku': '', 'pubs': [], 'titulo': '', 'aptas': v[0], 'v30': v[1], 'sprom': v[2] if len(v) > 2 else 0, 'agotar': '', 'u_antig': 0, 'u_imp': v[0]}
+                for k, v in R['IMP'].items()}, f'{a[0]} (cargado {a[1]})'
+    import openpyxl
+    wb = openpyxl.load_workbook(fn, read_only=True, data_only=True)
+    ws = wb['Para impulsar ventas']; out = {}; act = ''
+    for i, r in enumerate(ws.iter_rows(values_only=True)):
+        if i == 4: act = str(r[1] or '').strip()
+        if i < 7 or not r[1]: continue
+        v30 = 0.0 if str(r[9]).strip().lower().startswith('sin') else n(r[9])
+        out[r[1]] = {'sku': str(r[3] or ''), 'pubs': [x.strip() for x in str(r[4] or '').split('|') if x.strip()],
+                     'titulo': str(r[6] or ''), 'aptas': n(r[8]), 'v30': v30, 'sprom': n(r[11]),
+                     'agotar': str(r[12] or ''), 'u_antig': n(r[13]), 'u_imp': n(r[14])}
+    return out, act
+
+def leer_car(fn):
+    import openpyxl
+    ws = openpyxl.load_workbook(fn, read_only=True, data_only=True).worksheets[0]; out = {}; cobro = None; tope = ''
+    for i, r in enumerate(ws.iter_rows(values_only=True)):
+        if i == 0:
+            tope = str(r[0] or ''); m = re.search(r'(\d{2})/(\d{2})/(\d{4})', tope)
+            if m: cobro = datetime.date(int(m[3]), int(m[2]), int(m[1]))
+            continue
+        if i < 2 or not r[0]: continue
+        c = out.setdefault(r[0], {'sku': str(r[2] or ''), 'pubs': [], 'titulo': str(r[4] or ''), 'tam': str(r[6] or ''),
+                                  'antig': [], 'u_car': 0.0, 'cargo_u': 0.0, 'cargo': 0.0, 'aptas': 0.0})
+        for p in str(r[3] or '').split('|'):
+            p = p.strip()
+            if p and p not in c['pubs']: c['pubs'].append(p)
+        if r[7] and r[7] not in c['antig']: c['antig'].append(str(r[7]))
+        c['u_car'] += n(r[13]); c['cargo'] += n(r[15]); c['cargo_u'] = max(c['cargo_u'], n(r[14])); c['aptas'] += n(r[9])
+    return out, cobro, tope
+
+def cmd_lista(fsg, fcar):
+    SG, act = leer_sg(fsg); CAR, cobro, tope = leer_car(fcar)
+    PZ = piezas(); A = L(os.path.join(GD, 'activos.json')); ci = A['cols']
+    ACT = {}
+    for r in A['rows']: ACT.setdefault(r[ci.index('codml')], []).append({'mlm': r[ci.index('mlm')], 'img': r[ci.index('img')], 'titulo': r[ci.index('titulo')], 'bodega': r[ci.index('bodega')], 'tam': r[ci.index('tam')], 'u6m': r[ci.index('u6m')]})
+    base = {}
+    for cml in set(SG) | set(CAR):
+        s = SG.get(cml, {}); c = CAR.get(cml, {})
+        pubs = ['MLM' + p if not p.startswith('MLM') else p for p in (s.get('pubs') or c.get('pubs') or [])]
+        a = ACT.get(cml, [])
+        for x in a:
+            if x['mlm'] not in pubs: pubs.append(x['mlm'])
+        if not pubs and cml in PZ and PZ[cml][6]: pubs = [PZ[cml][6]]
+        base[cml] = {'cats': (['csa'] if c else []) + (['piv'] if s else []), 'pubs': pubs,
+                     'titulo': s.get('titulo') or c.get('titulo') or (a[0]['titulo'] if a else ''),
+                     'sku': s.get('sku') or c.get('sku', ''), 'img': (a[0]['img'] if a else (PZ.get(cml, [''] * 8)[7] or '')),
+                     'bodega': (a[0]['bodega'] if a else (PZ.get(cml, ['', ''])[1] or '')), 'tam': c.get('tam') or (a[0]['tam'] if a else ''),
+                     'u6m': a[0]['u6m'] if a else 0,
+                     'aptas': s.get('aptas', c.get('aptas', 0)), 'v30': s.get('v30', 0), 'sprom': s.get('sprom', 0), 'agotar': s.get('agotar', ''),
+                     'u_imp': s.get('u_imp', 0), 'u_antig': s.get('u_antig', 0),
+                     'u_car': c.get('u_car', 0), 'cargo_u': c.get('cargo_u', 0), 'cargo': c.get('cargo', 0), 'antig': c.get('antig', [])}
+    LP, meta, REN = listas()
+    info = {'generado': datetime.datetime.now().isoformat(timespec='minutes'), 'stock_general': [os.path.basename(fsg), act],
+            'cargos': [os.path.basename(fcar), tope, cobro.isoformat() if cobro else None], 'listas': meta}
+    W('base.json', {'info': info, 'rows': base})
+    mlms = sorted({p for v in base.values() for p in v['pubs']})
+    W('leer.json', mlms)
+    print(f"{len(base)} Códigos ML ({sum('csa' in v['cats'] for v in base.values())} con cargo, {sum('piv' in v['cats'] for v in base.values())} impulsar) · {len(mlms)} publicaciones a leer en ML")
+    viejas = [f"{m['marca']} ({m['fecha']})" for m in meta if not m['del_mes']]
+    if viejas: print('AVISO listas que no son del mes:', ', '.join(viejas))
+    print('Cobro de stock antiguo:', cobro)
+
+# ---------------- cálculo ----------------
+def precio_para(m, cst, envio, pc):
+    den = 1 - pc - PAR['ml']['impuestos'] - PAR['ml']['gastos_fijos']
+    if den <= 0: return None
+    return math.ceil((cst * (1 + m) + envio) / den)
+
+def util(p, cst, envio, pc):
+    return (p * (1 - pc - PAR['ml']['impuestos'] - PAR['ml']['gastos_fijos']) - envio - cst) / cst
+
+def meta_csa(b, cobro):
+    dias = (cobro - HOY).days if cobro else None
+    diaria = (b['v30'] or 0) / 30
+    alcanza = diaria * (dias or 0) >= (b['u_car'] or 0)
+    if dias is None: return 0.06, 'Stock antiguo'
+    if dias <= 10: return 0.01, f'Stock antiguo: faltan {dias} días para el cobro'
+    if dias <= 20 and not alcanza: return 0.03, f'Stock antiguo: faltan {dias} días y la venta no alcanza'
+    return 0.06, f'Stock antiguo: faltan {dias} días para el cobro'
+
+def meta_piv(b):
+    u = b['u_imp'] or b['aptas'] or 0; diaria = (b['v30'] or 0) / 30
+    if diaria <= 0: return 0.03, 'Impulsar ventas sin venta en 30 días', None
+    d = u / diaria
+    if d < 30: return None, f'Impulsar ventas: se venden en {round(d)} días, sin cambio', round(d)
+    if d < 60: return 0.10, f'Impulsar ventas: {round(d)} días para vender', round(d)
+    if d < 90: return 0.06, f'Impulsar ventas: {round(d)} días para vender', round(d)
+    return 0.03, f'Impulsar ventas: {round(d)} días para vender', round(d)
+
+def cmd_armar():
+    B = L(os.path.join(HERE, 'base.json')); info = B['info']
+    PR = L(os.path.join(HERE, 'precios_ml.json')) if os.path.exists(os.path.join(HERE, 'precios_ml.json')) else {'leido': None, 'p': {}}
+    CO = L(os.path.join(HERE, 'competencia.json')) if os.path.exists(os.path.join(HERE, 'competencia.json')) else {}
+    LP, meta, REN = listas(); PZ = piezas(); info['listas'] = meta
+    cobro = datetime.date.fromisoformat(info['cargos'][2]) if info['cargos'][2] else None
+    out = []
+    for cml, b in B['rows'].items():
+        cst, det, falt = costo(cml, PZ, LP, REN)
+        dias_vender = None
+        if 'csa' in b['cats']: meta_u, motivo = meta_csa(b, cobro)
+        else: meta_u, motivo, dias_vender = meta_piv(b)
+        if dias_vender is None and b['v30']:
+            dias_vender = round((b['u_imp'] or b['aptas'] or 0) / (b['v30'] / 30))
+        for mlm in b['pubs'] or ['']:
+            p = PR['p'].get(mlm)
+            if p and (not p.get('precio') or p.get('comision') is None or p.get('envio') is None):
+                p = dict(p, incompleto=True)
+            r = {'cml': cml, 'mlm': mlm, 'cats': b['cats'], 'titulo': (p or {}).get('titulo') or b['titulo'], 'sku': b['sku'], 'img': b['img'],
+                 'bodega': b['bodega'], 'tam': b['tam'], 'aptas': b['aptas'], 'v30': b['v30'], 'u6m': b['u6m'], 'u_imp': b['u_imp'],
+                 'u_car': b['u_car'], 'cargo_u': b['cargo_u'], 'cargo': b['cargo'], 'antig': b['antig'], 'agotar': b['agotar'],
+                 'dias_vender': dias_vender, 'costo': cst, 'piezas': det, 'falta': falt, 'meta': meta_u, 'motivo': motivo,
+                 'comp': CO.get(mlm) or CO.get(cml)}
+            if p and p.get('incompleto'):
+                r.update({'precio': p.get('precio'), 'lista': p.get('lista'), 'promo': p.get('promo'), 'full': p.get('full'),
+                          'aviso_ml': 'Mercado Libre no mostró comisión o envío (publicación inactiva o con variantes)'})
+            elif p:
+                pc = p['comision'] / p['precio'] if p['precio'] else 0.13
+                r.update({'precio': p['precio'], 'lista': p.get('lista'), 'tipo': p.get('tipo'), 'comision': p['comision'], 'pc': round(pc, 4),
+                          'envio': p['envio'], 'envio_txt': p.get('envio_txt'), 'recibes': p['recibes'], 'promo': p.get('promo'), 'full': p.get('full')})
+                if cst:
+                    r['util'] = round(util(p['precio'], cst, p['envio'], pc), 4)
+                    r['precios'] = {str(m): precio_para(m / 100, cst, p['envio'], pc) for m in (10, 6, 5, 3, 1, 0)}
+                    r['cruza299'] = any(v is not None and v < PAR['ml']['umbral_envio'] <= p['precio'] for v in r['precios'].values())
+                    if meta_u is not None:
+                        pm = precio_para(meta_u, cst, p['envio'], pc)
+                        r['sugerido'] = pm if pm is not None and pm < p['precio'] else None
+            out.append(r)
+    out.sort(key=lambda r: (0 if 'csa' in r['cats'] else 1, -(r['cargo'] or 0), -(r['u_imp'] or 0)))
+    info['armado'] = datetime.datetime.now().isoformat(timespec='minutes'); info['precios_leidos'] = PR.get('leido')
+    info['parametros'] = PAR['ml']
+    W('impulsar.json', {'info': info, 'rows': out})
+    con = sum(1 for r in out if r.get('precio')); sc = sum(1 for r in out if r['costo'] is None)
+    print(f'{len(out)} publicaciones · {con} con precio leído de ML · {sc} sin costo')
+
+PAGINA = 'impulsar-7a3e5c.html'
+def cmd_publicar():
+    REPO = os.path.dirname(GD)
+    t = open(os.path.join(HERE, 'pagina.tpl.html'), encoding='utf-8').read()
+    g = open(os.path.join(REPO, 'gestion-236ef9.html'), encoding='utf-8').read()
+    a = g.index('<header class="brandbar">'); b = g.index('</header>', a) + 9
+    t = t.replace('__BRANDBAR__', g[a:b]).replace('__SELF__', PAGINA).replace('__V__', datetime.datetime.now().strftime('%Y%m%d%H%M'))
+    open(os.path.join(REPO, PAGINA), 'w', encoding='utf-8').write(t)
+    print('página', PAGINA)
+
+if __name__ == '__main__':
+    if len(sys.argv) >= 2 and sys.argv[1] == 'publicar': cmd_publicar(); sys.exit()
+    if len(sys.argv) >= 4 and sys.argv[1] == 'lista': cmd_lista(sys.argv[2], sys.argv[3])
+    elif len(sys.argv) >= 2 and sys.argv[1] == 'armar': cmd_armar()
+    else: print(__doc__)
