@@ -11,13 +11,15 @@
 import json, os, sys, io, urllib.request, textwrap, concurrent.futures as cf
 from PIL import Image, ImageDraw, ImageFont
 HERE = os.path.dirname(os.path.abspath(__file__))
-V2 = '--v2' in sys.argv
-if V2: sys.argv.remove('--v2')
-OUT = os.path.join(HERE, 'revision2' if V2 else 'revision'); os.makedirs(OUT, exist_ok=True)
-COMPF = 'competencia2.json' if V2 else 'competencia.json'
+SUF = ''
+for _v in ('--v2', '--v3'):
+    if _v in sys.argv: sys.argv.remove(_v); SUF = _v[-1]
+V2 = bool(SUF)
+OUT = os.path.join(HERE, 'revision' + SUF); os.makedirs(OUT, exist_ok=True)
+COMPF = f'competencia{SUF}.json'
 CACHE = os.path.join('/tmp', 'imp_img'); os.makedirs(CACHE, exist_ok=True)
 L = lambda p: json.load(open(os.path.join(HERE, p), encoding='utf-8'))
-VER = os.path.join(HERE, 'verificacion2.json' if V2 else 'verificacion.json')
+VER = os.path.join(HERE, f'verificacion{SUF}.json')
 def ver(): return json.load(open(VER, encoding='utf-8')) if os.path.exists(VER) else {}
 try:
     F = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf', 13); FB = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf', 15)
@@ -40,34 +42,34 @@ def img(name, size=170):
 def hojas(n=4, solo_pend=True):
     B = {r['mlm']: r for r in L('impulsar.json')['rows']}
     C = L(COMPF); V = ver()
-    todo = [m for m in C if m in B and (not solo_pend or m not in V) and (C[m].get('full') or C[m].get('nofull'))]
+    todo = [m for m in C if m in B and (not solo_pend or m not in V) and (C[m].get('full') or C[m].get('nofull') or C[m].get('own'))]
     # descarga en paralelo
-    names = [B[m]['img'] for m in todo] + [c['img'] for m in todo for c in (C[m].get('full', []) + C[m].get('nofull', []))]
+    names = [B[m]['img'] for m in todo] + [c['img'] for m in todo for c in (C[m].get('full', []) + C[m].get('nofull', []) + C[m].get('own', []))]
     with cf.ThreadPoolExecutor(12) as ex: list(ex.map(img, set(filter(None, names))))
     W, CW, RH = 1850, 205, 250
     k = 0
     for i in range(0, len(todo), n):
-        grp = todo[i:i + n]; H = RH * 2 * len(grp)
+        grp = todo[i:i + n]; H = RH * 3 * len(grp)
         sheet = Image.new('RGB', (W, H), 'white'); d = ImageDraw.Draw(sheet)
         for j, m in enumerate(grp):
-            y = j * RH * 2; r = B[m]; c = C[m]
-            d.rectangle([0, y, CW - 5, y + 2 * RH - 8], fill=(255, 236, 236))
+            y = j * RH * 3; r = B[m]; c = C[m]
+            d.rectangle([0, y, CW - 5, y + 3 * RH - 8], fill=(255, 236, 236))
             im = img(r['img'])
             if im: sheet.paste(im, (15, y + 5))
             d.text((6, y + 180), m, font=FB, fill='black')
             d.text((6, y + 198), f"${r.get('precio') or '-'}", font=FB, fill=(180, 0, 0))
             pz = ' + '.join(f"{p[0]}" + (f" x{p[2]:g}" if p[2] != 1 else '') for p in (r.get('piezas') or []))
             for t, ln in enumerate(textwrap.wrap(r['titulo'], 26)[:6] + textwrap.wrap(pz, 26)[:2]): d.text((6, y + 218 + t * 15), ln, font=F, fill='black' if t < 6 else (0, 0, 160))
-            for fila, (lado, pre, col) in enumerate((('full', 'F', (0, 120, 0)), ('nofull', 'N', (90, 90, 90)))):
+            for fila, (lado, pre, col) in enumerate((('full', 'F', (0, 120, 0)), ('nofull', 'N', (90, 90, 90)), ('own', 'T', (20, 60, 200)))):
                 yy = y + fila * RH; x = CW
                 cand = c.get(lado, [])
-                if not cand: d.text((x + 10, yy + 100), f'Sin candidatos {"con Full" if pre == "F" else "sin Full"}', font=FB, fill=col)
+                if not cand: d.text((x + 10, yy + 100), {'F': 'Sin candidatos con Full', 'N': 'Sin candidatos sin Full', 'T': 'Sin publicaciones tuyas en la búsqueda'}[pre], font=FB, fill=col)
                 for q, cc in enumerate(cand[:8]):
                     lab = f'{pre}{q + 1}'
                     d.rectangle([x, yy, x + CW - 5, yy + RH - 8], outline=col, width=2)
                     ci = img(cc.get('img'), 150)
                     if ci: sheet.paste(ci, (x + 25, yy + 4))
-                    vv = f" · {cc['ventas']} vend" if cc.get('ventas') is not None else ''
+                    vv = (f" · {cc['ventas']} vend" if cc.get('ventas') is not None else '') + (' · TUYA' if pre == 'T' else '') + (' Full' if pre == 'T' and cc.get('full') else '')
                     d.text((x + 5, yy + 158), f"{lab}  ${cc['p']:,.0f}{vv}", font=FB, fill=col)
                     for t, ln in enumerate(textwrap.wrap(cc['t'].replace('\\u002F', '/'), 27)[:4]): d.text((x + 5, yy + 177 + t * 15), ln, font=F, fill='black')
                     x += CW
