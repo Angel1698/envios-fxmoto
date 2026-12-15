@@ -243,6 +243,15 @@
  if(window.__fxNotas15)return;window.__fxNotas15=true;
  const es=t=>String(t==null?'':t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
  const N=n=>Number(Math.round((+n||0)*10)/10).toLocaleString('es-MX');
+ const pl=(n,a,b)=>(+n===1?a:b);
+ /* Instrucción con cantidades: qué sacar de la factura, qué hacer y cuántas etiquetas. pz = piezas de ESTA factura para esa publicación, u = unidades ML. */
+ function insTxt(x,pz,u){if(!x)return '';const n=+x.n||1,t=+x.t||1;pz=+pz||0;u=+u||0;
+  if(x.k==='S'){const sueltas=pz*n,usar=u*t,sobra=sueltas-usar;
+   return `Saca ${N(pz)} ${pl(pz,'paquete','paquetes')} de ${n} pz de esta factura. Ábrelo: son ${N(sueltas)} piezas sueltas. Pon 1 etiqueta por cada ${t===1?'pieza':t+' piezas'}: <b>${N(u)} ${pl(u,'etiqueta','etiquetas')}</b> (${N(usar)} pz).`+
+    (sobra>0?` Las ${N(sobra)} piezas que sobran se quedan en bodega.`:sobra<0?` <b>Faltan ${N(-sobra)} piezas</b>: avisa a oficina.`:'')}
+  if(x.k==='P'){const nec=u*n;
+   return `Saca ${N(pz)} pz de esta factura. Junta ${n} pz por etiqueta: <b>${N(u)} ${pl(u,'etiqueta','etiquetas')}</b> (${N(nec)} pz).`+(pz&&pz<nec?` Con lo de esta factura alcanza para ${N(Math.floor(pz/n))}; <b>faltan ${N(nec-pz)} pz</b>.`:'')}
+  return es(x.txt)}
  const css=`.fxnf{margin:6px 0;padding:7px 9px;border-radius:9px;font-size:13px;line-height:1.35;border-left:4px solid}
  .fxnf b{font-weight:800}.fxnf.ins{background:#E6F6F3;border-color:#0F766E;color:#0B4F4A}.fxnf.cmp{background:#FFF1E6;border-color:#C2410C;color:#7A2E07}
  .fxnf.alr{background:#FDECEC;border-color:#B42318;color:#7A1A12}
@@ -251,9 +260,8 @@
  function notas(i){
   if(!i||!i.code)return '';const code=String(i.code).toUpperCase();let h='';const vis={};
   (i.dest||[]).forEach(d=>{const x=d.ins;if(!x)return;
-   if(d.tp==='P'&&!d.insx)return;            // la banda "INDIVIDUAL POR" ya lo dice
-   const k=x.txt+'|'+(d.insx?1:0);if(vis[k])return;vis[k]=1;
-   h+=`<div class="fxnf ins"><b>Instrucción de la publicación ${es(d.cml)}:</b> ${es(x.txt)}</div>`;
+   const k=d.env+'|'+d.cml;if(vis[k])return;vis[k]=1;
+   h+=`<div class="fxnf ins"><b>Instrucción (envío ${es(d.env)} · ${es(d.cml)}):</b> ${insTxt(x,d.pz,x.u)}</div>`;
    if(d.insx&&x.nec&&x.nec>(x.tiene||0))h+=`<div class="fxnf alr"><b>Ojo:</b> esta publicación lleva ${N(x.n)} pz por unidad. Para ${N(x.u)} unidades se necesitan ${N(x.nec)} pz y el envío ${es(d.env)} tiene asignadas ${N(x.tiene)}. Sepáralas y avisa a oficina para corregirlo.</div>`;
    else if(d.insx)h+=`<div class="fxnf alr">La publicación está como individual en el sistema; sigue esta instrucción al etiquetar.</div>`});
   const dc=(i.dest||[]).filter(d=>d.tp==='C');const fo=i.fotode;const cp=(i.comp||[]);
@@ -270,7 +278,7 @@
  window.fxNotaLinea=function(F,key,env,l){try{addCss();const items=(F&&F.items)||[];let h='';const vis={};
   (l.comps||[]).filter(c=>c.fk===key).forEach(c=>{const i=items.find(x=>x.code===c.code);if(!i)return;
    const d=(i.dest||[]).find(x=>String(x.env)===String(env)&&x.cml===l.cml);
-   if(d&&d.ins&&!(d.tp==='P'&&!d.insx)&&!vis[d.ins.txt]){vis[d.ins.txt]=1;h+=`<div class="fxnf ins"><b>Instrucción:</b> ${es(d.ins.txt)}</div>`;
+   if(d&&d.ins&&!vis[c.code]){vis[c.code]=1;const pzc=(l.comps||[]).filter(y=>y.fk===key&&y.code===c.code).reduce((a,y)=>a+(+y.pz||0),0);h+=`<div class="fxnf ins"><b>Instrucción:</b> ${insTxt(d.ins,pzc,l.u)}</div>`;
     if(d.insx&&d.ins.nec&&d.ins.nec>(d.ins.tiene||0))h+=`<div class="fxnf alr"><b>Ojo:</b> lleva ${N(d.ins.n)} pz por unidad: para ${N(d.ins.u)} unidades se necesitan ${N(d.ins.nec)} pz y hay asignadas ${N(d.ins.tiene)}. Avisa a oficina.</div>`;
     else if(d.insx)h+=`<div class="fxnf alr">La publicación está como individual en el sistema; sigue esta instrucción al etiquetar.</div>`}
    if(l.tp==='C'){const w=[...new Set((l.comps||[]).map(x=>x.code).filter(x=>x!==c.code))];
