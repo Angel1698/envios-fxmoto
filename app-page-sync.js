@@ -250,7 +250,7 @@
    return `Saca ${N(pz)} ${pl(pz,'paquete','paquetes')} de ${n} pz de esta factura. Ábrelo: son ${N(sueltas)} piezas sueltas. Pon 1 etiqueta por cada ${t===1?'pieza':t+' piezas'}: <b>${N(u)} ${pl(u,'etiqueta','etiquetas')}</b> (${N(usar)} pz).`+
     (sobra>0?` Las ${N(sobra)} piezas que sobran se quedan en bodega.`:sobra<0?` <b>Faltan ${N(-sobra)} piezas</b>: avisa a oficina.`:'')}
   if(x.k==='P'){const nec=u*n;
-   return `Saca ${N(pz)} pz de esta factura. Junta ${n} pz por etiqueta: <b>${N(u)} ${pl(u,'etiqueta','etiquetas')}</b> (${N(nec)} pz).`+(pz&&pz<nec?` Con lo de esta factura alcanza para ${N(Math.floor(pz/n))}; <b>faltan ${N(nec-pz)} pz</b>.`:'')}
+   return (x.say?`SAYTO: la caja puede traer varias direccionales, pero cada pieza de la factura es 1 direccional; cuenta piezas sueltas, no cajas. `:'')+`Saca ${N(pz)} pz de esta factura. Junta ${n} pz por etiqueta: <b>${N(u)} ${pl(u,'etiqueta','etiquetas')}</b> (${N(nec)} pz).`+(pz&&pz<nec?` Con lo de esta factura alcanza para ${N(Math.floor(pz/n))}; <b>faltan ${N(nec-pz)} pz</b>.`:'')}
   return es(x.txt)}
  const skuNota=t=>`<div class="fxnf sku"><b>El SKU de la publicación dice:</b> ${es(t)}. En el sistema va 1 pz de esta factura por unidad. Si lo que traes no cuadra con eso, avisa a oficina antes de etiquetar.</div>`;
  const css=`.fxnf{margin:6px 0;padding:7px 9px;border-radius:9px;font-size:13px;line-height:1.35;border-left:4px solid}
