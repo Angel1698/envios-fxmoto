@@ -4,15 +4,20 @@
       Crea revision/hoja_XXX.jpg: por renglón, la foto de nuestra publicación y los candidatos
       (F1..F8 = con Full, N1..N8 = sin Full) con precio y título. Claude las ve y anota en verificacion.json.
   python3 revisar.py marcar MLM123=F2,F5,N1 MLM456=- ...
+  Con --v2: segunda vuelta (búsquedas más específicas para los que no tuvieron competidor igual con Full):
+      competencia2.json / verificacion2.json / revision2/
       Guarda en verificacion.json qué candidatos SÍ son el mismo producto ("-" = ninguno).
 """
 import json, os, sys, io, urllib.request, textwrap, concurrent.futures as cf
 from PIL import Image, ImageDraw, ImageFont
 HERE = os.path.dirname(os.path.abspath(__file__))
-OUT = os.path.join(HERE, 'revision'); os.makedirs(OUT, exist_ok=True)
+V2 = '--v2' in sys.argv
+if V2: sys.argv.remove('--v2')
+OUT = os.path.join(HERE, 'revision2' if V2 else 'revision'); os.makedirs(OUT, exist_ok=True)
+COMPF = 'competencia2.json' if V2 else 'competencia.json'
 CACHE = os.path.join('/tmp', 'imp_img'); os.makedirs(CACHE, exist_ok=True)
 L = lambda p: json.load(open(os.path.join(HERE, p), encoding='utf-8'))
-VER = os.path.join(HERE, 'verificacion.json')
+VER = os.path.join(HERE, 'verificacion2.json' if V2 else 'verificacion.json')
 def ver(): return json.load(open(VER, encoding='utf-8')) if os.path.exists(VER) else {}
 try:
     F = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf', 13); FB = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf', 15)
@@ -34,7 +39,7 @@ def img(name, size=170):
 
 def hojas(n=4, solo_pend=True):
     B = {r['mlm']: r for r in L('impulsar.json')['rows']}
-    C = L('competencia.json'); V = ver()
+    C = L(COMPF); V = ver()
     todo = [m for m in C if m in B and (not solo_pend or m not in V) and (C[m].get('full') or C[m].get('nofull'))]
     # descarga en paralelo
     names = [B[m]['img'] for m in todo] + [c['img'] for m in todo for c in (C[m].get('full', []) + C[m].get('nofull', []))]

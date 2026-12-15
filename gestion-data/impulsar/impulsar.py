@@ -198,24 +198,32 @@ def meta_piv(b):
     if d < 90: return 0.06, f'Impulsar ventas: {round(d)} días para vender', round(d)
     return 0.03, f'Impulsar ventas: {round(d)} días para vender', round(d)
 
-def comp_rev(c, v):
-    """Competencia revisada por foto: solo cuentan los candidatos que Claude confirmó (verificacion.json)."""
-    if not c: return None
+def comp_rev(c, v, c2=None, v2=None):
+    """Competencia revisada por foto: solo cuentan los candidatos que Claude confirmó.
+    Vuelta 1: título y tipo+modelo (verificacion.json). Vuelta 2: búsquedas más específicas para los que
+    quedaron sin competidor igual con Full (competencia2.json / verificacion2.json)."""
+    if not c and not c2: return None
+    c = c or {}
     out = {'busquedas': c.get('busquedas', []), 'fecha': c.get('fecha'), 'revisado': v is not None,
-           'candidatos': len(c.get('full', [])) + len(c.get('nofull', []))}
-    if v is None: return out
+           'candidatos': len(c.get('full', [])) + len(c.get('nofull', [])), 'vuelta2': v2 is not None}
+    if v is None and v2 is None: return out
     for lado, pre in (('full', 'F'), ('nofull', 'N')):
-        ok = [x for q, x in enumerate(c.get(lado, [])) if f'{pre}{q + 1}' in v]
+        ok = [x for q, x in enumerate(c.get(lado, [])) if f'{pre}{q + 1}' in (v or [])]
+        if c2 and v2 is not None:
+            ok += [x for q, x in enumerate(c2.get(lado, [])) if f'{pre}{q + 1}' in v2]
         if ok:
             b = min(ok, key=lambda x: x['p'])
             out[lado] = {'precio': b['p'], 'titulo': b['t'], 'url': b['u'], 'img': b.get('img'), 'vendedor': b.get('v'), 'ventas': b.get('ventas'),
                          'iguales': len(ok)}
+    if c2 and v2 is not None: out['busquedas'] = out['busquedas'] + c2.get('busquedas', [])
     return out
 
 def cmd_armar():
     B = L(os.path.join(HERE, 'base.json')); info = B['info']
     PR = L(os.path.join(HERE, 'precios_ml.json')) if os.path.exists(os.path.join(HERE, 'precios_ml.json')) else {'leido': None, 'p': {}}
     CO = L(os.path.join(HERE, 'competencia.json')) if os.path.exists(os.path.join(HERE, 'competencia.json')) else {}
+    CO2 = L(os.path.join(HERE, 'competencia2.json')) if os.path.exists(os.path.join(HERE, 'competencia2.json')) else {}
+    VER2 = L(os.path.join(HERE, 'verificacion2.json')) if os.path.exists(os.path.join(HERE, 'verificacion2.json')) else {}
     VER = L(os.path.join(HERE, 'verificacion.json')) if os.path.exists(os.path.join(HERE, 'verificacion.json')) else {}
     LP, meta, REN = listas(); PZ = piezas(); info['listas'] = meta
     cobro = datetime.date.fromisoformat(info['cargos'][2]) if info['cargos'][2] else None
@@ -235,7 +243,7 @@ def cmd_armar():
                  'bodega': b['bodega'], 'tam': b['tam'], 'aptas': b['aptas'], 'v30': b['v30'], 'u6m': b['u6m'], 'u_imp': b['u_imp'],
                  'u_car': b['u_car'], 'cargo_u': b['cargo_u'], 'cargo': b['cargo'], 'antig': b['antig'], 'agotar': b['agotar'],
                  'dias_vender': dias_vender, 'costo': cst, 'piezas': det, 'falta': falt, 'meta': meta_u, 'motivo': motivo,
-                 'comp': comp_rev(CO.get(mlm), VER.get(mlm))}
+                 'comp': comp_rev(CO.get(mlm), VER.get(mlm), CO2.get(mlm), VER2.get(mlm))}
             if p and p.get('incompleto'):
                 r.update({'precio': p.get('precio'), 'lista': p.get('lista'), 'promo': p.get('promo'), 'full': p.get('full'),
                           'aviso_ml': 'Mercado Libre no mostró comisión o envío (publicación inactiva o con variantes)'})
@@ -265,6 +273,14 @@ def cmd_traer():
     """Baja de la hoja compartida lo que Claude leyó en Chrome: precios (fx-imp-precios-ml) y competencia (fx-imp-comp)."""
     import gm_rgp, urllib.request
     with urllib.request.urlopen(gm_rgp._url() + '?since=0&keys=fx-imp-precios-ml,fx-imp-comp', timeout=120) as r: j = json.load(r)
+    with urllib.request.urlopen(gm_rgp._url() + '?since=0&keys=fx-imp-comp2', timeout=120) as r: j2 = json.load(r)
+    C2 = {}
+    for _, k, i, v, _d in j2.get('ch', []):
+        if v and k == 'fx-imp-comp2': C2.update(json.loads(v))
+    for x in C2.values():
+        for c in x.get('full', []) + x.get('nofull', []):
+            if c.get('u', '').startswith('/'): c['u'] = 'https://www.mercadolibre.com.mx' + c['u']
+    if C2: W('competencia2.json', C2)
     P = {}; C = {}; leido = None
     for _, k, i, v, _d in j.get('ch', []):
         if not v: continue
