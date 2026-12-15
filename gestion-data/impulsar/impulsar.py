@@ -139,6 +139,9 @@ def leer_car(fn):
         c['u_car'] += n(r[13]); c['cargo'] += n(r[15]); c['cargo_u'] = max(c['cargo_u'], n(r[14])); c['aptas'] += n(r[9])
     return out, cobro, tope
 
+def cmd_plan(fn):
+    W('planificacion.json', leer_plan(fn)); print('planificación', os.path.basename(fn))
+
 def cmd_lista(fsg, fcar):
     SG, act = leer_sg(fsg); CAR, cobro, tope = leer_car(fcar)
     PZ = piezas(); A = L(os.path.join(GD, 'activos.json')); ci = A['cols']
@@ -198,6 +201,30 @@ def meta_piv(b):
     if d < 90: return 0.06, f'Impulsar ventas: {round(d)} días para vender', round(d)
     return 0.03, f'Impulsar ventas: {round(d)} días para vender', round(d)
 
+def leer_plan(fn):
+    """Reporte de Planificación: por Código ML -> [unidades vendidas 30 d, aptas en Full]."""
+    import openpyxl
+    ws = openpyxl.load_workbook(fn, read_only=True, data_only=True).worksheets[0]; H = None; out = {}
+    for r in ws.iter_rows(values_only=True):
+        if H is None:
+            if r and len(r) > 1 and r[1] == 'Código ML':
+                hs = [str(x or '').lower() for x in r]
+                f = lambda k: next(j for j, h in enumerate(hs) if k in h)
+                H = (f('unidades vendidas'), f('aptas'))
+            continue
+        if r and r[1]: out[r[1]] = [n(r[H[0]]), n(r[H[1]])]
+    return out
+
+def hermanas(PZ):
+    """Publicaciones propias con exactamente las mismas piezas y factores (mismo producto)."""
+    import collections
+    key = lambda v: tuple(sorted((N(p[0]), round(float(p[2] or 1), 4)) for p in v[4])) if v and v[4] else None
+    G = collections.defaultdict(list)
+    for c, v in PZ.items():
+        k = key(v)
+        if k and not any(x[0] in ('DESCONTINUADO', '') for x in k): G[k].append(c)
+    return lambda c: [x for x in G.get(key(PZ.get(c)), []) if x != c] if PZ.get(c) else []
+
 def comp_rev(c, v, c2=None, v2=None):
     """Competencia revisada por foto: solo cuentan los candidatos que Claude confirmó.
     Vuelta 1: título y tipo+modelo (verificacion.json). Vuelta 2: búsquedas más específicas para los que
@@ -226,6 +253,11 @@ def cmd_armar():
     VER2 = L(os.path.join(HERE, 'verificacion2.json')) if os.path.exists(os.path.join(HERE, 'verificacion2.json')) else {}
     VER = L(os.path.join(HERE, 'verificacion.json')) if os.path.exists(os.path.join(HERE, 'verificacion.json')) else {}
     LP, meta, REN = listas(); PZ = piezas(); info['listas'] = meta
+    HER = hermanas(PZ)
+    A = L(os.path.join(GD, 'activos.json')); ci = A['cols']; ACT = {}
+    for r in A['rows']: ACT.setdefault(r[ci.index('codml')], []).append(r[ci.index('mlm')])
+    PLF = sorted(glob.glob(os.path.join(HERE, 'planificacion*.json')))
+    PLAN = L(PLF[-1]) if PLF else {}
     cobro = datetime.date.fromisoformat(info['cargos'][2]) if info['cargos'][2] else None
     out = []
     for cml, b in B['rows'].items():
@@ -244,6 +276,16 @@ def cmd_armar():
                  'u_car': b['u_car'], 'cargo_u': b['cargo_u'], 'cargo': b['cargo'], 'antig': b['antig'], 'agotar': b['agotar'],
                  'dias_vender': dias_vender, 'costo': cst, 'piezas': det, 'falta': falt, 'meta': meta_u, 'motivo': motivo,
                  'comp': comp_rev(CO.get(mlm), VER.get(mlm), CO2.get(mlm), VER2.get(mlm))}
+            # Publicaciones propias del mismo producto (mismas piezas): se compiten entre sí
+            her = []
+            for hc in HER(cml):
+                for hm in (ACT.get(hc) or ([PZ[hc][6]] if PZ.get(hc) and PZ[hc][6] else [])):
+                    hp = PR['p'].get(hm) or {}
+                    pl = PLAN.get(hc, [None, None])
+                    her.append({'mlm': hm, 'cml': hc, 'titulo': (hp.get('titulo') or PZ[hc][0])[:90], 'precio': hp.get('precio'),
+                                'full': pl[1], 'v30': pl[0], 'cat': hp.get('cat'), 'img': PZ[hc][7] if PZ.get(hc) else ''})
+            r['hermanas'] = sorted(her, key=lambda x: (x['precio'] is None, x['precio'] or 0))
+            if p: r['cat'] = p.get('cat')
             if p and p.get('incompleto'):
                 r.update({'precio': p.get('precio'), 'lista': p.get('lista'), 'promo': p.get('promo'), 'full': p.get('full'),
                           'aviso_ml': 'Mercado Libre no mostró comisión o envío (publicación inactiva o con variantes)'})
@@ -307,6 +349,7 @@ def cmd_publicar():
 if __name__ == '__main__':
     if len(sys.argv) >= 2 and sys.argv[1] == 'publicar': cmd_publicar(); sys.exit()
     if len(sys.argv) >= 2 and sys.argv[1] == 'traer': cmd_traer(); sys.exit()
+    if len(sys.argv) >= 3 and sys.argv[1] == 'plan': cmd_plan(sys.argv[2]); sys.exit()
     if len(sys.argv) >= 4 and sys.argv[1] == 'lista': cmd_lista(sys.argv[2], sys.argv[3])
     elif len(sys.argv) >= 2 and sys.argv[1] == 'armar': cmd_armar()
     else: print(__doc__)
