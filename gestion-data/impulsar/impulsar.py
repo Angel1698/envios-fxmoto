@@ -307,11 +307,12 @@ def cmd_armar():
             elif p:
                 pc = p['comision'] / p['precio'] if p['precio'] else 0.13
                 r.update({'precio': p['precio'], 'lista': p.get('lista'), 'tipo': p.get('tipo'), 'comision': p['comision'], 'pc': round(pc, 4),
-                          'envio': p['envio'], 'envio_txt': p.get('envio_txt'), 'recibes': p['recibes'], 'promo': p.get('promo'), 'full': p.get('full')})
+                          'envio': p['envio'], 'envio_txt': p.get('envio_txt'), 'recibes_ml': p['recibes'],
+                          'recibes': round(p['recibes'] - p['precio'] * PAR['ml']['impuestos'], 2), 'promo': p.get('promo'), 'full': p.get('full')})
                 if cst:
                     k = PAR['ml']
                     r['gastos'] = round(p['precio'] * k['gastos_fijos'], 2); r['impuestos'] = round(p['precio'] * k['impuestos'], 2)
-                    r['costo_real'] = round(cst + r['gastos'] + r['impuestos'], 2)
+                    r['costo_real'] = round(cst + r['gastos'], 2)  # impuestos ya van restados en recibes (retención de ML)
                     r['util'] = round(util(p['precio'], cst, p['envio'], pc), 4)
                     r['precios'] = {str(m): precio_para(m / 100, cst, p['envio'], pc) for m in (10, 6, 5, 3, 1, 0)}
                     # Caso extremo (Angel 15-dic): al costo, sin gastos fijos: solo se pierden los gastos fijos

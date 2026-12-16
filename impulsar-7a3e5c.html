@@ -113,7 +113,7 @@ table.pt tr.pick{cursor:pointer}table.pt tr.pick:hover td{background:var(--blue-
 <script src="sync-config.js"></script>
 <script src="fxsync.js"></script>
 <script>
-const DATA_URL='gestion-data/impulsar/impulsar.json?v=202612152220';
+const DATA_URL='gestion-data/impulsar/impulsar.json?v=202612152315';
 const KEY='fx-imp-precios';
 const $=s=>document.querySelector(s),esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const fmt=n=>Number(n||0).toLocaleString('es-MX'),money=n=>n==null?'—':'$'+Number(n).toLocaleString('es-MX',{minimumFractionDigits:0,maximumFractionDigits:2});
@@ -125,8 +125,8 @@ const IMG=u=>u?(/^https?:/.test(u)?u:'https://http2.mlstatic.com/'+u):'';
 const mlUrl=m=>m?'https://articulo.mercadolibre.com.mx/'+m.replace(/^MLM/,'MLM-'):'#';
 
 function U(r,p){ if(!r.costo||!p)return null; const k=D.info.parametros; return (p*(1-r.pc-k.impuestos-k.gastos_fijos)-r.envio-r.costo)/r.costo }
-function REC(r,p){ return p*(1-r.pc)-r.envio }   // igual que la columna Recibes de ML (sin impuestos ni gastos fijos)
-function CR(r,p){ const k=D.info.parametros; return r.costo+p*(k.gastos_fijos+k.impuestos) }
+function REC(r,p){ const k=D.info.parametros; return p*(1-r.pc-k.impuestos)-r.envio }   // lo que llega a la cuenta: precio − comisión − envío − retención de impuestos
+function CR(r,p){ const k=D.info.parametros; return r.costo+p*k.gastos_fijos }
 function ucls(u){return u==null?'':u<0?'neg':u<0.06?'low':'pos'}
 
 function readDEC(){DEC=HAS?(FXS.get(KEY)||{}):JSON.parse(LSg(KEY,'{}'));render(false)}
@@ -209,14 +209,13 @@ function card(r){
   else{
     mid+=`<div class="now"><div><div class="res">Precio hoy${r.lista?' (lista '+money(r.lista)+')':''}</div><div class="big">${money(r.precio)}</div></div>
       <div><div class="res">Utilidad hoy</div><div class="u ${ucls(r.util)}">${pct(r.util)}</div></div>
-      <div><div class="res">Recibes (ML)</div><div class="u">${money(r.recibes)}</div></div></div>
+      <div><div class="res">Recibes (después de retención)</div><div class="u">${money(r.recibes)}</div></div></div>
       <div class="res">Comisión ${money(r.comision)} (${pct(r.pc)}) · ${esc(r.tipo||'')} · ${esc(r.envio_txt||'Envío')} ${money(r.envio)}</div>
       ${r.costo_real!=null?`<table class="pt cr" style="margin-top:8px"><tbody>
         <tr><td>Costo del producto</td><td>${money(r.costo)}</td></tr>
         <tr><td>+ Gastos fijos ${(k.gastos_fijos*100).toFixed(1)}% del precio</td><td>${money(r.gastos)}</td></tr>
-        <tr><td>+ Impuestos ${(k.impuestos*100).toFixed(2)}% del precio</td><td>${money(r.impuestos)}</td></tr>
         <tr class="tot"><td><b>Costo real</b></td><td><b>${money(r.costo_real)}</b></td></tr>
-        <tr><td>Recibes de Mercado Libre</td><td>${money(r.recibes)}</td></tr>
+        <tr><td>Recibes de Mercado Libre${r.recibes_ml!=null?' ('+money(r.recibes_ml)+' − retención '+money(r.impuestos)+')':''}</td><td>${money(r.recibes)}</td></tr>
         <tr class="tot"><td><b>Ganancia real</b></td><td><b class="u ${ucls(r.util)}">${money(r.recibes-r.costo_real)}</b></td></tr>
       </tbody></table>`:''}`;
     if(r.precios){
