@@ -81,7 +81,7 @@
     for (let a = 0; a < ids.length; a += T) {
       const g = ids.slice(a, a + T); let r = await lote(g);
       const falt = g.filter(x => !r[x]);
-      if (falt.length && falt.length < g.length) Object.assign(r, await lote(falt));
+      if (falt.length > 3 && falt.length < g.length) Object.assign(r, await lote(falt));   // 1-3 faltantes suelen ser de otra cuenta: no se reintenta
       Object.assign(P, r); window.__LEC.hechos = Math.min(a + T, ids.length);
       window.__LEC.faltan = ids.slice(0, a + T).filter(x => !P[x]);
       await new Promise(z => setTimeout(z, 1500 + Math.random() * 1500));   // ritmo humano
