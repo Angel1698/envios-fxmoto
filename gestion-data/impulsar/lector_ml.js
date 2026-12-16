@@ -58,6 +58,7 @@
         const n = d.querySelectorAll('.sll-list-grid-row__main-row').length;
         if (n >= Math.min(ids.length, 25) || (t > 8 && n) || (t > 14 && /No encontramos|0 publicaciones/.test(d.body.innerText))) break;
       }
+      if (document.hidden) { r = filas(f.contentDocument); f.remove(); return r; }   // pantalla bloqueada: solo precios, sin métricas
       await espera(4000);   // que termine de cargar antes de recorrer
       const d = f.contentDocument, w = f.contentWindow;
       for (let y = 0; y < d.body.scrollHeight; y += 400) { w.scrollTo(0, y); await espera(800); }
@@ -74,18 +75,7 @@
     for (let a = 0; a < ch.length; a += 4)
       await fetch(URL, { method: 'POST', mode: 'no-cors', body: JSON.stringify({ dev: 'lector-ml', who: 'Claude', ch: ch.slice(a, a + 4) }) });
   }
-  window.__LECTOR = async function (ids, opts) {
-    opts = opts || {}; const T = opts.lote || 25;
-    const fecha = new Date(Date.now() - 6 * 3600e3).toISOString().slice(0, 16).replace('T', ' ');  // fecha y hora de México
-    const P = {}; window.__LEC = { total: ids.length, hechos: 0, faltan: [], fecha, P };
-    for (let a = 0; a < ids.length; a += T) {
-      const g = ids.slice(a, a + T); let r = await lote(g);
-      const falt = g.filter(x => !r[x]);
-      if (falt.length > 3 && falt.length < g.length) Object.assign(r, await lote(falt));   // 1-3 faltantes suelen ser de otra cuenta: no se reintenta
-      Object.assign(P, r); window.__LEC.hechos = Math.min(a + T, ids.length);
-      window.__LEC.faltan = ids.slice(0, a + T).filter(x => !P[x]);
-      await new Promise(z => setTimeout(z, 1500 + Math.random() * 1500));   // ritmo humano
-    }
+  async function guardar(P, fecha, opts) {
     const leido = new Date().toISOString(), keys = Object.keys(P);
     if (opts.guardar !== false) {
       const det = [], com = [];   // la hoja acepta ~50 mil caracteres por celda: 120 detalles o 250 compactos por celda
@@ -100,7 +90,22 @@
       await postear('fx-imp-precios-ml', det);
       await postear('fx-imp-diario', com);
     }
-    window.__LEC.listo = true; window.__LEC.leidos = keys.length;
+  }
+  window.__LECTOR = async function (ids, opts) {
+    opts = opts || {}; const T = opts.lote || 25;
+    const fecha = new Date(Date.now() - 6 * 3600e3).toISOString().slice(0, 16).replace('T', ' ');  // fecha y hora de México
+    const P = {}; window.__LEC = { total: ids.length, hechos: 0, faltan: [], fecha, P };
+    for (let a = 0; a < ids.length; a += T) {
+      const g = ids.slice(a, a + T); let r = await lote(g);
+      const falt = g.filter(x => !r[x]);
+      if (falt.length > 3 && falt.length < g.length) Object.assign(r, await lote(falt));   // 1-3 faltantes suelen ser de otra cuenta: no se reintenta
+      Object.assign(P, r); window.__LEC.hechos = Math.min(a + T, ids.length);
+      window.__LEC.faltan = ids.slice(0, a + T).filter(x => !P[x]);
+      if ((a / T) % 10 === 9) await guardar(P, fecha, opts);   // guarda el avance cada 10 lotes: si se corta, no se pierde
+      await new Promise(z => setTimeout(z, 1500 + Math.random() * 1500));   // ritmo humano
+    }
+    await guardar(P, fecha, opts);
+    const keys = Object.keys(P); window.__LEC.listo = true; window.__LEC.leidos = keys.length;
     return { leidos: keys.length, faltan: window.__LEC.faltan, P };
   };
 })();
