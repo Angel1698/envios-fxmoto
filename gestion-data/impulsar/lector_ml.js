@@ -61,10 +61,17 @@
       if (document.hidden) { r = filas(f.contentDocument); f.remove(); return r; }   // pantalla bloqueada: solo precios, sin métricas
       await espera(4000);   // que termine de cargar antes de recorrer
       const d = f.contentDocument, w = f.contentWindow;
-      for (let y = 0; y < d.body.scrollHeight; y += 400) { w.scrollTo(0, y); await espera(800); }
+      // Las métricas tardan ~3 s en cargar después de que la fila entra en pantalla: pasos de una pantalla con pausa de 3.5 s.
+      const paso = Math.max(400, (w.innerHeight || 900) - 150);
+      for (let y = 0; y < d.body.scrollHeight; y += paso) { w.scrollTo(0, y); await espera(3500); }
       await espera(2000);
-      for (const row of d.querySelectorAll('.sll-list-grid-row__main-row'))   // segunda pasada a las que no cargaron métricas
-        if (!/Comparado con el periodo/.test(row.innerText)) { row.scrollIntoView(); await espera(1500); }
+      // Segunda pasada a las que no cargaron métricas: cada fila al centro, esperando hasta 4 s a que cargue
+      // (16-dic: con 1.5 s fijos solo ~30 % traía ventas de 7 días).
+      for (const row of d.querySelectorAll('.sll-list-grid-row__main-row'))
+        if (!/Comparado con el periodo/.test(row.innerText)) {
+          row.scrollIntoView({ block: 'center' });
+          for (let t = 0; t < 14 && !/Comparado con el periodo/.test(row.innerText); t++) await espera(300);
+        }
       r = filas(d);
     } catch (e) {}
     f.remove();
