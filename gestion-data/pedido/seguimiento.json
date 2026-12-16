@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T09:30",
+ "actualizado": "2026-12-16T11:30",
  "reglas": "Ver SEGUIMIENTO.md",
  "pedidos": {
   "62": {
@@ -35836,7 +35836,7 @@
        "EDOMEX GRANDE-XG",
        "MZ-1169",
        1.0,
-       null,
+       0,
        null,
        null
       ],
@@ -36001,7 +36001,7 @@
        null
       ]
      ],
-     "nota": "mandado 16-dic 08:01 por WhatsApp (grupo 120363405261065483@g.us); archivos: C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363405261065483@g.us\\5-KINGMOTO-F_62_CUERNAVACA_16-12-2026_3EB05134D05C433FA971CC.xlsx; C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363405261065483@g.us\\5-KINGMOTO-F_62_EDOMEX_GRANDE-XG_16-12-2026_3EB03C9EDA00CA3FD6C6B1.xlsx; C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363405261065483@g.us\\5-KINGMOTO-F_62_EDOMEX_PEQ-MED_16-12-2026_3EB0ECD689FAF7459004E7.xlsx"
+     "nota": "mandado 16-dic 08:01 por WhatsApp (grupo 120363405261065483@g.us); archivos: C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363405261065483@g.us\\5-KINGMOTO-F_62_CUERNAVACA_16-12-2026_3EB05134D05C433FA971CC.xlsx; C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363405261065483@g.us\\5-KINGMOTO-F_62_EDOMEX_GRANDE-XG_16-12-2026_3EB03C9EDA00CA3FD6C6B1.xlsx; C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363405261065483@g.us\\5-KINGMOTO-F_62_EDOMEX_PEQ-MED_16-12-2026_3EB0ECD689FAF7459004E7.xlsx | 16-dic 10:02-10:04 Sofía Liu: tienen otros pedidos en surtido; si no alcanzan, se entregaría el 29-dic (confirmará). Del archivo EDOMEX GRANDE-XG (MZ-1169 1 pz): \"este pedido no tenemos el producto\"."
     },
     "MOTO AZCAPOTZALCO": {
      "estado": "enviado",
@@ -41230,7 +41230,7 @@
        null
       ]
      ],
-     "nota": "mandado 16-dic 08:01 por WhatsApp (grupo 120363430160694998@g.us); archivos: C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363430160694998@g.us\\2-REFACOM-F_62_CUERNAVACA_16-12-2026_3EB0139FF3801DA17CDC92.xlsx; C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363430160694998@g.us\\2-REFACOM-F_62_EDOMEX_GRANDE-XG_16-12-2026_3EB0C1EE9573F154F21B88.xlsx; C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363430160694998@g.us\\2-REFACOM-F_62_EDOMEX_PEQ-MED_16-12-2026_3EB0AF8D6FDD0C321DC372.xlsx · pedidos EM G-XG y P-M facturados por separado."
+     "nota": "mandado 16-dic 08:01 por WhatsApp (grupo 120363430160694998@g.us); archivos: C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363430160694998@g.us\\2-REFACOM-F_62_CUERNAVACA_16-12-2026_3EB0139FF3801DA17CDC92.xlsx; C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363430160694998@g.us\\2-REFACOM-F_62_EDOMEX_GRANDE-XG_16-12-2026_3EB0C1EE9573F154F21B88.xlsx; C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363430160694998@g.us\\2-REFACOM-F_62_EDOMEX_PEQ-MED_16-12-2026_3EB0AF8D6FDD0C321DC372.xlsx · pedidos EM G-XG y P-M facturados por separado. | 16-dic 10:07 \"RECIBIDO\" (sin fecha de entrega)."
     },
     "SAYTO": {
      "estado": "enviado",
@@ -43173,7 +43173,7 @@
        null
       ]
      ],
-     "nota": "mandado 16-dic 08:01 por WhatsApp (grupo 120363430084730056@g.us); archivos: C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363430084730056@g.us\\3-SAYTO-F_62_CUERNAVACA_16-12-2026_3EB0F8D0DE7CEEFEC1BBE4.xlsx; C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363430084730056@g.us\\3-SAYTO-F_62_EDOMEX_GRANDE-XG_16-12-2026_3EB0CFA09F99A921FBC5E4.xlsx; C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363430084730056@g.us\\3-SAYTO-F_62_EDOMEX_PEQ-MED_16-12-2026_3EB0F07B0CDAC1279AAC52.xlsx · pedidos EM G-XG y P-M facturados por separado."
+     "nota": "mandado 16-dic 08:01 por WhatsApp (grupo 120363430084730056@g.us); archivos: C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363430084730056@g.us\\3-SAYTO-F_62_CUERNAVACA_16-12-2026_3EB0F8D0DE7CEEFEC1BBE4.xlsx; C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363430084730056@g.us\\3-SAYTO-F_62_EDOMEX_GRANDE-XG_16-12-2026_3EB0CFA09F99A921FBC5E4.xlsx; C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363430084730056@g.us\\3-SAYTO-F_62_EDOMEX_PEQ-MED_16-12-2026_3EB0F07B0CDAC1279AAC52.xlsx · pedidos EM G-XG y P-M facturados por separado. | 16-dic 09:57 Gonzalo: \"muchas gracias por sus pedidos, los trabajo\" (sin fecha de entrega)."
     },
     "TMMP": {
      "estado": "enviado",
@@ -87786,7 +87786,7 @@
      ]
     },
     "WINMEX": {
-     "estado": "llegó completo (lo remisionado): 66480 (EM G-XG, 25 códigos/112 pz) y 66479 (EM P-M, 55 códigos/301 pz) llegaron a Izcalli 12-dic y están en la página desde 14-dic 15:23 (E-WINMEX-66480/66479). Sin factura (WINMEX factura después del pago; pago para Angel). | remisionado: 66480 (EM G-XG, $25,247.96) y 66479 (EM P-M, $38,163.30) del 11-dic, \"hoy se envían\"; sin factura (WINMEX factura después del pago). Ninguna en la página. | 12-dic 10:37: el recibo de Edo. Méx. (ENTRADA Y COTEJO FULL MX) avisó que llegaron REM 66479 y 66480 y pidió el número de llegada (la sesión WhatsApp se lo pasó a Angel, #39). Llegó en bodega; falta registrarlas en la página: llegó por código pendiente.",
+     "estado": "llegó completo (lo remisionado): 66480 (EM G-XG, 25 códigos/112 pz) y 66479 (EM P-M, 55 códigos/301 pz) llegaron a Izcalli 12-dic y están en la página desde 14-dic 15:23 (E-WINMEX-66480/66479). Sin factura (WINMEX factura después del pago; pago para Angel). | remisionado: 66480 (EM G-XG, $25,247.96) y 66479 (EM P-M, $38,163.30) del 11-dic, \"hoy se envían\"; sin factura (WINMEX factura después del pago). Ninguna en la página. | 12-dic 10:37: el recibo de Edo. Méx. (ENTRADA Y COTEJO FULL MX) avisó que llegaron REM 66479 y 66480 y pidió el número de llegada (la sesión WhatsApp se lo pasó a Angel, #39). Llegó en bodega; falta registrarlas en la página: llegó por código pendiente. | 16-dic 09:18: remisiones ajustadas 66529 (=66480, $24,023.00) y 66528 (=66479, $36,422.84), total $60,445.84; no están en la página.",
      "docs": [
       {
        "tipo": "remisión",
@@ -87797,7 +87797,7 @@
        "descuento": 2968.02,
        "iva": 3482.48,
        "total": 25247.96,
-       "estado": "llegó a Izcalli 12-dic; en la página desde 14-dic 15:23 (commit e4563ee1, alta por instrucción de Angel) como E-WINMEX-66480, mismos códigos y piezas que la remisión",
+       "estado": "llegó a Izcalli 12-dic; en la página desde 14-dic 15:23 (commit e4563ee1, alta por instrucción de Angel) como E-WINMEX-66480, mismos códigos y piezas que la remisión · 16-dic 09:18 WINMEX mandó la remisión ajustada 66529 (descuento de lo regresado)",
        "fuente": "WhatsApp PEDIDOS Fxmoto Winmex 11-dic 10:03 · archivo C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-11\\120363428050025699@g.us\\66480_GRANDE-XG_A54F7B70172C1587AA4034458B321068.pdf",
        "en_pagina": true,
        "llego": true,
@@ -87904,7 +87904,8 @@
          "F140100429",
          2.0
         ]
-       ]
+       ],
+       "reemplazada_por": "66529"
       },
       {
        "tipo": "remisión",
@@ -87915,7 +87916,7 @@
        "descuento": 4444.2,
        "iva": 5263.9,
        "total": 38163.3,
-       "estado": "llegó a Izcalli 12-dic; en la página desde 14-dic 15:23 (commit e4563ee1, alta por instrucción de Angel) como E-WINMEX-66479, mismos códigos y piezas que la remisión",
+       "estado": "llegó a Izcalli 12-dic; en la página desde 14-dic 15:23 (commit e4563ee1, alta por instrucción de Angel) como E-WINMEX-66479, mismos códigos y piezas que la remisión · 16-dic 09:18 WINMEX mandó la remisión ajustada 66528 (descuento de lo regresado)",
        "fuente": "WhatsApp PEDIDOS Fxmoto Winmex 11-dic 10:03 · archivo C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-11\\120363428050025699@g.us\\66479_PEQ-MED_A5CCE8F3FEDBB7E3FD43188507178E3E.pdf",
        "en_pagina": true,
        "llego": true,
@@ -88141,6 +88142,351 @@
         [
          "FGN250-026",
          5.0
+        ]
+       ],
+       "reemplazada_por": "66528"
+      },
+      {
+       "tipo": "remisión",
+       "numero": "66529",
+       "archivo": "EDOMEX GRANDE-XG",
+       "fecha": "2026-12-11",
+       "subtotal": 23533.5,
+       "descuento": 2824.02,
+       "iva": 3313.52,
+       "total": 24023.0,
+       "estado": "recibida 16-dic 09:18; reemplaza a 66480 (misma mercancía ya llegada a Izcalli 12-dic)",
+       "fuente": "WhatsApp PEDIDOS Fxmoto Winmex 16-dic 09:18 · archivo C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363428050025699@g.us\\66529_GRANDE-XG_A555F81EAA3B0A2E690E881E794B9830.pdf",
+       "en_pagina": false,
+       "llego": true,
+       "original": "C:\\FXMOTO\\muestras\\facturas\\WINMEX\\REM66529_EM-GXG_p61_ajuste66480.pdf",
+       "cotejo": "= 66480 sin F13010509-2 3 pz (rotas) y F03020061-1 1 pz (otro color): 24 códigos/108 pz; resto de códigos, piezas y precios idénticos a 66480. Es exactamente lo pedido en el grupo 15-dic 12:07 ($2,556.40 + IVA = $2,965.42). En la página sigue E-WINMEX-66480.",
+       "items": [
+        [
+         "F03010080",
+         2.0
+        ],
+        [
+         "F10040046",
+         4.0
+        ],
+        [
+         "F12030009",
+         1.0
+        ],
+        [
+         "F12030036",
+         12.0
+        ],
+        [
+         "F13010501-1",
+         4.0
+        ],
+        [
+         "F13010501-2",
+         12.0
+        ],
+        [
+         "F13010760-4",
+         1.0
+        ],
+        [
+         "F13010749-5",
+         6.0
+        ],
+        [
+         "F13010514-1",
+         5.0
+        ],
+        [
+         "F13010753-4",
+         3.0
+        ],
+        [
+         "F13010509-2",
+         2.0
+        ],
+        [
+         "F16010143-5",
+         1.0
+        ],
+        [
+         "F14030259-1",
+         1.0
+        ],
+        [
+         "F15030086",
+         1.0
+        ],
+        [
+         "F03010202",
+         5.0
+        ],
+        [
+         "CRG100150",
+         31.0
+        ],
+        [
+         "F1501006331",
+         1.0
+        ],
+        [
+         "F1401004501",
+         3.0
+        ],
+        [
+         "F1401004451",
+         3.0
+        ],
+        [
+         "F1401004121",
+         3.0
+        ],
+        [
+         "F1401004131",
+         3.0
+        ],
+        [
+         "F1401009931",
+         1.0
+        ],
+        [
+         "F140100415",
+         1.0
+        ],
+        [
+         "F140100429",
+         2.0
+        ]
+       ]
+      },
+      {
+       "tipo": "remisión",
+       "numero": "66528",
+       "archivo": "EDOMEX PEQ-MED",
+       "fecha": "2026-12-11",
+       "subtotal": 35638.6,
+       "descuento": 4239.6,
+       "iva": 5023.84,
+       "total": 36422.84,
+       "estado": "recibida 16-dic 09:18; reemplaza a 66479 (misma mercancía ya llegada a Izcalli 12-dic)",
+       "fuente": "WhatsApp PEDIDOS Fxmoto Winmex 16-dic 09:18 · archivo C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363428050025699@g.us\\66528_PEQ-MED_A5AF65476A604DA927981E20F7D19DA5.pdf",
+       "en_pagina": false,
+       "llego": true,
+       "original": "C:\\FXMOTO\\muestras\\facturas\\WINMEX\\REM66528_EM-PM_p61_ajuste66479.pdf",
+       "cotejo": "= 66479 sin ESC1016-2 1 pz (no corresponde) y FGN250-026 5 pz (llegaron mal): 53 códigos/295 pz; resto de códigos, piezas y precios idénticos a 66479. Es exactamente lo pedido en el grupo 15-dic 12:07 ($2,556.40 + IVA = $2,965.42). En la página sigue E-WINMEX-66479.",
+       "items": [
+        [
+         "MNJ1001008-3",
+         2.0
+        ],
+        [
+         "MNJ1001008-4",
+         3.0
+        ],
+        [
+         "F080100591-1",
+         2.0
+        ],
+        [
+         "F080100593-5",
+         3.0
+        ],
+        [
+         "AMR100100-1",
+         5.0
+        ],
+        [
+         "NGK10013",
+         10.0
+        ],
+        [
+         "E010100024",
+         6.0
+        ],
+        [
+         "E07010011",
+         13.0
+        ],
+        [
+         "E07010007",
+         12.0
+        ],
+        [
+         "E10010008",
+         9.0
+        ],
+        [
+         "E11010039",
+         3.0
+        ],
+        [
+         "E05010014",
+         1.0
+        ],
+        [
+         "E160100222",
+         10.0
+        ],
+        [
+         "F04010065",
+         1.0
+        ],
+        [
+         "F06050027",
+         2.0
+        ],
+        [
+         "F06050035",
+         6.0
+        ],
+        [
+         "F070100371",
+         22.0
+        ],
+        [
+         "F08010059",
+         5.0
+        ],
+        [
+         "F090300021",
+         5.0
+        ],
+        [
+         "F09020117",
+         7.0
+        ],
+        [
+         "F12010032",
+         13.0
+        ],
+        [
+         "F12010354",
+         3.0
+        ],
+        [
+         "F12030039",
+         3.0
+        ],
+        [
+         "F010200992",
+         5.0
+        ],
+        [
+         "F12010072",
+         4.0
+        ],
+        [
+         "F13010505-2",
+         8.0
+        ],
+        [
+         "F13010505-3",
+         12.0
+        ],
+        [
+         "F13010755-3",
+         1.0
+        ],
+        [
+         "F13010373-3",
+         3.0
+        ],
+        [
+         "F13010655-1",
+         5.0
+        ],
+        [
+         "F12010020",
+         2.0
+        ],
+        [
+         "F16010143-1",
+         4.0
+        ],
+        [
+         "F16010144-2",
+         1.0
+        ],
+        [
+         "F13011670",
+         3.0
+        ],
+        [
+         "F14030087",
+         2.0
+        ],
+        [
+         "F15030243-1",
+         1.0
+        ],
+        [
+         "F14030259",
+         5.0
+        ],
+        [
+         "F17030001",
+         2.0
+        ],
+        [
+         "F14020181",
+         5.0
+        ],
+        [
+         "F090100721",
+         23.0
+        ],
+        [
+         "F13010945",
+         3.0
+        ],
+        [
+         "F14020202",
+         3.0
+        ],
+        [
+         "F090100731",
+         3.0
+        ],
+        [
+         "F14020213",
+         5.0
+        ],
+        [
+         "FZ11001002",
+         14.0
+        ],
+        [
+         "YBR100173",
+         1.0
+        ],
+        [
+         "FZ16010004",
+         4.0
+        ],
+        [
+         "FZ16010053",
+         3.0
+        ],
+        [
+         "VM01020005",
+         10.0
+        ],
+        [
+         "VC01010015",
+         1.0
+        ],
+        [
+         "CRG100165",
+         6.0
+        ],
+        [
+         "CRG100160",
+         8.0
+        ],
+        [
+         "PLS100103",
+         2.0
         ]
        ]
       }
@@ -262822,26 +263168,39 @@
    "tipo": "presupuesto CVC confirmado sin factura",
    "nivel": "media",
    "detalle": "C0543658 (CUERNAVACA, $23,999.53 con IVA) confirmado 15-dic 20:52 y bodega aclarada (se entrega en Cuernavaca, aunque el PDF diga BODEGA IZCALLI). Surtido, falta factura; también faltan PDF/XML de G-163894/895/896 (Marco 15-dic 18:14: \"mañana se las mando\")."
+  },
+  {
+   "pedido": "61",
+   "marca": "WINMEX",
+   "tipo": "documento no está en la página",
+   "nivel": "alta",
+   "detalle": "Remisiones ajustadas 66529 (EM G-XG, $24,023.00, reemplaza 66480) y 66528 (EM P-M, $36,422.84, reemplaza 66479) llegaron 16-dic 09:18 por WhatsApp. Descuentan exactamente lo regresado que pedimos el 15-dic (F13010509-2 3, F03020061-1 1, ESC1016-2 1, FGN250-026 5; $2,556.40 + IVA). Total a pagar $60,445.84 (antes $63,411.26). En la página siguen E-WINMEX-66480/66479. Nota PARA CHAT ENVIOS en la bitácora 16-dic 11:30. Pago: para Angel (no se contestó al proveedor)."
+  },
+  {
+   "pedido": "61/62",
+   "marca": "KINGMOTO",
+   "tipo": "sin producto / entrega posible 29-dic",
+   "nivel": "media",
+   "detalle": "16-dic 10:02-10:04 Sofía Liu: el archivo 62 EDOMEX GRANDE-XG (MZ-1169 1 pz) no lo tienen; MZ-1169 tampoco se surtió en el 61 (30847): 2 pedidos sin surtir, candidato a Descontinuados. CVC y EM P-M del 62: si no alcanzan a terminarlos, entrega 29-dic (confirmará). Sin cotizaciones todavía."
   }
  ],
  "ultima_corrida": {
-  "fecha": "2026-12-16T09:30",
-  "resultado": "completa (pedido 62 mandado 16-dic 08:00 agregado al seguimiento; SAYTO 61 en camino por Tresguerras; TMMP 61 y Moto Azcapotzalco C0543658 confirmadas por nuestra cuenta; sin documentos nuevos por aprobar; sin mensajes a proveedor)",
+  "fecha": "2026-12-16T11:30",
+  "resultado": "completa (WINMEX remisiones ajustadas 66529/66528 del pedido 61 identificadas; KINGMOTO sin producto EM G-XG del 62; sin aprobaciones; sin mensajes a proveedor)",
   "revisado": [
-   "WhatsApp MCP 09:15-09:20 (desde 15-dic 19:15): pedido 62 mandado 08:00-08:01 a ALESSIA, REFACOM, SAYTO, MRM, KINGMOTO, Moto Azcapotzalco, WINMEX y TMMP; TMMP: autorizadas 3699851/3699991/3700026 08:00; Marfery 20:52-20:55 C0543658 confirmada y aclarada a Cuernavaca; ALESSIA Eliezer 08:02 acuse del 62 sin fecha; WINMEX 09:04 \"en breve se envía la actualización\"; ENTRADA EM 19:10 corrección pendiente de Pablo (registro Marfery doble); Cuernavaca sin mensajes nuevos.",
-   "Gmail (conector) 09:20 desde 15-dic: SAYTO Datos de Envío 308951/308997/309008 (15-dic 21:00); REFACOM \"RV: CARTA HELLA\" (aviso general, no es documento de pedido); nada de ALESSIA, MRM, KINGMOTO, WINMEX, Moto Azcapotzalco, TMMP ni ITALIKA nuevo.",
+   "WhatsApp MCP 11:15-11:25 (desde 09:15): WINMEX 09:18 66529/66528; SAYTO 09:57 Gonzalo acuse del 62; KINGMOTO 10:00-10:04 Sofía Liu (entrega posible 29-dic; EM G-XG sin producto); REFACOM 10:07 RECIBIDO; ENTRADA EM 09:30-09:38 sello Rocketman (#156, faltó 1 par; lo lleva la sesión WhatsApp); ALESSIA, Marfery, MRM, TMMP y Cuernavaca sin mensajes nuevos.",
+   "Gmail (conector) 11:25 desde 09:20: nada de proveedores (solo notificaciones, GitHub, Amazon, banco).",
    "Portal ALESSIA: no se abrió.",
-   "Página (DATA panel 15-dic 22:26): sin cambios en documentos de pedidos; siguen fuera SAYTO 308951/308997/309008, TMMP 3699851/3699991/3700026, ITALIKA 2601461, ALESSIA 302041/302603/302131/302286, KINGMOTO 30637/30638/30847/30848, REFACOM 61 (17 facturas), Moto Azcapotzalco C0543658."
+   "Página (DATA panel 15-dic 22:26, sin commits nuevos): sin cambios en documentos de pedidos."
   ],
   "hecho": [
-   "Pedido 62 agregado (8 proveedores mandados + ITALIKA por subir) con líneas de pedido.json, cotejadas contra los 25 archivos mandados.",
-   "SAYTO 61: guías Tresguerras en docs; originales de Datos de Envío guardados en C:\\FXMOTO\\muestras\\facturas\\SAYTO\\.",
-   "TMMP 61 confirmadas; Moto Azcapotzalco C0543658 confirmada a Cuernavaca; alertas actualizadas.",
-   "Nota PARA CHAT ENVIOS en la bitácora con las guías SAYTO."
+   "WINMEX 61: 66529/66528 leídas código por código y cotejadas contra 66480/66479 (diferencia = solo lo regresado); originales en C:\\FXMOTO\\muestras\\facturas\\WINMEX\\.",
+   "Nota PARA CHAT ENVIOS en la bitácora (reemplazar E-WINMEX-66480/66479).",
+   "KINGMOTO 62: MZ-1169 (EM G-XG) cotizado 0."
   ],
   "no_hecho": [
-   "Sin aprobaciones: no llegó ninguna proforma/cotización nueva (el 62 se mandó hace 1.5 h).",
-   "Sin mensajes a proveedores: nada vencido que pedir (ALESSIA y Marco ya dijeron que informan/mandan hoy).",
+   "Sin acuse a WINMEX: la sesión WhatsApp lo dejó como tema de dinero para Angel (pago #43); no se contradice.",
+   "Sin aprobaciones: ninguna proforma/cotización nueva del 62.",
    "KINGMOTO 30846/30847/30848 siguen para Angel (#42)."
   ]
  }
