@@ -1,0 +1,250 @@
+{
+"pedido": "62",
+"fecha": "16-12-2026",
+"carpeta": "archivos/62",
+"archivos": [
+{
+"marca": "ALESSIA",
+"archivo": "ANTICIPADO-2027 CUERNAVACA",
+"nombre": "1-ALESSIA-F 62 ANTICIPADO-2027 CUERNAVACA 16-12-2026.xlsm",
+"codigos": 1164,
+"piezas": 41095,
+"ok": true,
+"errores": []
+},
+{
+"marca": "ALESSIA",
+"archivo": "ANTICIPADO-2027 EDOMEX GRANDE-XG",
+"nombre": "1-ALESSIA-F 62 ANTICIPADO-2027 EDOMEX GRANDE-XG 16-12-2026.xlsm",
+"codigos": 323,
+"piezas": 17245,
+"ok": true,
+"errores": []
+},
+{
+"marca": "ALESSIA",
+"archivo": "ANTICIPADO-2027 EDOMEX PEQ-MED",
+"nombre": "1-ALESSIA-F 62 ANTICIPADO-2027 EDOMEX PEQ-MED 16-12-2026.xlsm",
+"codigos": 217,
+"piezas": 9953,
+"ok": true,
+"errores": []
+},
+{
+"marca": "ALESSIA",
+"archivo": "CUERNAVACA",
+"nombre": "1-ALESSIA-F 62 CUERNAVACA 16-12-2026.xlsm",
+"codigos": 1801,
+"piezas": 20797,
+"ok": true,
+"errores": []
+},
+{
+"marca": "ALESSIA",
+"archivo": "EDOMEX GRANDE-XG",
+"nombre": "1-ALESSIA-F 62 EDOMEX GRANDE-XG 16-12-2026.xlsm",
+"codigos": 465,
+"piezas": 8984,
+"ok": true,
+"errores": []
+},
+{
+"marca": "ALESSIA",
+"archivo": "EDOMEX PEQ-MED",
+"nombre": "1-ALESSIA-F 62 EDOMEX PEQ-MED 16-12-2026.xlsm",
+"codigos": 284,
+"piezas": 4960,
+"ok": true,
+"errores": []
+},
+{
+"marca": "ITALIKA",
+"archivo": "CUERNAVACA",
+"nombre": "10-ITALIKA-F 62 CUERNAVACA 16-12-2026.xlsx",
+"codigos": 101,
+"piezas": 265,
+"ok": true,
+"errores": []
+},
+{
+"marca": "ITALIKA",
+"archivo": "EDOMEX",
+"nombre": "10-ITALIKA-F 62 EDOMEX 16-12-2026.xlsx",
+"codigos": 34,
+"piezas": 46,
+"ok": true,
+"errores": []
+},
+{
+"marca": "KINGMOTO",
+"archivo": "CUERNAVACA",
+"nombre": "5-KINGMOTO-F 62 CUERNAVACA 16-12-2026.xlsx",
+"codigos": 87,
+"piezas": 685,
+"ok": true,
+"errores": []
+},
+{
+"marca": "KINGMOTO",
+"archivo": "EDOMEX GRANDE-XG",
+"nombre": "5-KINGMOTO-F 62 EDOMEX GRANDE-XG 16-12-2026.xlsx",
+"codigos": 1,
+"piezas": 1,
+"ok": true,
+"errores": []
+},
+{
+"marca": "KINGMOTO",
+"archivo": "EDOMEX PEQ-MED",
+"nombre": "5-KINGMOTO-F 62 EDOMEX PEQ-MED 16-12-2026.xlsx",
+"codigos": 20,
+"piezas": 70,
+"ok": true,
+"errores": []
+},
+{
+"marca": "MOTO AZCAPOTZALCO",
+"archivo": "CUERNAVACA",
+"nombre": "8-MOTOAZCAPO-F 62 CUERNAVACA 16-12-2026.xlsx",
+"codigos": 50,
+"piezas": 151,
+"ok": true,
+"errores": []
+},
+{
+"marca": "MOTO AZCAPOTZALCO",
+"archivo": "EDOMEX GRANDE-XG",
+"nombre": "8-MOTOAZCAPO-F 62 EDOMEX GRANDE-XG 16-12-2026.xlsx",
+"codigos": 12,
+"piezas": 63,
+"ok": true,
+"errores": []
+},
+{
+"marca": "MOTO AZCAPOTZALCO",
+"archivo": "EDOMEX PEQ-MED",
+"nombre": "8-MOTOAZCAPO-F 62 EDOMEX PEQ-MED 16-12-2026.xlsx",
+"codigos": 25,
+"piezas": 85,
+"ok": true,
+"errores": []
+},
+{
+"marca": "MRM",
+"archivo": "CUERNAVACA",
+"nombre": "4-MRM-F 62 CUERNAVACA 16-12-2026.xlsx",
+"codigos": 95,
+"piezas": 483,
+"ok": true,
+"errores": []
+},
+{
+"marca": "MRM",
+"archivo": "EDOMEX GRANDE-XG",
+"nombre": "4-MRM-F 62 EDOMEX GRANDE-XG 16-12-2026.xlsx",
+"codigos": 19,
+"piezas": 137,
+"ok": true,
+"errores": []
+},
+{
+"marca": "MRM",
+"archivo": "EDOMEX PEQ-MED",
+"nombre": "4-MRM-F 62 EDOMEX PEQ-MED 16-12-2026.xlsx",
+"codigos": 10,
+"piezas": 68,
+"ok": true,
+"errores": []
+},
+{
+"marca": "REFACOM",
+"archivo": "CUERNAVACA",
+"nombre": "2-REFACOM-F 62 CUERNAVACA 16-12-2026.xlsx",
+"codigos": 393,
+"piezas": 3770,
+"ok": true,
+"errores": []
+},
+{
+"marca": "REFACOM",
+"archivo": "EDOMEX GRANDE-XG",
+"nombre": "2-REFACOM-F 62 EDOMEX GRANDE-XG 16-12-2026.xlsx",
+"codigos": 22,
+"piezas": 128,
+"ok": true,
+"errores": []
+},
+{
+"marca": "REFACOM",
+"archivo": "EDOMEX PEQ-MED",
+"nombre": "2-REFACOM-F 62 EDOMEX PEQ-MED 16-12-2026.xlsx",
+"codigos": 25,
+"piezas": 243,
+"ok": true,
+"errores": []
+},
+{
+"marca": "SAYTO",
+"archivo": "CUERNAVACA",
+"nombre": "3-SAYTO-F 62 CUERNAVACA 16-12-2026.xlsx",
+"codigos": 165,
+"piezas": 922,
+"ok": true,
+"errores": []
+},
+{
+"marca": "SAYTO",
+"archivo": "EDOMEX GRANDE-XG",
+"nombre": "3-SAYTO-F 62 EDOMEX GRANDE-XG 16-12-2026.xlsx",
+"codigos": 40,
+"piezas": 180,
+"ok": true,
+"errores": []
+},
+{
+"marca": "SAYTO",
+"archivo": "EDOMEX PEQ-MED",
+"nombre": "3-SAYTO-F 62 EDOMEX PEQ-MED 16-12-2026.xlsx",
+"codigos": 37,
+"piezas": 202,
+"ok": true,
+"errores": []
+},
+{
+"marca": "TMMP",
+"archivo": "CUERNAVACA",
+"nombre": "7-TMMP-F 62 CUERNAVACA 16-12-2026.xlsx",
+"codigos": 42,
+"piezas": 286,
+"ok": true,
+"errores": []
+},
+{
+"marca": "TMMP",
+"archivo": "EDOMEX",
+"nombre": "7-TMMP-F 62 EDOMEX 16-12-2026.xlsx",
+"codigos": 7,
+"piezas": 32,
+"ok": true,
+"errores": []
+},
+{
+"marca": "WINMEX",
+"archivo": "EDOMEX GRANDE-XG",
+"nombre": "6-WINMEX-F 62 EDOMEX GRANDE-XG 16-12-2026.xlsx",
+"codigos": 21,
+"piezas": 73,
+"ok": true,
+"errores": []
+},
+{
+"marca": "WINMEX",
+"archivo": "EDOMEX PEQ-MED",
+"nombre": "6-WINMEX-F 62 EDOMEX PEQ-MED 16-12-2026.xlsx",
+"codigos": 55,
+"piezas": 301,
+"ok": true,
+"errores": []
+}
+]
+}

@@ -1,36 +1,36 @@
 {
-"cargado": "2026-12-09T14:19",
+"cargado": "2026-12-16T01:59",
 "archivos": {
 "planificacion": [
-"Reporte de Planificacion - 9-12-2026.xlsx",
-"2026-12-09T14:19",
-"Descargado el 9 de diciembre a las 09:10 hs."
+"Reporte de Planificacion - 16-12-2026.xlsx",
+"2026-12-16T01:59",
+"Descargado el 15 de diciembre a las 21:03 hs."
 ],
 "stock_general": [
-"stock_general_full_09110357_d204f85e6e688a6c13ede468861156a3.xlsx",
-"2026-12-09T14:19"
+"stock_general_full_16-12-2026.xlsx",
+"2026-12-16T01:59"
 ],
 "cargos": [
-"09-12-2026_Cargos_por_stock_antiguo__339071922.xlsx",
-"2026-12-09T14:19"
+"14-12-2026_Cargos_por_stock_antiguo__339071922.xlsx",
+"2026-12-16T01:59"
 ]
 },
-"publicaciones": 19816,
+"publicaciones": 19815,
 "urgencia": {
-"-": 10188,
-"Sin urgencia": 6061,
-"Urgente": 1490,
-"Excedente": 945,
-"En 2 semanas": 524,
-"Próxima semana": 317,
-"Esta semana": 291
+"-": 10093,
+"Sin urgencia": 6071,
+"Urgente": 1508,
+"Excedente": 939,
+"En 2 semanas": 634,
+"Esta semana": 334,
+"Próxima semana": 236
 },
-"v30": 65247,
-"aptas": 66844,
-"pendientes": 29849,
-"en_cero_con_venta": 1198,
-"impulsar": 1175,
-"descarte": 83,
-"cargo_antiguo": 428,
-"cargo_total": 38001
+"v30": 67775,
+"aptas": 68054,
+"pendientes": 24958,
+"en_cero_con_venta": 1643,
+"impulsar": 1196,
+"descarte": 106,
+"cargo_antiguo": 379,
+"cargo_total": 33066
 }

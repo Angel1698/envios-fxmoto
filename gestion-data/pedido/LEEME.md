@@ -35,5 +35,8 @@ En camino, inventario en bodega y envíos salen del DATA de `panel-67be9943a637.
 - Envíos de la página: los de fecha anterior al reporte ya salieron; los que ya están ≥90% en pendientes de ML ya están creados; el resto se suma.
 - ALESSIA en 0: sustituto confirmado de un proveedor de la semana; si no hay, se pide igual a ALESSIA. ALESSIA con menos existencia: lo que tiene y el resto al sustituto.
 
+- **En camino por documento (Angel 16-dic):** factura u otro documento del mismo pedido, nunca los dos. Lo que está solo en las llegadas esperadas, ya llegó a bodega sin estar en la página de envíos, o no tiene confirmación escrita pero Angel dijo que viene, se cuenta uno por uno en `reglas.json -> seguimiento_contar_docs` ("<pedido> <marca> <número>"); quitarlo cuando ya esté en la página. La verificación "Documentos de los pedidos 60 en adelante que no están en la página ni se cuentan en camino" avisa si falta alguno; los revisados que no se cuentan van en `seguimiento_docs_revisados`.
+- **Bodega de Edo. Méx. del pedido (Angel 16-dic):** `inventario_bodega.edomex_pedido`. Bodega grande = último inventario completo (recorrido 26-nov: racks posiciones G + excedentes y sobrantes contados de grandes) + oficina 9-dic + sobrantes de facturas de grandes llegadas después del 26-nov. Medianos = reconteo 14-dic + sobrantes de facturas de chicos y medianos desde el 12-dic. Cuernavaca sigue la regla del reparto (reconteo 3-5 dic; los niveles sin recontar cuentan como vacíos).
+
 ## Prueba de arranque (20-nov)
 Recálculo del pedido 59 con los datos de hoy: 4,250 publicaciones, 36,897 pz. Contra el cálculo del 19-nov, las diferencias por publicación salen solo de los envíos nuevos de la página (reparto del 20-nov).

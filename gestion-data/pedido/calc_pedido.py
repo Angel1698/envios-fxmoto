@@ -238,12 +238,17 @@ for k,f in D['facturas'].items():
 # documentos del seguimiento de pedidos que todavía no están en la página de envíos (cotización/proforma/OV confirmada, factura sin subir)
 SEG=json.load(open(os.path.join(HERE,'seguimiento.json'),encoding='utf-8')) if os.path.exists(os.path.join(HERE,'seguimiento.json')) else {'pedidos':{}}
 TXTF=' '.join([k+' '+json.dumps({kk:vv for kk,vv in f.items() if kk not in ('items',)},ensure_ascii=False) for k,f in D['facturas'].items()])
-SEGEC=[]; SEGSIN=[]; YA=set()
+SEGEC=[]; SEGSIN=[]; YA=set(); SEGDOC=set()
 for pn,pp in SEG['pedidos'].items():
     for m_,pv in pp['proveedores'].items():
         for doc in pv.get('docs',[]):
             _forz=f"{pn} {m_}" in REG.get('seguimiento_contar',{})   # 26-nov: documentos que se cuentan aunque no estén confirmados (decisión anotada en reglas.json)
-            if (doc.get('estado') not in ('confirmada','facturada','en camino','pagada') and not _forz) or doc.get('llego') or doc.get('en_pagina'): continue
+            # 16-dic (Angel): documentos que se cuentan uno por uno aunque estén solo en las llegadas esperadas, ya hayan llegado sin estar
+            # en la página de envíos, o el proveedor no tenga confirmación escrita (reglas.json -> seguimiento_contar_docs). Factura u otro
+            # documento, nunca los dos: si el número ya está en la página de envíos, se cuenta desde la página.
+            _doc1=f"{pn} {m_} {str(doc.get('numero') or '').strip()}" in REG.get('seguimiento_contar_docs',{})
+            if _doc1: SEGDOC.add(f"{pn} {m_} {str(doc.get('numero') or '').strip()}")
+            if not _doc1 and ((doc.get('estado') not in ('confirmada','facturada','en camino','pagada') and not _forz) or doc.get('llego') or doc.get('en_pagina')): continue
             _num=re.sub(r'^[A-Za-z]+','',str(doc.get('numero') or '')).lstrip('0')
             if _num and _num in TXTF: continue   # ya está en la página: se cuenta desde DATA (26-nov: 'FACT256580' en el seguimiento = '256580' en la página)
             bod_=('CUERNAVACA' if doc.get('archivo','').startswith('CUERNAVACA') else 'EDOMEX')
@@ -291,8 +296,45 @@ def _cuenta_bodega(k,f):
         if not (d_ and d_>datetime.date.fromisoformat(r['llego_despues_de'])): return f"llegó antes del {r['llego_despues_de']} (ya está en el conteo)"
     return None
 BOD=collections.defaultdict(float); BSRC=[]; NOCU=[]; BFUERA=collections.Counter()
+# 16-dic (Angel): en el PEDIDO la bodega de Edo. Méx. se cuenta por bodega física (reglas.json -> inventario_bodega.edomex_pedido):
+#   Bodega grande = último inventario completo (recorrido 26-nov, posiciones G de los racks + excedentes y sobrantes contados de grandes)
+#   + oficina + sobrantes de facturas de grandes que llegaron después de ese inventario.
+#   Bodega de medianos = último reconteo + sobrantes de facturas de chicos y medianos que llegaron desde su fecha.
+_EP=(REG.get('inventario_bodega') or {}).get('edomex_pedido')
+def _tamG(c,t0=None):
+    if t0: return str(t0) in ('Grande','Extragrande')
+    ts={(PL.get(cm) or {}).get('tam') for cm in _CODE2CML.get(c,())}
+    return bool(ts) and all(t in ('Grande','Extragrande') for t in ts)
+_CODE2CML=collections.defaultdict(set)
+for _cm,_v in PZ.items():
+    for _p in _v[4]: _CODE2CML[N(_p[0])].add(_cm)
+if _EP:
+    for k,f in D['facturas'].items():
+        if f.get('bod')!='EDOMEX' or f.get('encamino') in (True,'True'): continue
+        regla=(_EP.get('registros') or {}).get(k)
+        es_inv=('STOCK' in k or 'CONTEO' in k)
+        if es_inv and not regla: BFUERA[('EDOMEX','registro de inventario que el pedido no usa (edomex_pedido)')]+=sum(max(0,(i.get('stay',0) or 0)) for i in f['items']); continue
+        d_=None if es_inv else _fl(f.get('llego'))
+        for i in f['items']:
+            s=(i.get('stay',0) or 0)-AJ.get(k,{}).get(i['code'],0)
+            if s<=0: continue
+            c=N(i['code']); g=_tamG(c,i.get('tam0'))
+            if es_inv:
+                if regla=='todo': ok=True
+                elif regla=='posicion_G': ok=str(i.get('caja') or '').startswith('G')
+                elif regla=='grandes': ok=g
+                else: ok=False
+                if not ok: continue
+                lab='inventario '+k
+            else:
+                lim=_EP['sobrantes_grandes_despues_de'] if g else _EP['sobrantes_medianos_desde']
+                if not d_ or (d_<=datetime.date.fromisoformat(lim) if g else d_<datetime.date.fromisoformat(lim)): continue
+                lab='sobrante de facturas EDOMEX '+('grandes' if g else 'chicos y medianos')
+            if k in NC: NOCU.append([f['bod'],k,c,s,NC[k]]); continue
+            BOD[('EDOMEX',c)]+=s; BSRC.append(['EDOMEX',lab,c,s])
 for k,f in D['facturas'].items():
     if f.get('encamino') in (True,'True'): continue
+    if _EP and f.get('bod')=='EDOMEX': continue
     _why=_cuenta_bodega(k,f)
     if _why:
         BFUERA[(f.get('bod'),_why)]+=sum(max(0,(i.get('stay',0) or 0)) for i in f['items']); continue
@@ -494,6 +536,14 @@ CHK.append(['Compuestos completos (ninguna pieza pedida sin la otra)',not inc,('
 CHK.append([f'Reportes de ML del día ({FREP})',FREP==hoy,RP['archivos']['planificacion'][2]])
 vie=[f'{m} {LPMETA[m][0]}' for m in SEMANA if m in LPMETA and (datetime.date.today()-datetime.date.fromisoformat(LPMETA[m][0])).days>30]
 CHK.append(['Listas de precios con menos de 30 días',not vie,('Pedir lista nueva: '+', '.join(vie)) if vie else 'OK'])
+_faltan=[f"{pn} {m_} {d.get('numero') or d.get('num')}" for pn,pp in SEG['pedidos'].items() if pn.isdigit() and int(pn)>=60 for m_,pv in pp['proveedores'].items() for d in pv.get('docs',[])
+        if str(d.get('estado') or '').lower().find('cancel')<0 and str(d.get('estado') or '').lower().find('reemplaz')<0 and f"{pn} {m_} {str(d.get('numero') or '').strip()}" not in SEGDOC
+        and (re.sub(r'^[A-Za-z]+','',str(d.get('numero') or d.get('num') or '')).lstrip('0') or '~') not in TXTF and not (d.get('llego') and d.get('en_pagina'))
+        and not re.match(r'.*(nota de cr|complemento)',str(d.get('tipo')),re.I)
+        and not any(e[2]==f"seguimiento {pn} {d.get('tipo')} {d.get('numero')}" for e in ECSRC)
+        and not re.match(r'\s*facturada \(',str(d.get('estado') or ''))
+        and f"{pn} {m_} {d.get('numero') or d.get('num')}" not in REG.get('seguimiento_docs_revisados',{})]
+CHK.append(['Documentos de los pedidos 60 en adelante que no están en la página ni se cuentan en camino',not _faltan,'; '.join(_faltan[:30]) or 'OK'])
 CHK.append(['En camino del seguimiento con detalle por código',not SEGSIN,('Sin detalle, se contó lo pedido: '+'; '.join(SEGSIN[:10])) if SEGSIN else f'{round(sum(SEGEC))} pz de documentos aún no subidos a la página'])
 # 25-nov (Angel): el inventario de bodega (sobrantes contados y excedentes del recorrido, registros E-/C-STOCK de la página) se resta del pedido
 _inv=collections.defaultdict(float)

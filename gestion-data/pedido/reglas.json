@@ -193,13 +193,72 @@
    "fecha": "2026-12-09",
    "cambio": "Bodega del pedido = bodega del reparto (inventario_bodega). Antes se restaba el sobrante de todas las facturas y todos los registros STOCK, incluso los conteos de noviembre de Cuernavaca que el reconteo del 3-5 dic reemplazó (contaba doble). Ahora: Cuernavaca = reconteo 3-5 dic + sobrante de facturas que llegaron del 30-nov en adelante sin TMMP; Edo. Méx. = sobrantes y excedentes 24-nov, racks 26-nov, oficina 9-dic + sobrante de facturas que llegaron desde el 25-nov.",
    "autorizo": "Angel (chat 9-dic 14:08)"
+  },
+  {
+   "fecha": "2026-12-16 02:30",
+   "autoriza": "Angel 02:07-02:18",
+   "cambio": "Pedido: en camino por documento (seguimiento_contar_docs: REFACOM 61, MRM 61, ITALIKA 61 CVC pagado y EM surtido, KINGMOTO 30846 y lo llegado a Izcalli 30637/30638/30847/30848, Moto Azcapotzalco C0543658, TMMP 3699851/3699991/3700026). Bodega de Edo. Méx. del pedido por bodega física (edomex_pedido). Verificación nueva: documentos de los pedidos 60+ que no están en la página ni se cuentan."
   }
  ],
  "inventario_bodega": {
   "_que_es": "9-dic (Angel, pedido 61): la bodega que se resta del pedido es la misma que usa el reparto: inventario_para_envios + inventario_sobrantes_facturas, sin inventario_reemplazado. Se lee del reglas.json del programa de reparto (primera ruta que exista); si no hay ninguna, el cálculo se detiene.",
   "reglas_reparto": [
-   "/home/claude/rep4dic/prog/reglas.json",
-   "/mnt/user-data/uploads/FXMOTO/reparto/reglas.json"
-  ]
+   "/mnt/user-data/uploads/FXMOTO/reparto/reglas.json",
+   "/home/claude/rep4dic/prog/reglas.json"
+  ],
+  "edomex_pedido": {
+   "_que_es": "16-dic (Angel): bodega de Edo. Méx. para el PEDIDO. Bodega grande = último inventario completo (26-nov: racks posiciones G + excedentes y sobrantes contados de grandes) + oficina + sobrantes de facturas de grandes que llegaron después del 26-nov. Medianos = reconteo 14-dic + sobrantes de facturas de chicos y medianos que llegaron desde el 12-dic (regla del reparto del 15-dic). Cuernavaca sigue con la regla del reparto (reconteo 3-5 dic; los 121 niveles sin recontar cuentan como vacíos).",
+   "registros": {
+    "E-STOCK-EM-RACK-26NOV": "posicion_G",
+    "E-STOCK-EM-EXCEDENTES-24NOV": "grandes",
+    "E-STOCK-EM-SOBRANTES-24NOV": "grandes",
+    "E-STOCK-EM-OFICINA-9DIC": "todo",
+    "E-STOCK-EM-RECONTEO-14DIC": "todo"
+   },
+   "sobrantes_grandes_despues_de": "2026-11-26",
+   "sobrantes_medianos_desde": "2026-12-12"
+  }
+ },
+ "seguimiento_contar_docs": {
+  "_que_es": "16-dic (Angel): documentos de seguimiento.json que se cuentan en camino uno por uno (\"<pedido> <marca> <número>\"). Quitar cada uno cuando ya esté en la página de envíos.",
+  "61 REFACOM 166770": "16-dic (Angel): factura del 61 pagada, por llegar (solo en llegadas esperadas)",
+  "61 REFACOM 166772": "16-dic (Angel): factura del 61 pagada, por llegar (solo en llegadas esperadas)",
+  "61 REFACOM 166773": "16-dic (Angel): factura del 61 pagada, por llegar (solo en llegadas esperadas)",
+  "61 REFACOM 166824": "16-dic (Angel): factura del 61 pagada, por llegar (solo en llegadas esperadas)",
+  "61 REFACOM 166836": "16-dic (Angel): factura del 61 pagada, por llegar (solo en llegadas esperadas)",
+  "61 REFACOM 166839": "16-dic (Angel): factura del 61 pagada, por llegar (solo en llegadas esperadas)",
+  "61 REFACOM 166844": "16-dic (Angel): factura del 61 pagada, por llegar (solo en llegadas esperadas)",
+  "61 REFACOM 166846": "16-dic (Angel): factura del 61 pagada, por llegar (solo en llegadas esperadas)",
+  "61 REFACOM 166847": "16-dic (Angel): factura del 61 pagada, por llegar (solo en llegadas esperadas)",
+  "61 REFACOM 166851": "16-dic (Angel): factura del 61 pagada, por llegar (solo en llegadas esperadas)",
+  "61 REFACOM 166864": "16-dic (Angel): factura del 61 pagada, por llegar (solo en llegadas esperadas)",
+  "61 REFACOM 166872": "16-dic (Angel): factura del 61 pagada, por llegar (solo en llegadas esperadas)",
+  "61 REFACOM 166873": "16-dic (Angel): factura del 61 pagada, por llegar (solo en llegadas esperadas)",
+  "61 REFACOM 166902": "16-dic (Angel): factura del 61 pagada, por llegar (solo en llegadas esperadas)",
+  "61 REFACOM 166957": "16-dic (Angel): factura del 61 pagada, por llegar (solo en llegadas esperadas)",
+  "61 REFACOM 167615": "16-dic (Angel): factura del 61 pagada, por llegar (solo en llegadas esperadas)",
+  "61 REFACOM 167911": "16-dic (Angel): factura del 61 pagada, por llegar (solo en llegadas esperadas)",
+  "61 MRM 455392": "16-dic (Angel): OV del 61 confirmada, por llegar (solo en llegadas esperadas)",
+  "61 MRM 455395": "16-dic (Angel): OV del 61 confirmada, por llegar (solo en llegadas esperadas)",
+  "61 ITALIKA 2601461": "16-dic: pedido ITALIKA Edo. Méx. (S-5150558) surtido, en camino",
+  "61 ITALIKA S-5150557": "16-dic (Angel): solicitud Cuernavaca pagada 10-dic; se cuenta lo pedido en el archivo de Cuernavaca",
+  "61 KINGMOTO 30846": "16-dic (Angel): sí viene; KINGMOTO entrega los jueves (17-dic)",
+  "61 KINGMOTO 30847": "16-dic: llegó a Izcalli el 15-dic; no está en la página de envíos todavía",
+  "61 KINGMOTO 30848": "16-dic: llegó a Izcalli el 15-dic; no está en la página de envíos todavía",
+  "60 KINGMOTO 30637": "16-dic: llegó a Izcalli el 15-dic; no está en la página de envíos todavía",
+  "60 KINGMOTO 30638": "16-dic: llegó a Izcalli el 15-dic; no está en la página de envíos todavía",
+  "61 MOTO AZCAPOTZALCO C0543658": "16-dic: Marco (grupo Marfery 15-dic 20:52) ya está surtido, falta facturar, va a Cuernavaca",
+  "61 TMMP 3699851": "16-dic (Angel): sí llega; cotización de Víctor del 15-dic (constancia fiscal enviada 14-dic)",
+  "61 TMMP 3699991": "16-dic (Angel): sí llega; cotización de Víctor del 15-dic (constancia fiscal enviada 14-dic)",
+  "61 TMMP 3700026": "16-dic (Angel): sí llega; cotización de Víctor del 15-dic (constancia fiscal enviada 14-dic)"
+ },
+ "seguimiento_docs_revisados": {
+  "_que_es": "Documentos de los pedidos 60+ revisados que no se cuentan en camino aunque su número no aparezca en la página de envíos",
+  "61 ITALIKA S-5150558": "solicitud EM = pedido 2601461 (se cuenta el pedido)",
+  "60 MRM FACT257258": "llegó (pedido 60 llegó completo; en la página con la OV)",
+  "60 WINMEX 65875": "llegó 27-nov",
+  "60 WINMEX 65876": "llegó 27-nov",
+  "60 WINMEX WMO0000039931": "factura de lo llegado 27-nov",
+  "60 WINMEX WMO0000039932": "factura de lo llegado 27-nov"
  }
 }
