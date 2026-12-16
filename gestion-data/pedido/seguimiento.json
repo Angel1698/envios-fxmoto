@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T15:20",
+ "actualizado": "2026-12-16T17:30",
  "reglas": "Ver SEGUIMIENTO.md",
  "pedidos": {
   "62": {
@@ -35133,14 +35133,187 @@
      "nota": "archivos en C:\\FXMOTO\\muestras\\pd\\62 POR MARCA\\ (CUERNAVACA 265 pz, EDOMEX 46 pz según pedido.json); al 16-dic 09:20 sin aviso de solicitud en el correo"
     },
     "KINGMOTO": {
-     "estado": "enviado",
-     "docs": [],
+     "estado": "cotizado CVC (30942, 16-dic, sin confirmar; entrega anunciada 17-dic); EM G-XG sin producto (MZ-1169); EM P-M sin cotización",
+     "docs": [
+      {
+       "tipo": "cotización",
+       "numero": "30942",
+       "archivo": "CUERNAVACA",
+       "fecha": "2026-12-16",
+       "subtotal": 29126.69,
+       "total": 33787.0,
+       "estado": "recibida (sin confirmar: alertas KINGMOTO abiertas y no pasa el cotejo; para Angel #62). Sofía Liu: se entrega mañana 17-dic junto con la 30846 (p61 CVC).",
+       "fuente": "WhatsApp PEDIDOS RACING - KINGMOTO, Sofía Liu 16-dic 17:12",
+       "original": "C:\\FXMOTO\\muestras\\facturas\\KINGMOTO\\COTIZACION_KINGMOTO_30942_CUERNAVACA_p62.pdf",
+       "en_pagina": false,
+       "llego": false,
+       "cotejo": "NO confirmada (alertas KINGMOTO abiertas; Angel la lleva en #62 de la sesión WhatsApp). Bodega: el PDF no trae domicilio, pero sus 39 claves y los colores coinciden con el archivo 5-KINGMOTO-F 62 CUERNAVACA (ninguna con EM). Cotejo: 41 de 87 códigos del archivo cotizados; MZ-302 marcha FT150 negro 5 pz ($214 c/IVA) fuera del archivo (pedimos MZ-301, igual que en la 30846); MZ-131 6 vs 5 y MZ-765 35 vs 33 (de más); MZ-1298 dice 13 pz pero los colores suman 19 (2 naranja, 11 negro, 6 rojo = lo pedido en NJ/NG/RJ; AZ 10 y VR 3 sin cotizar) y el importe es de 13 ($4,034.48): inconsistencia del documento; precios = lista nov. (MZ-1543 -3.5% y MZ-765 -16.7%, más baratos). Sin cotizar 46 códigos/369 pz (MZ-1703 aceite 81, MZ-339-RJ 102, MZ-2143 44, MZ-2600-DR 35, MZ-170-RJ 22, etc.; detalle en lineas).",
+       "items": [
+        [
+         "MZ-302",
+         5
+        ],
+        [
+         "MZ-918",
+         1
+        ],
+        [
+         "MZ-250",
+         2
+        ],
+        [
+         "MZ-1148",
+         2
+        ],
+        [
+         "MZ-705",
+         2
+        ],
+        [
+         "MZ-1494",
+         2
+        ],
+        [
+         "MZ-1298",
+         13
+        ],
+        [
+         "MZ-264",
+         5
+        ],
+        [
+         "MZ-546",
+         17
+        ],
+        [
+         "MZ-832",
+         1
+        ],
+        [
+         "MZ-1556",
+         3
+        ],
+        [
+         "MZ-556",
+         3
+        ],
+        [
+         "MZ-537",
+         7
+        ],
+        [
+         "MZ-1221",
+         2
+        ],
+        [
+         "MZ-1635",
+         1
+        ],
+        [
+         "MZ-1543",
+         2
+        ],
+        [
+         "MZ-1225",
+         6
+        ],
+        [
+         "MZ-851",
+         12
+        ],
+        [
+         "MZ-1650",
+         3
+        ],
+        [
+         "MZ-749",
+         3
+        ],
+        [
+         "MZ-1236",
+         13
+        ],
+        [
+         "MZ-800",
+         14
+        ],
+        [
+         "MZ-910",
+         2
+        ],
+        [
+         "MZ-336",
+         13
+        ],
+        [
+         "MZ-334",
+         5
+        ],
+        [
+         "MZ-315",
+         2
+        ],
+        [
+         "MZ-1960",
+         2
+        ],
+        [
+         "MZ-214",
+         3
+        ],
+        [
+         "MZ-189",
+         2
+        ],
+        [
+         "MZ-163",
+         15
+        ],
+        [
+         "MZ-154",
+         7
+        ],
+        [
+         "MZ-1268",
+         5
+        ],
+        [
+         "MZ-131",
+         6
+        ],
+        [
+         "MZ-765",
+         35
+        ],
+        [
+         "MZ-106",
+         22
+        ],
+        [
+         "MZ-69",
+         44
+        ],
+        [
+         "MZ-10",
+         20
+        ],
+        [
+         "MZ-175",
+         15
+        ],
+        [
+         "MZ-139",
+         1
+        ]
+       ]
+      }
+     ],
      "lineas": [
       [
        "CUERNAVACA",
        "MZ-10",
        20.0,
-       null,
+       20,
        null,
        null
       ],
@@ -35148,7 +35321,7 @@
        "CUERNAVACA",
        "MZ-1018",
        3.0,
-       null,
+       0,
        null,
        null
       ],
@@ -35156,7 +35329,7 @@
        "CUERNAVACA",
        "MZ-1037",
        5.0,
-       null,
+       0,
        null,
        null
       ],
@@ -35164,7 +35337,7 @@
        "CUERNAVACA",
        "MZ-106",
        22.0,
-       null,
+       22,
        null,
        null
       ],
@@ -35172,7 +35345,7 @@
        "CUERNAVACA",
        "MZ-1148-VR",
        2.0,
-       null,
+       2,
        null,
        null
       ],
@@ -35180,7 +35353,7 @@
        "CUERNAVACA",
        "MZ-12",
        1.0,
-       null,
+       0,
        null,
        null
       ],
@@ -35188,7 +35361,7 @@
        "CUERNAVACA",
        "MZ-1221",
        2.0,
-       null,
+       2,
        null,
        null
       ],
@@ -35196,7 +35369,7 @@
        "CUERNAVACA",
        "MZ-1225",
        6.0,
-       null,
+       6,
        null,
        null
       ],
@@ -35204,7 +35377,7 @@
        "CUERNAVACA",
        "MZ-1236",
        13.0,
-       null,
+       13,
        null,
        null
       ],
@@ -35212,7 +35385,7 @@
        "CUERNAVACA",
        "MZ-1268",
        5.0,
-       null,
+       5,
        null,
        null
       ],
@@ -35220,7 +35393,7 @@
        "CUERNAVACA",
        "MZ-1298-AZ",
        10.0,
-       null,
+       0,
        null,
        null
       ],
@@ -35228,7 +35401,7 @@
        "CUERNAVACA",
        "MZ-1298-NG",
        11.0,
-       null,
+       11,
        null,
        null
       ],
@@ -35236,7 +35409,7 @@
        "CUERNAVACA",
        "MZ-1298-NJ",
        2.0,
-       null,
+       2,
        null,
        null
       ],
@@ -35244,7 +35417,7 @@
        "CUERNAVACA",
        "MZ-1298-RJ",
        6.0,
-       null,
+       6,
        null,
        null
       ],
@@ -35252,7 +35425,7 @@
        "CUERNAVACA",
        "MZ-1298-VR",
        3.0,
-       null,
+       0,
        null,
        null
       ],
@@ -35260,7 +35433,7 @@
        "CUERNAVACA",
        "MZ-131",
        5.0,
-       null,
+       6,
        null,
        null
       ],
@@ -35268,7 +35441,7 @@
        "CUERNAVACA",
        "MZ-1359-GR",
        1.0,
-       null,
+       0,
        null,
        null
       ],
@@ -35276,7 +35449,7 @@
        "CUERNAVACA",
        "MZ-139",
        1.0,
-       null,
+       1,
        null,
        null
       ],
@@ -35284,7 +35457,7 @@
        "CUERNAVACA",
        "MZ-1445-RJ",
        1.0,
-       null,
+       0,
        null,
        null
       ],
@@ -35292,7 +35465,7 @@
        "CUERNAVACA",
        "MZ-1494-NG",
        2.0,
-       null,
+       2,
        null,
        null
       ],
@@ -35300,7 +35473,7 @@
        "CUERNAVACA",
        "MZ-1495-NJ",
        1.0,
-       null,
+       0,
        null,
        null
       ],
@@ -35308,7 +35481,7 @@
        "CUERNAVACA",
        "MZ-154",
        7.0,
-       null,
+       7,
        null,
        null
       ],
@@ -35316,7 +35489,7 @@
        "CUERNAVACA",
        "MZ-1543",
        2.0,
-       null,
+       2,
        null,
        null
       ],
@@ -35324,7 +35497,7 @@
        "CUERNAVACA",
        "MZ-1556-NG",
        3.0,
-       null,
+       3,
        null,
        null
       ],
@@ -35332,7 +35505,7 @@
        "CUERNAVACA",
        "MZ-163",
        15.0,
-       null,
+       15,
        null,
        null
       ],
@@ -35340,7 +35513,7 @@
        "CUERNAVACA",
        "MZ-1635",
        1.0,
-       null,
+       1,
        null,
        null
       ],
@@ -35348,7 +35521,7 @@
        "CUERNAVACA",
        "MZ-1650",
        3.0,
-       null,
+       3,
        null,
        null
       ],
@@ -35356,7 +35529,7 @@
        "CUERNAVACA",
        "MZ-170-AZ",
        6.0,
-       null,
+       0,
        null,
        null
       ],
@@ -35364,7 +35537,7 @@
        "CUERNAVACA",
        "MZ-170-RJ",
        22.0,
-       null,
+       0,
        null,
        null
       ],
@@ -35372,7 +35545,7 @@
        "CUERNAVACA",
        "MZ-1703",
        81.0,
-       null,
+       0,
        null,
        null
       ],
@@ -35380,7 +35553,7 @@
        "CUERNAVACA",
        "MZ-175",
        15.0,
-       null,
+       15,
        null,
        null
       ],
@@ -35388,7 +35561,7 @@
        "CUERNAVACA",
        "MZ-18-RJ",
        2.0,
-       null,
+       0,
        null,
        null
       ],
@@ -35396,7 +35569,7 @@
        "CUERNAVACA",
        "MZ-189",
        2.0,
-       null,
+       2,
        null,
        null
       ],
@@ -35404,7 +35577,7 @@
        "CUERNAVACA",
        "MZ-1960",
        2.0,
-       null,
+       2,
        null,
        null
       ],
@@ -35412,7 +35585,7 @@
        "CUERNAVACA",
        "MZ-214",
        3.0,
-       null,
+       3,
        null,
        null
       ],
@@ -35420,7 +35593,7 @@
        "CUERNAVACA",
        "MZ-2143",
        44.0,
-       null,
+       0,
        null,
        null
       ],
@@ -35428,7 +35601,7 @@
        "CUERNAVACA",
        "MZ-229",
        1.0,
-       null,
+       0,
        null,
        null
       ],
@@ -35436,7 +35609,7 @@
        "CUERNAVACA",
        "MZ-234",
        4.0,
-       null,
+       0,
        null,
        null
       ],
@@ -35444,7 +35617,7 @@
        "CUERNAVACA",
        "MZ-250-NG",
        2.0,
-       null,
+       2,
        null,
        null
       ],
@@ -35452,7 +35625,7 @@
        "CUERNAVACA",
        "MZ-2600-DR",
        35.0,
-       null,
+       0,
        null,
        null
       ],
@@ -35460,7 +35633,7 @@
        "CUERNAVACA",
        "MZ-264-NG",
        1.0,
-       null,
+       0,
        null,
        null
       ],
@@ -35468,7 +35641,7 @@
        "CUERNAVACA",
        "MZ-264-PL",
        5.0,
-       null,
+       5,
        null,
        null
       ],
@@ -35476,7 +35649,7 @@
        "CUERNAVACA",
        "MZ-264-VR",
        1.0,
-       null,
+       0,
        null,
        null
       ],
@@ -35484,7 +35657,7 @@
        "CUERNAVACA",
        "MZ-2741-AZ",
        2.0,
-       null,
+       0,
        null,
        null
       ],
@@ -35492,7 +35665,7 @@
        "CUERNAVACA",
        "MZ-2741-DR",
        1.0,
-       null,
+       0,
        null,
        null
       ],
@@ -35500,7 +35673,7 @@
        "CUERNAVACA",
        "MZ-2741-RJ",
        1.0,
-       null,
+       0,
        null,
        null
       ],
@@ -35508,7 +35681,7 @@
        "CUERNAVACA",
        "MZ-282-AZ",
        1.0,
-       null,
+       0,
        null,
        null
       ],
@@ -35516,7 +35689,7 @@
        "CUERNAVACA",
        "MZ-282-PL",
        1.0,
-       null,
+       0,
        null,
        null
       ],
@@ -35524,7 +35697,7 @@
        "CUERNAVACA",
        "MZ-282-RJ",
        1.0,
-       null,
+       0,
        null,
        null
       ],
@@ -35532,7 +35705,7 @@
        "CUERNAVACA",
        "MZ-301",
        5.0,
-       null,
+       0,
        null,
        null
       ],
@@ -35540,7 +35713,7 @@
        "CUERNAVACA",
        "MZ-315",
        2.0,
-       null,
+       2,
        null,
        null
       ],
@@ -35548,7 +35721,7 @@
        "CUERNAVACA",
        "MZ-334",
        5.0,
-       null,
+       5,
        null,
        null
       ],
@@ -35556,7 +35729,7 @@
        "CUERNAVACA",
        "MZ-336",
        13.0,
-       null,
+       13,
        null,
        null
       ],
@@ -35564,7 +35737,7 @@
        "CUERNAVACA",
        "MZ-339-DR",
        2.0,
-       null,
+       0,
        null,
        null
       ],
@@ -35572,7 +35745,7 @@
        "CUERNAVACA",
        "MZ-339-NG",
        3.0,
-       null,
+       0,
        null,
        null
       ],
@@ -35580,7 +35753,7 @@
        "CUERNAVACA",
        "MZ-339-PL",
        1.0,
-       null,
+       0,
        null,
        null
       ],
@@ -35588,7 +35761,7 @@
        "CUERNAVACA",
        "MZ-339-RJ",
        102.0,
-       null,
+       0,
        null,
        null
       ],
@@ -35596,7 +35769,7 @@
        "CUERNAVACA",
        "MZ-381",
        7.0,
-       null,
+       0,
        null,
        null
       ],
@@ -35604,7 +35777,7 @@
        "CUERNAVACA",
        "MZ-382",
        1.0,
-       null,
+       0,
        null,
        null
       ],
@@ -35612,7 +35785,7 @@
        "CUERNAVACA",
        "MZ-474-NG-VR",
        1.0,
-       null,
+       0,
        null,
        null
       ],
@@ -35620,7 +35793,7 @@
        "CUERNAVACA",
        "MZ-532-AM-AZ",
        1.0,
-       null,
+       0,
        null,
        null
       ],
@@ -35628,7 +35801,7 @@
        "CUERNAVACA",
        "MZ-532-RJ-NJ",
        1.0,
-       null,
+       0,
        null,
        null
       ],
@@ -35636,7 +35809,7 @@
        "CUERNAVACA",
        "MZ-535",
        1.0,
-       null,
+       0,
        null,
        null
       ],
@@ -35644,7 +35817,7 @@
        "CUERNAVACA",
        "MZ-537",
        7.0,
-       null,
+       7,
        null,
        null
       ],
@@ -35652,7 +35825,7 @@
        "CUERNAVACA",
        "MZ-546-AM",
        9.0,
-       null,
+       9,
        null,
        null
       ],
@@ -35660,7 +35833,7 @@
        "CUERNAVACA",
        "MZ-546-NG",
        8.0,
-       null,
+       8,
        null,
        null
       ],
@@ -35668,7 +35841,7 @@
        "CUERNAVACA",
        "MZ-552-AZ",
        1.0,
-       null,
+       0,
        null,
        null
       ],
@@ -35676,7 +35849,7 @@
        "CUERNAVACA",
        "MZ-552-DR",
        1.0,
-       null,
+       0,
        null,
        null
       ],
@@ -35684,7 +35857,7 @@
        "CUERNAVACA",
        "MZ-552-RJ",
        1.0,
-       null,
+       0,
        null,
        null
       ],
@@ -35692,7 +35865,7 @@
        "CUERNAVACA",
        "MZ-556",
        3.0,
-       null,
+       3,
        null,
        null
       ],
@@ -35700,7 +35873,7 @@
        "CUERNAVACA",
        "MZ-566-MR",
        1.0,
-       null,
+       0,
        null,
        null
       ],
@@ -35708,7 +35881,7 @@
        "CUERNAVACA",
        "MZ-566-NG",
        2.0,
-       null,
+       0,
        null,
        null
       ],
@@ -35716,7 +35889,7 @@
        "CUERNAVACA",
        "MZ-684-RJ",
        1.0,
-       null,
+       0,
        null,
        null
       ],
@@ -35724,7 +35897,7 @@
        "CUERNAVACA",
        "MZ-69",
        44.0,
-       null,
+       44,
        null,
        null
       ],
@@ -35732,7 +35905,7 @@
        "CUERNAVACA",
        "MZ-705-AZ",
        2.0,
-       null,
+       2,
        null,
        null
       ],
@@ -35740,7 +35913,7 @@
        "CUERNAVACA",
        "MZ-705-DR",
        1.0,
-       null,
+       0,
        null,
        null
       ],
@@ -35748,7 +35921,7 @@
        "CUERNAVACA",
        "MZ-705-PL",
        1.0,
-       null,
+       0,
        null,
        null
       ],
@@ -35756,7 +35929,7 @@
        "CUERNAVACA",
        "MZ-749",
        3.0,
-       null,
+       3,
        null,
        null
       ],
@@ -35764,7 +35937,7 @@
        "CUERNAVACA",
        "MZ-765",
        33.0,
-       null,
+       35,
        null,
        null
       ],
@@ -35772,7 +35945,7 @@
        "CUERNAVACA",
        "MZ-800",
        14.0,
-       null,
+       14,
        null,
        null
       ],
@@ -35780,7 +35953,7 @@
        "CUERNAVACA",
        "MZ-832-VR",
        1.0,
-       null,
+       1,
        null,
        null
       ],
@@ -35788,7 +35961,7 @@
        "CUERNAVACA",
        "MZ-851",
        12.0,
-       null,
+       12,
        null,
        null
       ],
@@ -35796,7 +35969,7 @@
        "CUERNAVACA",
        "MZ-853A",
        1.0,
-       null,
+       0,
        null,
        null
       ],
@@ -35804,7 +35977,7 @@
        "CUERNAVACA",
        "MZ-910",
        2.0,
-       null,
+       2,
        null,
        null
       ],
@@ -35812,7 +35985,7 @@
        "CUERNAVACA",
        "MZ-918-RJ",
        1.0,
-       null,
+       1,
        null,
        null
       ],
@@ -35820,7 +35993,7 @@
        "CUERNAVACA",
        "MZ-927",
        2.0,
-       null,
+       0,
        null,
        null
       ],
@@ -35828,7 +36001,7 @@
        "CUERNAVACA",
        "MZ-944",
        3.0,
-       null,
+       0,
        null,
        null
       ],
@@ -36001,7 +36174,7 @@
        null
       ]
      ],
-     "nota": "mandado 16-dic 08:01 por WhatsApp (grupo 120363405261065483@g.us); archivos: C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363405261065483@g.us\\5-KINGMOTO-F_62_CUERNAVACA_16-12-2026_3EB05134D05C433FA971CC.xlsx; C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363405261065483@g.us\\5-KINGMOTO-F_62_EDOMEX_GRANDE-XG_16-12-2026_3EB03C9EDA00CA3FD6C6B1.xlsx; C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363405261065483@g.us\\5-KINGMOTO-F_62_EDOMEX_PEQ-MED_16-12-2026_3EB0ECD689FAF7459004E7.xlsx | 16-dic 10:02-10:04 Sofía Liu: tienen otros pedidos en surtido; si no alcanzan, se entregaría el 29-dic (confirmará). Del archivo EDOMEX GRANDE-XG (MZ-1169 1 pz): \"este pedido no tenemos el producto\"."
+     "nota": "mandado 16-dic 08:01 por WhatsApp (grupo 120363405261065483@g.us); archivos: C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363405261065483@g.us\\5-KINGMOTO-F_62_CUERNAVACA_16-12-2026_3EB05134D05C433FA971CC.xlsx; C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363405261065483@g.us\\5-KINGMOTO-F_62_EDOMEX_GRANDE-XG_16-12-2026_3EB03C9EDA00CA3FD6C6B1.xlsx; C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363405261065483@g.us\\5-KINGMOTO-F_62_EDOMEX_PEQ-MED_16-12-2026_3EB0ECD689FAF7459004E7.xlsx | 16-dic 10:02-10:04 Sofía Liu: tienen otros pedidos en surtido; si no alcanzan, se entregaría el 29-dic (confirmará). Del archivo EDOMEX GRANDE-XG (MZ-1169 1 pz): \"este pedido no tenemos el producto\". | 16-dic 17:11-17:12 Sofía Liu: mañana 17-dic entregan ambos pedidos (Cot. 30846 y Cot. 30942) para no dejar pendientes a enero; mandó 30942 (CVC p62, $33,787.00) y reenvió 30846."
     },
     "MOTO AZCAPOTZALCO": {
      "estado": "cotizado (3 de 3, 16-dic 13:11-13:12): C0543818 EM G-XG $13,775.93, C0543819 EM P-M $6,453.90, C0543820 CVC $4,864.38 (total $25,094.21); sin confirmar, para Angel (#57). Acuse enviado 13:25.",
@@ -73018,7 +73191,7 @@
        "fecha": "2026-12-09",
        "subtotal": 36742.96,
        "total": 42353.0,
-       "estado": "recibida (sin confirmar: alertas KINGMOTO abiertas y no pasa el cotejo; para Angel #42)",
+       "estado": "recibida (sin confirmar: alertas KINGMOTO abiertas y no pasa el cotejo; para Angel #42) | 16-dic 17:12 reenviada; entrega anunciada 17-dic.",
        "fuente": "WhatsApp PEDIDOS RACING - KINGMOTO, Sofía Liu 14-dic 12:19-12:21 (fechada 9-dic)",
        "original": "C:\\FXMOTO\\muestras\\facturas\\KINGMOTO\\COTIZACION_KINGMOTO_30846_CUERNAVACA_p61.pdf",
        "en_pagina": false,
@@ -74177,7 +74350,8 @@
      "nota": "9-dic 16:25: archivos y mensaje mandados por WhatsApp (grupo PEDIDOS del proveedor), autorizado por Angel 16:23. | 9-dic 16:36-16:46 Sofía Liu: CVC se entregaría el 17-dic; pasó los pedidos a surtido; pide el anexo/otro pedido a más tardar el lunes 14-dic para entregar todo el 17-dic. Angel contestó 16:40 (17-dic está bien, probable añadido la siguiente semana). Sin cotizaciones todavía. | 11-dic 17:15: sin cotización a los 2 días hábiles; se pidió en el grupo la cotización de los 3 archivos (CVC, EM G-XG, EM P-M).",
      "notas": [
       "14-dic 09:57: Sofía Liu dice que en un momento manda las cotizaciones; pregunta si habrá otro pedido (para Angel, #40).",
-      "14-dic 12:19-12:24: Sofía Liu mandó 30846 (CVC $42,353.00), 30847 (EM G-XG $275.00), 30848 (EM P-M $6,185.00) y reenvió 30637/30638 del pedido 60 (\"de EDO MEX ya son 4 pedidos\"); entrega prometida 17-dic. No confirmadas (alertas abiertas + cotejo): pasadas a Angel por la sesión WhatsApp (#42) y por el seguimiento. No se escribió al proveedor."
+      "14-dic 12:19-12:24: Sofía Liu mandó 30846 (CVC $42,353.00), 30847 (EM G-XG $275.00), 30848 (EM P-M $6,185.00) y reenvió 30637/30638 del pedido 60 (\"de EDO MEX ya son 4 pedidos\"); entrega prometida 17-dic. No confirmadas (alertas abiertas + cotejo): pasadas a Angel por la sesión WhatsApp (#42) y por el seguimiento. No se escribió al proveedor.",
+      "16-dic 17:12: Sofía Liu reenvió la 30846 (misma del 14-dic, $42,353.00) y anunció entrega mañana 17-dic junto con la 30942 (p62 CVC). Sigue sin confirmar (#42 de Angel)."
      ]
     },
     "MOTO AZCAPOTZALCO": {
@@ -75484,7 +75658,7 @@
      ]
     },
     "MRM": {
-     "estado": "proforma confirmada; EDOMEX PEQ-MED 455397 llegó completo 15-dic (FACT258662). CVC 455392 y EM G-XG 455395 por llegar.",
+     "estado": "proforma confirmada; EDOMEX PEQ-MED 455397 llegó completo 15-dic (FACT258662). EM G-XG 455395 llegó físicamente 16-dic 16:34 (falta recepción en la página). CVC 455392 por llegar.",
      "docs": [
       {
        "tipo": "OV",
@@ -76074,7 +76248,7 @@
        "fecha": "2026-12-10",
        "subtotal": 70455.88,
        "total": 81728.83,
-       "estado": "confirmada · 15-dic 04:21 dada de alta en llegadas como documento por llegar (commit 59233ca0, FACT258704/258747/258662); llegó por código pendiente hasta que llegue",
+       "estado": "confirmada · 15-dic 04:21 dada de alta en llegadas como documento por llegar (commit 59233ca0, FACT258704/258747/258662); llegó por código pendiente hasta que llegue | 16-dic 16:34 llegó físicamente a Izcalli (tarima con 28 cajas, foto del recibo EM; Sofía confirmó pedido 61); falta la recepción/factura en la página.",
        "confirmada": "10-dic 10:06 Angel en el grupo (\"Sí autorizo las OV 455392, 455395 y 455397. Las pagamos de contado\"); 11:19 pagó $170,587.02 (según bitácora de la sesión WhatsApp)",
        "fuente": "WhatsApp PEDIDOS Fxmoto MRM RODA (Moto Repuestos 10-dic 09:53); original C:\\FXMOTO\\muestras\\facturas\\MRM\\OV_MRM_455395_EDOMEX_GXG_p61.pdf",
        "en_pagina": true,
@@ -264803,7 +264977,7 @@
    "marca": "KINGMOTO",
    "tipo": "cotizaciones no pasan el cotejo; por confirmar (Angel)",
    "nivel": "alta",
-   "detalle": "Llegaron 14-dic 12:19-12:21: 30846 CVC (53 claves/478 pz de 89 códigos/518 pz, $42,353.00), 30847 EM G-XG (MZ-1536 1, $275.00; falta MZ-1169), 30848 EM P-M (4 de 19 códigos, 24 de 58 pz, $6,185.00). No cuadran: MZ-302 fuera del archivo (pedimos MZ-301), MZ-807 +16% ($243.60 vs $210), MZ-229 -6.7%, MZ-1137 -2.4%, MZ-499 -26%, colores distintos (MZ-2600 amarillo vs dorado; 764 naranja vs negro). Además hay alertas KINGMOTO abiertas, así que no se confirma desde el seguimiento. Sofía entrega el 17-dic junto con 30637/30638 (p60, ya confirmadas por Angel 9-dic) y pregunta si habrá añadido (#40). | 15-dic: 30847/30848 (EM) llegaron a Izcalli sin confirmar (registradas 19:10 en la plataforma); no están en la página. Revisar contra las fotos del recibo (MZ-1169 faltaba en 30847)."
+   "detalle": "16-dic 17:11: Sofía Liu anuncia entrega mañana 17-dic de 30846 (p61 CVC) y 30942 (p62 CVC, nueva) sin que estén confirmadas; Angel lo lleva (#42/#62). | Llegaron 14-dic 12:19-12:21: 30846 CVC (53 claves/478 pz de 89 códigos/518 pz, $42,353.00), 30847 EM G-XG (MZ-1536 1, $275.00; falta MZ-1169), 30848 EM P-M (4 de 19 códigos, 24 de 58 pz, $6,185.00). No cuadran: MZ-302 fuera del archivo (pedimos MZ-301), MZ-807 +16% ($243.60 vs $210), MZ-229 -6.7%, MZ-1137 -2.4%, MZ-499 -26%, colores distintos (MZ-2600 amarillo vs dorado; 764 naranja vs negro). Además hay alertas KINGMOTO abiertas, así que no se confirma desde el seguimiento. Sofía entrega el 17-dic junto con 30637/30638 (p60, ya confirmadas por Angel 9-dic) y pregunta si habrá añadido (#40). | 15-dic: 30847/30848 (EM) llegaron a Izcalli sin confirmar (registradas 19:10 en la plataforma); no están en la página. Revisar contra las fotos del recibo (MZ-1169 faltaba en 30847)."
   },
   {
    "pedido": "61",
@@ -264881,25 +265055,33 @@
    "tipo": "cotizaciones sin confirmar; piezas de más",
    "nivel": "media",
    "detalle": "Pedidos SAYTO 292037 (EM G-XG $30,970.65), 292039 (EM P-M $24,113.42), 292042 (CVC $65,131.24), Gmail 16-dic 14:58-15:02. Todos los códigos en su archivo, precios = lista nov. Piezas de más (disponible+backorder vs pedido; sin dato de empaque): VFCN13 20 vs 14, VFCN18 10 vs 5 (G-XG); LQSA07 12 vs 1 (P-M); CICN36 44 vs 42, LUCN84 8 vs 7, MECN07 5 vs 3, LUCN61 4 vs 1 en backorder (CVC). Backorder: G-XG 19 códigos/38 pz, P-M 13/37, CVC 37/138. No se confirmaron (alertas SAYTO abiertas); para Angel."
+  },
+  {
+   "pedido": "62",
+   "marca": "KINGMOTO",
+   "tipo": "cotización no pasa el cotejo; entrega anunciada sin confirmar",
+   "nivel": "alta",
+   "detalle": "30942 (16-dic, CVC por códigos, $33,787.00 c/IVA, 39 claves): MZ-302 fuera del archivo (pedimos MZ-301), MZ-131 6 vs 5, MZ-765 35 vs 33, MZ-1298 13 pz con colores que suman 19; 46 de 87 códigos sin cotizar (369 pz). Sofía Liu dice que la entregan mañana 17-dic junto con la 30846 (p61). No se confirmó ni se escribió al proveedor; para Angel (#62 de la sesión WhatsApp). Nota PARA CHAT ENVIOS 16-dic 17:30."
   }
  ],
  "ultima_corrida": {
-  "fecha": "2026-12-16T15:20",
-  "resultado": "completa (pedido 62: MRM 3 OV y SAYTO 3 cotizaciones leídas y cotejadas; nada confirmado)",
+  "fecha": "2026-12-16T17:30",
+  "resultado": "completa (KINGMOTO 30942 p62 CVC leída y cotejada; nada confirmado; sin mensajes a proveedores)",
   "revisado": [
-   "WhatsApp MCP desde 13:25: MRM 14:01-14:32 (OV 456305/456326/456321; chat de pedidos pidió corregir 456326; MRM cancela las 2 de EM); Marfery 13:22 Marko \"¿Los mando a surtir??\"; WINMEX 13:27 \"reporto pago con el área\"; ALESSIA, KINGMOTO, REFACOM, SAYTO, TMMP sin nuevos.",
-   "Gmail (conector) desde 13:20: SAYTO pedidos 292037/292039/292042 (14:58-15:02); Banco Azteca/Scotiabank movimientos (no de proveedores del pedido).",
+   "WhatsApp MCP desde 15:20: KINGMOTO 17:11-17:12 (entrega mañana de 30846 y 30942; PDFs 30942 nueva y 30846 reenviada); Marfery 16:06 (Marco propone juntar C0543820 con C0543658, #57 de Angel); ENTRADA EM 16:34 tarima MRM OV 455395 (p61 G-XG); ALESSIA, MRM, REFACOM, SAYTO, TMMP, WINMEX sin nuevos.",
+   "Gmail (conector) desde 15:20: nada de proveedores (SAYTO 292037/039/042 ya leídas; Scotiabank/Azteca movimientos).",
    "Portal ALESSIA: no se abrió.",
-   "Página (DATA panel): sin documentos nuevos del 61/62 (SAYTO 308951/308997/309008, ALESSIA 302041/302603/302131, ITALIKA 2601461, TMMP, MRM 455392/455395 por llegar)."
+   "Página (DATA panel, sin commits nuevos desde 15:18): sin documentos nuevos del 61/62."
   ],
   "hecho": [
-   "MRM 62: 3 OV con items, cotizado en lineas CVC y P-M; originales en C:\\FXMOTO\\muestras\\facturas\\MRM\\.",
-   "SAYTO 62: 3 cotizaciones con items/backorder, cotizado en lineas; originales en C:\\FXMOTO\\muestras\\facturas\\SAYTO\\.",
-   "Nota PARA CHAT ENVIOS en la bitácora 15:20."
+   "KINGMOTO 62: 30942 con items, cotizado en lineas CVC; original en C:\\FXMOTO\\muestras\\facturas\\KINGMOTO\\.",
+   "MRM 61: 455395 llegada física anotada.",
+   "Nota PARA CHAT ENVIOS en la bitácora 17:30."
   ],
   "no_hecho": [
-   "No se confirmó MRM (OV de EM en corrección; #59) ni SAYTO (alertas abiertas, piezas de más) ni Moto Azcapotzalco (#57).",
-   "No se mandaron mensajes a proveedores (acuse MRM ya lo hizo el chat de pedidos; SAYTO llegó por correo)."
+   "No se confirmó KINGMOTO (alertas abiertas, MZ-302 fuera del archivo, piezas de más); la sesión WhatsApp ya lo pasó a Angel (#42/#62).",
+   "No se mandó acuse a KINGMOTO: anunciaron entrega de cotizaciones sin confirmar y un acuse podría leerse como aceptación; queda para Angel.",
+   "Sin cambios en MRM/SAYTO/Moto Azcapotzalco 62 (siguen para Angel)."
   ]
  }
 }
