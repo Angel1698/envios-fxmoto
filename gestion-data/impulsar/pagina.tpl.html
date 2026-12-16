@@ -83,6 +83,16 @@ table.pt tr.pick{cursor:pointer}table.pt tr.pick:hover td{background:var(--blue-
 .empty{padding:28px;text-align:center;color:var(--fg2)}
 .more{display:flex;justify-content:center;padding:14px}
 .warnline{font-size:12.5px;color:var(--warn);margin-top:4px}
+.bita{background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:12px 16px;margin:0 0 14px}
+.bita summary{cursor:pointer;font-weight:700;font-size:17px}
+.bita .ac{border-top:1px solid var(--line);padding:10px 0;display:grid;grid-template-columns:64px minmax(0,1fr);gap:12px}
+.bita .ac img{width:64px;height:64px;object-fit:contain;background:#fff;border-radius:8px;border:1px solid var(--line)}
+.segui{margin-top:10px;border-top:1px dashed var(--line2);padding-top:8px}
+.segui h4{margin:0 0 6px;font-size:12px;text-transform:uppercase;letter-spacing:.5px;color:var(--fg2)}
+.segui textarea{width:100%;min-height:54px;border:1px solid var(--line2);border-radius:10px;background:var(--card);color:var(--fg);font:inherit;font-size:14px;padding:8px}
+.acl{font-size:13.5px;border-left:3px solid var(--blue);padding:4px 0 4px 10px;margin:6px 0}
+.acl .f{color:var(--fg2);font-size:12.5px}
+.up{color:var(--ok);font-weight:700}.down{color:var(--bad);font-weight:700}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style></head><body>
 __BRANDBAR__
@@ -96,6 +106,7 @@ __BRANDBAR__
   <h1>Impulsar ventas y stock antiguo</h1>
   <div class="src" id="src">Cargando…</div>
   <div id="notes"></div>
+  <details class="bita" id="bita" open><summary>Bitácora de acciones y seguimiento</summary><div id="bitab"><div class="res">Cargando…</div></div></details>
   <div class="tiles" id="tiles"></div>
   <div class="bar">
     <input type="search" id="q" placeholder="Buscar título, MLM, Código ML o SKU" aria-label="Buscar">
@@ -114,13 +125,13 @@ __BRANDBAR__
 <script src="fxsync.js"></script>
 <script>
 const DATA_URL='gestion-data/impulsar/impulsar.json?v=__V__';
-const KEY='fx-imp-precios';
+const KEY='fx-imp-precios',KEYA='fx-imp-acciones';
 const $=s=>document.querySelector(s),esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const fmt=n=>Number(n||0).toLocaleString('es-MX'),money=n=>n==null?'—':'$'+Number(n).toLocaleString('es-MX',{minimumFractionDigits:0,maximumFractionDigits:2});
 const pct=x=>x==null?'—':(x*100).toFixed(1)+'%';
 const LSg=(k,d)=>{try{const v=localStorage.getItem(k);return v==null?d:v}catch(e){return d}},LSs=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
 const HAS=!!window.FXS&&/^https:/.test(window.FX_SYNC_URL||'');
-let D=null,ROWS=[],DEC={},tile='',shown=60,me=LSg('fx-who','');
+let D=null,ROWS=[],DEC={},ACC={},HM={},tile='',shown=60,me=LSg('fx-who','');
 const IMG=u=>u?(/^https?:/.test(u)?u:'https://http2.mlstatic.com/'+u):'';
 const mlUrl=m=>m?'https://articulo.mercadolibre.com.mx/'+m.replace(/^MLM/,'MLM-'):'#';
 
@@ -130,6 +141,40 @@ function CR(r,p){ const k=D.info.parametros; return r.costo+p*k.gastos_fijos }
 function ucls(u){return u==null?'':u<0?'neg':u<0.06?'low':'pos'}
 
 function readDEC(){DEC=HAS?(FXS.get(KEY)||{}):JSON.parse(LSg(KEY,'{}'));render(false)}
+function readACC(quiet){ACC=HAS?(FXS.get(KEYA)||{}):JSON.parse(LSg(KEYA,'{}'));bitacora();if(!quiet)render(false)}
+function saveACC(id,obj){ if(HAS){const o=FXS.get(KEYA)||{};if(obj)o[id]=obj;else delete o[id];FXS.set(KEYA,o)} else {const o=JSON.parse(LSg(KEYA,'{}'));if(obj)o[id]=obj;else delete o[id];LSs(KEYA,JSON.stringify(o))} readACC() }
+const hoyMX=()=>new Date(Date.now()-6*36e5).toISOString().slice(0,16).replace('T',' ');
+const dia=f=>f?f.slice(0,10).split('-').reverse().join('/'):'';
+function accDe(m){return Object.entries(ACC).filter(([i,a])=>a&&(a.fila===m||(a.mlms||[]).includes(m))).sort((x,y)=>(y[1].fecha||'').localeCompare(x[1].fecha||''))}
+// Lecturas con métricas: [fecha, precio, ventas7, visitas7, full, ventas7 anterior]
+function lect(m){return (HM[m]&&HM[m].hist)||[]}
+function antesDe(m,f){const h=lect(m).filter(y=>y[2]!=null);let b=null;for(const y of h){if(y[0]<=f)b=y}if(b)return [b,false];const d=h.find(y=>y[0]>f&&y[0]<=addDias(f,1));return d?[d,true]:[null,false]}
+function addDias(f,n){const d=new Date(f.replace(' ','T')+':00Z');d.setUTCDate(d.getUTCDate()+n);return d.toISOString().slice(0,16).replace('T',' ')}
+function ultima(m){const h=lect(m).filter(y=>y[2]!=null);return h[h.length-1]||null}
+function precioEn(m,f){let p=null;for(const y of lect(m)){if(y[0]<=f&&y[1]!=null)p=y[1]}return p}
+function diasDesde(f){return Math.floor((new Date(hoyMX().replace(' ','T')+':00Z')-new Date(f.replace(' ','T')+':00Z'))/864e5)}
+function flecha(a,b){if(a==null||b==null)return '';return b>a?'<span class="up">▲</span>':b<a?'<span class="down">▼</span>':'='}
+function medir(mlms,f){ // ventas 7 días antes de la acción vs hoy, por publicación y total
+  let A=0,B=0,okA=false,okB=false,mismo=false;const filas=mlms.map(m=>{const [a,ms]=antesDe(m,f),u=ultima(m);if(ms)mismo=true;
+    if(a){A+=a[2];okA=true}if(u&&u[0]>f){B+=u[2];okB=true}
+    const pu=u?u[1]:null,pa=precioEn(m,f)??(lect(m)[0]||[])[1];
+    return `<tr><td class="mono">${esc(m)}</td><td>${money(pa)} → ${money(pu)}</td><td>${a?fmt(a[2]):'—'} → ${u&&u[0]>f?fmt(u[2]):'—'} ${a&&u&&u[0]>f?flecha(a[2],u[2]):''}</td><td>${u?fmt(u[3]):'—'}</td></tr>`}).join('');
+  const d=diasDesde(f);
+  return `<table class="pt" style="margin-top:6px"><thead><tr><th>Publicación</th><th>Precio entonces → hoy</th><th>Ventas 7 días antes → hoy</th><th>Visitas 7 d</th></tr></thead><tbody>${filas}
+    <tr class="tot"><td><b>Total</b></td><td></td><td><b>${okA?fmt(A):'—'} → ${okB?fmt(B):'—'} ${okA&&okB?flecha(A,B):''}</b></td><td></td></tr></tbody></table>
+    <div class="res">${d} día${d===1?'':'s'} desde la acción${d<7?' · la comparación queda completa a los 7 días':''}${mismo?' · “antes” = lectura del mismo día de la acción (cubre los 7 días previos)':''}${!okB?' · falta la primera lectura después de la acción (se hace cada noche)':''}</div>`}
+function bitacora(){
+  if(!D)return;const E=Object.entries(ACC).filter(([i,a])=>a).sort((x,y)=>(y[1].fecha||'').localeCompare(x[1].fecha||''));
+  let h='';
+  h+=E.length?E.map(([i,a])=>{const x=HM[a.fila]||{};return `<div class="ac"><img src="${esc(IMG(x.img))}" alt="" loading="lazy" onerror="this.style.visibility='hidden'"><div>
+    <div><b>${esc(dia(a.fecha))} ${esc((a.fecha||'').slice(11,16))}</b> · ${esc(a.quien||'')} · <a href="#" data-ir="${esc(a.fila)}">${esc((x.titulo||a.fila||'').slice(0,90))}</a></div>
+    <div style="margin:4px 0">${esc(a.accion)}</div>${medir([...new Set([a.fila,...(a.mlms||[])])].filter(m=>HM[m]),a.fecha)}</div></div>`}).join(''):'<div class="res">Todavía no hay acciones registradas. Se registran desde cada producto (“Registrar acción”).</div>';
+  const C=(D.info.cambios||[]);
+  h+=`<details style="margin-top:10px"><summary>Cambios de precio detectados en las lecturas diarias (${fmt(C.length)})</summary>`+(C.length?`<table class="pt" style="margin-top:6px"><thead><tr><th>Detectado</th><th>Publicación</th><th>Precio</th><th>Ventas 7 días antes → hoy</th></tr></thead><tbody>${C.slice(0,200).map(c=>{const [a]=antesDe(c.mlm,addDias(c.fecha,-1)),u=ultima(c.mlm);return `<tr><td>${esc(dia(c.fecha))}</td><td><a href="#" data-ir="${esc(c.fila)}" class="mono">${esc(c.mlm)}</a> ${esc(c.titulo)}</td><td>${money(c.de)} → ${money(c.a)} ${flecha(c.de,c.a)}</td><td>${a?fmt(a[2]):'—'} → ${u?fmt(u[2]):'—'}</td></tr>`}).join('')}</tbody></table>`:'<div class="res">Sin cambios detectados todavía. Cada noche se leen los precios en Mercado Libre y aquí aparece cualquier cambio, aunque no se haya registrado como acción.</div>')+'</details>';
+  const L=D.info.lecturas||[];h+=`<div class="res" style="margin-top:8px">Lecturas diarias de precios y ventas: ${L.length?esc(L.slice(-5).map(dia).join(', ')):'ninguna todavía'}</div>`;
+  $('#bitab').innerHTML=h;
+  $('#bitab').querySelectorAll('[data-ir]').forEach(a=>a.onclick=e=>{e.preventDefault();$('#q').value=a.dataset.ir;tile='';shown=60;render(true);document.getElementById('list').scrollIntoView()});
+}
 function saveDEC(mlm,obj){ if(HAS){const o=FXS.get(KEY)||{};if(obj)o[mlm]=obj;else delete o[mlm];FXS.set(KEY,o)} else {const o=JSON.parse(LSg(KEY,'{}'));if(obj)o[mlm]=obj;else delete o[mlm];LSs(KEY,JSON.stringify(o))} readDEC() }
 function askMe(){const n=prompt('Tu nombre (queda en cada precio que marques):',me||'');if(n!=null&&n.trim()){me=n.trim();LSs('fx-who',me);$('#me').textContent=me}}
 
@@ -146,8 +191,9 @@ function init(){
   $('#me').textContent=me||'Quién soy';$('#me').onclick=askMe;
   ['#q','#fbod','#ford'].forEach(s=>$(s).addEventListener('input',()=>{shown=60;render(true)}));
   $('#csv').onclick=csv;
-  if(HAS)FXS.on(KEY,readDEC);
-  readDEC();
+  ROWS.forEach(r=>{HM[r.mlm]={hist:r.hist||[],titulo:r.titulo,img:r.img,fila:r.mlm};(r.hermanas||[]).forEach(h=>{if(!HM[h.mlm])HM[h.mlm]={hist:h.hist||[],titulo:h.titulo,img:h.img,fila:r.mlm}})});
+  if(HAS){FXS.on(KEY,readDEC);FXS.on(KEYA,readACC)}
+  readACC(true);readDEC();
 }
 
 function cobroDias(){const c=D.info.cargos[2];if(!c)return null;return Math.round((new Date(c+'T12:00:00')-new Date())/864e5)}
@@ -158,7 +204,7 @@ function tiles(){
   const T=[['csa',fmt(csa.length),`Con cargo por stock antiguo · ${money(cargo)} el ${esc(D.info.cargos[2]||'')}${dias!=null?' ('+dias+' días)':''}`],
     ['piv',fmt(piv.length),'Solo impulsar ventas'],['sug',fmt(ROWS.filter(r=>r.sugerido).length),'Con precio sugerido'],
     ['pen',fmt(ROWS.filter(r=>!DEC[r.mlm]&&r.pc!=null).length),'Sin decidir'],['dec',fmt(dec.length),'Decididos (así va a quedar)'],
-    ['neg',fmt(neg.length),'Ya pierden dinero hoy'],['sinc',fmt(sinc.length),'Sin costo (revisar piezas o lista)'],['her',fmt(ROWS.filter(r=>(r.hermanas||[]).some(h=>h.precio!=null&&r.precio&&h.precio<r.precio)).length),'Tienen otra publicación tuya más barata']];
+    ['neg',fmt(neg.length),'Ya pierden dinero hoy'],['sinc',fmt(sinc.length),'Sin costo (revisar piezas o lista)'],['acc',fmt(ROWS.filter(r=>accDe(r.mlm).length).length),'Con acciones registradas'],['her',fmt(ROWS.filter(r=>(r.hermanas||[]).some(h=>h.precio!=null&&r.precio&&h.precio<r.precio)).length),'Tienen otra publicación tuya más barata']];
   $('#tiles').innerHTML=T.map(([k,v,l])=>`<button class="tile" data-t="${k}" aria-pressed="${tile===k}"><div class="v">${v}</div><div class="l">${l}</div></button>`).join('');
   $('#tiles').querySelectorAll('.tile').forEach(b=>b.onclick=()=>{tile=tile===b.dataset.t?'':b.dataset.t;shown=60;render(true)});
 }
@@ -173,6 +219,7 @@ function filtered(){
     if(tile==='dec'&&!DEC[r.mlm])return false;
     if(tile==='neg'&&!(r.util!=null&&r.util<0))return false;
     if(tile==='sinc'&&r.costo!=null)return false;
+    if(tile==='acc'&&!accDe(r.mlm).length)return false;
     if(tile==='her'&&!(r.hermanas||[]).some(h=>h.precio!=null&&r.precio&&h.precio<r.precio))return false;
     if(q&&!(`${r.titulo} ${r.mlm} ${r.cml} ${r.sku}`.toLowerCase().includes(q)))return false;
     return true});
@@ -181,7 +228,7 @@ function filtered(){
   return a;
 }
 function render(scroll){
-  if(!D)return; tiles(); const a=filtered();
+  if(!D)return; tiles(); bitacora(); const a=filtered();
   $('#list').innerHTML=a.length?a.slice(0,shown).map(card).join(''):'<div class="empty">No hay productos con ese filtro.</div>';
   $('#more').innerHTML=a.length>shown?`<button class="btn" id="mas">Ver ${Math.min(60,a.length-shown)} más (${fmt(a.length-shown)} restantes)</button>`:'';
   if($('#mas'))$('#mas').onclick=()=>{shown+=60;render(false)};
@@ -203,7 +250,7 @@ function card(r){
     <span>Costo</span><b>${r.costo!=null?money(r.costo):'<span class="pill p-bad">Sin costo</span>'}</b>
     ${r.piezas&&r.piezas.length?`<span>Piezas</span><span class="mono">${r.piezas.map(p=>esc(p[0])+' '+esc(p[1])+(p[2]!=1?' ×'+p[2]:'')).join(' · ')}</span>`:''}
     ${r.falta&&r.falta.length?`<span>Falta</span><span style="color:var(--bad)">${esc(r.falta.join('; '))}</span>`:''}
-    </div><div class="res" style="margin-top:6px">${esc(r.motivo||'')}</div></div>`;
+    </div><div class="res" style="margin-top:6px">${esc(r.motivo||'')}</div>${segui(r)}</div>`;
   let mid='<div class="prices">';
   if(!r.precio||r.pc==null){mid+=`<div class="empty" style="padding:10px">${r.precio?'Precio '+money(r.precio)+'. '+esc(r.aviso_ml||''):'Sin precio leído en Mercado Libre (puede estar en otra cuenta, pausada o eliminada).'}</div>`}
   else{
@@ -253,7 +300,21 @@ function card(r){
   der+='</div>';
   return `<article class="item${d?' done':''}"><img class="ph" loading="lazy" src="${esc(IMG(r.img))}" alt="" onerror="this.style.visibility='hidden'">${izq}${mid}${der}</article>`;
 }
+function segui(r){
+  const u=ultima(r.mlm),A=accDe(r.mlm),ch=[];let prev=null;
+  for(const y of lect(r.mlm)){if(y[1]==null)continue;if(prev!=null&&Math.abs(y[1]-prev)>=0.01)ch.push(`${dia(y[0])}: ${money(prev)} → ${money(y[1])}`);prev=y[1]}
+  let h='<div class="segui"><h4>Seguimiento</h4>';
+  if(u)h+=`<div class="res">Últimos 7 días (${esc(dia(u[0]))}): <b>${fmt(u[2])}</b> ventas${u[5]!=null?' (semana anterior '+fmt(u[5])+' '+flecha(u[5],u[2])+')':''} · ${fmt(u[3])} visitas</div>`;
+  else h+='<div class="res">Ventas de 7 días: se leen cada noche.</div>';
+  if(ch.length)h+=`<div class="res">Cambios de precio: ${ch.map(esc).join(' · ')}</div>`;
+  h+=A.map(([i,a])=>`<div class="acl"><div class="f">${esc(dia(a.fecha))} ${esc((a.fecha||'').slice(11,16))} · ${esc(a.quien||'')} <button class="btn sm" style="height:24px" data-delac="${esc(i)}">Quitar</button></div>${esc(a.accion)}${medir([...new Set([a.fila,...(a.mlms||[])])].filter(m=>HM[m]),a.fecha)}</div>`).join('');
+  h+=`<textarea data-acin="${esc(r.mlm)}" placeholder="Acción que se tomó (qué se cambió y por qué)" aria-label="Acción que se tomó"></textarea><div class="prop" style="margin-top:4px"><button class="btn sm" data-acok="${esc(r.mlm)}">Registrar acción</button></div></div>`;
+  return h}
 function bind(){
+  document.querySelectorAll('[data-acok]').forEach(b=>b.onclick=()=>{const m=b.dataset.acok,ta=document.querySelector(`textarea[data-acin="${m}"]`),tx=(ta&&ta.value||'').trim();
+    if(!tx){ta&&ta.focus();return}if(!me)askMe();if(!me)return;const r=ROWS.find(x=>x.mlm===m);
+    saveACC('a'+Date.now().toString(36),{fecha:hoyMX(),fila:m,mlms:[m,...(r.hermanas||[]).map(h=>h.mlm)],accion:tx,quien:me,tipo:'nota'})});
+  document.querySelectorAll('[data-delac]').forEach(b=>b.onclick=()=>{if(confirm('¿Quitar esta acción de la bitácora?'))saveACC(b.dataset.delac,null)});
   document.querySelectorAll('input[data-in]').forEach(inp=>{const f=()=>{const r=ROWS.find(x=>x.mlm===inp.dataset.in);const p=parseFloat(inp.value);const o=document.querySelector(`[data-out="${inp.dataset.in}"]`);
     if(!p||!r){o.textContent='';return}const u=U(r,p);o.innerHTML=`Utilidad <b class="u ${ucls(u)}">${pct(u)}</b> · recibes <b>${money(REC(r,p))}</b> · costo real <b>${money(CR(r,p))}</b> · ganancia <b>${money(REC(r,p)-CR(r,p))}</b>${p<D.info.parametros.umbral_envio&&r.precio>=D.info.parametros.umbral_envio?' · <span style="color:var(--warn)">abajo de $'+D.info.parametros.umbral_envio+', el envío cambia</span>':''}${r.costo&&p<r.costo?' · <span style="color:var(--bad)">abajo del costo: requiere Dirección</span>':''}`};
     inp.addEventListener('input',f);f()});

@@ -31,9 +31,11 @@
       const ri = L.findIndex((s, x) => x >= j && /^\$\s?-?[\d,.]+$/.test(s));
       const recibes = ri >= 0 ? num(L[ri]) : null;
       let vis7 = null, ven7 = null, conv7 = null, vis7a = null, ven7a = null;
-      if (ri >= 0 && /^\d[\d,]*$/.test(L[ri + 1] || '') && /^\d[\d,]*$/.test(L[ri + 2] || '')) { vis7 = num(L[ri + 1]); ven7 = num(L[ri + 2]); conv7 = L[ri + 3]; }
+      const met = s => /^-$/.test(s || '') ? 0 : (/^\d[\d,]*$/.test(s || '') ? num(s) : null);   // "-" = 0
+      const tieneMet = row.innerText.includes('Comparado con el periodo');
+      if (ri >= 0 && tieneMet && met(L[ri + 1]) != null && met(L[ri + 2]) != null) { vis7 = met(L[ri + 1]); ven7 = met(L[ri + 2]); conv7 = L[ri + 3]; }
       const vi = L.indexOf('Visitas'), vv = L.indexOf('Ventas');
-      if (vi > 0) vis7a = num(L[vi + 1]); if (vv > 0) ven7a = num(L[vv + 1]);
+      if (vi > 0) vis7a = met(L[vi + 1]); if (vv > 0) ven7a = met(L[vv + 1]);
       const pausada = /Reactivar publicaci|Pausada|Inactiva/i.test(row.innerText) && !/Pausar publicaci/.test(row.innerText);
       out[mlm] = { titulo, full, precio, lista, promo, tipo, comision: pagas[0] ?? null, envio: pagas[1] ?? null, envio_txt,
                    recibes, cat: '', vis7, ven7, conv7, vis7a, ven7a, pausada };
@@ -56,8 +58,9 @@
         const n = d.querySelectorAll('.sll-list-grid-row__main-row').length;
         if (n >= Math.min(ids.length, 25) || (t > 8 && n) || (t > 14 && /No encontramos|0 publicaciones/.test(d.body.innerText))) break;
       }
+      await espera(4000);   // que termine de cargar antes de recorrer
       const d = f.contentDocument, w = f.contentWindow;
-      for (let y = 0; y < d.body.scrollHeight; y += 500) { w.scrollTo(0, y); await espera(700); }
+      for (let y = 0; y < d.body.scrollHeight; y += 400) { w.scrollTo(0, y); await espera(800); }
       await espera(2000);
       for (const row of d.querySelectorAll('.sll-list-grid-row__main-row'))   // segunda pasada a las que no cargaron métricas
         if (!/Comparado con el periodo/.test(row.innerText)) { row.scrollIntoView(); await espera(1500); }
@@ -74,7 +77,7 @@
   window.__LECTOR = async function (ids, opts) {
     opts = opts || {}; const T = opts.lote || 25;
     const fecha = new Date(Date.now() - 6 * 3600e3).toISOString().slice(0, 16).replace('T', ' ');  // fecha y hora de México
-    const P = {}; window.__LEC = { total: ids.length, hechos: 0, faltan: [], fecha };
+    const P = {}; window.__LEC = { total: ids.length, hechos: 0, faltan: [], fecha, P };
     for (let a = 0; a < ids.length; a += T) {
       const g = ids.slice(a, a + T); let r = await lote(g);
       const falt = g.filter(x => !r[x]);
@@ -85,10 +88,12 @@
     }
     const leido = new Date().toISOString(), keys = Object.keys(P);
     if (opts.guardar !== false) {
-      const det = [], com = [];
-      for (let a = 0, n = 0; a < keys.length; a += 250, n++) {
-        const p = {}; keys.slice(a, a + 250).forEach(m => { const x = Object.assign({}, P[m]); delete x.titulo_full; p[m] = x; });
+      const det = [], com = [];   // la hoja acepta ~50 mil caracteres por celda: 120 detalles o 250 compactos por celda
+      for (let a = 0, n = 0; a < keys.length; a += 120, n++) {
+        const p = {}; keys.slice(a, a + 120).forEach(m => { p[m] = P[m]; });
         det.push(['n' + n, { leido, p }]);
+      }
+      for (let a = 0, n = 0; a < keys.length; a += 250, n++) {
         const c = {}; keys.slice(a, a + 250).forEach(m => { const x = P[m]; c[m] = [x.precio, x.ven7, x.vis7, num(x.full), x.lista, x.ven7a]; });
         com.push(['d' + fecha.replace(/\D/g, '') + '-' + n, { fecha, c }]);
       }

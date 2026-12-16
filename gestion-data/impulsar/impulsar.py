@@ -274,6 +274,24 @@ def cmd_armar():
     PLF = sorted(glob.glob(os.path.join(HERE, 'planificacion*.json')))
     PLAN = L(PLF[-1]) if PLF else {}
     cobro = datetime.date.fromisoformat(info['cargos'][2]) if info['cargos'][2] else None
+    HI = L(os.path.join(HERE, 'historial.json')) if os.path.exists(os.path.join(HERE, 'historial.json')) else {}
+    def hist(m):
+        """Lecturas diarias de la publicación: [fecha, precio, ventas 7 días, visitas 7 días, full, ventas 7 días del periodo anterior]. Se dejan los cambios
+        de precio y las últimas 45 lecturas (para medir ventas antes y después de cada cambio)."""
+        h = HI.get(m) or []; out_h = []; prev = None
+        for q, y in enumerate(h):
+            y = (y + [None] * 7)[:7]
+            if y[1] != prev or q >= len(h) - 45: out_h.append([y[0], y[1], y[2], y[3], y[4], y[6]])
+            prev = y[1]
+        return out_h
+    def cambios(m):
+        h = HI.get(m) or []; c = []; prev = None
+        for y in h:
+            if y[1] is None: continue
+            if prev is not None and abs(y[1] - prev[1]) >= 0.01: c.append([y[0], prev[1], y[1]])
+            prev = y
+        return c
+    CAMB = []
     out = []
     for cml, b in B['rows'].items():
         cst, det, falt = costo(cml, PZ, LP, REN)
@@ -299,7 +317,11 @@ def cmd_armar():
                     pl = PLAN.get(hc, [None, None])
                     her.append({'mlm': hm, 'cml': hc, 'titulo': (hp.get('titulo') or PZ[hc][0])[:90], 'precio': hp.get('precio'),
                                 'full': pl[1], 'v30': pl[0], 'cat': hp.get('cat'), 'img': PZ[hc][7] if PZ.get(hc) else ''})
+            for h in her: h['hist'] = hist(h['mlm'])
             r['hermanas'] = sorted(her, key=lambda x: (x['precio'] is None, x['precio'] or 0))
+            r['hist'] = hist(mlm)
+            for m2 in [mlm] + [h['mlm'] for h in her]:
+                for f, de, a in cambios(m2): CAMB.append({'fecha': f, 'mlm': m2, 'fila': mlm, 'titulo': r['titulo'][:80], 'de': de, 'a': a})
             if p: r['cat'] = p.get('cat')
             if p and p.get('incompleto'):
                 r.update({'precio': p.get('precio'), 'lista': p.get('lista'), 'promo': p.get('promo'), 'full': p.get('full'),
@@ -326,6 +348,11 @@ def cmd_armar():
     out.sort(key=lambda r: (0 if 'csa' in r['cats'] else 1, -(r['cargo'] or 0), -(r['u_imp'] or 0)))
     info['armado'] = datetime.datetime.now().isoformat(timespec='minutes'); info['precios_leidos'] = PR.get('leido')
     info['parametros'] = PAR['ml']
+    vistos = set(); info['cambios'] = []
+    for c in sorted(CAMB, key=lambda c: c['fecha'], reverse=True):
+        if (c['mlm'], c['fecha']) in vistos: continue
+        vistos.add((c['mlm'], c['fecha'])); info['cambios'].append(c)
+    info['lecturas'] = sorted({y[0] for h in HI.values() for y in h})[-60:]
     W('impulsar.json', {'info': info, 'rows': out})
     con = sum(1 for r in out if r.get('precio')); sc = sum(1 for r in out if r['costo'] is None)
     print(f'{len(out)} publicaciones · {con} con precio leído de ML · {sc} sin costo')
@@ -343,6 +370,22 @@ def cmd_traer():
             for c in x.get('full', []) + x.get('nofull', []) + x.get('own', []):
                 if c.get('u', '').startswith('/'): c['u'] = 'https://www.mercadolibre.com.mx' + c['u']
         if C2: W(archivo, C2)
+    # Historial diario (lector_ml.js): fx-imp-diario {fecha, c: {mlm: [precio, ventas7, visitas7, full, lista, ventas7_ant]}}
+    with urllib.request.urlopen(gm_rgp._url() + '?since=0&keys=fx-imp-diario,fx-imp-acciones', timeout=180) as r: jd = json.load(r)
+    HB = L(os.path.join(HERE, 'historial_base.json')) if os.path.exists(os.path.join(HERE, 'historial_base.json')) else {}
+    HI = {m: [list(x) for x in v] for m, v in HB.items()}; AC = {}
+    for _, k, i, v, _d in jd.get('ch', []):
+        if k == 'fx-imp-acciones':
+            if v: AC[i] = json.loads(v)
+            else: AC.pop(i, None)
+            continue
+        if not v or k != 'fx-imp-diario': continue
+        o = json.loads(v); f = o['fecha']
+        for m, x in o['c'].items():
+            h = HI.setdefault(m, [])
+            h[:] = [y for y in h if y[0] != f] + [[f] + x]
+    for h in HI.values(): h.sort(key=lambda y: y[0])
+    W('historial.json', HI); W('acciones.json', AC)
     P = {}; C = {}; leido = None
     for _, k, i, v, _d in j.get('ch', []):
         if not v: continue
@@ -354,6 +397,7 @@ def cmd_traer():
         for c in x.get('full', []) + x.get('nofull', []) + x.get('own', []):
             if c.get('u', '').startswith('/'): c['u'] = 'https://www.mercadolibre.com.mx' + c['u']
     if C: W('competencia.json', C)
+    print(f'historial {len(HI)} publicaciones · acciones {len(AC)}')
     print(f'precios {sum(1 for v in P.values() if v)} · competencia {len(C)} ({sum(1 for v in C.values() if v.get("full"))} con Full)')
 
 PAGINA = 'impulsar-7a3e5c.html'
