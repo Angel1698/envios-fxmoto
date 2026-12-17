@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T13:15",
+ "actualizado": "2026-12-17T15:13",
  "reglas": "Ver SEGUIMIENTO.md",
  "pedidos": {
   "62": {
@@ -50622,25 +50622,29 @@
      "nota": "archivos en C:\\FXMOTO\\muestras\\pd\\62 POR MARCA\\ (CUERNAVACA 265 pz, EDOMEX 46 pz según pedido.json); al 16-dic 09:20 sin aviso de solicitud en el correo"
     },
     "KINGMOTO": {
-     "estado": "CVC 30942 confirmada (entrega anunciada 17-dic; colores aclarados 09:36); EM G-XG sin producto (MZ-1169); EM P-M sin cotización (pedida por Angel 08:00; vence 18-dic)",
+     "estado": "CVC 30942 llegó a Cuernavaca 17-dic (corregida $32,912.00; sin factura; falta autorizar la llegada; no está en la página); EM G-XG sin producto (MZ-1169); EM P-M sin cotización (pedida por Angel 16-dic 08:00; vence 18-dic)",
      "docs": [
       {
        "tipo": "cotización",
        "numero": "30942",
        "archivo": "CUERNAVACA",
        "fecha": "2026-12-16",
-       "subtotal": 29126.69,
-       "total": 33787.0,
-       "estado": "confirmada por Angel 17-dic 08:00 (entrega 17-dic). Colores aclarados por Sofía Liu 09:36-09:38: MZ-2600 \"es lo mismo dorado que amarillo\"; MZ-1298 \"no hay rojo\", fue error al corregir colores, la cantidad (13) es correcta; \"se va a revisar\". Revisar colores al llegar.",
-       "fuente": "WhatsApp PEDIDOS RACING - KINGMOTO, Sofía Liu 16-dic 17:12",
-       "original": "C:\\FXMOTO\\muestras\\facturas\\KINGMOTO\\COTIZACION_KINGMOTO_30942_CUERNAVACA_p62.pdf",
+       "subtotal": 28372.38,
+       "total": 32912.0,
+       "estado": "llegó a Cuernavaca 17-dic (Yuri la registró 15:02 con el monto viejo $33,787, 43 claves/431 pz; falta autorizar); corregida 17-dic 14:42 a $32,912.00; sin factura; no está en la página. Antes: confirmada por Angel 17-dic 08:00 (entrega 17-dic). Colores aclarados por Sofía Liu 09:36-09:38: MZ-2600 \"es lo mismo dorado que amarillo\"; MZ-1298 \"no hay rojo\", fue error al corregir colores, la cantidad (13) es correcta; \"se va a revisar\". Revisar colores al llegar.",
+       "fuente": "WhatsApp PEDIDOS RACING - KINGMOTO, Sofía Liu 16-dic 17:12 | corregida: WhatsApp Sofía Liu 17-dic 14:42 (Cotización_30942 Cuerna 2.pdf)",
+       "original": "C:\\FXMOTO\\muestras\\facturas\\KINGMOTO\\COTIZACION_KINGMOTO_30942_CUERNAVACA_p62_corregida.pdf",
        "en_pagina": false,
-       "llego": false,
-       "cotejo": "NO confirmada (alertas KINGMOTO abiertas; Angel la lleva en #62 de la sesión WhatsApp). Bodega: el PDF no trae domicilio, pero sus 39 claves y los colores coinciden con el archivo 5-KINGMOTO-F 62 CUERNAVACA (ninguna con EM). Cotejo: 41 de 87 códigos del archivo cotizados; MZ-302 marcha FT150 negro 5 pz ($214 c/IVA) fuera del archivo (pedimos MZ-301, igual que en la 30846); MZ-131 6 vs 5 y MZ-765 35 vs 33 (de más); MZ-1298 dice 13 pz pero los colores suman 19 (2 naranja, 11 negro, 6 rojo = lo pedido en NJ/NG/RJ; AZ 10 y VR 3 sin cotizar) y el importe es de 13 ($4,034.48): inconsistencia del documento; precios = lista nov. (MZ-1543 -3.5% y MZ-765 -16.7%, más baratos). Sin cotizar 46 códigos/369 pz (MZ-1703 aceite 81, MZ-339-RJ 102, MZ-2143 44, MZ-2600-DR 35, MZ-170-RJ 22, etc.; detalle en lineas).",
+       "llego": true,
+       "cotejo": "NO confirmada (alertas KINGMOTO abiertas; Angel la lleva en #62 de la sesión WhatsApp). Bodega: el PDF no trae domicilio, pero sus 39 claves y los colores coinciden con el archivo 5-KINGMOTO-F 62 CUERNAVACA (ninguna con EM). Cotejo: 41 de 87 códigos del archivo cotizados; MZ-302 marcha FT150 negro 5 pz ($214 c/IVA) fuera del archivo (pedimos MZ-301, igual que en la 30846); MZ-131 6 vs 5 y MZ-765 35 vs 33 (de más); MZ-1298 dice 13 pz pero los colores suman 19 (2 naranja, 11 negro, 6 rojo = lo pedido en NJ/NG/RJ; AZ 10 y VR 3 sin cotizar) y el importe es de 13 ($4,034.48): inconsistencia del documento; precios = lista nov. (MZ-1543 -3.5% y MZ-765 -16.7%, más baratos). Sin cotizar 46 códigos/369 pz (MZ-1703 aceite 81, MZ-339-RJ 102, MZ-2143 44, MZ-2600-DR 35, MZ-170-RJ 22, etc.; detalle en lineas). | Corregida 17-dic: 43 claves/406 pz, subtotal $28,372.38 + IVA $4,539.62 = $32,912.00 (cuadra con el PDF). Agrega MZ-2143 50 (pedido 44), MZ-2600 10 amarillo (pedido 35 dorado; Sofía: dorado = amarillo), 808151170-1 22 y 808151170-6 6 (protector de calzado rojo/azul = MZ-170-RJ 22 y MZ-170-AZ 6 del archivo). MZ-1298 sigue 13 pz (2 naranja, 11 negro, 6 rojo en la descripción).",
        "items": [
         [
          "MZ-302",
          5
+        ],
+        [
+         "MZ-2600",
+         10
         ],
         [
          "MZ-918",
@@ -50657,6 +50661,14 @@
         [
          "MZ-705",
          2
+        ],
+        [
+         "808151170-6",
+         6
+        ],
+        [
+         "808151170-1",
+         22
         ],
         [
          "MZ-1494",
@@ -50677,6 +50689,10 @@
         [
          "MZ-832",
          1
+        ],
+        [
+         "MZ-2143",
+         50
         ],
         [
          "MZ-1556",
@@ -51018,7 +51034,7 @@
        "CUERNAVACA",
        "MZ-170-AZ",
        6.0,
-       0,
+       6,
        null,
        null
       ],
@@ -51026,7 +51042,7 @@
        "CUERNAVACA",
        "MZ-170-RJ",
        22.0,
-       0,
+       22,
        null,
        null
       ],
@@ -51082,7 +51098,7 @@
        "CUERNAVACA",
        "MZ-2143",
        44.0,
-       0,
+       50,
        null,
        null
       ],
@@ -51114,7 +51130,7 @@
        "CUERNAVACA",
        "MZ-2600-DR",
        35.0,
-       0,
+       10,
        null,
        null
       ],
@@ -51663,7 +51679,10 @@
        null
       ]
      ],
-     "nota": "mandado 16-dic 08:01 por WhatsApp (grupo 120363405261065483@g.us); archivos: C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363405261065483@g.us\\5-KINGMOTO-F_62_CUERNAVACA_16-12-2026_3EB05134D05C433FA971CC.xlsx; C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363405261065483@g.us\\5-KINGMOTO-F_62_EDOMEX_GRANDE-XG_16-12-2026_3EB03C9EDA00CA3FD6C6B1.xlsx; C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363405261065483@g.us\\5-KINGMOTO-F_62_EDOMEX_PEQ-MED_16-12-2026_3EB0ECD689FAF7459004E7.xlsx | 16-dic 10:02-10:04 Sofía Liu: tienen otros pedidos en surtido; si no alcanzan, se entregaría el 29-dic (confirmará). Del archivo EDOMEX GRANDE-XG (MZ-1169 1 pz): \"este pedido no tenemos el producto\". | 16-dic 17:11-17:12 Sofía Liu: mañana 17-dic entregan ambos pedidos (Cot. 30846 y Cot. 30942) para no dejar pendientes a enero; mandó 30942 (CVC p62, $33,787.00) y reenvió 30846."
+     "nota": "mandado 16-dic 08:01 por WhatsApp (grupo 120363405261065483@g.us); archivos: C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363405261065483@g.us\\5-KINGMOTO-F_62_CUERNAVACA_16-12-2026_3EB05134D05C433FA971CC.xlsx; C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363405261065483@g.us\\5-KINGMOTO-F_62_EDOMEX_GRANDE-XG_16-12-2026_3EB03C9EDA00CA3FD6C6B1.xlsx; C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363405261065483@g.us\\5-KINGMOTO-F_62_EDOMEX_PEQ-MED_16-12-2026_3EB0ECD689FAF7459004E7.xlsx | 16-dic 10:02-10:04 Sofía Liu: tienen otros pedidos en surtido; si no alcanzan, se entregaría el 29-dic (confirmará). Del archivo EDOMEX GRANDE-XG (MZ-1169 1 pz): \"este pedido no tenemos el producto\". | 16-dic 17:11-17:12 Sofía Liu: mañana 17-dic entregan ambos pedidos (Cot. 30846 y Cot. 30942) para no dejar pendientes a enero; mandó 30942 (CVC p62, $33,787.00) y reenvió 30846.",
+     "notas": [
+      "17-dic 14:33-14:47 Sofía Liu: mandó 30846 y 30942 corregidas ($33,023 + $32,912 = $65,935); cuenta a mano: menos pago por error del 8-dic $35,929.67, resta $30,006 por pagar; pide resolver la facturación de ese pago para que ambos entren en diciembre. Pagos/facturación: para Angel (ya avisado por la sesión WhatsApp #70). No se escribió al proveedor."
+     ]
     },
     "MOTO AZCAPOTZALCO": {
      "estado": "proforma confirmada (3 de 3, nuestra cuenta 17-dic 11:22): C0543818 EM G-XG $13,775.93, C0543819 EM P-M $6,453.90, C0543820 CVC $4,864.38. CVC sale junto con G-163941/942 del 61. Se preguntó fecha de entrega, sin respuesta a las 13:13.",
@@ -90300,20 +90319,20 @@
      "nota": "9-dic: pendiente subir por carga masiva en su página (sin mensaje)."
     },
     "KINGMOTO": {
-     "estado": "CVC 30846 confirmada por Angel 17-dic 08:00, entrega anunciada hoy 17-dic; EM 30847/30848 llegaron 15-dic y están en la página | cotizado (3 de 3: CVC 30846, EM 30847/30848 del 14-dic); sin confirmar (para Angel) | EM 30847/30848 llegaron 15-dic a Izcalli sin estar confirmadas (no están en la página)",
+     "estado": "CVC 30846 llegó a Cuernavaca 17-dic (corregida $33,023.00; sin factura; no está en la página); EM 30847/30848 llegaron 15-dic y están en la página",
      "docs": [
       {
        "tipo": "cotización",
        "numero": "30846",
        "archivo": "CUERNAVACA",
        "fecha": "2026-12-09",
-       "subtotal": 36742.96,
-       "total": 42353.0,
-       "estado": "confirmada por Angel en el grupo 17-dic 08:00 (entrega anunciada 17-dic); antes: recibida (sin confirmar: alertas KINGMOTO abiertas y no pasa el cotejo; para Angel #42) | 16-dic 17:12 reenviada; entrega anunciada 17-dic.",
-       "fuente": "WhatsApp PEDIDOS RACING - KINGMOTO, Sofía Liu 14-dic 12:19-12:21 (fechada 9-dic)",
-       "original": "C:\\FXMOTO\\muestras\\facturas\\KINGMOTO\\COTIZACION_KINGMOTO_30846_CUERNAVACA_p61.pdf",
+       "subtotal": 28699.85,
+       "total": 33023.0,
+       "estado": "llegó a Cuernavaca 17-dic (Yuri la registró y autorizó en la plataforma 14:47, con el monto viejo $42,353); corregida 17-dic 14:42 a $33,023.00; sin factura; no está en la página. Antes: confirmada por Angel en el grupo 17-dic 08:00 (entrega anunciada 17-dic); antes: recibida (sin confirmar: alertas KINGMOTO abiertas y no pasa el cotejo; para Angel #42) | 16-dic 17:12 reenviada; entrega anunciada 17-dic.",
+       "fuente": "WhatsApp PEDIDOS RACING - KINGMOTO, Sofía Liu 14-dic 12:19-12:21 (fechada 9-dic) | corregida: WhatsApp Sofía Liu 17-dic 14:42 (Cotización_30846 cuerna 1.pdf)",
+       "original": "C:\\FXMOTO\\muestras\\facturas\\KINGMOTO\\COTIZACION_KINGMOTO_30846_CUERNAVACA_p61_corregida.pdf",
        "en_pagina": false,
-       "llego": false,
+       "llego": true,
        "items": [
         [
          "MZ-2431",
@@ -90349,7 +90368,7 @@
         ],
         [
          "MZ-1298",
-         28
+         3
         ],
         [
          "MZ-264",
@@ -90389,7 +90408,7 @@
         ],
         [
          "MZ-557",
-         13
+         10
         ],
         [
          "MZ-537",
@@ -90528,7 +90547,7 @@
          5
         ]
        ],
-       "cotejo": "NO confirmada (alertas KINGMOTO abiertas #9/#21/#23/#26/#30; además no pasa el cotejo): 53 claves/478 pz contra 89 códigos/518 pz del archivo; 37 códigos sin cotizar; MZ-302 marcha FT150 negro 3 pz ($214 c/IVA) fuera del archivo (pedimos MZ-301 marcha FT150 $173); MZ-807 a $243.60 c/IVA vs $210 lista (+16%, parece precio con IVA puesto como sin IVA); MZ-229 -6.7% y MZ-1137 -2.4% (más baratos); MZ-2143 50 vs 44 y MZ-765 50 vs 48 (probable empaque); MZ-2600 viene amarillo y pedimos dorado (MZ-2600-DR); MZ-264 2 de 3 y MZ-705 1 de 3. Para Angel (#42 de la sesión WhatsApp)."
+       "cotejo": "NO confirmada (alertas KINGMOTO abiertas #9/#21/#23/#26/#30; además no pasa el cotejo): 53 claves/478 pz contra 89 códigos/518 pz del archivo; 37 códigos sin cotizar; MZ-302 marcha FT150 negro 3 pz ($214 c/IVA) fuera del archivo (pedimos MZ-301 marcha FT150 $173); MZ-807 a $243.60 c/IVA vs $210 lista (+16%, parece precio con IVA puesto como sin IVA); MZ-229 -6.7% y MZ-1137 -2.4% (más baratos); MZ-2143 50 vs 44 y MZ-765 50 vs 48 (probable empaque); MZ-2600 viene amarillo y pedimos dorado (MZ-2600-DR); MZ-264 2 de 3 y MZ-705 1 de 3. Para Angel (#42 de la sesión WhatsApp). | Corregida 17-dic: 53 claves/450 pz, subtotal $28,699.85 + IVA $4,323.15 = $33,023.00 (cuadra con el PDF). Cambios contra la anterior: MZ-1298 28 -> 3 pz (la descripción sigue diciendo 10az 3ver 2nja 10negro 3rojo = 28, pero cantidad e importe $931.03 son de 3 pz: inconsistencia); MZ-557 13 -> 10."
       },
       {
        "tipo": "cotización",
@@ -90684,7 +90703,7 @@
        "CUERNAVACA",
        "MZ-1298-AZ",
        10.0,
-       10.0,
+       null,
        null,
        null
       ],
@@ -90692,7 +90711,7 @@
        "CUERNAVACA",
        "MZ-1298-NG",
        10.0,
-       10.0,
+       null,
        null,
        null
       ],
@@ -90700,7 +90719,7 @@
        "CUERNAVACA",
        "MZ-1298-NJ",
        2.0,
-       2.0,
+       null,
        null,
        null
       ],
@@ -90708,7 +90727,7 @@
        "CUERNAVACA",
        "MZ-1298-RJ",
        3.0,
-       3.0,
+       null,
        null,
        null
       ],
@@ -90716,7 +90735,7 @@
        "CUERNAVACA",
        "MZ-1298-VR",
        3.0,
-       3.0,
+       null,
        null,
        null
       ],
@@ -91116,7 +91135,7 @@
        "CUERNAVACA",
        "MZ-557",
        13.0,
-       13,
+       10,
        null,
        null
       ],
@@ -106160,7 +106179,10 @@
        null
       ]
      ],
-     "nota": "9-dic 16:25: archivos y mensaje mandados por WhatsApp (grupo PEDIDOS del proveedor), autorizado por Angel 16:23. | 9-dic 16:32 Gonzalo: \"con gusto los trabajo de inmediato\". Sin cotizaciones todavía. | 10-dic 11:09 y 11:16 llegaron por correo los pedidos SAYTO 291512 (EM G-XG, $67,347.03) y 291514 (EM P-M, $36,204.97). Falta el de Cuernavaca. | 10-dic 11:19 llegó por correo el pedido SAYTO 291515 (CUERNAVACA, $117,067.22, 89.93%). 11:46 Angel preguntó en el grupo fechas de cierre; 11:54-11:55 Gonzalo: cierre de ingreso de pedidos lunes 28-dic 5:00 pm. | 14-dic 17:17: llegó por correo la factura CFDI 308951 (pedido 291515 CVC, 199 códigos/1,312 pz, $116,126.92, Tresguerras tarima). SAYTO facturó sin confirmación escrita en el grupo. No está en la página; nota PARA CHAT ENVIOS 19:20. | 15-dic 11:24 (Gmail): factura 309008 (= pedido 291512, EM G-XG, 42 códigos/227 pz, $67,347.04, idéntica a la cotización). Con esta SAYTO facturó los 3 archivos del 61 (backorder pendiente: CVC 41 códigos/93 pz, EM G-XG 18/106, EM P-M 13/37). Nota PARA CHAT ENVIOS 13:20."
+     "nota": "9-dic 16:25: archivos y mensaje mandados por WhatsApp (grupo PEDIDOS del proveedor), autorizado por Angel 16:23. | 9-dic 16:32 Gonzalo: \"con gusto los trabajo de inmediato\". Sin cotizaciones todavía. | 10-dic 11:09 y 11:16 llegaron por correo los pedidos SAYTO 291512 (EM G-XG, $67,347.03) y 291514 (EM P-M, $36,204.97). Falta el de Cuernavaca. | 10-dic 11:19 llegó por correo el pedido SAYTO 291515 (CUERNAVACA, $117,067.22, 89.93%). 11:46 Angel preguntó en el grupo fechas de cierre; 11:54-11:55 Gonzalo: cierre de ingreso de pedidos lunes 28-dic 5:00 pm. | 14-dic 17:17: llegó por correo la factura CFDI 308951 (pedido 291515 CVC, 199 códigos/1,312 pz, $116,126.92, Tresguerras tarima). SAYTO facturó sin confirmación escrita en el grupo. No está en la página; nota PARA CHAT ENVIOS 19:20. | 15-dic 11:24 (Gmail): factura 309008 (= pedido 291512, EM G-XG, 42 códigos/227 pz, $67,347.04, idéntica a la cotización). Con esta SAYTO facturó los 3 archivos del 61 (backorder pendiente: CVC 41 códigos/93 pz, EM G-XG 18/106, EM P-M 13/37). Nota PARA CHAT ENVIOS 13:20.",
+     "notas": [
+      "17-dic 13:38-13:39 Gonzalo Gamboa ofreció back orders del pedido 61 (\"¿gustan que se los mande?\"), cotizaciones Intelisis \"FALTANTE MCIA\": EDMX (Revolución) SACN31 78 pz $10,015.73; CVC 1 GPCN06 2, LECN09 16, SNCN10 1 = $3,594.43; CVC 2 ALAP01 4, MECN07 5, TZCN06 1 = $908.85 (total $14,519.01, desc. 15%, crédito 1 mes). Los 7 códigos ya vienen cotizados en el pedido 62 (292042 CVC y 292037 EM G-XG). Para Angel; no se contestó."
+     ]
     },
     "TMMP": {
      "estado": "proforma confirmada: 3699851 (CVC), 3699991 y 3700026 (Izcalli) autorizadas 16-dic 08:00 en el grupo; esperando fecha de entrega. Ninguna en la página. | cotizado",
@@ -282256,7 +282278,7 @@
    "marca": "KINGMOTO",
    "tipo": "30846 confirmada por Angel; diferencias del cotejo por revisar al llegar",
    "nivel": "media",
-   "detalle": "17-dic 09:36-09:38 Sofía Liu aclaró colores de la 30942 (p62): MZ-2600 dorado = amarillo; MZ-1298 no hay rojo, cantidad 13 correcta, \"se va a revisar\". 30846 y 30942 se entregan hoy 17-dic; revisar al llegar colores y las diferencias del cotejo. | 17-dic 08:00 Angel confirmó 30846 (CVC) y 30942 (p62) para entrega hoy. 30847/30848 (EM) ya en la página desde 16-dic 22:15. Revisar al llegar las diferencias del cotejo (MZ-302 por MZ-301, precios MZ-807/229/1137/499, colores). | 16-dic 17:11: Sofía Liu anuncia entrega mañana 17-dic de 30846 (p61 CVC) y 30942 (p62 CVC, nueva) sin que estén confirmadas; Angel lo lleva (#42/#62). | Llegaron 14-dic 12:19-12:21: 30846 CVC (53 claves/478 pz de 89 códigos/518 pz, $42,353.00), 30847 EM G-XG (MZ-1536 1, $275.00; falta MZ-1169), 30848 EM P-M (4 de 19 códigos, 24 de 58 pz, $6,185.00). No cuadran: MZ-302 fuera del archivo (pedimos MZ-301), MZ-807 +16% ($243.60 vs $210), MZ-229 -6.7%, MZ-1137 -2.4%, MZ-499 -26%, colores distintos (MZ-2600 amarillo vs dorado; 764 naranja vs negro). Además hay alertas KINGMOTO abiertas, así que no se confirma desde el seguimiento. Sofía entrega el 17-dic junto con 30637/30638 (p60, ya confirmadas por Angel 9-dic) y pregunta si habrá añadido (#40). | 15-dic: 30847/30848 (EM) llegaron a Izcalli sin confirmar (registradas 19:10 en la plataforma); no están en la página. Revisar contra las fotos del recibo (MZ-1169 faltaba en 30847)."
+   "detalle": "17-dic 14:42 Sofía Liu mandó 30846 y 30942 corregidas ($33,023 y $32,912). 30846: MZ-1298 ahora 3 pz pero la descripción dice 28 por colores (10az 3ver 2nja 10negro 3rojo); MZ-557 10 de 13. 30942: MZ-1298 13 pz con colores 2nja 11negro 6rojo (=19); MZ-2600 10 amarillo (pedimos dorado; Sofía dice que es lo mismo). Revisar al separar en Cuernavaca qué llegó realmente. Antes: 17-dic 09:36-09:38 Sofía Liu aclaró colores de la 30942 (p62): MZ-2600 dorado = amarillo; MZ-1298 no hay rojo, cantidad 13 correcta, \"se va a revisar\". 30846 y 30942 se entregan hoy 17-dic; revisar al llegar colores y las diferencias del cotejo. | 17-dic 08:00 Angel confirmó 30846 (CVC) y 30942 (p62) para entrega hoy. 30847/30848 (EM) ya en la página desde 16-dic 22:15. Revisar al llegar las diferencias del cotejo (MZ-302 por MZ-301, precios MZ-807/229/1137/499, colores). | 16-dic 17:11: Sofía Liu anuncia entrega mañana 17-dic de 30846 (p61 CVC) y 30942 (p62 CVC, nueva) sin que estén confirmadas; Angel lo lleva (#42/#62). | Llegaron 14-dic 12:19-12:21: 30846 CVC (53 claves/478 pz de 89 códigos/518 pz, $42,353.00), 30847 EM G-XG (MZ-1536 1, $275.00; falta MZ-1169), 30848 EM P-M (4 de 19 códigos, 24 de 58 pz, $6,185.00). No cuadran: MZ-302 fuera del archivo (pedimos MZ-301), MZ-807 +16% ($243.60 vs $210), MZ-229 -6.7%, MZ-1137 -2.4%, MZ-499 -26%, colores distintos (MZ-2600 amarillo vs dorado; 764 naranja vs negro). Además hay alertas KINGMOTO abiertas, así que no se confirma desde el seguimiento. Sofía entrega el 17-dic junto con 30637/30638 (p60, ya confirmadas por Angel 9-dic) y pregunta si habrá añadido (#40). | 15-dic: 30847/30848 (EM) llegaron a Izcalli sin confirmar (registradas 19:10 en la plataforma); no están en la página. Revisar contra las fotos del recibo (MZ-1169 faltaba en 30847)."
   },
   {
    "pedido": "61",
@@ -282355,25 +282377,38 @@
    "tipo": "solicitud sin bodega identificada; pago pendiente",
    "nivel": "media",
    "detalle": "S-5151088 ($32,617.96, 17-dic 11:17) en espera de depósito; se cancela sola a las 72 h (20-dic 11:17). El correo no trae detalle; no cuadra con el total de lista de ningún archivo (CVC $67,974.91, EM $16,085.02 con IVA). Ver en el portal ITALIKA a qué bodega corresponde y si falta la otra solicitud. Pago para Angel."
+  },
+  {
+   "pedido": "61/62",
+   "marca": "KINGMOTO",
+   "tipo": "documento no está en la página",
+   "nivel": "alta",
+   "detalle": "Cotizaciones 30846 (p61 CVC, corregida $33,023.00, 53 claves/450 pz) y 30942 (p62 CVC, corregida $32,912.00, 43 claves/406 pz) llegaron a Cuernavaca 17-dic (Yuri las registró 14:47 y 15:02 en la plataforma con los montos viejos $42,353 y $33,787; la 30942 falta autorizarla). Ninguna en la página. Sin factura (KINGMOTO factura después del pago). Nota PARA CHAT ENVIOS en la bitácora 17-dic 15:13."
+  },
+  {
+   "pedido": "61/62",
+   "marca": "SAYTO",
+   "tipo": "back order ofrecido que duplica el pedido 62",
+   "nivel": "media",
+   "detalle": "Gonzalo 17-dic 13:38 ofrece mandar back orders del 61 ($14,519.01): SACN31 78 (EM), GPCN06 2, LECN09 16, SNCN10 1, ALAP01 4, MECN07 5, TZCN06 1 (CVC). Esos 7 códigos ya están cotizados en el 62 (SACN31 57 en 292037; LECN09 18, ALAP01 4, GPCN06 2, MECN07 5, SNCN10 1, TZCN06 1 en 292042). Si se aceptan los dos, llegan doble. Decide Angel; no se contestó."
   }
  ],
  "ultima_corrida": {
-  "fecha": "2026-12-17T13:15",
-  "resultado": "completa (MAZ 62 confirmada por nuestra cuenta; REFACOM 62 primera factura 170240; ITALIKA 62 solicitud S-5151088 en espera de pago; nada confirmado ni mandado por esta tarea)",
+  "fecha": "2026-12-17T15:13",
+  "resultado": "completa (KINGMOTO 30846/30942 corregidas y llegadas a Cuernavaca; SAYTO ofrece back orders del 61 que duplican el 62; nada confirmado ni mandado por esta tarea)",
   "revisado": [
-   "WhatsApp MCP desde 17-dic 11:15: Marfery 11:22 nuestra cuenta mandó surtir C0543818/19/20 (CVC junto con G-163941/942), Marko \"Ok gracias\"; ALESSIA 11:47-12:20 pedido de refaccionaria (fuera del pedido Full): proformas PED-273224 (CEDIS $128,121.93) y PED-273232 (Bod. 304 $21,119.99) autorizadas por nuestra cuenta 11:54, luego PED-273242 (CEDIS) y PED-273237 (Bod. 304) \"pedido 20 años\" (promoción por acumulado, $72,829.91, envío a Revolución 85 Izcalli) autorizadas por Angel 12:20; KINGMOTO, WINMEX, MRM, REFACOM, SAYTO, TMMP y entradas EM/CVC sin novedades del pedido (ARCHIVOS FULL CUERNA 12:34: en 302286 no llegó POP-125, ya avisado a Angel).",
-   "Gmail (conector) desde 11:15: REFACOM factura 170240 (12:49); ITALIKA solicitud S-5151088 (11:17). Nada de SAYTO, MRM, MAZ, WINMEX.",
+   "WhatsApp MCP desde 17-dic 13:15: SAYTO 13:38-13:49 back orders del 61 (3 cotizaciones FALTANTE MCIA, $14,519.01) y estado de cuenta; KINGMOTO 14:33-14:47 cotizaciones corregidas 30846 $33,023 y 30942 $32,912, cuenta de pago (resta $30,006) y facturación del pago por error; ALESSIA 14:25-14:30 Yuri reclamó POP-125 de 302286, Eliezer lo reporta para NC; MERCANCÍA ENTRADA CUERNA 14:47 y 15:02 llegadas KINGMOTO 30846 (autorizada) y 30942 (falta autorizar). MRM, WINMEX, MAZ, REFACOM, TMMP sin novedades.",
+   "Gmail (conector) desde 13:15: nada de proveedores (solo bancos y avisos).",
    "Portal ALESSIA: no se abrió.",
-   "Página (panel, último cambio 17-dic 11:40): sin documentos nuevos del seguimiento; siguen fuera SAYTO 308951/308997/309008, ITALIKA 2601461/2601466, WINMEX 66529/66528/66760/66762 y facturas 40041/40042, MAZ G-163941/942, ALESSIA 302041/302131/302603, TMMP 3699851/3699991/3700026, KINGMOTO 30846/30942, REFACOM 170240."
+   "Página (panel, último cambio 17-dic 11:40): sin cambios; siguen fuera SAYTO 308951/308997/309008, ITALIKA 2601461/2601466, WINMEX 66529/66528/66760/66762, MAZ G-163941/942, ALESSIA 302041/302131/302603, TMMP 3699851/3699991/3700026, REFACOM 170240 y ahora KINGMOTO 30846/30942."
   ],
   "hecho": [
-   "MAZ 62: 3 presupuestos confirmados (nuestra cuenta 11:22); alerta de confirmación quitada.",
-   "REFACOM 62: factura 170240 leída (XML), facturado en lineas; original a C:\\FXMOTO\\muestras\\facturas\\REFACOM; alerta alta y nota PARA CHAT ENVIOS.",
-   "ITALIKA 62: solicitud S-5151088 registrada sin bodega (alerta media)."
+   "KINGMOTO 61/62: cotizaciones corregidas leídas código por código (cuadran con subtotal), items y cotizado actualizados, llego true; originales a C:\\FXMOTO\\muestras\\facturas\\KINGMOTO; alerta alta y nota PARA CHAT ENVIOS.",
+   "SAYTO 61: back orders registrados en notas; alerta media (duplican el 62)."
   ],
   "no_hecho": [
-   "Sin mensajes a proveedores (nada que acusar ni pedir que no se haya hecho; TMMP, REFACOM y KINGMOTO EM P-M del 62 vencen 18-dic).",
-   "Pedido de refaccionaria ALESSIA (4 proformas) no se carga al seguimiento: fuera del pedido Full, lo lleva Angel.",
+   "Sin mensajes a proveedores: SAYTO back orders y estado de cuenta, KINGMOTO pago/facturación y ALESSIA NC del POP-125 son temas de Angel.",
+   "KINGMOTO EM P-M, TMMP 62 y REFACOM 62 (resto) vencen 18-dic.",
    "SAYTO 292037/039/042 siguen para Angel (alerta abierta)."
   ]
  }
