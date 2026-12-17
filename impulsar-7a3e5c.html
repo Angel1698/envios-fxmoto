@@ -126,7 +126,7 @@ table.pt tr.pick{cursor:pointer}table.pt tr.pick:hover td{background:var(--blue-
 <script src="sync-config.js"></script>
 <script src="fxsync.js"></script>
 <script>
-const DATA_URL='gestion-data/impulsar/impulsar.json?v=202612170048';
+const DATA_URL='gestion-data/impulsar/impulsar.json?v=202612170720';
 const KEY='fx-imp-precios',KEYA='fx-imp-acciones';
 const $=s=>document.querySelector(s),esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const fmt=n=>Number(n||0).toLocaleString('es-MX'),money=n=>n==null?'—':'$'+Number(n).toLocaleString('es-MX',{minimumFractionDigits:0,maximumFractionDigits:2});
