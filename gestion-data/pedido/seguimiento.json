@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T11:15",
+ "actualizado": "2026-12-17T13:15",
  "reglas": "Ver SEGUIMIENTO.md",
  "pedidos": {
   "62": {
@@ -49521,8 +49521,22 @@
      "nota": "mandado 16-dic 08:00-08:01 por WhatsApp (grupo 120363429332657346@g.us); archivos: C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363429332657346@g.us\\1-ALESSIA-F_62_ANTICIPADO-2027_CUERNAVACA_16-12-2026_3EB07695AF2B32DEC2091F.xlsm; C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363429332657346@g.us\\1-ALESSIA-F_62_ANTICIPADO-2027_EDOMEX_GRANDE-XG_16-12-2026_3EB0D7E7ECE3F9C9A0EE24.xlsm; C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363429332657346@g.us\\1-ALESSIA-F_62_ANTICIPADO-2027_EDOMEX_PEQ-MED_16-12-2026_3EB0272050B91061CE47D7.xlsm; C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363429332657346@g.us\\1-ALESSIA-F_62_CUERNAVACA_16-12-2026_3EB00D489B9E75DC02D1AC.xlsm; C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363429332657346@g.us\\1-ALESSIA-F_62_EDOMEX_GRANDE-XG_16-12-2026_3EB03BA99E97E0A37C55DF.xlsm; C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363429332657346@g.us\\1-ALESSIA-F_62_EDOMEX_PEQ-MED_16-12-2026_3EB03EAD6FAFA163700B3F.xlsm · 3 archivos de diciembre y 3 ANTICIPADO-2027 (entrega a finales de enero, se pagan en diciembre; que no se mezclen). Eliezer 08:02: \"Confirmo de recibido, verifico el tema de las entregas y les informo\". | 17-dic 10:17: Angel mandó en el grupo un pedido aparte \"1-ALESSIA MOTOFIX pedido final 17-12-2026.xlsm\" (\"pedido de refaccionaria\", archivo de la tienda, fuera del pedido Full 62); no se cargaron sus líneas al seguimiento. 17-dic 07:50 Eliezer mandó PED ANGEL DANIEL DIC.xlsx (detalle de las 12 proformas por hoja)."
     },
     "ITALIKA": {
-     "estado": "por subir (carga masiva)",
-     "docs": [],
+     "estado": "solicitud S-5151088 subida 17-dic 11:17 ($32,617.96, bodega sin identificar), en espera de pago; falta la segunda solicitud (o es una sola).",
+     "docs": [
+      {
+       "tipo": "solicitud",
+       "numero": "S-5151088",
+       "archivo": null,
+       "fecha": "2026-12-17",
+       "total": 32617.96,
+       "estado": "en espera de depósito",
+       "fuente": "Gmail info@italika.com.mx 17-dic 11:17 \"No.Solicitud: S-5151088\"; pago referenciado BAZ, cancelación automática a las 72 h (20-dic 11:17; el correo también dice límite 22-dic 23:59). Entrega 11 días naturales después del pago. El correo no trae detalle ni bodega.",
+       "en_pagina": false,
+       "llego": false,
+       "items": [],
+       "cotejo": "Bodega no identificada: a precio de lista ITALIKA (oct-2026) el archivo CVC suma $67,974.91 con IVA y el EDOMEX $16,085.02; ninguno da $32,617.96 (puede ser CVC con renglones quitados). No se adivina."
+      }
+     ],
      "lineas": [
       [
        "CUERNAVACA",
@@ -51652,7 +51666,7 @@
      "nota": "mandado 16-dic 08:01 por WhatsApp (grupo 120363405261065483@g.us); archivos: C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363405261065483@g.us\\5-KINGMOTO-F_62_CUERNAVACA_16-12-2026_3EB05134D05C433FA971CC.xlsx; C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363405261065483@g.us\\5-KINGMOTO-F_62_EDOMEX_GRANDE-XG_16-12-2026_3EB03C9EDA00CA3FD6C6B1.xlsx; C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363405261065483@g.us\\5-KINGMOTO-F_62_EDOMEX_PEQ-MED_16-12-2026_3EB0ECD689FAF7459004E7.xlsx | 16-dic 10:02-10:04 Sofía Liu: tienen otros pedidos en surtido; si no alcanzan, se entregaría el 29-dic (confirmará). Del archivo EDOMEX GRANDE-XG (MZ-1169 1 pz): \"este pedido no tenemos el producto\". | 16-dic 17:11-17:12 Sofía Liu: mañana 17-dic entregan ambos pedidos (Cot. 30846 y Cot. 30942) para no dejar pendientes a enero; mandó 30942 (CVC p62, $33,787.00) y reenvió 30846."
     },
     "MOTO AZCAPOTZALCO": {
-     "estado": "cotizado (3 de 3, 16-dic 13:11-13:12): C0543818 EM G-XG $13,775.93, C0543819 EM P-M $6,453.90, C0543820 CVC $4,864.38 (total $25,094.21); sin confirmar, para Angel (#57). Acuse enviado 13:25.",
+     "estado": "proforma confirmada (3 de 3, nuestra cuenta 17-dic 11:22): C0543818 EM G-XG $13,775.93, C0543819 EM P-M $6,453.90, C0543820 CVC $4,864.38. CVC sale junto con G-163941/942 del 61. Se preguntó fecha de entrega, sin respuesta a las 13:13.",
      "docs": [
       {
        "tipo": "presupuesto",
@@ -51661,7 +51675,7 @@
        "fecha": "2026-12-16",
        "subtotal": 11875.8,
        "total": 13775.93,
-       "estado": "recibida (sin confirmar: pregunta del mínimo de envío CVC y fecha de entrega sin respuesta; #57 con Angel)",
+       "estado": "confirmada",
        "fuente": "WhatsApp PEDIDOS Marfery 16-dic 13:11-13:12 (Marco); original C:\\FXMOTO\\muestras\\facturas\\MOTO AZCAPOTZALCO\\C0543818_EDOMEX_GRANDE-XG_p62.pdf",
        "en_pagina": false,
        "llego": false,
@@ -51683,7 +51697,8 @@
          2
         ]
        ],
-       "cotejo": "4 de 12 códigos del archivo EDOMEX GRANDE-XG, 15 pz; cantidades = pedido; precio lista = lista nov. (0 fuera de ±2%) con 13% dcto; documento a nombre de Eugenio J. Cañas 4 (domicilio fiscal), observaciones \"IZCALLI\". Pasa el cotejo, pero no se confirma (regla 20-nov: pregunta nuestra sin respuesta)."
+       "cotejo": "4 de 12 códigos del archivo EDOMEX GRANDE-XG, 15 pz; cantidades = pedido; precio lista = lista nov. (0 fuera de ±2%) con 13% dcto; documento a nombre de Eugenio J. Cañas 4 (domicilio fiscal), observaciones \"IZCALLI\". Pasa el cotejo, pero no se confirma (regla 20-nov: pregunta nuestra sin respuesta).",
+       "confirmacion": "Nuestra cuenta 17-dic 11:22 en el grupo PEDIDOS Fxmoto Marfery: \"mande a surtir los tres presupuestos\" (C0543818/C0543819 Edo. Méx., C0543820 Cuernavaca junto con G-163941/942); Marko 11:22 \"Ok gracias\". No la confirmó esta tarea."
       },
       {
        "tipo": "presupuesto",
@@ -51692,7 +51707,7 @@
        "fecha": "2026-12-16",
        "subtotal": 5563.72,
        "total": 6453.9,
-       "estado": "recibida (sin confirmar: pregunta del mínimo de envío CVC y fecha de entrega sin respuesta; #57 con Angel)",
+       "estado": "confirmada",
        "fuente": "WhatsApp PEDIDOS Marfery 16-dic 13:11-13:12 (Marco); original C:\\FXMOTO\\muestras\\facturas\\MOTO AZCAPOTZALCO\\C0543819_EDOMEX_PEQ-MED_p62.pdf",
        "en_pagina": false,
        "llego": false,
@@ -51734,7 +51749,8 @@
          3
         ]
        ],
-       "cotejo": "9 de 25 códigos del archivo EDOMEX PEQ-MED, 52 pz; cantidades = pedido; precio lista = lista nov. (0 fuera de ±2%) con 13% dcto; documento a nombre de Eugenio J. Cañas 4 (domicilio fiscal), observaciones \"IZCALLI\". Pasa el cotejo, pero no se confirma (regla 20-nov: pregunta nuestra sin respuesta)."
+       "cotejo": "9 de 25 códigos del archivo EDOMEX PEQ-MED, 52 pz; cantidades = pedido; precio lista = lista nov. (0 fuera de ±2%) con 13% dcto; documento a nombre de Eugenio J. Cañas 4 (domicilio fiscal), observaciones \"IZCALLI\". Pasa el cotejo, pero no se confirma (regla 20-nov: pregunta nuestra sin respuesta).",
+       "confirmacion": "Nuestra cuenta 17-dic 11:22 en el grupo PEDIDOS Fxmoto Marfery: \"mande a surtir los tres presupuestos\" (C0543818/C0543819 Edo. Méx., C0543820 Cuernavaca junto con G-163941/942); Marko 11:22 \"Ok gracias\". No la confirmó esta tarea."
       },
       {
        "tipo": "presupuesto",
@@ -51743,7 +51759,7 @@
        "fecha": "2026-12-16",
        "subtotal": 4193.43,
        "total": 4864.38,
-       "estado": "recibida (sin confirmar: pregunta del mínimo de envío CVC y fecha de entrega sin respuesta; #57 con Angel)",
+       "estado": "confirmada",
        "fuente": "WhatsApp PEDIDOS Marfery 16-dic 13:11-13:12 (Marco); original C:\\FXMOTO\\muestras\\facturas\\MOTO AZCAPOTZALCO\\C0543820_CUERNAVACA_p62.pdf",
        "en_pagina": false,
        "llego": false,
@@ -51797,7 +51813,8 @@
          4
         ]
        ],
-       "cotejo": "12 de 50 códigos del archivo CUERNAVACA, 55 pz; cantidades = pedido; precio lista = lista nov. (0 fuera de ±2%) con 13% dcto; documento a nombre de Eugenio J. Cañas 4 (domicilio fiscal), observaciones \"CUERNAVACA\". Pasa el cotejo, pero no se confirma (regla 20-nov: pregunta nuestra sin respuesta)."
+       "cotejo": "12 de 50 códigos del archivo CUERNAVACA, 55 pz; cantidades = pedido; precio lista = lista nov. (0 fuera de ±2%) con 13% dcto; documento a nombre de Eugenio J. Cañas 4 (domicilio fiscal), observaciones \"CUERNAVACA\". Pasa el cotejo, pero no se confirma (regla 20-nov: pregunta nuestra sin respuesta).",
+       "confirmacion": "Nuestra cuenta 17-dic 11:22 en el grupo PEDIDOS Fxmoto Marfery: \"mande a surtir los tres presupuestos\" (C0543818/C0543819 Edo. Méx., C0543820 Cuernavaca junto con G-163941/942); Marko 11:22 \"Ok gracias\". No la confirmó esta tarea."
       }
      ],
      "lineas": [
@@ -54139,8 +54156,32 @@
      "nota": "mandado 16-dic 08:01 por WhatsApp (grupo 120363411910418010@g.us); archivos: C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363411910418010@g.us\\4-MRM-F_62_CUERNAVACA_16-12-2026_3EB09FFDA93C443EE5BF58.xlsx; C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363411910418010@g.us\\4-MRM-F_62_EDOMEX_GRANDE-XG_16-12-2026_3EB0771A9FB4964BDA7342.xlsx; C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363411910418010@g.us\\4-MRM-F_62_EDOMEX_PEQ-MED_16-12-2026_3EB090D4BA87206060DCDE.xlsx | 16-dic 14:01-14:11 OV 456305 (CVC), 456326 (EM G-XG), 456321 (EM P-M). 14:24 nuestra cuenta (chat de pedidos): CVC correcta, 456326 al doble, pidió corregir. 14:30-14:32 Julio Corzo/Moto Repuestos: se duplicaron las 2 de EM; las cancela y rehace. Seguimiento 15:15: 456321 sí cuadra con el archivo P-M (68 pz). EM G-XG: columna cotizado queda vacía hasta la OV corregida."
     },
     "REFACOM": {
-     "estado": "enviado",
-     "docs": [],
+     "estado": "facturado parcial: 1 factura (170240 CVC, 17-dic 12:32, 2 códigos/2 pz, $67.28); sin cotización (REFACOM factura directo). Resto del 62 sin factura.",
+     "docs": [
+      {
+       "tipo": "factura",
+       "numero": "170240",
+       "archivo": "CUERNAVACA",
+       "fecha": "2026-12-17",
+       "subtotal": 58.0,
+       "total": 67.28,
+       "estado": "facturada",
+       "fuente": "Gmail REFACOM (cfdi@mail.facturadigital.com.mx) 17-dic 12:49, XML CFDI 12:32:10 UUID cee14159-94f5-4884-b03e-1014c2c2cc6e, PPD, CondicionesDePago 008544-01 (cliente 8544 = Cuernavaca). 2 códigos/2 pz: F04030275 1 ($32.16), F14020451 1 ($25.84). Los 2 están en el archivo CUERNAVACA del 62 (1 pz c/u) y también se pidieron en el 61 sin facturar; se liga al 62 porque REFACOM cerró la facturación del 61 (Lupita 14-dic).",
+       "en_pagina": false,
+       "llego": false,
+       "original": "C:\\FXMOTO\\muestras\\facturas\\REFACOM\\170240_CUERNAVACA_p62.pdf y .xml",
+       "items": [
+        [
+         "F04030275",
+         1
+        ],
+        [
+         "F14020451",
+         1
+        ]
+       ]
+      }
+     ],
      "lineas": [
       [
        "CUERNAVACA",
@@ -57035,7 +57076,7 @@
        "F04030275",
        1.0,
        null,
-       null,
+       1.0,
        null
       ],
       [
@@ -57083,7 +57124,7 @@
        "F14020451",
        1.0,
        null,
-       null,
+       1.0,
        null
       ],
       [
@@ -282268,13 +282309,6 @@
   },
   {
    "pedido": "62",
-   "marca": "MOTO AZCAPOTZALCO",
-   "tipo": "presupuestos por confirmar (Angel)",
-   "nivel": "media",
-   "detalle": "16-dic 13:11: C0543818 (EM G-XG, 4/12 códigos), C0543819 (EM P-M, 9/25; la sesión WhatsApp lo anotó como G-XG, pero sus 9 códigos son del archivo P-M) y C0543820 (CVC, 12/50). Pasan el cotejo (cantidades = pedido, precios = lista nov. -13%), pero no se confirmaron: sigue sin respuesta la pregunta del 16-dic 08:01 (¿alcanza el mínimo de envío el de Cuernavaca? ¿fecha de entrega?). Total $25,094.21. Códigos no surtidos: 62 (G-XG 8, P-M 16, CVC 38). | 16-dic 13:22 Marko: \"¿Los mando a surtir??\" (sin contestar; sigue con Angel #57)."
-  },
-  {
-   "pedido": "62",
    "marca": "SAYTO",
    "tipo": "cotizaciones sin confirmar; piezas de más",
    "nivel": "media",
@@ -282307,29 +282341,40 @@
    "tipo": "códigos no surtidos",
    "nivel": "media",
    "detalle": "Remisiones contra archivo (columna cotizado de lineas). EM G-XG 4 de 21 códigos/21 pz: F09010046 5, F10040058 1, F13010499-2 14, YBR100177 1. EM P-M 14 de 55 códigos/80 pz: F09010040 1, F10010226 1, F12010001 1, F13010373-1 1, F13010755-2 1, F14020210 27, F15030092 2, F16010143-8 1, FZ16010039 1, JYWMX1001-1 2, LBC100100 15, NGK10010 20, NGK20011 1, PSL100105 6. Sin surtir también en el 60 y el 61 (3 pedidos seguidos, a Descontinuados según la regla de 2 pedidos): F10040058, YBR100177, F09010040, F10010226, F12010001, F13010755-2, F16010143-8, FZ16010039, NGK20011. Ninguna pieza de más."
+  },
+  {
+   "pedido": "62",
+   "marca": "REFACOM",
+   "tipo": "documento no está en la página",
+   "nivel": "alta",
+   "detalle": "Factura 170240 (CVC, 17-dic 12:32, $67.28; F04030275 1, F14020451 1) por Gmail; no está en la página. Primera factura del 62. Nota PARA CHAT ENVIOS 17-dic 13:15."
+  },
+  {
+   "pedido": "62",
+   "marca": "ITALIKA",
+   "tipo": "solicitud sin bodega identificada; pago pendiente",
+   "nivel": "media",
+   "detalle": "S-5151088 ($32,617.96, 17-dic 11:17) en espera de depósito; se cancela sola a las 72 h (20-dic 11:17). El correo no trae detalle; no cuadra con el total de lista de ningún archivo (CVC $67,974.91, EM $16,085.02 con IVA). Ver en el portal ITALIKA a qué bodega corresponde y si falta la otra solicitud. Pago para Angel."
   }
  ],
  "ultima_corrida": {
-  "fecha": "2026-12-17T11:15",
-  "resultado": "completa (WINMEX 62 remisionado y leído; MRM 62 corregidas, confirmadas y pagadas por nuestra cuenta; ALESSIA 62 12/12 confirmadas; nada confirmado ni mandado por esta tarea)",
+  "fecha": "2026-12-17T13:15",
+  "resultado": "completa (MAZ 62 confirmada por nuestra cuenta; REFACOM 62 primera factura 170240; ITALIKA 62 solicitud S-5151088 en espera de pago; nada confirmado ni mandado por esta tarea)",
   "revisado": [
-   "WhatsApp MCP desde 17-dic 09:20: ALESSIA 09:47 nuestra cuenta confirmó 272935/272955 y 10:17 Angel mandó un pedido aparte de refaccionaria (1-ALESSIA MOTOFIX pedido final 17-12-2026.xlsm); KINGMOTO Sofía 09:36-09:38 aclaró colores de 30942; MRM 09:54-10:05 OV 456408/456409 corregidas (contado, Izcalli) y 456321/456326 canceladas, nuestra cuenta confirmó las 3 a las 10:18 y Angel mandó comprobante 10:19; WINMEX 10:04 remisiones 66760/66762 del 62 (acuse de nuestra cuenta 10:18; P-M sale 18-dic); REFACOM, SAYTO, TMMP, Marfery y entradas EM/CVC sin novedades.",
-   "Gmail (conector) desde 09:30: sin correos de proveedores (solo Banco Azteca: transferencia $118,813.58 a Moto Repuestos Monterrey 10:19).",
+   "WhatsApp MCP desde 17-dic 11:15: Marfery 11:22 nuestra cuenta mandó surtir C0543818/19/20 (CVC junto con G-163941/942), Marko \"Ok gracias\"; ALESSIA 11:47-12:20 pedido de refaccionaria (fuera del pedido Full): proformas PED-273224 (CEDIS $128,121.93) y PED-273232 (Bod. 304 $21,119.99) autorizadas por nuestra cuenta 11:54, luego PED-273242 (CEDIS) y PED-273237 (Bod. 304) \"pedido 20 años\" (promoción por acumulado, $72,829.91, envío a Revolución 85 Izcalli) autorizadas por Angel 12:20; KINGMOTO, WINMEX, MRM, REFACOM, SAYTO, TMMP y entradas EM/CVC sin novedades del pedido (ARCHIVOS FULL CUERNA 12:34: en 302286 no llegó POP-125, ya avisado a Angel).",
+   "Gmail (conector) desde 11:15: REFACOM factura 170240 (12:49); ITALIKA solicitud S-5151088 (11:17). Nada de SAYTO, MRM, MAZ, WINMEX.",
    "Portal ALESSIA: no se abrió.",
-   "Página (panel 17-dic 04:36): E-MRM-455395 (p61, llegó 16-dic) y E-KINGMOTO-30637/30638 (p60) ya están; siguen fuera SAYTO 308951/308997/309008, ITALIKA 2601461/2601466, WINMEX 66529/66528 y facturas 40041/40042, MAZ G-163941/942, ALESSIA 302041/302131/302603, TMMP 3699851/3699991/3700026, KINGMOTO 30846."
+   "Página (panel, último cambio 17-dic 11:40): sin documentos nuevos del seguimiento; siguen fuera SAYTO 308951/308997/309008, ITALIKA 2601461/2601466, WINMEX 66529/66528/66760/66762 y facturas 40041/40042, MAZ G-163941/942, ALESSIA 302041/302131/302603, TMMP 3699851/3699991/3700026, KINGMOTO 30846/30942, REFACOM 170240."
   ],
   "hecho": [
-   "WINMEX 62: remisiones 66760/66762 con items, cotizado en lineas y no surtidos (18 códigos/101 pz; 9 sin surtir 3 pedidos seguidos); alerta alta por no estar en el panel.",
-   "MRM 62: 456305/456408/456409 confirmadas y pagadas (mensaje y pago de nuestra cuenta); alerta de OV rehechas quitada.",
-   "MRM 61: 455395 llego true y llegó por código (16 códigos) desde el panel.",
-   "KINGMOTO 60: 30637/30638 en_pagina true y llegó por código; alerta alta quitada. KINGMOTO 62: colores aclarados, alerta quitada.",
-   "ALESSIA 62: 272935/272955 confirmadas (nuestra cuenta 09:47).",
-   "Originales WINMEX 66760/66762 y MRM 456408/456409 corregidas copiados a C:\\FXMOTO\\muestras\\facturas; nota PARA CHAT ENVIOS 11:15."
+   "MAZ 62: 3 presupuestos confirmados (nuestra cuenta 11:22); alerta de confirmación quitada.",
+   "REFACOM 62: factura 170240 leída (XML), facturado en lineas; original a C:\\FXMOTO\\muestras\\facturas\\REFACOM; alerta alta y nota PARA CHAT ENVIOS.",
+   "ITALIKA 62: solicitud S-5151088 registrada sin bodega (alerta media)."
   ],
   "no_hecho": [
-   "Sin mensajes a proveedores: acuses ya mandados por nuestra cuenta (WINMEX, MRM); cotizaciones de REFACOM, TMMP y KINGMOTO EM P-M del 62 vencen 18-dic.",
-   "SAYTO 292037/039/042 y Moto Azcapotzalco C0543818/19/20 siguen para Angel (alertas abiertas).",
-   "Pedido de refaccionaria ALESSIA del 17-dic no se cargó al seguimiento (fuera del pedido Full; no tiene archivo por bodega)."
+   "Sin mensajes a proveedores (nada que acusar ni pedir que no se haya hecho; TMMP, REFACOM y KINGMOTO EM P-M del 62 vencen 18-dic).",
+   "Pedido de refaccionaria ALESSIA (4 proformas) no se carga al seguimiento: fuera del pedido Full, lo lleva Angel.",
+   "SAYTO 292037/039/042 siguen para Angel (alerta abierta)."
   ]
  }
 }
