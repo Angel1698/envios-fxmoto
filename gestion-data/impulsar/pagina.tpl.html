@@ -110,6 +110,7 @@ __BRANDBAR__
   <div class="tiles" id="tiles"></div>
   <div class="bar">
     <input type="search" id="q" placeholder="Buscar título, MLM, Código ML o SKU" aria-label="Buscar">
+    <select id="fver" aria-label="Qué mostrar"><option value="pend">Solo pendientes</option><option value="apl">Ya modificadas en ML</option><option value="todo">Todas</option></select>
     <select id="fbod" aria-label="Bodega"><option value="">Todas las bodegas</option><option>CUERNAVACA</option><option>EDOMEX</option></select>
     <select id="ford" aria-label="Orden">
       <option value="urg">Más urgente primero</option><option value="cargo">Mayor cargo por stock antiguo</option>
@@ -118,6 +119,7 @@ __BRANDBAR__
     <button class="btn" id="me">Quién soy</button>
     <button class="btn" id="csv">Descargar decididos (CSV)</button>
   </div>
+  <div class="res" id="verinfo" style="margin:4px 0 8px"></div>
   <div class="list" id="list"></div>
   <div class="more" id="more"></div>
 </div>
@@ -191,7 +193,7 @@ function init(){
   nt+=`<div class="note" style="background:var(--blue-bg);color:var(--blue)">Utilidad = (precio − comisión − envío − impuestos ${(i.parametros.impuestos*100).toFixed(2)}% − gastos fijos ${(i.parametros.gastos_fijos*100).toFixed(1)}% − costo) ÷ costo. Comisión y envío son los que cobra Mercado Libre hoy. Si el precio baja de $${i.parametros.umbral_envio}, el cargo de envío cambia: revisar en ML.</div>`;
   $('#notes').innerHTML=nt;
   $('#me').textContent=me||'Quién soy';$('#me').onclick=askMe;
-  ['#q','#fbod','#ford'].forEach(s=>$(s).addEventListener('input',()=>{shown=60;render(true)}));
+  ['#q','#fver','#fbod','#ford'].forEach(s=>$(s).addEventListener('input',()=>{shown=60;render(true)}));
   $('#csv').onclick=csv;
   ROWS.forEach(r=>{HM[r.mlm]={hist:r.hist||[],titulo:r.titulo,img:r.img,fila:r.mlm};(r.hermanas||[]).forEach(h=>{if(!HM[h.mlm])HM[h.mlm]={hist:h.hist||[],titulo:h.titulo,img:h.img,fila:r.mlm}})});
   if(HAS){FXS.on(KEY,readDEC);FXS.on(KEYA,readACC)}
@@ -212,9 +214,13 @@ function tiles(){
   $('#tiles').querySelectorAll('.tile').forEach(b=>b.onclick=()=>{tile=tile===b.dataset.t?'':b.dataset.t;shown=60;render(true)});
 }
 function filtered(){
-  const q=$('#q').value.trim().toLowerCase(),bod=$('#fbod').value,o=$('#ford').value;
+  const q=$('#q').value.trim().toLowerCase(),bod=$('#fbod').value,o=$('#ford').value,ver=$('#fver').value;
+  const apl=r=>DEC[r.mlm]&&DEC[r.mlm].estado==='aplicado';
+  let ocultas=0;
   let a=ROWS.filter(r=>{
     if(bod&&r.bodega!==bod)return false;
+    if(ver==='pend'&&apl(r)){ocultas++;return false}
+    if(ver==='apl'&&!apl(r))return false;
     if(tile==='csa'&&!r.cats.includes('csa'))return false;
     if(tile==='piv'&&r.cats.includes('csa'))return false;
     if(tile==='sug'&&!r.sugerido)return false;
@@ -228,6 +234,7 @@ function filtered(){
     return true});
   const S={cargo:r=>-(r.cargo||0),uni:r=>-((r.u_car||0)+(r.u_imp||0)),util:r=>r.util==null?9:r.util,dias:r=>-(r.dias_vender??1e6)};
   if(S[o])a=a.slice().sort((x,y)=>S[o](x)-S[o](y));
+  const vi=$('#verinfo');if(vi)vi.innerHTML=ver==='pend'?`Mostrando solo pendientes${ocultas?` · ${fmt(ocultas)} ya modificadas en ML no se muestran (elige “Ya modificadas en ML” o “Todas” para verlas)`:''}`:ver==='apl'?'Mostrando las que ya se modificaron en Mercado Libre':'Mostrando todas';
   return a;
 }
 function render(scroll){
