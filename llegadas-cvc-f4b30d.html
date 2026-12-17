@@ -840,7 +840,9 @@ function typeLine(e){const c=e.comps[0];
  if(e.tp==='S')return {rev:1,text:`SOBRE ${e.nf} · 1 PZ = ${e.nf} UNIDADES`};
  const F=DATA.facturas[e.fk];return {rev:0,text:trunc((F?F.title:'')+(c.caja?' · '+cjShort(e.fk,c.caja):''),38)}}
 const zEsc=s=>Array.from(new TextEncoder().encode(String(s||''))).map(b=>b<128&&/[A-Za-z0-9 ]/.test(String.fromCharCode(b))?String.fromCharCode(b):'_'+b.toString(16).toUpperCase().padStart(2,'0')).join('');
-function zplSeg(g){const e=g.e;const w=String(e.u).length;const tl=typeLine(e);const T=wrapT(e.tit,38,2).join(' ');const sku=e.sku||e.comps.map(c=>c.code).join(' + ');
+/* 17-dic-2026 (Angel): la etiqueta debe traer el código que se saca. Si el SKU guardado no trae el código de cada pieza (sustituto o SKU viejo), se arma con las piezas reales: posición + código(s) + tipo. */
+function skuEt(e){const s=String(e.sku||'').trim();const cs=e.comps||[];const has=c=>(' '+s.toUpperCase().replace(/[,;]/g,' ')+' ').includes(' '+String(c).toUpperCase()+' ');if(s&&cs.every(c=>has(c.code)))return s;const t=s.split(/\s+/);const pos=t[0]&&/^P\d/i.test(t[0])?t[0].toUpperCase():'';const codes=[...new Set(cs.map(c=>c.code))];const tp=e.tp,nf=e.nf||1;const tipo=tp==='C'?'COMPUESTO':tp==='P'?'INDIVIDUALX'+nf:tp==='S'?'INDIVIDUAL/'+nf:'INDIVIDUAL';return [pos,codes.join(tp==='C'?' Y ':' / '),tipo].filter(Boolean).join(' ')}
+function zplSeg(g){const e=g.e;const w=String(e.u).length;const tl=typeLine(e);const T=wrapT(e.tit,38,2).join(' ');const sku=skuEt(e);
  return `^XA
 ^CI28
 ^PW400
@@ -873,7 +875,7 @@ function zplSep(L){return `^XA
 ^FO0,166^A0N,20,20^FB400,1,0,C^FH^FD${zEsc(L[3])}^FS
 ^XZ`}
 const SVGF='font-family="Arial Narrow,Arial,Helvetica,sans-serif"';
-function labelSVG(e,sn,ref){const w=String(e.u).length;const tl=typeLine(e);const T=wrapT(e.tit,38,2);const sku=e.sku||e.comps.map(c=>c.code).join(' + ');
+function labelSVG(e,sn,ref){const w=String(e.u).length;const tl=typeLine(e);const T=wrapT(e.tit,38,2);const sku=skuEt(e);
  return `<svg viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg"><rect width="400" height="200" fill="#fff"/><g ${SVGF} fill="#000" dominant-baseline="hanging">
 <text x="24" y="12" font-size="29" font-weight="700">${e.no}</text><text x="24" y="44" font-size="19" font-weight="700">${esc(fab(e.fk))}</text><text x="24" y="66" font-size="${w>2?18:21}">${String(sn).padStart(w,'0')} de ${e.u}</text>
 ${ref?`<use href="#bc-${e.cml}"/>`:`<path d="${barPath(e.cml,112,10,52,2)}"/>`}
