@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T08:05",
+ "actualizado": "2026-12-17T09:30",
  "reglas": "Ver SEGUIMIENTO.md",
  "pedidos": {
   "62": {
@@ -7,7 +7,7 @@
    "nota": "Pedido 62 mandado 16-dic 08:00-08:01 por WhatsApp (ALESSIA 6 archivos: 3 diciembre + 3 ANTICIPADO-2027; REFACOM, SAYTO, MRM, KINGMOTO, Moto Azcapotzalco 3 c/u; WINMEX y TMMP 2 c/u; 25 archivos). Líneas de gestion-data/pedido/pedido.json (calculado 16-dic 02:21); el seguimiento 16-dic 09:25 cotejó los 25 archivos mandados (media de WhatsApp) contra pedido.json: códigos y piezas iguales (Moto Azcapotzalco con sufijo -EST en el archivo). ITALIKA (CVC 265 pz, EM 46 pz) por subir a carga masiva. Detalle de decisiones: claude/PEDIDO_62_ALESSIA_REVISION_16DIC.md. Piezas: ALESSIA 103034, ITALIKA 311, KINGMOTO 756, MOTO AZCAPOTZALCO 299, MRM 688, REFACOM 4141, SAYTO 1304, TMMP 318, WINMEX 374.",
    "proveedores": {
     "ALESSIA": {
-     "estado": "12 de 12 proformas recibidas (las 2 del ANTICIPADO-2027 CUERNAVACA llegaron 17-dic 07:49). 10 confirmadas por WhatsApp 17-dic 08:00; 272935 y 272955 sin confirmar. Sin fecha de entrega",
+     "estado": "12 de 12 proformas recibidas. 10 confirmadas por Angel 17-dic 08:00 (pidió facturar por separado y fecha de entrega de las de diciembre). 272935 y 272955 (ANTICIPADO-2027 CUERNAVACA, 07:49) sin confirmar: Eliezer 08:02 pide revisarlas; para Angel.",
      "docs": [
       {
        "tipo": "proforma",
@@ -18,7 +18,7 @@
        "fecha": "2026-12-16",
        "subtotal": 2363933.15,
        "total": 2742162.45,
-       "estado": "recibida (sin confirmar; para Angel 17-dic)",
+       "estado": "confirmada por Angel en el grupo 17-dic 08:00 (facturar cada una por separado; se preguntó fecha de entrega de las de diciembre)",
        "fuente": "WhatsApp PEDIDOS Fxmoto Alessia (Eliezer) 16-dic 22:30; NORMAL_CEDIS_$2,742,162.45_PED-272695_1-ALESSIA-F_62_CUERNAVACA_16-12-2026_3EB0DDF6B19CB82736C777.pdf",
        "en_pagina": false,
        "en_llegadas": "17-dic 05:30 como documento por llegar",
@@ -4760,7 +4760,7 @@
        "fecha": "2026-12-16",
        "subtotal": 672411.72,
        "total": 779997.6,
-       "estado": "recibida (sin confirmar; para Angel 17-dic)",
+       "estado": "confirmada por Angel en el grupo 17-dic 08:00 (facturar cada una por separado; se preguntó fecha de entrega de las de diciembre)",
        "fuente": "WhatsApp PEDIDOS Fxmoto Alessia (Eliezer) 16-dic 22:30; NORMAL_BOD_304_$779,997.60_PED-272746_1-ALESSIA-F_62_CUERNAVACA_16-12-2026_3EB0066B7E968FC8087410.pdf",
        "en_pagina": false,
        "en_llegadas": "17-dic 05:30 como documento por llegar",
@@ -6462,7 +6462,7 @@
        "fecha": "2026-12-16",
        "subtotal": 891625.36,
        "total": 1034285.42,
-       "estado": "recibida (sin confirmar; para Angel 17-dic)",
+       "estado": "confirmada por Angel en el grupo 17-dic 08:00 (facturar cada una por separado; se preguntó fecha de entrega de las de diciembre)",
        "fuente": "WhatsApp PEDIDOS Fxmoto Alessia (Eliezer) 16-dic 22:30; NORMAL_CEDIS_$1,034.285.42_PED-272591_1-ALESSIA-F_62_EDOMEX_PEQ-MED_16-12-2026_3EB0E4A059AA4272AEDB1B.pdf",
        "en_pagina": false,
        "en_llegadas": "17-dic 05:30 como documento por llegar",
@@ -7216,7 +7216,7 @@
        "fecha": "2026-12-16",
        "subtotal": 223306.68,
        "total": 259035.75,
-       "estado": "recibida (sin confirmar; para Angel 17-dic)",
+       "estado": "confirmada por Angel en el grupo 17-dic 08:00 (facturar cada una por separado; se preguntó fecha de entrega de las de diciembre)",
        "fuente": "WhatsApp PEDIDOS Fxmoto Alessia (Eliezer) 16-dic 22:30; NORMAL_BOD_304_$259,035.75_PED-272596_1-ALESSIA-F_62_EDOMEX_PEQ-MED_16-12-2026_3EB0C35A753A016C468F07.pdf",
        "en_pagina": false,
        "en_llegadas": "17-dic 05:30 como documento por llegar",
@@ -7522,7 +7522,7 @@
        "fecha": "2026-12-16",
        "subtotal": 2603598.21,
        "total": 3020173.92,
-       "estado": "recibida (sin confirmar; para Angel 17-dic)",
+       "estado": "confirmada por Angel en el grupo 17-dic 08:00 (facturar cada una por separado; se preguntó fecha de entrega de las de diciembre)",
        "fuente": "WhatsApp PEDIDOS Fxmoto Alessia (Eliezer) 16-dic 22:30; NORMAL_CEDIS_$3,020.92_PED-272872_1-ALESSIA-F_62_EDOMEX_GRANDE-XG_16-12-2026_3EB08D2A71A290D2664356.pdf",
        "en_pagina": false,
        "en_llegadas": "17-dic 05:30 como documento por llegar",
@@ -8776,7 +8776,7 @@
        "fecha": "2026-12-16",
        "subtotal": 566242.76,
        "total": 656841.6,
-       "estado": "recibida (sin confirmar; para Angel 17-dic)",
+       "estado": "confirmada por Angel en el grupo 17-dic 08:00 (facturar cada una por separado; se preguntó fecha de entrega de las de diciembre)",
        "fuente": "WhatsApp PEDIDOS Fxmoto Alessia (Eliezer) 16-dic 22:30; NORMAL_BOD_304_$656,841.60_PED-272897_1-ALESSIA-F_62_EDOMEX_GRANDE-XG_16-12-2026_3EB0B202B01C43A33FF542.pdf",
        "en_pagina": false,
        "en_llegadas": "17-dic 05:30 como documento por llegar",
@@ -9158,7 +9158,7 @@
        "fecha": "2026-12-16",
        "subtotal": 4078900.57,
        "total": 4731524.66,
-       "estado": "recibida (sin confirmar; para Angel 17-dic) · ANTICIPADO-2027: entrega a finales de enero",
+       "estado": "confirmada por Angel en el grupo 17-dic 08:00 (facturar cada una por separado; se preguntó fecha de entrega de las de diciembre) · ANTICIPADO-2027: entrega a finales de enero",
        "fuente": "WhatsApp PEDIDOS Fxmoto Alessia (Eliezer) 16-dic 22:30; ANTICIPADO_VESTA_$4,731,524.66_PED-272918_1-ALESSIA-F_62_ANTICIPADO-2027_EDOMEX__3EB0406980AD27C3A3879B.pdf",
        "en_pagina": false,
        "en_llegadas": "17-dic 05:30 como documento por llegar",
@@ -9960,7 +9960,7 @@
        "fecha": "2026-12-16",
        "subtotal": 1227796.74,
        "total": 1424244.22,
-       "estado": "recibida (sin confirmar; para Angel 17-dic) · ANTICIPADO-2027: entrega a finales de enero",
+       "estado": "confirmada por Angel en el grupo 17-dic 08:00 (facturar cada una por separado; se preguntó fecha de entrega de las de diciembre) · ANTICIPADO-2027: entrega a finales de enero",
        "fuente": "WhatsApp PEDIDOS Fxmoto Alessia (Eliezer) 16-dic 22:30; ANTICIPADO_BOD_304_$1,424,244.22_PED-272933_1-ALESSIA-F_62_ANTICIPADO-2027_EDOME_3EB02B137A4E14EDF2E5C0.pdf",
        "en_pagina": false,
        "en_llegadas": "17-dic 05:30 como documento por llegar",
@@ -10326,7 +10326,7 @@
        "fecha": "2026-12-16",
        "subtotal": 1406921.52,
        "total": 1632028.96,
-       "estado": "recibida (sin confirmar; para Angel 17-dic) · ANTICIPADO-2027: entrega a finales de enero",
+       "estado": "confirmada por Angel en el grupo 17-dic 08:00 (facturar cada una por separado; se preguntó fecha de entrega de las de diciembre) · ANTICIPADO-2027: entrega a finales de enero",
        "fuente": "WhatsApp PEDIDOS Fxmoto Alessia (Eliezer) 16-dic 22:30; ANTICIPADO_CEDIS_$1,632,028.96_PED-272762_1-ALESSIA-F_62_ANTICIPADO-2027_EDOMEX__3EB01CDF21FF7407122C62.pdf",
        "en_pagina": false,
        "en_llegadas": "17-dic 05:30 como documento por llegar",
@@ -10856,7 +10856,7 @@
        "fecha": "2026-12-16",
        "subtotal": 603010.06,
        "total": 699491.67,
-       "estado": "recibida (sin confirmar; para Angel 17-dic) · ANTICIPADO-2027: entrega a finales de enero",
+       "estado": "confirmada por Angel en el grupo 17-dic 08:00 (facturar cada una por separado; se preguntó fecha de entrega de las de diciembre) · ANTICIPADO-2027: entrega a finales de enero",
        "fuente": "WhatsApp PEDIDOS Fxmoto Alessia (Eliezer) 16-dic 22:30; ANTICIPADO_BOD_304_$699,491.67_PED-272773_1-ALESSIA-F_62_ANTICIPADO-2027_EDOMEX__3EB0636B519C70B4B53742.pdf",
        "en_pagina": false,
        "en_llegadas": "17-dic 05:30 como documento por llegar",
@@ -11162,7 +11162,7 @@
        "fecha": "2026-12-17",
        "subtotal": 4752631.78,
        "total": 5513052.86,
-       "estado": "recibida 17-dic 07:49 (sin confirmar; para Angel) · ANTICIPADO-2027: entrega a finales de enero",
+       "estado": "recibida 17-dic 07:49 (sin confirmar). Angel 08:00 escribió \"quedamos pendientes de las dos del ANTICIPADO-2027 CUERNAVACA\"; Eliezer 08:02 aclara que son estas dos y pide revisarlas. Confirmación para Angel · ANTICIPADO-2027: entrega a finales de enero",
        "fuente": "WhatsApp PEDIDOS Fxmoto Alessia (Eliezer) 17-dic 07:49",
        "en_pagina": false,
        "en_llegadas": "17-dic 08:05 como documento por llegar",
@@ -14196,7 +14196,7 @@
        "fecha": "2026-12-17",
        "subtotal": 1977751.94,
        "total": 2294192.25,
-       "estado": "recibida 17-dic 07:49 (sin confirmar; para Angel) · ANTICIPADO-2027: entrega a finales de enero",
+       "estado": "recibida 17-dic 07:49 (sin confirmar). Angel 08:00 escribió \"quedamos pendientes de las dos del ANTICIPADO-2027 CUERNAVACA\"; Eliezer 08:02 aclara que son estas dos y pide revisarlas. Confirmación para Angel · ANTICIPADO-2027: entrega a finales de enero",
        "fuente": "WhatsApp PEDIDOS Fxmoto Alessia (Eliezer) 17-dic 07:49",
        "en_pagina": false,
        "en_llegadas": "17-dic 08:05 como documento por llegar",
@@ -50606,7 +50606,7 @@
      "nota": "archivos en C:\\FXMOTO\\muestras\\pd\\62 POR MARCA\\ (CUERNAVACA 265 pz, EDOMEX 46 pz según pedido.json); al 16-dic 09:20 sin aviso de solicitud en el correo"
     },
     "KINGMOTO": {
-     "estado": "cotizado CVC (30942, 16-dic, sin confirmar; entrega anunciada 17-dic); EM G-XG sin producto (MZ-1169); EM P-M sin cotización",
+     "estado": "CVC 30942 confirmada por Angel 17-dic 08:00 (entrega hoy 17-dic; dudas de color MZ-1298/MZ-2600 sin respuesta); EM G-XG sin producto (MZ-1169); EM P-M sin cotización (Angel la pidió 08:00)",
      "docs": [
       {
        "tipo": "cotización",
@@ -50615,7 +50615,7 @@
        "fecha": "2026-12-16",
        "subtotal": 29126.69,
        "total": 33787.0,
-       "estado": "recibida (sin confirmar: alertas KINGMOTO abiertas y no pasa el cotejo; para Angel #62). Sofía Liu: se entrega mañana 17-dic junto con la 30846 (p61 CVC).",
+       "estado": "confirmada por Angel en el grupo 17-dic 08:00 (entrega 17-dic); preguntó colores de MZ-1298 (2 naranja/11 negro/6 rojo pero cantidad 13) y MZ-2600 (pedido dorado, cotizado amarillo), sin respuesta al 09:20. Antes: recibida (sin confirmar: alertas KINGMOTO abiertas y no pasa el cotejo; para Angel #62). Sofía Liu: se entrega mañana 17-dic junto con la 30846 (p61 CVC).",
        "fuente": "WhatsApp PEDIDOS RACING - KINGMOTO, Sofía Liu 16-dic 17:12",
        "original": "C:\\FXMOTO\\muestras\\facturas\\KINGMOTO\\COTIZACION_KINGMOTO_30942_CUERNAVACA_p62.pdf",
        "en_pagina": false,
@@ -83373,7 +83373,7 @@
      "nota": "9-dic 16:25: archivos y mensaje mandados por WhatsApp (grupo PEDIDOS del proveedor), autorizado por Angel 16:23. | 9-dic 16:34-16:35 Eliezer: recepción de pedidos hasta el 17-dic, entrega en días hábiles durante el mes; proformas \"mañana a primera hora\" (10-dic). | 10-dic 08:37-08:40 Eliezer mandó 6 proformas (CEDIS y Bodega 304 por archivo) y la tabla de pedidos PED ANGEL DANIEL-9.xlsx (pide revisarla para pasar a surtir). Cotejo: todos los códigos en su archivo, precios = lista 9-dic, direcciones correctas; piezas de más solo por redondeo a caja (69 códigos, ninguno más de una caja; mayor ESP-106 200 vs 183). No se confirmó: ALESSIA tiene abierta la alerta alta de la factura 299221. 09:2x acuse mandado en el grupo. | 10-dic 09:27 Angel autorizó en el grupo las 6 proformas (\"pueden pasar a surtir; facturar cada una por separado\"); Eliezer 09:33 \"Enterado\". 10:39 factura 302041 (= proforma 270687, EM G-XG) por correo. | 10-dic 12:06 y 12:26 por correo facturas 302131 (= proforma 270664, CVC CEDIS) y 302153 (= 270724, EM P-M Bod. 304). | 10-dic 14:18 Angel preguntó en el grupo la entrega de 302041 y la facturación de 270713; 14:26 Eliezer: por cierre anual todo queda facturado entre el 16 y 18-dic, entrega 7 a 10 días máximo después de la liberación, sin fecha exacta. | 10-dic 15:16 por correo facturas 302286 (= proforma 270676, CVC Bod. 304) y 302288 (= 270699, EM G-XG Bod. 304), idénticas a sus proformas. Solo falta facturar 270713 (EM P-M CEDIS). | 15-dic 12:08-12:10 (ENTRADA Y COTEJO EM): llegadas ALESSIA pedido 61 autorizadas por Jesica (131 cajas = 302288, 28 cajas = 302153), con \"Falta: no vino lista de empaque\"; Jesica reporta que la plataforma solo muestra ~50 fotos de cajas al revisar (tema de la página, para el chat de envíos)."
     },
     "ITALIKA": {
-     "estado": "EDOMEX surtido: pedido 2601461 (= S-5150558, 164 de 165 pz; falta F13010973 1) del 15-dic, en camino; CUERNAVACA S-5150557 sin aviso de surtido | enviado",
+     "estado": "surtido completo: EDOMEX 2601461 (15-dic, 164 de 165; falta F13010973 1) y CUERNAVACA 2601466 (16-dic 19:24, 813 de 814; falta F02030409 1), los dos en camino | EDOMEX surtido: pedido 2601461 (= S-5150558, 164 de 165 pz; falta F13010973 1) del 15-dic, en camino; CUERNAVACA S-5150557 sin aviso de surtido | enviado",
      "docs": [
       {
        "tipo": "solicitud",
@@ -83386,7 +83386,7 @@
        "fecha": "2026-12-09",
        "numero": "S-5150557",
        "archivo": "CUERNAVACA",
-       "estado": "pagada 10-dic (sin aviso de surtido al 16-dic)",
+       "estado": "pagada 10-dic = pedido 2601466 (16-dic; se cuenta el pedido surtido, no la solicitud)",
        "items": [
         [
          "E01010102",
@@ -85162,6 +85162,1196 @@
          2
         ]
        ]
+      },
+      {
+       "tipo": "pedido ITALIKA",
+       "numero": "2601466",
+       "archivo": "CUERNAVACA",
+       "fecha": "2026-12-16",
+       "total": null,
+       "estado": "surtido (en camino; ITALIKA dice 2 a 7 días naturales)",
+       "fuente": "Gmail info@italika.com.mx 16-dic 19:24 'Información pedido 2601466' (solicitud S-5150557: 295 items, 814 pedidos, 813 surtidos; falta F02030409 1). Copia en C:\\FXMOTO\\muestras\\facturas\\ITALIKA\\ITALIKA_pedido_2601466_CUERNAVACA_p61.md",
+       "solicitud": "S-5150557",
+       "en_pagina": false,
+       "llego": false,
+       "items": [
+        [
+         "E01010102",
+         3
+        ],
+        [
+         "E01020015",
+         3
+        ],
+        [
+         "E02030084",
+         1
+        ],
+        [
+         "E02050048",
+         5
+        ],
+        [
+         "E04010081",
+         2
+        ],
+        [
+         "E04020002",
+         2
+        ],
+        [
+         "E04020077",
+         1
+        ],
+        [
+         "E04030107",
+         2
+        ],
+        [
+         "E04030130",
+         5
+        ],
+        [
+         "E04030131",
+         1
+        ],
+        [
+         "E04040060",
+         2
+        ],
+        [
+         "E04040142",
+         2
+        ],
+        [
+         "E04040156",
+         2
+        ],
+        [
+         "E0405KV08",
+         4
+        ],
+        [
+         "E0405KV09",
+         1
+        ],
+        [
+         "E05010038",
+         2
+        ],
+        [
+         "E05010068",
+         4
+        ],
+        [
+         "E05030023",
+         2
+        ],
+        [
+         "E05030030",
+         1
+        ],
+        [
+         "E05030056",
+         2
+        ],
+        [
+         "E05030075",
+         2
+        ],
+        [
+         "E05030089",
+         4
+        ],
+        [
+         "E06020035",
+         2
+        ],
+        [
+         "E06020065",
+         1
+        ],
+        [
+         "E06020081",
+         1
+        ],
+        [
+         "E06020098",
+         1
+        ],
+        [
+         "E06030121",
+         3
+        ],
+        [
+         "E06040060",
+         2
+        ],
+        [
+         "E07010011",
+         1
+        ],
+        [
+         "E07010092",
+         1
+        ],
+        [
+         "E07020171",
+         1
+        ],
+        [
+         "E07030001",
+         1
+        ],
+        [
+         "E08020060",
+         2
+        ],
+        [
+         "E08020072",
+         2
+        ],
+        [
+         "E09010002",
+         2
+        ],
+        [
+         "E09010031",
+         1
+        ],
+        [
+         "E09010039",
+         2
+        ],
+        [
+         "E09010047",
+         1
+        ],
+        [
+         "E09010059",
+         2
+        ],
+        [
+         "E09020037",
+         1
+        ],
+        [
+         "E09040009",
+         2
+        ],
+        [
+         "E09040076",
+         1
+        ],
+        [
+         "E10050038",
+         6
+        ],
+        [
+         "E11010134",
+         2
+        ],
+        [
+         "E11010208",
+         2
+        ],
+        [
+         "E11010267",
+         3
+        ],
+        [
+         "E12010048",
+         1
+        ],
+        [
+         "E13020133",
+         1
+        ],
+        [
+         "E1303KP03",
+         4
+        ],
+        [
+         "E1303KP05",
+         7
+        ],
+        [
+         "E14010069",
+         3
+        ],
+        [
+         "E14010133",
+         2
+        ],
+        [
+         "E14010206",
+         4
+        ],
+        [
+         "E14030056",
+         1
+        ],
+        [
+         "E14030063",
+         1
+        ],
+        [
+         "E15020071",
+         2
+        ],
+        [
+         "E15020076",
+         1
+        ],
+        [
+         "E16010030",
+         1
+        ],
+        [
+         "F01030067",
+         1
+        ],
+        [
+         "F01030225",
+         1
+        ],
+        [
+         "F01060014",
+         2
+        ],
+        [
+         "F0106KR05",
+         1
+        ],
+        [
+         "F0106KR07",
+         2
+        ],
+        [
+         "F0106KR08",
+         6
+        ],
+        [
+         "F0106KR10",
+         4
+        ],
+        [
+         "F0106KR12",
+         2
+        ],
+        [
+         "F02010021",
+         5
+        ],
+        [
+         "F02010058",
+         4
+        ],
+        [
+         "F02010114",
+         3
+        ],
+        [
+         "F02010136",
+         2
+        ],
+        [
+         "F02010141",
+         4
+        ],
+        [
+         "F02010150",
+         4
+        ],
+        [
+         "F02010185",
+         4
+        ],
+        [
+         "F02010317",
+         1
+        ],
+        [
+         "F02010406",
+         5
+        ],
+        [
+         "F02020182",
+         1
+        ],
+        [
+         "F02030032",
+         2
+        ],
+        [
+         "F02030094",
+         3
+        ],
+        [
+         "F02030412",
+         1
+        ],
+        [
+         "F02030431",
+         2
+        ],
+        [
+         "F02030434",
+         1
+        ],
+        [
+         "F02030437",
+         1
+        ],
+        [
+         "F02030460",
+         2
+        ],
+        [
+         "F02030488",
+         1
+        ],
+        [
+         "F02030491",
+         2
+        ],
+        [
+         "F03020198",
+         1
+        ],
+        [
+         "F03020215",
+         2
+        ],
+        [
+         "F03020286",
+         3
+        ],
+        [
+         "F04010168",
+         1
+        ],
+        [
+         "F04010172",
+         2
+        ],
+        [
+         "F04010174",
+         3
+        ],
+        [
+         "F04010277",
+         1
+        ],
+        [
+         "F04010285",
+         2
+        ],
+        [
+         "F04010314",
+         15
+        ],
+        [
+         "F04010315",
+         1
+        ],
+        [
+         "F04020168",
+         2
+        ],
+        [
+         "F04020205",
+         1
+        ],
+        [
+         "F04020207",
+         4
+        ],
+        [
+         "F04020208",
+         2
+        ],
+        [
+         "F04020226",
+         1
+        ],
+        [
+         "F04020246",
+         2
+        ],
+        [
+         "F04020293",
+         4
+        ],
+        [
+         "F04020297",
+         1
+        ],
+        [
+         "F04030006",
+         3
+        ],
+        [
+         "F04030160",
+         4
+        ],
+        [
+         "F04030183",
+         1
+        ],
+        [
+         "F04030207",
+         6
+        ],
+        [
+         "F04030209",
+         2
+        ],
+        [
+         "F04030229",
+         1
+        ],
+        [
+         "F04030230",
+         4
+        ],
+        [
+         "F04030231",
+         5
+        ],
+        [
+         "F04030263",
+         4
+        ],
+        [
+         "F04030330",
+         2
+        ],
+        [
+         "F04030336",
+         4
+        ],
+        [
+         "F04030345",
+         7
+        ],
+        [
+         "F04030351",
+         1
+        ],
+        [
+         "F04030380",
+         3
+        ],
+        [
+         "F04030405",
+         2
+        ],
+        [
+         "F04030409",
+         4
+        ],
+        [
+         "F04030435",
+         1
+        ],
+        [
+         "F04030456",
+         5
+        ],
+        [
+         "F04030457",
+         2
+        ],
+        [
+         "F04040155",
+         2
+        ],
+        [
+         "F04040156",
+         3
+        ],
+        [
+         "F05020239",
+         1
+        ],
+        [
+         "F05020533",
+         4
+        ],
+        [
+         "F06020011",
+         1
+        ],
+        [
+         "F06020216",
+         2
+        ],
+        [
+         "F06030008",
+         4
+        ],
+        [
+         "F06040023",
+         5
+        ],
+        [
+         "F06040051",
+         1
+        ],
+        [
+         "F06050057",
+         1
+        ],
+        [
+         "F06060034",
+         3
+        ],
+        [
+         "F06060098",
+         2
+        ],
+        [
+         "F08010155",
+         1
+        ],
+        [
+         "F08010172",
+         1
+        ],
+        [
+         "F08010232",
+         1
+        ],
+        [
+         "F09020262",
+         4
+        ],
+        [
+         "F09020263",
+         5
+        ],
+        [
+         "F09020272",
+         2
+        ],
+        [
+         "F09020273",
+         1
+        ],
+        [
+         "F09020286",
+         1
+        ],
+        [
+         "F09020289",
+         2
+        ],
+        [
+         "F09020292",
+         1
+        ],
+        [
+         "F09020336",
+         4
+        ],
+        [
+         "F09020366",
+         1
+        ],
+        [
+         "F09020440",
+         4
+        ],
+        [
+         "F09020496",
+         1
+        ],
+        [
+         "F09030013",
+         5
+        ],
+        [
+         "F09030069",
+         3
+        ],
+        [
+         "F09030080",
+         2
+        ],
+        [
+         "F09030105",
+         1
+        ],
+        [
+         "F09030121",
+         1
+        ],
+        [
+         "F09040109",
+         2
+        ],
+        [
+         "F09040112",
+         2
+        ],
+        [
+         "F09040113",
+         2
+        ],
+        [
+         "F10010214",
+         4
+        ],
+        [
+         "F10010244",
+         5
+        ],
+        [
+         "F10010245",
+         5
+        ],
+        [
+         "F10010251",
+         1
+        ],
+        [
+         "F10010260",
+         1
+        ],
+        [
+         "F10010276",
+         2
+        ],
+        [
+         "F10010277",
+         3
+        ],
+        [
+         "F10010284",
+         4
+        ],
+        [
+         "F10010291",
+         4
+        ],
+        [
+         "F10010301",
+         4
+        ],
+        [
+         "F10010306",
+         4
+        ],
+        [
+         "F10010309",
+         5
+        ],
+        [
+         "F10010338",
+         1
+        ],
+        [
+         "F10020005",
+         4
+        ],
+        [
+         "F10020011",
+         5
+        ],
+        [
+         "F10020017",
+         2
+        ],
+        [
+         "F10020021",
+         5
+        ],
+        [
+         "F10020050",
+         5
+        ],
+        [
+         "F10020051",
+         5
+        ],
+        [
+         "F10020072",
+         4
+        ],
+        [
+         "F10020075",
+         4
+        ],
+        [
+         "F10020089",
+         14
+        ],
+        [
+         "F10020096",
+         20
+        ],
+        [
+         "F10020102",
+         1
+        ],
+        [
+         "F10020108",
+         6
+        ],
+        [
+         "F10020129",
+         7
+        ],
+        [
+         "F10020141",
+         3
+        ],
+        [
+         "F10020186",
+         2
+        ],
+        [
+         "F10020187",
+         4
+        ],
+        [
+         "F10030093",
+         1
+        ],
+        [
+         "F10030095",
+         2
+        ],
+        [
+         "F10030113",
+         3
+        ],
+        [
+         "F10030115",
+         6
+        ],
+        [
+         "F10030121",
+         3
+        ],
+        [
+         "F10030132",
+         4
+        ],
+        [
+         "F10030136",
+         2
+        ],
+        [
+         "F10030161",
+         4
+        ],
+        [
+         "F10030162",
+         4
+        ],
+        [
+         "F10030180",
+         4
+        ],
+        [
+         "F10030181",
+         5
+        ],
+        [
+         "F10030200",
+         2
+        ],
+        [
+         "F10040131",
+         2
+        ],
+        [
+         "F10040166",
+         10
+        ],
+        [
+         "F10050026",
+         7
+        ],
+        [
+         "F11010181",
+         2
+        ],
+        [
+         "F11010185",
+         2
+        ],
+        [
+         "F11010186",
+         2
+        ],
+        [
+         "F11010189",
+         4
+        ],
+        [
+         "F11010192",
+         2
+        ],
+        [
+         "F11010193",
+         4
+        ],
+        [
+         "F11010200",
+         1
+        ],
+        [
+         "F11010253",
+         1
+        ],
+        [
+         "F11010268",
+         4
+        ],
+        [
+         "F11010271",
+         6
+        ],
+        [
+         "F11010329",
+         2
+        ],
+        [
+         "F11010335",
+         4
+        ],
+        [
+         "F11010336",
+         1
+        ],
+        [
+         "F11010343",
+         18
+        ],
+        [
+         "F11010386",
+         4
+        ],
+        [
+         "F11010410",
+         2
+        ],
+        [
+         "F11010411",
+         2
+        ],
+        [
+         "F11010414",
+         2
+        ],
+        [
+         "F11010416",
+         1
+        ],
+        [
+         "F11010425",
+         2
+        ],
+        [
+         "F11010457",
+         1
+        ],
+        [
+         "F11010459",
+         4
+        ],
+        [
+         "F11010480",
+         2
+        ],
+        [
+         "F11010495",
+         2
+        ],
+        [
+         "F11010512",
+         1
+        ],
+        [
+         "F11010517",
+         1
+        ],
+        [
+         "F11020197",
+         5
+        ],
+        [
+         "F11020208",
+         1
+        ],
+        [
+         "F11020271",
+         1
+        ],
+        [
+         "F11030052",
+         1
+        ],
+        [
+         "F11030178",
+         2
+        ],
+        [
+         "F11031008",
+         4
+        ],
+        [
+         "F11031053",
+         2
+        ],
+        [
+         "F11031056",
+         4
+        ],
+        [
+         "F11031106",
+         4
+        ],
+        [
+         "F11031132",
+         4
+        ],
+        [
+         "F11031216",
+         3
+        ],
+        [
+         "F12010013",
+         2
+        ],
+        [
+         "F12010145",
+         2
+        ],
+        [
+         "F12010320",
+         2
+        ],
+        [
+         "F12010489",
+         1
+        ],
+        [
+         "F12010734",
+         1
+        ],
+        [
+         "F13012288",
+         2
+        ],
+        [
+         "F13012501",
+         2
+        ],
+        [
+         "F13012596",
+         2
+        ],
+        [
+         "F13012654",
+         2
+        ],
+        [
+         "F13013124",
+         2
+        ],
+        [
+         "F13013221",
+         2
+        ],
+        [
+         "F13020471",
+         2
+        ],
+        [
+         "F13020474",
+         1
+        ],
+        [
+         "F14020143",
+         2
+        ],
+        [
+         "F14020144",
+         1
+        ],
+        [
+         "F14020205",
+         2
+        ],
+        [
+         "F14020319",
+         2
+        ],
+        [
+         "F14020520",
+         2
+        ],
+        [
+         "F14020529",
+         5
+        ],
+        [
+         "F14020574",
+         4
+        ],
+        [
+         "F14020576",
+         1
+        ],
+        [
+         "F14020686",
+         2
+        ],
+        [
+         "F14020696",
+         4
+        ],
+        [
+         "F14020710",
+         2
+        ],
+        [
+         "F14030176",
+         2
+        ],
+        [
+         "F14040132",
+         1
+        ],
+        [
+         "F14040221",
+         1
+        ],
+        [
+         "F14040230",
+         1
+        ],
+        [
+         "F15020021",
+         2
+        ],
+        [
+         "F15020047",
+         5
+        ],
+        [
+         "F15020050",
+         4
+        ],
+        [
+         "F15020072",
+         2
+        ],
+        [
+         "F15020090",
+         1
+        ],
+        [
+         "F15020181",
+         4
+        ],
+        [
+         "F15020224",
+         4
+        ],
+        [
+         "F15020234",
+         1
+        ],
+        [
+         "F15020261",
+         4
+        ],
+        [
+         "F15020304",
+         4
+        ],
+        [
+         "F15020354",
+         2
+        ],
+        [
+         "F15020355",
+         1
+        ],
+        [
+         "F15020434",
+         2
+        ],
+        [
+         "F15040037",
+         2
+        ],
+        [
+         "F15040086",
+         6
+        ],
+        [
+         "F15040105",
+         1
+        ],
+        [
+         "F15040157",
+         6
+        ],
+        [
+         "F15040210",
+         1
+        ],
+        [
+         "F16010389",
+         2
+        ],
+        [
+         "F16020096",
+         2
+        ],
+        [
+         "F16020108",
+         2
+        ],
+        [
+         "F16020168",
+         2
+        ],
+        [
+         "F16030069",
+         2
+        ],
+        [
+         "F17010032",
+         7
+        ],
+        [
+         "F17020044",
+         4
+        ],
+        [
+         "F17030037",
+         1
+        ],
+        [
+         "F17030080",
+         3
+        ],
+        [
+         "F17030091",
+         2
+        ],
+        [
+         "F17030092",
+         2
+        ]
+       ]
       }
      ],
      "lineas": [
@@ -85169,2696 +86359,2696 @@
        "CUERNAVACA",
        "E01010102",
        3.0,
-       null,
-       null,
+       3,
+       3,
        null
       ],
       [
        "CUERNAVACA",
        "E01020015",
        3.0,
-       null,
-       null,
+       3,
+       3,
        null
       ],
       [
        "CUERNAVACA",
        "E02030084",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "E02050048",
        5.0,
-       null,
-       null,
+       5,
+       5,
        null
       ],
       [
        "CUERNAVACA",
        "E04010081",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "E04020002",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "E04020077",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "E04030107",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "E04030130",
        5.0,
-       null,
-       null,
+       5,
+       5,
        null
       ],
       [
        "CUERNAVACA",
        "E04030131",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "E04040060",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "E04040142",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "E04040156",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "E04050086",
        2.0,
-       null,
-       null,
+       0,
+       0,
        null
       ],
       [
        "CUERNAVACA",
        "E04050095",
        1.0,
-       null,
-       null,
+       0,
+       0,
        null
       ],
       [
        "CUERNAVACA",
        "E0405KV08",
        4.0,
-       null,
-       null,
+       4,
+       4,
        null
       ],
       [
        "CUERNAVACA",
        "E0405KV09",
        10.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "E05010038",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "E05010068",
        4.0,
-       null,
-       null,
+       4,
+       4,
        null
       ],
       [
        "CUERNAVACA",
        "E05030023",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "E05030030",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "E05030056",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "E05030075",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "E05030089",
        4.0,
-       null,
-       null,
+       4,
+       4,
        null
       ],
       [
        "CUERNAVACA",
        "E06010009",
        10.0,
-       null,
-       null,
+       0,
+       0,
        null
       ],
       [
        "CUERNAVACA",
        "E06020035",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "E06020065",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "E06020081",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "E06020098",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "E06030121",
        3.0,
-       null,
-       null,
+       3,
+       3,
        null
       ],
       [
        "CUERNAVACA",
        "E06040060",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "E07010011",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "E07010092",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "E07020171",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "E07030001",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "E08020060",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "E08020072",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "E09010002",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "E09010031",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "E09010039",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "E09010047",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "E09010051",
        1.0,
-       null,
-       null,
+       0,
+       0,
        null
       ],
       [
        "CUERNAVACA",
        "E09010059",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "E09020037",
        5.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "E09040009",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "E09040076",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "E10010008",
        1.0,
-       null,
-       null,
+       0,
+       0,
        null
       ],
       [
        "CUERNAVACA",
        "E10050037",
        1.0,
-       null,
-       null,
+       0,
+       0,
        null
       ],
       [
        "CUERNAVACA",
        "E10050038",
        6.0,
-       null,
-       null,
+       6,
+       6,
        null
       ],
       [
        "CUERNAVACA",
        "E11010134",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "E11010208",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "E11010267",
        3.0,
-       null,
-       null,
+       3,
+       3,
        null
       ],
       [
        "CUERNAVACA",
        "E12010048",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "E13020133",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "E13020156",
        1.0,
-       null,
-       null,
+       0,
+       0,
        null
       ],
       [
        "CUERNAVACA",
        "E1303KP03",
        4.0,
-       null,
-       null,
+       4,
+       4,
        null
       ],
       [
        "CUERNAVACA",
        "E1303KP05",
        7.0,
-       null,
-       null,
+       7,
+       7,
        null
       ],
       [
        "CUERNAVACA",
        "E14010069",
        3.0,
-       null,
-       null,
+       3,
+       3,
        null
       ],
       [
        "CUERNAVACA",
        "E14010091",
        5.0,
-       null,
-       null,
+       0,
+       0,
        null
       ],
       [
        "CUERNAVACA",
        "E14010133",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "E14010206",
        4.0,
-       null,
-       null,
+       4,
+       4,
        null
       ],
       [
        "CUERNAVACA",
        "E14030056",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "E14030063",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "E15020071",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "E15020076",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "E16010030",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F01030067",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F01030129",
        1.0,
-       null,
-       null,
+       0,
+       0,
        null
       ],
       [
        "CUERNAVACA",
        "F01030225",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F01060014",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F0106KR05",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F0106KR07",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F0106KR08",
        6.0,
-       null,
-       null,
+       6,
+       6,
        null
       ],
       [
        "CUERNAVACA",
        "F0106KR10",
        4.0,
-       null,
-       null,
+       4,
+       4,
        null
       ],
       [
        "CUERNAVACA",
        "F0106KR12",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F02010021",
        5.0,
-       null,
-       null,
+       5,
+       5,
        null
       ],
       [
        "CUERNAVACA",
        "F02010058",
        4.0,
-       null,
-       null,
+       4,
+       4,
        null
       ],
       [
        "CUERNAVACA",
        "F02010114",
        3.0,
-       null,
-       null,
+       3,
+       3,
        null
       ],
       [
        "CUERNAVACA",
        "F02010136",
        10.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F02010141",
        4.0,
-       null,
-       null,
+       4,
+       4,
        null
       ],
       [
        "CUERNAVACA",
        "F02010150",
        4.0,
-       null,
-       null,
+       4,
+       4,
        null
       ],
       [
        "CUERNAVACA",
        "F02010185",
        4.0,
-       null,
-       null,
+       4,
+       4,
        null
       ],
       [
        "CUERNAVACA",
        "F02010317",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F02010406",
        5.0,
-       null,
-       null,
+       5,
+       5,
        null
       ],
       [
        "CUERNAVACA",
        "F02020182",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F02030032",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F02030094",
        3.0,
-       null,
-       null,
+       3,
+       3,
        null
       ],
       [
        "CUERNAVACA",
        "F02030148",
        2.0,
-       null,
-       null,
+       0,
+       0,
        null
       ],
       [
        "CUERNAVACA",
        "F02030409",
        2.0,
-       null,
-       null,
+       1,
+       0,
        null
       ],
       [
        "CUERNAVACA",
        "F02030412",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F02030431",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F02030434",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F02030437",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F02030460",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F02030488",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F02030491",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F03020198",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F03020215",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F03020286",
        3.0,
-       null,
-       null,
+       3,
+       3,
        null
       ],
       [
        "CUERNAVACA",
        "F04010168",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F04010172",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F04010174",
        3.0,
-       null,
-       null,
+       3,
+       3,
        null
       ],
       [
        "CUERNAVACA",
        "F04010277",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F04010285",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F04010303",
        21.0,
-       null,
-       null,
+       0,
+       0,
        null
       ],
       [
        "CUERNAVACA",
        "F04010314",
        15.0,
-       null,
-       null,
+       15,
+       15,
        null
       ],
       [
        "CUERNAVACA",
        "F04010315",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F04020168",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F04020205",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F04020207",
        4.0,
-       null,
-       null,
+       4,
+       4,
        null
       ],
       [
        "CUERNAVACA",
        "F04020208",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F04020226",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F04020227",
        4.0,
-       null,
-       null,
+       0,
+       0,
        null
       ],
       [
        "CUERNAVACA",
        "F04020240",
        4.0,
-       null,
-       null,
+       0,
+       0,
        null
       ],
       [
        "CUERNAVACA",
        "F04020246",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F04020293",
        4.0,
-       null,
-       null,
+       4,
+       4,
        null
       ],
       [
        "CUERNAVACA",
        "F04020297",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F04030006",
        3.0,
-       null,
-       null,
+       3,
+       3,
        null
       ],
       [
        "CUERNAVACA",
        "F04030160",
        4.0,
-       null,
-       null,
+       4,
+       4,
        null
       ],
       [
        "CUERNAVACA",
        "F04030183",
        10.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F04030207",
        6.0,
-       null,
-       null,
+       6,
+       6,
        null
       ],
       [
        "CUERNAVACA",
        "F04030209",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F04030229",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F04030230",
        4.0,
-       null,
-       null,
+       4,
+       4,
        null
       ],
       [
        "CUERNAVACA",
        "F04030231",
        5.0,
-       null,
-       null,
+       5,
+       5,
        null
       ],
       [
        "CUERNAVACA",
        "F04030233",
        2.0,
-       null,
-       null,
+       0,
+       0,
        null
       ],
       [
        "CUERNAVACA",
        "F04030239",
        2.0,
-       null,
-       null,
+       0,
+       0,
        null
       ],
       [
        "CUERNAVACA",
        "F04030263",
        4.0,
-       null,
-       null,
+       4,
+       4,
        null
       ],
       [
        "CUERNAVACA",
        "F04030330",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F04030336",
        4.0,
-       null,
-       null,
+       4,
+       4,
        null
       ],
       [
        "CUERNAVACA",
        "F04030343",
        4.0,
-       null,
-       null,
+       0,
+       0,
        null
       ],
       [
        "CUERNAVACA",
        "F04030345",
        7.0,
-       null,
-       null,
+       7,
+       7,
        null
       ],
       [
        "CUERNAVACA",
        "F04030351",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F04030380",
        3.0,
-       null,
-       null,
+       3,
+       3,
        null
       ],
       [
        "CUERNAVACA",
        "F04030405",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F04030408",
        7.0,
-       null,
-       null,
+       0,
+       0,
        null
       ],
       [
        "CUERNAVACA",
        "F04030409",
        4.0,
-       null,
-       null,
+       4,
+       4,
        null
       ],
       [
        "CUERNAVACA",
        "F04030435",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F04030444",
        4.0,
-       null,
-       null,
+       0,
+       0,
        null
       ],
       [
        "CUERNAVACA",
        "F04030445",
        1.0,
-       null,
-       null,
+       0,
+       0,
        null
       ],
       [
        "CUERNAVACA",
        "F04030456",
        5.0,
-       null,
-       null,
+       5,
+       5,
        null
       ],
       [
        "CUERNAVACA",
        "F04030457",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F04040155",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F04040156",
        3.0,
-       null,
-       null,
+       3,
+       3,
        null
       ],
       [
        "CUERNAVACA",
        "F04040194",
        5.0,
-       null,
-       null,
+       0,
+       0,
        null
       ],
       [
        "CUERNAVACA",
        "F04040304",
        1.0,
-       null,
-       null,
+       0,
+       0,
        null
       ],
       [
        "CUERNAVACA",
        "F05020239",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F05020533",
        4.0,
-       null,
-       null,
+       4,
+       4,
        null
       ],
       [
        "CUERNAVACA",
        "F06020011",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F06020072",
        2.0,
-       null,
-       null,
+       0,
+       0,
        null
       ],
       [
        "CUERNAVACA",
        "F06020090",
        2.0,
-       null,
-       null,
+       0,
+       0,
        null
       ],
       [
        "CUERNAVACA",
        "F06020216",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F06030008",
        4.0,
-       null,
-       null,
+       4,
+       4,
        null
       ],
       [
        "CUERNAVACA",
        "F06030009",
        2.0,
-       null,
-       null,
+       0,
+       0,
        null
       ],
       [
        "CUERNAVACA",
        "F06030026",
        4.0,
-       null,
-       null,
+       0,
+       0,
        null
       ],
       [
        "CUERNAVACA",
        "F06040023",
        5.0,
-       null,
-       null,
+       5,
+       5,
        null
       ],
       [
        "CUERNAVACA",
        "F06040051",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F06050057",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F06050258",
        1.0,
-       null,
-       null,
+       0,
+       0,
        null
       ],
       [
        "CUERNAVACA",
        "F06050278",
        1.0,
-       null,
-       null,
+       0,
+       0,
        null
       ],
       [
        "CUERNAVACA",
        "F06060034",
        3.0,
-       null,
-       null,
+       3,
+       3,
        null
       ],
       [
        "CUERNAVACA",
        "F06060098",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F08010155",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F08010172",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F08010232",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F09020262",
        4.0,
-       null,
-       null,
+       4,
+       4,
        null
       ],
       [
        "CUERNAVACA",
        "F09020263",
        5.0,
-       null,
-       null,
+       5,
+       5,
        null
       ],
       [
        "CUERNAVACA",
        "F09020272",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F09020273",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F09020286",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F09020289",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F09020292",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F09020336",
        4.0,
-       null,
-       null,
+       4,
+       4,
        null
       ],
       [
        "CUERNAVACA",
        "F09020355",
        2.0,
-       null,
-       null,
+       0,
+       0,
        null
       ],
       [
        "CUERNAVACA",
        "F09020366",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F09020367",
        2.0,
-       null,
-       null,
+       0,
+       0,
        null
       ],
       [
        "CUERNAVACA",
        "F09020440",
        4.0,
-       null,
-       null,
+       4,
+       4,
        null
       ],
       [
        "CUERNAVACA",
        "F09020496",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F09020497",
        1.0,
-       null,
-       null,
+       0,
+       0,
        null
       ],
       [
        "CUERNAVACA",
        "F09030013",
        5.0,
-       null,
-       null,
+       5,
+       5,
        null
       ],
       [
        "CUERNAVACA",
        "F09030069",
        3.0,
-       null,
-       null,
+       3,
+       3,
        null
       ],
       [
        "CUERNAVACA",
        "F09030080",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F09030105",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F09030121",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F09040109",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F09040112",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F09040113",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F10010212",
        2.0,
-       null,
-       null,
+       0,
+       0,
        null
       ],
       [
        "CUERNAVACA",
        "F10010214",
        4.0,
-       null,
-       null,
+       4,
+       4,
        null
       ],
       [
        "CUERNAVACA",
        "F10010244",
        5.0,
-       null,
-       null,
+       5,
+       5,
        null
       ],
       [
        "CUERNAVACA",
        "F10010245",
        5.0,
-       null,
-       null,
+       5,
+       5,
        null
       ],
       [
        "CUERNAVACA",
        "F10010251",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F10010260",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F10010276",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F10010277",
        3.0,
-       null,
-       null,
+       3,
+       3,
        null
       ],
       [
        "CUERNAVACA",
        "F10010284",
        4.0,
-       null,
-       null,
+       4,
+       4,
        null
       ],
       [
        "CUERNAVACA",
        "F10010291",
        4.0,
-       null,
-       null,
+       4,
+       4,
        null
       ],
       [
        "CUERNAVACA",
        "F10010301",
        4.0,
-       null,
-       null,
+       4,
+       4,
        null
       ],
       [
        "CUERNAVACA",
        "F10010306",
        4.0,
-       null,
-       null,
+       4,
+       4,
        null
       ],
       [
        "CUERNAVACA",
        "F10010309",
        5.0,
-       null,
-       null,
+       5,
+       5,
        null
       ],
       [
        "CUERNAVACA",
        "F10010338",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F10020005",
        4.0,
-       null,
-       null,
+       4,
+       4,
        null
       ],
       [
        "CUERNAVACA",
        "F10020011",
        5.0,
-       null,
-       null,
+       5,
+       5,
        null
       ],
       [
        "CUERNAVACA",
        "F10020017",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F10020021",
        5.0,
-       null,
-       null,
+       5,
+       5,
        null
       ],
       [
        "CUERNAVACA",
        "F10020050",
        5.0,
-       null,
-       null,
+       5,
+       5,
        null
       ],
       [
        "CUERNAVACA",
        "F10020051",
        5.0,
-       null,
-       null,
+       5,
+       5,
        null
       ],
       [
        "CUERNAVACA",
        "F10020072",
        4.0,
-       null,
-       null,
+       4,
+       4,
        null
       ],
       [
        "CUERNAVACA",
        "F10020075",
        4.0,
-       null,
-       null,
+       4,
+       4,
        null
       ],
       [
        "CUERNAVACA",
        "F10020089",
        14.0,
-       null,
-       null,
+       14,
+       14,
        null
       ],
       [
        "CUERNAVACA",
        "F10020096",
        20.0,
-       null,
-       null,
+       20,
+       20,
        null
       ],
       [
        "CUERNAVACA",
        "F10020102",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F10020108",
        6.0,
-       null,
-       null,
+       6,
+       6,
        null
       ],
       [
        "CUERNAVACA",
        "F10020129",
        7.0,
-       null,
-       null,
+       7,
+       7,
        null
       ],
       [
        "CUERNAVACA",
        "F10020141",
        3.0,
-       null,
-       null,
+       3,
+       3,
        null
       ],
       [
        "CUERNAVACA",
        "F10020186",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F10020187",
        4.0,
-       null,
-       null,
+       4,
+       4,
        null
       ],
       [
        "CUERNAVACA",
        "F10030091",
        2.0,
-       null,
-       null,
+       0,
+       0,
        null
       ],
       [
        "CUERNAVACA",
        "F10030093",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F10030095",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F10030113",
        3.0,
-       null,
-       null,
+       3,
+       3,
        null
       ],
       [
        "CUERNAVACA",
        "F10030115",
        6.0,
-       null,
-       null,
+       6,
+       6,
        null
       ],
       [
        "CUERNAVACA",
        "F10030121",
        3.0,
-       null,
-       null,
+       3,
+       3,
        null
       ],
       [
        "CUERNAVACA",
        "F10030132",
        4.0,
-       null,
-       null,
+       4,
+       4,
        null
       ],
       [
        "CUERNAVACA",
        "F10030136",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F10030161",
        4.0,
-       null,
-       null,
+       4,
+       4,
        null
       ],
       [
        "CUERNAVACA",
        "F10030162",
        4.0,
-       null,
-       null,
+       4,
+       4,
        null
       ],
       [
        "CUERNAVACA",
        "F10030180",
        4.0,
-       null,
-       null,
+       4,
+       4,
        null
       ],
       [
        "CUERNAVACA",
        "F10030181",
        5.0,
-       null,
-       null,
+       5,
+       5,
        null
       ],
       [
        "CUERNAVACA",
        "F10030200",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F10040131",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F10040166",
        10.0,
-       null,
-       null,
+       10,
+       10,
        null
       ],
       [
        "CUERNAVACA",
        "F10050026",
        7.0,
-       null,
-       null,
+       7,
+       7,
        null
       ],
       [
        "CUERNAVACA",
        "F11010181",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F11010185",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F11010186",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F11010189",
        4.0,
-       null,
-       null,
+       4,
+       4,
        null
       ],
       [
        "CUERNAVACA",
        "F11010192",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F11010193",
        4.0,
-       null,
-       null,
+       4,
+       4,
        null
       ],
       [
        "CUERNAVACA",
        "F11010200",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F11010253",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F11010268",
        4.0,
-       null,
-       null,
+       4,
+       4,
        null
       ],
       [
        "CUERNAVACA",
        "F11010271",
        6.0,
-       null,
-       null,
+       6,
+       6,
        null
       ],
       [
        "CUERNAVACA",
        "F11010319",
        45.0,
-       null,
-       null,
+       0,
+       0,
        null
       ],
       [
        "CUERNAVACA",
        "F11010329",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F11010335",
        4.0,
-       null,
-       null,
+       4,
+       4,
        null
       ],
       [
        "CUERNAVACA",
        "F11010336",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F11010343",
        18.0,
-       null,
-       null,
+       18,
+       18,
        null
       ],
       [
        "CUERNAVACA",
        "F11010386",
        4.0,
-       null,
-       null,
+       4,
+       4,
        null
       ],
       [
        "CUERNAVACA",
        "F11010410",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F11010411",
        6.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F11010414",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F11010416",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F11010425",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F11010457",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F11010458",
        2.0,
-       null,
-       null,
+       0,
+       0,
        null
       ],
       [
        "CUERNAVACA",
        "F11010459",
        4.0,
-       null,
-       null,
+       4,
+       4,
        null
       ],
       [
        "CUERNAVACA",
        "F11010480",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F11010495",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F11010512",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F11010517",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F11020197",
        5.0,
-       null,
-       null,
+       5,
+       5,
        null
       ],
       [
        "CUERNAVACA",
        "F11020208",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F11020271",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F11030052",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F11030138",
        7.0,
-       null,
-       null,
+       0,
+       0,
        null
       ],
       [
        "CUERNAVACA",
        "F11030178",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F11030201",
        4.0,
-       null,
-       null,
+       0,
+       0,
        null
       ],
       [
        "CUERNAVACA",
        "F11031008",
        4.0,
-       null,
-       null,
+       4,
+       4,
        null
       ],
       [
        "CUERNAVACA",
        "F11031053",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F11031056",
        4.0,
-       null,
-       null,
+       4,
+       4,
        null
       ],
       [
        "CUERNAVACA",
        "F11031106",
        4.0,
-       null,
-       null,
+       4,
+       4,
        null
       ],
       [
        "CUERNAVACA",
        "F11031132",
        4.0,
-       null,
-       null,
+       4,
+       4,
        null
       ],
       [
        "CUERNAVACA",
        "F11031216",
        3.0,
-       null,
-       null,
+       3,
+       3,
        null
       ],
       [
        "CUERNAVACA",
        "F12010013",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F12010145",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F12010320",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F12010489",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F12010734",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F13012288",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F13012453",
        2.0,
-       null,
-       null,
+       0,
+       0,
        null
       ],
       [
        "CUERNAVACA",
        "F13012501",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F13012596",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F13012654",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F13013124",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F13013221",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F13020471",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F13020474",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F13030026",
        2.0,
-       null,
-       null,
+       0,
+       0,
        null
       ],
       [
        "CUERNAVACA",
        "F14020143",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F14020144",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F14020205",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F14020319",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F14020520",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F14020529",
        5.0,
-       null,
-       null,
+       5,
+       5,
        null
       ],
       [
        "CUERNAVACA",
        "F14020574",
        4.0,
-       null,
-       null,
+       4,
+       4,
        null
       ],
       [
        "CUERNAVACA",
        "F14020576",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F14020686",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F14020696",
        4.0,
-       null,
-       null,
+       4,
+       4,
        null
       ],
       [
        "CUERNAVACA",
        "F14020710",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F14030176",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F14040084",
        2.0,
-       null,
-       null,
+       0,
+       0,
        null
       ],
       [
        "CUERNAVACA",
        "F14040132",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F14040221",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F14040230",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F14040261",
        4.0,
-       null,
-       null,
+       0,
+       0,
        null
       ],
       [
        "CUERNAVACA",
        "F15020021",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F15020047",
        5.0,
-       null,
-       null,
+       5,
+       5,
        null
       ],
       [
        "CUERNAVACA",
        "F15020050",
        4.0,
-       null,
-       null,
+       4,
+       4,
        null
       ],
       [
        "CUERNAVACA",
        "F15020072",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F15020090",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F15020181",
        4.0,
-       null,
-       null,
+       4,
+       4,
        null
       ],
       [
        "CUERNAVACA",
        "F15020224",
        4.0,
-       null,
-       null,
+       4,
+       4,
        null
       ],
       [
        "CUERNAVACA",
        "F15020234",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F15020261",
        4.0,
-       null,
-       null,
+       4,
+       4,
        null
       ],
       [
        "CUERNAVACA",
        "F15020304",
        4.0,
-       null,
-       null,
+       4,
+       4,
        null
       ],
       [
        "CUERNAVACA",
        "F15020354",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F15020355",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F15020434",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F15040037",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F15040086",
        6.0,
-       null,
-       null,
+       6,
+       6,
        null
       ],
       [
        "CUERNAVACA",
        "F15040105",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F15040157",
        6.0,
-       null,
-       null,
+       6,
+       6,
        null
       ],
       [
        "CUERNAVACA",
        "F15040210",
        10.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F16010083",
        2.0,
-       null,
-       null,
+       0,
+       0,
        null
       ],
       [
        "CUERNAVACA",
        "F16010389",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F16020096",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F16020108",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F16020168",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F16030069",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F17010032",
        7.0,
-       null,
-       null,
+       7,
+       7,
        null
       ],
       [
        "CUERNAVACA",
        "F17020033",
        6.0,
-       null,
-       null,
+       0,
+       0,
        null
       ],
       [
        "CUERNAVACA",
        "F17020044",
        4.0,
-       null,
-       null,
+       4,
+       4,
        null
       ],
       [
        "CUERNAVACA",
        "F17030037",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F17030080",
        3.0,
-       null,
-       null,
+       3,
+       3,
        null
       ],
       [
        "CUERNAVACA",
        "F17030091",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F17030092",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
@@ -88801,7 +89991,7 @@
      "nota": "9-dic: pendiente subir por carga masiva en su página (sin mensaje)."
     },
     "KINGMOTO": {
-     "estado": "cotizado (3 de 3: CVC 30846, EM 30847/30848 del 14-dic); sin confirmar (para Angel) | EM 30847/30848 llegaron 15-dic a Izcalli sin estar confirmadas (no están en la página)",
+     "estado": "CVC 30846 confirmada por Angel 17-dic 08:00, entrega anunciada hoy 17-dic; EM 30847/30848 llegaron 15-dic y están en la página | cotizado (3 de 3: CVC 30846, EM 30847/30848 del 14-dic); sin confirmar (para Angel) | EM 30847/30848 llegaron 15-dic a Izcalli sin estar confirmadas (no están en la página)",
      "docs": [
       {
        "tipo": "cotización",
@@ -88810,7 +90000,7 @@
        "fecha": "2026-12-09",
        "subtotal": 36742.96,
        "total": 42353.0,
-       "estado": "recibida (sin confirmar: alertas KINGMOTO abiertas y no pasa el cotejo; para Angel #42) | 16-dic 17:12 reenviada; entrega anunciada 17-dic.",
+       "estado": "confirmada por Angel en el grupo 17-dic 08:00 (entrega anunciada 17-dic); antes: recibida (sin confirmar: alertas KINGMOTO abiertas y no pasa el cotejo; para Angel #42) | 16-dic 17:12 reenviada; entrega anunciada 17-dic.",
        "fuente": "WhatsApp PEDIDOS RACING - KINGMOTO, Sofía Liu 14-dic 12:19-12:21 (fechada 9-dic)",
        "original": "C:\\FXMOTO\\muestras\\facturas\\KINGMOTO\\COTIZACION_KINGMOTO_30846_CUERNAVACA_p61.pdf",
        "en_pagina": false,
@@ -89038,10 +90228,10 @@
        "fecha": "2026-12-09",
        "subtotal": 237.07,
        "total": 275.0,
-       "estado": "recibida (sin confirmar: alertas KINGMOTO abiertas y no pasa el cotejo; para Angel #42) | 15-dic: llegó a Izcalli (recibo EM lo registró en la plataforma 18:42-19:10; Pablo registró por error dos llegadas como Marfery y pidió corregir). No está en la página (DATA 19:15). Sin factura (KINGMOTO factura después).",
+       "estado": "recibida (sin confirmar: alertas KINGMOTO abiertas y no pasa el cotejo; para Angel #42) | 15-dic: llegó a Izcalli (recibo EM lo registró en la plataforma 18:42-19:10; Pablo registró por error dos llegadas como Marfery y pidió corregir). No está en la página (DATA 19:15). Sin factura (KINGMOTO factura después). | 16-dic 22:15: dada de alta en la página (commit 067abda8, E-KINGMOTO-30847).",
        "fuente": "WhatsApp PEDIDOS RACING - KINGMOTO, Sofía Liu 14-dic 12:19-12:21 (fechada 9-dic)",
        "original": "C:\\FXMOTO\\muestras\\facturas\\KINGMOTO\\COTIZACION_KINGMOTO_30847_EDOMEX_GXG_p61.pdf",
-       "en_pagina": false,
+       "en_pagina": true,
        "llego": true,
        "items": [
         [
@@ -89058,10 +90248,10 @@
        "fecha": "2026-12-09",
        "subtotal": 5331.9,
        "total": 6185.0,
-       "estado": "recibida (sin confirmar: alertas KINGMOTO abiertas y no pasa el cotejo; para Angel #42) | 15-dic: llegó a Izcalli (recibo EM lo registró en la plataforma 18:42-19:10; Pablo registró por error dos llegadas como Marfery y pidió corregir). No está en la página (DATA 19:15). Sin factura (KINGMOTO factura después).",
+       "estado": "recibida (sin confirmar: alertas KINGMOTO abiertas y no pasa el cotejo; para Angel #42) | 15-dic: llegó a Izcalli (recibo EM lo registró en la plataforma 18:42-19:10; Pablo registró por error dos llegadas como Marfery y pidió corregir). No está en la página (DATA 19:15). Sin factura (KINGMOTO factura después). | 16-dic 22:15: dada de alta en la página (commit 067abda8, E-KINGMOTO-30848).",
        "fuente": "WhatsApp PEDIDOS RACING - KINGMOTO, Sofía Liu 14-dic 12:19-12:21 (fechada 9-dic)",
        "original": "C:\\FXMOTO\\muestras\\facturas\\KINGMOTO\\COTIZACION_KINGMOTO_30848_EDOMEX_PM_p61.pdf",
-       "en_pagina": false,
+       "en_pagina": true,
        "llego": true,
        "items": [
         [
@@ -280762,9 +281952,9 @@
   {
    "pedido": "61",
    "marca": "KINGMOTO",
-   "tipo": "cotizaciones no pasan el cotejo; por confirmar (Angel)",
-   "nivel": "alta",
-   "detalle": "16-dic 17:11: Sofía Liu anuncia entrega mañana 17-dic de 30846 (p61 CVC) y 30942 (p62 CVC, nueva) sin que estén confirmadas; Angel lo lleva (#42/#62). | Llegaron 14-dic 12:19-12:21: 30846 CVC (53 claves/478 pz de 89 códigos/518 pz, $42,353.00), 30847 EM G-XG (MZ-1536 1, $275.00; falta MZ-1169), 30848 EM P-M (4 de 19 códigos, 24 de 58 pz, $6,185.00). No cuadran: MZ-302 fuera del archivo (pedimos MZ-301), MZ-807 +16% ($243.60 vs $210), MZ-229 -6.7%, MZ-1137 -2.4%, MZ-499 -26%, colores distintos (MZ-2600 amarillo vs dorado; 764 naranja vs negro). Además hay alertas KINGMOTO abiertas, así que no se confirma desde el seguimiento. Sofía entrega el 17-dic junto con 30637/30638 (p60, ya confirmadas por Angel 9-dic) y pregunta si habrá añadido (#40). | 15-dic: 30847/30848 (EM) llegaron a Izcalli sin confirmar (registradas 19:10 en la plataforma); no están en la página. Revisar contra las fotos del recibo (MZ-1169 faltaba en 30847)."
+   "tipo": "30846 confirmada por Angel; diferencias del cotejo por revisar al llegar",
+   "nivel": "media",
+   "detalle": "17-dic 08:00 Angel confirmó 30846 (CVC) y 30942 (p62) para entrega hoy. 30847/30848 (EM) ya en la página desde 16-dic 22:15. Revisar al llegar las diferencias del cotejo (MZ-302 por MZ-301, precios MZ-807/229/1137/499, colores). | 16-dic 17:11: Sofía Liu anuncia entrega mañana 17-dic de 30846 (p61 CVC) y 30942 (p62 CVC, nueva) sin que estén confirmadas; Angel lo lleva (#42/#62). | Llegaron 14-dic 12:19-12:21: 30846 CVC (53 claves/478 pz de 89 códigos/518 pz, $42,353.00), 30847 EM G-XG (MZ-1536 1, $275.00; falta MZ-1169), 30848 EM P-M (4 de 19 códigos, 24 de 58 pz, $6,185.00). No cuadran: MZ-302 fuera del archivo (pedimos MZ-301), MZ-807 +16% ($243.60 vs $210), MZ-229 -6.7%, MZ-1137 -2.4%, MZ-499 -26%, colores distintos (MZ-2600 amarillo vs dorado; 764 naranja vs negro). Además hay alertas KINGMOTO abiertas, así que no se confirma desde el seguimiento. Sofía entrega el 17-dic junto con 30637/30638 (p60, ya confirmadas por Angel 9-dic) y pregunta si habrá añadido (#40). | 15-dic: 30847/30848 (EM) llegaron a Izcalli sin confirmar (registradas 19:10 en la plataforma); no están en la página. Revisar contra las fotos del recibo (MZ-1169 faltaba en 30847)."
   },
   {
    "pedido": "61",
@@ -280785,7 +281975,7 @@
    "marca": "ITALIKA",
    "tipo": "códigos no surtidos",
    "nivel": "media",
-   "detalle": "EDOMEX (archivo 117 códigos/188 pz; solicitud S-5150558 100 códigos/165 pz): no surtido F13010973 1 pz (ITALIKA lo abona a la línea de crédito/saldo a favor). Quitados al subir la solicitud (no activos o no disponibles): F03010231, F03020289, F09010137, F09020497, F09080003, F10040011, F10040227, F11030157 (2), F12010003, F12010372, F12010381, F13012454, F13013208, F13013218 (2), F13020102, F16010388, F16020244; F02030214 se pidió 1 de 5 del archivo. CUERNAVACA S-5150557 (295 códigos/814 empaques, pagada 10-dic) todavía sin aviso de surtido."
+   "detalle": "EDOMEX (archivo 117 códigos/188 pz; solicitud S-5150558 100 códigos/165 pz): no surtido F13010973 1 pz (ITALIKA lo abona a la línea de crédito/saldo a favor). Quitados al subir la solicitud (no activos o no disponibles): F03010231, F03020289, F09010137, F09020497, F09080003, F10040011, F10040227, F11030157 (2), F12010003, F12010372, F12010381, F13012454, F13013208, F13013218 (2), F13020102, F16010388, F16020244; F02030214 se pidió 1 de 5 del archivo. CUERNAVACA S-5150557 (295 códigos/814 empaques, pagada 10-dic) todavía sin aviso de surtido. | CUERNAVACA pedido 2601466 (16-dic, S-5150557 295 items/814): no surtido F02030409 1 (abono a línea de crédito). Del archivo CVC (337 códigos) no entraron en la solicitud 42 códigos (E06010009 10, F04010303 21, F11010319 45, etc.; ver lineas con cotizado 0). 7 códigos con menos unidades en la solicitud que en el archivo (E0405KV09 10→1, E09020037 5→1, F02010136 10→2, F04030183 10→1, F11010411 6→2, F15040210 10→1, F02030409 2→1): posible empaque de ITALIKA, no se adivina."
   },
   {
    "pedido": "61",
@@ -280839,9 +282029,9 @@
   {
    "pedido": "62",
    "marca": "KINGMOTO",
-   "tipo": "cotización no pasa el cotejo; entrega anunciada sin confirmar",
-   "nivel": "alta",
-   "detalle": "30942 (16-dic, CVC por códigos, $33,787.00 c/IVA, 39 claves): MZ-302 fuera del archivo (pedimos MZ-301), MZ-131 6 vs 5, MZ-765 35 vs 33, MZ-1298 13 pz con colores que suman 19; 46 de 87 códigos sin cotizar (369 pz). Sofía Liu dice que la entregan mañana 17-dic junto con la 30846 (p61). No se confirmó ni se escribió al proveedor; para Angel (#62 de la sesión WhatsApp). Nota PARA CHAT ENVIOS 16-dic 17:30."
+   "tipo": "30942 confirmada por Angel; colores sin aclarar",
+   "nivel": "media",
+   "detalle": "17-dic 08:00 Angel confirmó 30942 y preguntó a Sofía Liu: MZ-1298 (2 naranja, 11 negro, 6 rojo pero cantidad 13) y MZ-2600 (pedido dorado, viene amarillo); sin respuesta al 09:20. Cotización de EM P-M pedida. | 30942 (16-dic, CVC por códigos, $33,787.00 c/IVA, 39 claves): MZ-302 fuera del archivo (pedimos MZ-301), MZ-131 6 vs 5, MZ-765 35 vs 33, MZ-1298 13 pz con colores que suman 19; 46 de 87 códigos sin cotizar (369 pz). Sofía Liu dice que la entregan mañana 17-dic junto con la 30846 (p61). No se confirmó ni se escribió al proveedor; para Angel (#62 de la sesión WhatsApp). Nota PARA CHAT ENVIOS 16-dic 17:30."
   },
   {
    "pedido": "61",
@@ -280849,26 +282039,34 @@
    "tipo": "documento no está en la página",
    "nivel": "alta",
    "detalle": "Facturas G-163941 ($22,706.12) y G-163942 ($552.13) del 16-dic = presupuesto C0543658 CUERNAVACA (Marco 17:36). 35 códigos/128 pz; no facturados 73-927 1 y 74-613 2 (del presupuesto). Sin llegar y no están en la página. Originales en C:\\FXMOTO\\muestras\\facturas\\MOTO AZCAPOTZALCO\\FACTURA_MAZ_G-16394x_CUERNAVACA_p61. Nota PARA CHAT ENVIOS 16-dic 19:20."
+  },
+  {
+   "pedido": "61",
+   "marca": "ITALIKA",
+   "tipo": "documento no está en la página",
+   "nivel": "alta",
+   "detalle": "Pedido ITALIKA 2601466 (solicitud S-5150557, CUERNAVACA, 295 items/813 surtidos de 814; correo info@italika.com.mx 16-dic 19:24) no está en la página. Llega en 2 a 7 días naturales. Nota PARA CHAT ENVIOS en la bitácora 17-dic 09:30; copia en C:\\FXMOTO\\muestras\\facturas\\ITALIKA\\ITALIKA_pedido_2601466_CUERNAVACA_p61.md."
   }
  ],
  "ultima_corrida": {
-  "fecha": "2026-12-16T19:20",
-  "resultado": "completa (MRM 456408/456409 y MAZ G-163941/G-163942 leídas; nada confirmado; sin mensajes a proveedores: fuera de horario 9-19)",
+  "fecha": "2026-12-17T09:30",
+  "resultado": "completa (ITALIKA 2601466 CVC leído; KINGMOTO y ALESSIA actualizados con lo que Angel confirmó 08:00; nada confirmado por esta tarea; sin mensajes a proveedores)",
   "revisado": [
-   "WhatsApp MCP desde 17:30: MRM 19:05 (OV 456408/456409 corregidas de EM); Marfery 17:35-17:36 (G-163941/942 = C0543658 CVC; G-163894/895/896 reenviadas, ya registradas); ENTRADA EM 19:04 MRM 455395 registrada en la plataforma de Izcalli; KINGMOTO, ALESSIA, REFACOM, SAYTO, TMMP, WINMEX sin documentos nuevos.",
-   "Gmail (conector) desde 17:30: nada de proveedores (SAYTO 292037/039/042 ya leídas).",
+   "WhatsApp MCP desde 16-dic 19:20: ALESSIA 07:49-08:02 (272935/272955; Angel confirmó las otras 10 a las 08:00; Eliezer pide revisar las 2 de CVC anticipado); KINGMOTO Angel 08:00 confirmó 30846/30942 con dudas de color; MRM Angel 08:00 pidió corregir dirección y pago de 456408/456409; Marfery, REFACOM, SAYTO, TMMP, WINMEX sin documentos nuevos; entradas EM/CVC sin llegadas nuevas.",
+   "Gmail (conector) desde 16-dic: ITALIKA pedido 2601466 (16-dic 19:24); SAYTO 292037/039/042 ya leídas; nada de REFACOM, MRM ni Moto Azcapotzalco.",
    "Portal ALESSIA: no se abrió.",
-   "Página (panel sin commits desde 13:13): sin documentos nuevos del 61/62."
+   "Página (panel 17-dic 04:36): KINGMOTO 30847/30848 ya están (E-KINGMOTO-30847/30848); sin SAYTO 308951/308997/309008, ITALIKA 2601461/2601466, WINMEX 66529/66528, MAZ G-163941/942, ALESSIA 302041/302131/302603, TMMP 3699851/3699991/3700026."
   ],
   "hecho": [
-   "MRM 62: 456408/456409 con items y cotizado en lineas EM; 456321/456326 marcadas reemplazadas.",
-   "MOTO AZCAPOTZALCO 61: G-163941/942 con items y facturado en lineas CVC; alerta alta por no estar en la página.",
-   "Originales en C:\\FXMOTO\\muestras\\facturas\\MRM\\ y \\MOTO AZCAPOTZALCO\\.",
-   "Nota PARA CHAT ENVIOS en la bitácora 19:20."
+   "ITALIKA 61 CVC: pedido 2601466 con items y cotizado/facturado en lineas CUERNAVACA (813 de 814; falta F02030409 1); alerta alta por no estar en la página.",
+   "KINGMOTO: 30846/30942 confirmadas por Angel; 30847/30848 en_pagina true; alertas bajadas a media.",
+   "ALESSIA 62: 10 proformas marcadas confirmadas (Angel 08:00).",
+   "Copia en C:\\FXMOTO\\muestras\\facturas\\ITALIKA\\ITALIKA_pedido_2601466_CUERNAVACA_p61.md; nota PARA CHAT ENVIOS en la bitácora 09:30."
   ],
   "no_hecho": [
-   "No se confirmaron MRM 456408/456409 (dirección Cuernavaca y pago 30 días; #59 con Angel).",
-   "Sin mensajes a proveedores (19:16, fuera del horario 9:00-19:00)."
+   "No se confirmaron ALESSIA 272935/272955 (Angel escribió después del documento; Eliezer pide revisarlas: para Angel).",
+   "Sin pedir cotizaciones a REFACOM, TMMP, WINMEX ni KINGMOTO EM P-M del 62: aún no pasan 2 días hábiles (vence 18-dic).",
+   "Sin acuse a SAYTO 292037/039/042 ni confirmación de MRM/Moto Azcapotzalco/SAYTO: pendientes con Angel."
   ]
  }
 }
