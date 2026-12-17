@@ -216,10 +216,10 @@ function tiles(){
 function filtered(){
   const q=$('#q').value.trim().toLowerCase(),bod=$('#fbod').value,o=$('#ford').value,ver=$('#fver').value;
   const apl=r=>DEC[r.mlm]&&DEC[r.mlm].estado==='aplicado';
-  let ocultas=0;
+  const ocu=new Set();
   let a=ROWS.filter(r=>{
     if(bod&&r.bodega!==bod)return false;
-    if(ver==='pend'&&apl(r)){ocultas++;return false}
+    if(ver==='pend'&&apl(r)){ocu.add(r.mlm);return false}
     if(ver==='apl'&&!apl(r))return false;
     if(tile==='csa'&&!r.cats.includes('csa'))return false;
     if(tile==='piv'&&r.cats.includes('csa'))return false;
@@ -234,7 +234,7 @@ function filtered(){
     return true});
   const S={cargo:r=>-(r.cargo||0),uni:r=>-((r.u_car||0)+(r.u_imp||0)),util:r=>r.util==null?9:r.util,dias:r=>-(r.dias_vender??1e6)};
   if(S[o])a=a.slice().sort((x,y)=>S[o](x)-S[o](y));
-  const vi=$('#verinfo');if(vi)vi.innerHTML=ver==='pend'?`Mostrando solo pendientes${ocultas?` · ${fmt(ocultas)} ya modificadas en ML no se muestran (elige “Ya modificadas en ML” o “Todas” para verlas)`:''}`:ver==='apl'?'Mostrando las que ya se modificaron en Mercado Libre':'Mostrando todas';
+  const vi=$('#verinfo');if(vi)vi.innerHTML=ver==='pend'?`Mostrando solo pendientes${ocu.size?` · ${fmt(ocu.size)} publicaciones ya modificadas en ML no se muestran (elige “Ya modificadas en ML” o “Todas” para verlas)`:''}`:ver==='apl'?'Mostrando las que ya se modificaron en Mercado Libre':'Mostrando todas';
   return a;
 }
 function render(scroll){
