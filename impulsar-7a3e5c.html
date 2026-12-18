@@ -126,7 +126,7 @@ table.pt tr.pick{cursor:pointer}table.pt tr.pick:hover td{background:var(--blue-
 <script src="sync-config.js"></script>
 <script src="fxsync.js"></script>
 <script>
-const DATA_URL='gestion-data/impulsar/impulsar.json?v=202612180711';
+const DATA_URL='gestion-data/impulsar/impulsar.json?v=202612181502';
 const KEY='fx-imp-precios',KEYA='fx-imp-acciones';
 const $=s=>document.querySelector(s),esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const fmt=n=>Number(n||0).toLocaleString('es-MX'),money=n=>n==null?'—':'$'+Number(n).toLocaleString('es-MX',{minimumFractionDigits:0,maximumFractionDigits:2});
@@ -209,7 +209,8 @@ function tiles(){
   const T=[['csa',fmt(csa.length),`Con cargo por stock antiguo · ${money(cargo)} el ${esc(D.info.cargos[2]||'')}${dias!=null?' ('+dias+' días)':''}`],
     ['piv',fmt(piv.length),'Solo impulsar ventas'],['sug',fmt(ROWS.filter(r=>r.sugerido).length),'Con precio sugerido'],
     ['pen',fmt(ROWS.filter(r=>!DEC[r.mlm]&&r.pc!=null).length),'Sin decidir'],['dec',fmt(dec.length),'Decididos (así va a quedar)'],
-    ['neg',fmt(neg.length),'Ya pierden dinero hoy'],['sinc',fmt(sinc.length),'Sin costo (revisar piezas o lista)'],['acc',fmt(ROWS.filter(r=>accDe(r.mlm).length).length),'Con acciones registradas'],['her',fmt(ROWS.filter(r=>(r.hermanas||[]).some(h=>h.precio!=null&&r.precio&&h.precio<r.precio)).length),'Tienen otra publicación tuya más barata']];
+    ['neg',fmt(neg.length),'Ya pierden dinero hoy'],['sinc',fmt(sinc.length),'Sin costo (revisar piezas o lista)'],['acc',fmt(ROWS.filter(r=>accDe(r.mlm).length).length),'Con acciones registradas'],['her',fmt(ROWS.filter(r=>(r.hermanas||[]).some(h=>h.precio!=null&&r.precio&&h.precio<r.precio)).length),'Tienen otra publicación tuya más barata'],['sinv',fmt(ROWS.filter(r=>r.barato_sinventa).length),'Más baratos que Full y sin venta en 30 días: revisar publicación (foto, título, compatibilidad)'],['cla',fmt(ROWS.filter(r=>DEC[r.mlm]&&/CLAUDE/.test(DEC[r.mlm].por||'')).length),'Precio cambiado por Claude (regla automática)']];
+  T.unshift(['rec',fmt(ROWS.filter(r=>r.alta_comp).length),'Recomendado por alta competencia: ni a 0% alcanzas al competidor Full (decide Dirección)']);
   $('#tiles').innerHTML=T.map(([k,v,l])=>`<button class="tile" data-t="${k}" aria-pressed="${tile===k}"><div class="v">${v}</div><div class="l">${l}</div></button>`).join('');
   $('#tiles').querySelectorAll('.tile').forEach(b=>b.onclick=()=>{tile=tile===b.dataset.t?'':b.dataset.t;shown=60;render(true)});
 }
@@ -229,11 +230,15 @@ function filtered(){
     if(tile==='neg'&&!(r.util!=null&&r.util<0))return false;
     if(tile==='sinc'&&r.costo!=null)return false;
     if(tile==='acc'&&!accDe(r.mlm).length)return false;
+    if(tile==='rec'&&!r.alta_comp)return false;
+    if(tile==='sinv'&&!r.barato_sinventa)return false;
+    if(tile==='cla'&&!(DEC[r.mlm]&&/CLAUDE/.test(DEC[r.mlm].por||'')))return false;
     if(tile==='her'&&!(r.hermanas||[]).some(h=>h.precio!=null&&r.precio&&h.precio<r.precio))return false;
     if(q&&!(`${r.titulo} ${r.mlm} ${r.cml} ${r.sku}`.toLowerCase().includes(q)))return false;
     return true});
   const S={cargo:r=>-(r.cargo||0),uni:r=>-((r.u_car||0)+(r.u_imp||0)),util:r=>r.util==null?9:r.util,dias:r=>-(r.dias_vender??1e6)};
   if(S[o])a=a.slice().sort((x,y)=>S[o](x)-S[o](y));
+  a=a.slice().sort((x,y)=>(x.alta_comp?0:1)-(y.alta_comp?0:1));
   const vi=$('#verinfo');if(vi)vi.innerHTML=ver==='pend'?`Mostrando solo pendientes${ocu.size?` · ${fmt(ocu.size)} publicaciones ya modificadas en ML no se muestran (elige “Ya modificadas en ML” o “Todas” para verlas)`:''}`:ver==='apl'?'Mostrando las que ya se modificaron en Mercado Libre':'Mostrando todas';
   return a;
 }
@@ -280,11 +285,13 @@ function card(r){
         return `<tr class="pick${s?' sug':''}" data-m="${esc(r.mlm)}" data-p="${p}"><td>${m}%${s?' · sugerido':''}</td><td>${money(p)}</td><td>${p<r.precio?'−'+pct((r.precio-p)/r.precio):'+'+pct((p-r.precio)/r.precio)}</td><td>${money(REC(r,p))}</td><td>${money(CR(r,p))}</td></tr>`}).join('');
       const pcx=r.precio_costo;const rowc=pcx?`<tr class="pick" data-m="${esc(r.mlm)}" data-p="${pcx}" style="color:var(--warn)"><td>Al costo · sin gastos fijos (caso extremo)</td><td>${money(pcx)}</td><td>${pcx<r.precio?'−'+pct((r.precio-pcx)/r.precio):'+'+pct((pcx-r.precio)/r.precio)}</td><td>${money(REC(r,pcx))}</td><td>${money(CR(r,pcx))}</td></tr>`:'';
       mid+=`<table class="pt" style="margin-top:8px"><thead><tr><th>Utilidad</th><th>Precio</th><th>vs hoy</th><th>Recibes</th><th>Costo real</th></tr></thead><tbody>${rows}${rowc}</tbody></table>`;
+      if(r.alta_comp){const q=r.alta_comp;mid+=`<div class="warnline" style="border:1px solid var(--warn);border-radius:10px;padding:8px 10px;margin-top:8px"><b>Recomendado por alta competencia</b> (no se aplica solo, lo decide Dirección): el competidor Full está en ${money(q.comp)} y a 0% con gastos fijos quedas en ${money(q.p0)}. Rango posible: de ${money(q.pcost)} (al costo, solo pierdes gastos fijos) a ${money(q.p0)} (0%). ${q.ni_al_costo?'<b>Ni al costo alcanzas al competidor.</b> Precio mínimo sugerido: ':'Precio sugerido (1 peso abajo del competidor): '}<b class="pick" data-m="${esc(r.mlm)}" data-p="${q.sug}" style="cursor:pointer;text-decoration:underline">${money(q.sug)}</b></div>`}
+      if(r.barato_sinventa)mid+=`<div class="warnline">Ya es más barato que el competidor Full y no vendió en 30 días: el problema no es el precio. Revisar foto, título, compatibilidad o que aparezca en la búsqueda.</div>`;
       if(r.cruza299)mid+=`<div class="warnline">Algún precio queda abajo de $${k.umbral_envio}: el cargo de envío cambia y la utilidad real será distinta.</div>`;
     }
     mid+=`<div class="prop"><input inputmode="decimal" placeholder="Precio" aria-label="Proponer precio" data-in="${esc(r.mlm)}" value="${d?d.precio:''}"><span class="res" data-out="${esc(r.mlm)}"></span></div>
       <div class="prop">${d?`<button class="btn sm" data-undo="${esc(r.mlm)}">Quitar decisión</button>`:`<button class="btn ok sm" data-ok="${esc(r.mlm)}">Así va a quedar</button>`}</div>
-      ${d?`<div class="dec">Decidido: <b>${money(d.precio)}</b> · utilidad ${pct(d.util)} · ${esc(d.por||'')} · ${esc((d.fecha||'').slice(0,16).replace('T',' '))}${d.estado==='aplicado'?' · <b>aplicado en ML</b>':''}</div>`:''}`;
+      ${d?`<div class="dec">Decidido: <b>${money(d.precio)}</b> · utilidad ${pct(d.util)} · ${esc(d.por||'')} · ${esc((d.fecha||'').slice(0,16).replace('T',' '))}${d.estado==='aplicado'?' · <b>aplicado en ML</b>':''}${d.motivo?' · '+esc(d.motivo):''}${d.oficina?' · oficina había propuesto '+money(d.oficina.precio)+' ('+esc(d.oficina.por||'')+')':''}</div>`:''}`;
   }
   mid+='</div>';
   const c=r.comp;let der='<div class="comp"><h4>Competencia en Mercado Libre</h4>';
@@ -328,7 +335,7 @@ function bind(){
   document.querySelectorAll('input[data-in]').forEach(inp=>{const f=()=>{const r=ROWS.find(x=>x.mlm===inp.dataset.in);const p=parseFloat(inp.value);const o=document.querySelector(`[data-out="${inp.dataset.in}"]`);
     if(!p||!r){o.textContent='';return}const u=U(r,p);o.innerHTML=`Utilidad <b class="u ${ucls(u)}">${pct(u)}</b> · recibes <b>${money(REC(r,p))}</b> · costo real <b>${money(CR(r,p))}</b> · ganancia <b>${money(REC(r,p)-CR(r,p))}</b>${p<D.info.parametros.umbral_envio&&r.precio>=D.info.parametros.umbral_envio?' · <span style="color:var(--warn)">abajo de $'+D.info.parametros.umbral_envio+', el envío cambia</span>':''}${r.costo&&p<r.costo?' · <span style="color:var(--bad)">abajo del costo: requiere Dirección</span>':''}`};
     inp.addEventListener('input',f);f()});
-  document.querySelectorAll('tr.pick').forEach(tr=>tr.onclick=()=>{const i=document.querySelector(`input[data-in="${tr.dataset.m}"]`);if(i){i.value=tr.dataset.p;i.dispatchEvent(new Event('input'))}});
+  document.querySelectorAll('tr.pick,b.pick').forEach(tr=>tr.onclick=()=>{const i=document.querySelector(`input[data-in="${tr.dataset.m}"]`);if(i){i.value=tr.dataset.p;i.dispatchEvent(new Event('input'))}});
   document.querySelectorAll('[data-ok]').forEach(b=>b.onclick=()=>{const m=b.dataset.ok,r=ROWS.find(x=>x.mlm===m),i=document.querySelector(`input[data-in="${m}"]`),p=parseFloat(i&&i.value);
     if(!p){i&&i.focus();return}if(!me)askMe();if(!me)return;
     if(r.costo&&p<r.costo&&!confirm('Ese precio queda abajo del costo. ¿Lo autorizó Dirección?'))return;

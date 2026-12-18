@@ -341,6 +341,15 @@ def cmd_armar():
                     den = 1 - pc - PAR['ml']['impuestos']
                     r['precio_costo'] = math.ceil((cst + p['envio']) / den) if den > 0 else None
                     r['cruza299'] = any(v is not None and v < PAR['ml']['umbral_envio'] <= p['precio'] for v in r['precios'].values())
+                    # Reglas de Angel 18-dic: competidor Full más barato (revisado por foto)
+                    cf = ((r.get('comp') or {}).get('full') or {}).get('precio') if (r.get('comp') or {}).get('revisado') else None
+                    p0 = r['precios'].get('0')
+                    if cf and p0 is not None and p0 > cf - 1 and r['precio_costo']:
+                        obj = round(cf - 1, 2)
+                        r['alta_comp'] = {'comp': cf, 'p0': p0, 'pcost': r['precio_costo'], 'ni_al_costo': r['precio_costo'] > obj,
+                                          'sug': max(r['precio_costo'], obj)}
+                    if cf and p['precio'] < cf and not (r.get('v30') or 0):
+                        r['barato_sinventa'] = True
                     if meta_u is not None:
                         pm = precio_para(meta_u, cst, p['envio'], pc)
                         r['sugerido'] = pm if pm is not None and pm < p['precio'] else None
