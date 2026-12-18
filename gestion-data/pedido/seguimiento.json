@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T11:20",
+ "actualizado": "2026-12-18T13:20",
  "reglas": "Ver SEGUIMIENTO.md",
  "pedidos": {
   "62": {
@@ -124470,7 +124470,7 @@
      ]
     },
     "WINMEX": {
-     "estado": "llegó completo (lo remisionado): 66480 (EM G-XG, 25 códigos/112 pz) y 66479 (EM P-M, 55 códigos/301 pz) llegaron a Izcalli 12-dic y están en la página desde 14-dic 15:23 (E-WINMEX-66480/66479). Sin factura (WINMEX factura después del pago; pago para Angel). | remisionado: 66480 (EM G-XG, $25,247.96) y 66479 (EM P-M, $38,163.30) del 11-dic, \"hoy se envían\"; sin factura (WINMEX factura después del pago). Ninguna en la página. | 12-dic 10:37: el recibo de Edo. Méx. (ENTRADA Y COTEJO FULL MX) avisó que llegaron REM 66479 y 66480 y pidió el número de llegada (la sesión WhatsApp se lo pasó a Angel, #39). Llegó en bodega; falta registrarlas en la página: llegó por código pendiente. | 16-dic 09:18: remisiones ajustadas 66529 (=66480, $24,023.00) y 66528 (=66479, $36,422.84), total $60,445.84; no están en la página.",
+     "estado": "llegó completo (lo remisionado) y facturado 18-dic: WMO0000040191 (= 66528, EM P-M, $36,422.84) y WMO0000040192 (= 66529, EM G-XG, $24,023.00), pagadas 16-dic ($60,445.84). Facturas sin subir a la página. | llegó completo (lo remisionado): 66480 (EM G-XG, 25 códigos/112 pz) y 66479 (EM P-M, 55 códigos/301 pz) llegaron a Izcalli 12-dic y están en la página desde 14-dic 15:23 (E-WINMEX-66480/66479). Sin factura (WINMEX factura después del pago; pago para Angel). | remisionado: 66480 (EM G-XG, $25,247.96) y 66479 (EM P-M, $38,163.30) del 11-dic, \"hoy se envían\"; sin factura (WINMEX factura después del pago). Ninguna en la página. | 12-dic 10:37: el recibo de Edo. Méx. (ENTRADA Y COTEJO FULL MX) avisó que llegaron REM 66479 y 66480 y pidió el número de llegada (la sesión WhatsApp se lo pasó a Angel, #39). Llegó en bodega; falta registrarlas en la página: llegó por código pendiente. | 16-dic 09:18: remisiones ajustadas 66529 (=66480, $24,023.00) y 66528 (=66479, $36,422.84), total $60,445.84; no están en la página.",
      "docs": [
       {
        "tipo": "remisión",
@@ -125173,6 +125173,350 @@
          2.0
         ]
        ]
+      },
+      {
+       "tipo": "factura",
+       "numero": "WMO0000040191",
+       "archivo": "EDOMEX PEQ-MED",
+       "fecha": "2026-12-18",
+       "subtotal": 35638.6,
+       "descuento": 4239.6,
+       "iva": 5023.84,
+       "total": 36422.84,
+       "estado": "facturada; = remisión 66528 (mercancía llegada a Izcalli 12-dic), pagada 16-dic",
+       "fuente": "Gmail factura.digital@winmex.net 18-dic 11:50, XML CFDI UUID 0B7F2AC2-F97A-422C-95D3-139F6D03A006",
+       "en_pagina": false,
+       "llego": true,
+       "original": "C:\\FXMOTO\\muestras\\facturas\\WINMEX\\FACTURA_WINMEX_40191_EDOMEX_PM_p61.pdf y .xml",
+       "cotejo": "igual código por código a la remisión 66528: 53 códigos/295 pz, mismo total",
+       "items": [
+        [
+         "MNJ1001008-3",
+         2.0
+        ],
+        [
+         "MNJ1001008-4",
+         3.0
+        ],
+        [
+         "F080100591-1",
+         2.0
+        ],
+        [
+         "F080100593-5",
+         3.0
+        ],
+        [
+         "AMR100100-1",
+         5.0
+        ],
+        [
+         "NGK10013",
+         10.0
+        ],
+        [
+         "E010100024",
+         6.0
+        ],
+        [
+         "E07010011",
+         13.0
+        ],
+        [
+         "E07010007",
+         12.0
+        ],
+        [
+         "E10010008",
+         9.0
+        ],
+        [
+         "E11010039",
+         3.0
+        ],
+        [
+         "E05010014",
+         1.0
+        ],
+        [
+         "E160100222",
+         10.0
+        ],
+        [
+         "F04010065",
+         1.0
+        ],
+        [
+         "F06050027",
+         2.0
+        ],
+        [
+         "F06050035",
+         6.0
+        ],
+        [
+         "F070100371",
+         22.0
+        ],
+        [
+         "F08010059",
+         5.0
+        ],
+        [
+         "F090300021",
+         5.0
+        ],
+        [
+         "F09020117",
+         7.0
+        ],
+        [
+         "F12010032",
+         13.0
+        ],
+        [
+         "F12010354",
+         3.0
+        ],
+        [
+         "F12030039",
+         3.0
+        ],
+        [
+         "F010200992",
+         5.0
+        ],
+        [
+         "F12010072",
+         4.0
+        ],
+        [
+         "F13010505-2",
+         8.0
+        ],
+        [
+         "F13010505-3",
+         12.0
+        ],
+        [
+         "F13010755-3",
+         1.0
+        ],
+        [
+         "F13010373-3",
+         3.0
+        ],
+        [
+         "F13010655-1",
+         5.0
+        ],
+        [
+         "F12010020",
+         2.0
+        ],
+        [
+         "F16010143-1",
+         4.0
+        ],
+        [
+         "F16010144-2",
+         1.0
+        ],
+        [
+         "F13011670",
+         3.0
+        ],
+        [
+         "F14030087",
+         2.0
+        ],
+        [
+         "F15030243-1",
+         1.0
+        ],
+        [
+         "F14030259",
+         5.0
+        ],
+        [
+         "F17030001",
+         2.0
+        ],
+        [
+         "F14020181",
+         5.0
+        ],
+        [
+         "F090100721",
+         23.0
+        ],
+        [
+         "F13010945",
+         3.0
+        ],
+        [
+         "F14020202",
+         3.0
+        ],
+        [
+         "F090100731",
+         3.0
+        ],
+        [
+         "F14020213",
+         5.0
+        ],
+        [
+         "FZ11001002",
+         14.0
+        ],
+        [
+         "YBR100173",
+         1.0
+        ],
+        [
+         "FZ16010004",
+         4.0
+        ],
+        [
+         "FZ16010053",
+         3.0
+        ],
+        [
+         "VM01020005",
+         10.0
+        ],
+        [
+         "VC01010015",
+         1.0
+        ],
+        [
+         "CRG100165",
+         6.0
+        ],
+        [
+         "CRG100160",
+         8.0
+        ],
+        [
+         "PLS100103",
+         2.0
+        ]
+       ]
+      },
+      {
+       "tipo": "factura",
+       "numero": "WMO0000040192",
+       "archivo": "EDOMEX GRANDE-XG",
+       "fecha": "2026-12-18",
+       "subtotal": 23533.5,
+       "descuento": 2824.02,
+       "iva": 3313.52,
+       "total": 24023.0,
+       "estado": "facturada; = remisión 66529 (mercancía llegada a Izcalli 12-dic), pagada 16-dic",
+       "fuente": "Gmail factura.digital@winmex.net 18-dic 12:09, XML CFDI UUID 1A798C22-EFD1-46C1-AE4C-F409690B89EC",
+       "en_pagina": false,
+       "llego": true,
+       "original": "C:\\FXMOTO\\muestras\\facturas\\WINMEX\\FACTURA_WINMEX_40192_EDOMEX_GXG_p61.pdf y .xml",
+       "cotejo": "igual código por código a la remisión 66529: 24 códigos/108 pz, mismo total",
+       "items": [
+        [
+         "F03010080",
+         2.0
+        ],
+        [
+         "F10040046",
+         4.0
+        ],
+        [
+         "F12030009",
+         1.0
+        ],
+        [
+         "F12030036",
+         12.0
+        ],
+        [
+         "F13010501-1",
+         4.0
+        ],
+        [
+         "F13010501-2",
+         12.0
+        ],
+        [
+         "F13010760-4",
+         1.0
+        ],
+        [
+         "F13010749-5",
+         6.0
+        ],
+        [
+         "F13010514-1",
+         5.0
+        ],
+        [
+         "F13010753-4",
+         3.0
+        ],
+        [
+         "F13010509-2",
+         2.0
+        ],
+        [
+         "F16010143-5",
+         1.0
+        ],
+        [
+         "F14030259-1",
+         1.0
+        ],
+        [
+         "F15030086",
+         1.0
+        ],
+        [
+         "F03010202",
+         5.0
+        ],
+        [
+         "CRG100150",
+         31.0
+        ],
+        [
+         "F1501006331",
+         1.0
+        ],
+        [
+         "F1401004501",
+         3.0
+        ],
+        [
+         "F1401004451",
+         3.0
+        ],
+        [
+         "F1401004121",
+         3.0
+        ],
+        [
+         "F1401004131",
+         3.0
+        ],
+        [
+         "F1401009931",
+         1.0
+        ],
+        [
+         "F140100415",
+         1.0
+        ],
+        [
+         "F140100429",
+         2.0
+        ]
+       ]
       }
      ],
      "lineas": [
@@ -125181,7 +125525,7 @@
        "CRG100150",
        31.0,
        31.0,
-       null,
+       31.0,
        31.0
       ],
       [
@@ -125189,7 +125533,7 @@
        "E07010061",
        2.0,
        0.0,
-       null,
+       0.0,
        0.0
       ],
       [
@@ -125197,7 +125541,7 @@
        "F03010080",
        2.0,
        2.0,
-       null,
+       2.0,
        2.0
       ],
       [
@@ -125205,7 +125549,7 @@
        "F03010202",
        5.0,
        5.0,
-       null,
+       5.0,
        5.0
       ],
       [
@@ -125213,7 +125557,7 @@
        "F03020061-1",
        1.0,
        1.0,
-       null,
+       0.0,
        1.0
       ],
       [
@@ -125221,7 +125565,7 @@
        "F09010046",
        3.0,
        0.0,
-       null,
+       0.0,
        0.0
       ],
       [
@@ -125229,7 +125573,7 @@
        "F10040046",
        4.0,
        4.0,
-       null,
+       4.0,
        4.0
       ],
       [
@@ -125237,7 +125581,7 @@
        "F10040058",
        1.0,
        0.0,
-       null,
+       0.0,
        0.0
       ],
       [
@@ -125245,7 +125589,7 @@
        "F12030009",
        1.0,
        1.0,
-       null,
+       1.0,
        1.0
       ],
       [
@@ -125253,7 +125597,7 @@
        "F12030036",
        12.0,
        12.0,
-       null,
+       12.0,
        12.0
       ],
       [
@@ -125261,7 +125605,7 @@
        "F13010499-2",
        9.0,
        0.0,
-       null,
+       0.0,
        0.0
       ],
       [
@@ -125269,7 +125613,7 @@
        "F13010501-1",
        4.0,
        4.0,
-       null,
+       4.0,
        4.0
       ],
       [
@@ -125277,7 +125621,7 @@
        "F13010501-2",
        12.0,
        12.0,
-       null,
+       12.0,
        12.0
       ],
       [
@@ -125285,7 +125629,7 @@
        "F13010509-2",
        5.0,
        5.0,
-       null,
+       2.0,
        5.0
       ],
       [
@@ -125293,7 +125637,7 @@
        "F13010514-1",
        5.0,
        5.0,
-       null,
+       5.0,
        5.0
       ],
       [
@@ -125301,7 +125645,7 @@
        "F13010749-5",
        6.0,
        6.0,
-       null,
+       6.0,
        6.0
       ],
       [
@@ -125309,7 +125653,7 @@
        "F13010753-4",
        3.0,
        3.0,
-       null,
+       3.0,
        3.0
       ],
       [
@@ -125317,7 +125661,7 @@
        "F13010760-4",
        1.0,
        1.0,
-       null,
+       1.0,
        1.0
       ],
       [
@@ -125325,7 +125669,7 @@
        "F1401004121",
        3.0,
        3.0,
-       null,
+       3.0,
        3.0
       ],
       [
@@ -125333,7 +125677,7 @@
        "F1401004131",
        3.0,
        3.0,
-       null,
+       3.0,
        3.0
       ],
       [
@@ -125341,7 +125685,7 @@
        "F140100415",
        1.0,
        1.0,
-       null,
+       1.0,
        1.0
       ],
       [
@@ -125349,7 +125693,7 @@
        "F140100429",
        2.0,
        2.0,
-       null,
+       2.0,
        2.0
       ],
       [
@@ -125357,7 +125701,7 @@
        "F1401004451",
        3.0,
        3.0,
-       null,
+       3.0,
        3.0
       ],
       [
@@ -125365,7 +125709,7 @@
        "F1401004501",
        3.0,
        3.0,
-       null,
+       3.0,
        3.0
       ],
       [
@@ -125373,7 +125717,7 @@
        "F1401009931",
        1.0,
        1.0,
-       null,
+       1.0,
        1.0
       ],
       [
@@ -125381,7 +125725,7 @@
        "F14030259-1",
        1.0,
        1.0,
-       null,
+       1.0,
        1.0
       ],
       [
@@ -125389,7 +125733,7 @@
        "F1501006331",
        1.0,
        1.0,
-       null,
+       1.0,
        1.0
       ],
       [
@@ -125397,7 +125741,7 @@
        "F15030086",
        1.0,
        1.0,
-       null,
+       1.0,
        1.0
       ],
       [
@@ -125405,7 +125749,7 @@
        "F16010143-5",
        1.0,
        1.0,
-       null,
+       1.0,
        1.0
       ],
       [
@@ -125413,7 +125757,7 @@
        "YBR100177",
        1.0,
        0.0,
-       null,
+       0.0,
        0.0
       ],
       [
@@ -125421,7 +125765,7 @@
        "AMR100100-1",
        5.0,
        5.0,
-       null,
+       5.0,
        5.0
       ],
       [
@@ -125429,7 +125773,7 @@
        "CMR200101-2",
        1.0,
        0.0,
-       null,
+       0.0,
        0.0
       ],
       [
@@ -125437,7 +125781,7 @@
        "CRG100160",
        8.0,
        8.0,
-       null,
+       8.0,
        8.0
       ],
       [
@@ -125445,7 +125789,7 @@
        "CRG100165",
        6.0,
        6.0,
-       null,
+       6.0,
        6.0
       ],
       [
@@ -125453,7 +125797,7 @@
        "E010100024",
        6.0,
        6.0,
-       null,
+       6.0,
        6.0
       ],
       [
@@ -125461,7 +125805,7 @@
        "E05010014",
        1.0,
        1.0,
-       null,
+       1.0,
        1.0
       ],
       [
@@ -125469,7 +125813,7 @@
        "E05030001",
        6.0,
        0.0,
-       null,
+       0.0,
        0.0
       ],
       [
@@ -125477,7 +125821,7 @@
        "E07010007",
        12.0,
        12.0,
-       null,
+       12.0,
        12.0
       ],
       [
@@ -125485,7 +125829,7 @@
        "E07010011",
        13.0,
        13.0,
-       null,
+       13.0,
        13.0
       ],
       [
@@ -125493,7 +125837,7 @@
        "E10010008",
        9.0,
        9.0,
-       null,
+       9.0,
        9.0
       ],
       [
@@ -125501,7 +125845,7 @@
        "E11010039",
        3.0,
        3.0,
-       null,
+       3.0,
        3.0
       ],
       [
@@ -125509,7 +125853,7 @@
        "E160100222",
        10.0,
        10.0,
-       null,
+       10.0,
        10.0
       ],
       [
@@ -125517,7 +125861,7 @@
        "ESC1016-2",
        1.0,
        1.0,
-       null,
+       0.0,
        1.0
       ],
       [
@@ -125525,7 +125869,7 @@
        "F010200992",
        5.0,
        5.0,
-       null,
+       5.0,
        5.0
       ],
       [
@@ -125533,7 +125877,7 @@
        "F04010065",
        1.0,
        1.0,
-       null,
+       1.0,
        1.0
       ],
       [
@@ -125541,7 +125885,7 @@
        "F06050027",
        2.0,
        2.0,
-       null,
+       2.0,
        2.0
       ],
       [
@@ -125549,7 +125893,7 @@
        "F06050035",
        6.0,
        6.0,
-       null,
+       6.0,
        6.0
       ],
       [
@@ -125557,7 +125901,7 @@
        "F070100371",
        22.0,
        22.0,
-       null,
+       22.0,
        22.0
       ],
       [
@@ -125565,7 +125909,7 @@
        "F08010059",
        5.0,
        5.0,
-       null,
+       5.0,
        5.0
       ],
       [
@@ -125573,7 +125917,7 @@
        "F080100591-1",
        2.0,
        2.0,
-       null,
+       2.0,
        2.0
       ],
       [
@@ -125581,7 +125925,7 @@
        "F080100593-5",
        3.0,
        3.0,
-       null,
+       3.0,
        3.0
       ],
       [
@@ -125589,7 +125933,7 @@
        "F09010040",
        1.0,
        0.0,
-       null,
+       0.0,
        0.0
       ],
       [
@@ -125597,7 +125941,7 @@
        "F090100721",
        23.0,
        23.0,
-       null,
+       23.0,
        23.0
       ],
       [
@@ -125605,7 +125949,7 @@
        "F090100731",
        3.0,
        3.0,
-       null,
+       3.0,
        3.0
       ],
       [
@@ -125613,7 +125957,7 @@
        "F09020117",
        7.0,
        7.0,
-       null,
+       7.0,
        7.0
       ],
       [
@@ -125621,7 +125965,7 @@
        "F090300021",
        5.0,
        5.0,
-       null,
+       5.0,
        5.0
       ],
       [
@@ -125629,7 +125973,7 @@
        "F10010226",
        1.0,
        0.0,
-       null,
+       0.0,
        0.0
       ],
       [
@@ -125637,7 +125981,7 @@
        "F12010001",
        1.0,
        0.0,
-       null,
+       0.0,
        0.0
       ],
       [
@@ -125645,7 +125989,7 @@
        "F12010020",
        2.0,
        2.0,
-       null,
+       2.0,
        2.0
       ],
       [
@@ -125653,7 +125997,7 @@
        "F12010032",
        13.0,
        13.0,
-       null,
+       13.0,
        13.0
       ],
       [
@@ -125661,7 +126005,7 @@
        "F12010072",
        4.0,
        4.0,
-       null,
+       4.0,
        4.0
       ],
       [
@@ -125669,7 +126013,7 @@
        "F12010354",
        3.0,
        3.0,
-       null,
+       3.0,
        3.0
       ],
       [
@@ -125677,7 +126021,7 @@
        "F12030039",
        3.0,
        3.0,
-       null,
+       3.0,
        3.0
       ],
       [
@@ -125685,7 +126029,7 @@
        "F13010373-1",
        1.0,
        0.0,
-       null,
+       0.0,
        0.0
       ],
       [
@@ -125693,7 +126037,7 @@
        "F13010373-3",
        3.0,
        3.0,
-       null,
+       3.0,
        3.0
       ],
       [
@@ -125701,7 +126045,7 @@
        "F13010505-2",
        8.0,
        8.0,
-       null,
+       8.0,
        8.0
       ],
       [
@@ -125709,7 +126053,7 @@
        "F13010505-3",
        12.0,
        12.0,
-       null,
+       12.0,
        12.0
       ],
       [
@@ -125717,7 +126061,7 @@
        "F13010655-1",
        5.0,
        5.0,
-       null,
+       5.0,
        5.0
       ],
       [
@@ -125725,7 +126069,7 @@
        "F13010755-2",
        1.0,
        0.0,
-       null,
+       0.0,
        0.0
       ],
       [
@@ -125733,7 +126077,7 @@
        "F13010755-3",
        1.0,
        1.0,
-       null,
+       1.0,
        1.0
       ],
       [
@@ -125741,7 +126085,7 @@
        "F13010945",
        3.0,
        3.0,
-       null,
+       3.0,
        3.0
       ],
       [
@@ -125749,7 +126093,7 @@
        "F13011670",
        3.0,
        3.0,
-       null,
+       3.0,
        3.0
       ],
       [
@@ -125757,7 +126101,7 @@
        "F14020181",
        5.0,
        5.0,
-       null,
+       5.0,
        5.0
       ],
       [
@@ -125765,7 +126109,7 @@
        "F14020202",
        3.0,
        3.0,
-       null,
+       3.0,
        3.0
       ],
       [
@@ -125773,7 +126117,7 @@
        "F14020213",
        5.0,
        5.0,
-       null,
+       5.0,
        5.0
       ],
       [
@@ -125781,7 +126125,7 @@
        "F14030087",
        2.0,
        2.0,
-       null,
+       2.0,
        2.0
       ],
       [
@@ -125789,7 +126133,7 @@
        "F14030259",
        5.0,
        5.0,
-       null,
+       5.0,
        5.0
       ],
       [
@@ -125797,7 +126141,7 @@
        "F15030092",
        2.0,
        0.0,
-       null,
+       0.0,
        0.0
       ],
       [
@@ -125805,7 +126149,7 @@
        "F15030243-1",
        1.0,
        1.0,
-       null,
+       1.0,
        1.0
       ],
       [
@@ -125813,7 +126157,7 @@
        "F16010143-1",
        4.0,
        4.0,
-       null,
+       4.0,
        4.0
       ],
       [
@@ -125821,7 +126165,7 @@
        "F16010143-8",
        1.0,
        0.0,
-       null,
+       0.0,
        0.0
       ],
       [
@@ -125829,7 +126173,7 @@
        "F16010144-2",
        1.0,
        1.0,
-       null,
+       1.0,
        1.0
       ],
       [
@@ -125837,7 +126181,7 @@
        "F16020100",
        6.0,
        0.0,
-       null,
+       0.0,
        0.0
       ],
       [
@@ -125845,7 +126189,7 @@
        "F17030001",
        2.0,
        2.0,
-       null,
+       2.0,
        2.0
       ],
       [
@@ -125853,7 +126197,7 @@
        "FGN250-026",
        5.0,
        5.0,
-       null,
+       0.0,
        5.0
       ],
       [
@@ -125861,7 +126205,7 @@
        "FZ11001002",
        14.0,
        14.0,
-       null,
+       14.0,
        14.0
       ],
       [
@@ -125869,7 +126213,7 @@
        "FZ16010004",
        4.0,
        4.0,
-       null,
+       4.0,
        4.0
       ],
       [
@@ -125877,7 +126221,7 @@
        "FZ16010039",
        1.0,
        0.0,
-       null,
+       0.0,
        0.0
       ],
       [
@@ -125885,7 +126229,7 @@
        "FZ16010045",
        3.0,
        0.0,
-       null,
+       0.0,
        0.0
       ],
       [
@@ -125893,7 +126237,7 @@
        "FZ16010053",
        3.0,
        3.0,
-       null,
+       3.0,
        3.0
       ],
       [
@@ -125901,7 +126245,7 @@
        "JY1000002-1",
        2.0,
        0.0,
-       null,
+       0.0,
        0.0
       ],
       [
@@ -125909,7 +126253,7 @@
        "JYWMX1001",
        1.0,
        0.0,
-       null,
+       0.0,
        0.0
       ],
       [
@@ -125917,7 +126261,7 @@
        "LBC100100",
        18.0,
        0.0,
-       null,
+       0.0,
        0.0
       ],
       [
@@ -125925,7 +126269,7 @@
        "MNJ1001008-3",
        2.0,
        2.0,
-       null,
+       2.0,
        2.0
       ],
       [
@@ -125933,7 +126277,7 @@
        "MNJ1001008-4",
        3.0,
        3.0,
-       null,
+       3.0,
        3.0
       ],
       [
@@ -125941,7 +126285,7 @@
        "NGK10010",
        11.0,
        0.0,
-       null,
+       0.0,
        0.0
       ],
       [
@@ -125949,7 +126293,7 @@
        "NGK10013",
        10.0,
        10.0,
-       null,
+       10.0,
        10.0
       ],
       [
@@ -125957,7 +126301,7 @@
        "NGK20011",
        1.0,
        0.0,
-       null,
+       0.0,
        0.0
       ],
       [
@@ -125965,7 +126309,7 @@
        "PLS100103",
        2.0,
        2.0,
-       null,
+       2.0,
        2.0
       ],
       [
@@ -125973,7 +126317,7 @@
        "PSL100105",
        7.0,
        0.0,
-       null,
+       0.0,
        0.0
       ],
       [
@@ -125981,7 +126325,7 @@
        "PSL100110",
        79.0,
        0.0,
-       null,
+       0.0,
        0.0
       ],
       [
@@ -125989,7 +126333,7 @@
        "VC01010015",
        1.0,
        1.0,
-       null,
+       1.0,
        1.0
       ],
       [
@@ -125997,7 +126341,7 @@
        "VM01020005",
        4.0,
        10.0,
-       null,
+       10.0,
        10.0
       ],
       [
@@ -126005,7 +126349,7 @@
        "YBR100173",
        1.0,
        1.0,
-       null,
+       1.0,
        1.0
       ]
      ],
@@ -299571,14 +299915,14 @@
    "marca": "TMMP",
    "tipo": "sin cotizar después de 2 días hábiles",
    "nivel": "alta",
-   "detalle": "CVC y EDOMEX mandados 16-dic 08:00, sin cotización ni respuesta. Pedida otra vez en el grupo 18-dic 09:18. Víctor contestó 09:24: \"en un momento las envío\". A las 11:15 no habían llegado."
+   "detalle": "CVC y EDOMEX mandados 16-dic 08:00, sin cotización ni respuesta. Pedida otra vez en el grupo 18-dic 09:18. Víctor contestó 09:24: \"en un momento las envío\". A las 11:15 no habían llegado. 18-dic 13:15: siguen sin llegar."
   },
   {
    "pedido": "62",
    "marca": "KINGMOTO",
    "tipo": "sin cotizar después de 2 días hábiles",
    "nivel": "alta",
-   "detalle": "EM P-M mandado 16-dic 08:01; nuestra cuenta volvió a pedir la cotización 17-dic 08:00 y Sofía Liu no contestó esa parte. No se repitió hoy porque se pidió ayer. KINGMOTO cierra del 24 al 27-dic y del 31-dic al 3-ene. 18-dic 11:20: sin mensajes nuevos de Sofía Liu; la tabla de Izcalli que mandó 17-dic 16:55 (30848, 30847, 30638, 30637) son pedidos 60 y 61, no el 62."
+   "detalle": "EM P-M mandado 16-dic 08:01; nuestra cuenta volvió a pedir la cotización 17-dic 08:00 y Sofía Liu no contestó esa parte. No se repitió hoy porque se pidió ayer. KINGMOTO cierra del 24 al 27-dic y del 31-dic al 3-ene. 18-dic 11:20: sin mensajes nuevos de Sofía Liu; la tabla de Izcalli que mandó 17-dic 16:55 (30848, 30847, 30638, 30637) son pedidos 60 y 61, no el 62. 18-dic 13:15: igual."
   },
   {
    "pedido": "62",
@@ -299872,7 +300216,7 @@
    "marca": "WINMEX",
    "tipo": "documento no está en la página",
    "nivel": "alta",
-   "detalle": "Remisiones ajustadas 66529 (EM G-XG, $24,023.00, reemplaza 66480) y 66528 (EM P-M, $36,422.84, reemplaza 66479) llegaron 16-dic 09:18 por WhatsApp. Descuentan exactamente lo regresado que pedimos el 15-dic (F13010509-2 3, F03020061-1 1, ESC1016-2 1, FGN250-026 5; $2,556.40 + IVA). Total a pagar $60,445.84 (antes $63,411.26). En la página siguen E-WINMEX-66480/66479. Nota PARA CHAT ENVIOS en la bitácora 16-dic 11:30. Pago: para Angel (no se contestó al proveedor)."
+   "detalle": "18-dic 13:20: llegaron por Gmail las facturas WMO0000040191 (= 66528, EM P-M, $36,422.84) y WMO0000040192 (= 66529, EM G-XG, $24,023.00), iguales código por código; tampoco están en la página. Pagadas 16-dic 12:47 ($60,445.84, comprobante de Angel en el grupo). Nota PARA CHAT ENVIOS 18-dic 13:20. | Remisiones ajustadas 66529 (EM G-XG, $24,023.00, reemplaza 66480) y 66528 (EM P-M, $36,422.84, reemplaza 66479) llegaron 16-dic 09:18 por WhatsApp. Descuentan exactamente lo regresado que pedimos el 15-dic (F13010509-2 3, F03020061-1 1, ESC1016-2 1, FGN250-026 5; $2,556.40 + IVA). Total a pagar $60,445.84 (antes $63,411.26). En la página siguen E-WINMEX-66480/66479. Nota PARA CHAT ENVIOS en la bitácora 16-dic 11:30."
   },
   {
    "pedido": "61/62",
@@ -299950,24 +300294,31 @@
    "tipo": "códigos sin factura todavía",
    "nivel": "media",
    "detalle": "18-dic 11:20: EM P-M ya facturado (170788), 2 de 25 códigos sin factura: ASI-4401-0334 1, F13011729 1. Sin cambio: CVC 26 de 393 códigos, EM G-XG 3 de 22. | 18-dic 09:15: CVC 26 de 393 códigos sin factura (ENSOG-7106-0001 35, ENDIR-3213-0009 13, ENCIL-2704-1013A 10, CAL-3214-0101 8 y 22 más; ver lineas); EM G-XG los mismos 3; EM P-M los 25 códigos/243 pz. REFACOM sigue facturando (última 17-dic 19:07); no se pidió todavía. | Al 17-dic 19:13 (REFACOM sigue facturando; revisar en la siguiente corrida): CVC 58 de 393 códigos sin factura; EM G-XG 3 de 22: ASI-4401-0041 2, ENBAS-1103-1028 36, F13010343 1 (los mismos 3 que no facturó en el 61; si no los factura serían 2 pedidos seguidos, a Descontinuados); EM P-M los 25 códigos/243 pz. Detalle en lineas."
+  },
+  {
+   "pedido": "61",
+   "marca": "SAYTO",
+   "tipo": "faltantes al separar la factura 308951",
+   "nivel": "media",
+   "detalle": "18-dic 12:58 Yuri (observaciones del envío 271, grupo ENTRADA CUERNA): FICN96 falta 1 (facturadas 18) y GPCN25 llegaron 33 (facturadas 36, faltan 3). Avance del envío 95%, conteo todavía abierto; \"llegó\" de lineas no se cambió. Reclamo o nota de crédito a SAYTO: para Angel (la sesión WhatsApp se lo avisó 12:58); no se escribió al proveedor."
   }
  ],
  "ultima_corrida": {
-  "fecha": "2026-12-18T11:20",
-  "resultado": "completa (1 documento nuevo: REFACOM 170788 EM P-M; nada confirmado; sin mensajes a proveedores)",
+  "fecha": "2026-12-18T13:20",
+  "resultado": "completa (2 documentos nuevos: facturas WINMEX 40191 y 40192 del pedido 61; nada confirmado; sin mensajes a proveedores)",
   "revisado": [
-   "WhatsApp MCP desde 18-dic 09:18: solo TMMP 09:24 (Víctor manda las cotizaciones en un momento). Los demás grupos de proveedor y los dos de llegadas, sin mensajes nuevos.",
-   "Gmail (conector) desde 18-dic 09:00: REFACOM 170788.",
+   "WhatsApp MCP desde 18-dic 11:15: ningún grupo de proveedor con mensajes nuevos. ENTRADA CUERNA 12:58 (faltantes SAYTO 308951). ENTRADA EDOMEX sin mensajes nuevos.",
+   "Gmail (conector) desde 18-dic 11:00: WINMEX 40191 y 40192.",
    "Portal ALESSIA: no se abrió.",
-   "Página: sin cambios desde el 17-dic 20:56."
+   "Página: commit 18-dic 12:04 solo completó destinos vacíos; sin documentos nuevos."
   ],
   "hecho": [
-   "170788 leída código por código (XML) y cotejada contra el archivo EDOMEX PEQ-MED; original en C:\\FXMOTO\\muestras\\facturas\\REFACOM.",
+   "40191 y 40192 leídas código por código (XML) y cotejadas contra 66528 y 66529; columna facturado del 61 WINMEX llena; originales en C:\\FXMOTO\\muestras\\facturas\\WINMEX.",
    "Nota PARA CHAT ENVIOS en la bitácora."
   ],
   "no_hecho": [
-   "KINGMOTO EM P-M: no se repitió la petición de cotización (mismo mensaje ya mandado 17-dic 08:00, sin respuesta).",
-   "TMMP: no se insistió, Víctor contestó hoy que las manda.",
+   "KINGMOTO EM P-M del 62: no se repitió la petición de cotización (ya mandada 17-dic 08:00, sin respuesta).",
+   "TMMP: no se insistió, Víctor contestó hoy 09:24 que las manda.",
    "SAYTO 292037/292039/292042 sin confirmar: piezas de más; para Angel."
   ]
  }
