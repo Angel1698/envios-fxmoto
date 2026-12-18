@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T13:20",
+ "actualizado": "2026-12-18T15:20",
  "reglas": "Ver SEGUIMIENTO.md",
  "pedidos": {
   "62": {
@@ -112643,7 +112643,7 @@
      "nota": "9-dic 16:25: archivos y mensaje mandados por WhatsApp (grupo PEDIDOS del proveedor), autorizado por Angel 16:23. | 10-dic 09:41 se pidieron las proformas; 09:53-09:58 llegaron OV 455392 (CVC), 455395 (EM G-XG), 455397 (EM P-M) y por error la OV 455312 de otra clienta (Norma Angélica Villavicencio). 10:04 acuse y se pidió 3% pronto pago; 10:06 Angel autorizó; 10:07 MRM: pronto pago ya aplicado, de contado. 11:19 Angel pagó $170,587.02 (bitácora)."
     },
     "REFACOM": {
-     "estado": "pagado 15-dic (Angel 11:19 CVC cliente 8544 $211,522.11 y 11:20 EM cliente 11174 $101,570.26, Banco Azteca a Refacom Banamex ***516; REFACOM \"RECIBIDO\" 11:33); esperando envío. | facturado completo: 17 facturas (CVC 14 = $230,534.37; EM G-XG 166770 $56,690.92 + EM P-M 167615/167911 $51,946.40 = $108,637.32). Lupita (WhatsApp 14-dic 15:51-15:52) dice pedidos listos: cliente 8544 (CVC) facturas $230,534.42 y cliente 11174 (EM) $108,637.32, iguales a la suma de los CFDI; ya no se esperan más facturas del 61. Pago que pide REFACOM (para Angel): CVC $211,522.11 y EM $101,570.26 (con descuentos y flete anterior $4,473.85 / $4,000.58). Ninguna en la página. | facturado parcial: 17 facturas (EM G-XG 166770; CVC 166772, 166773 del 10-dic 18:08 y 166824, 166836, 166839, 166844, 166846, 166847, 166851, 166864, 166872, 166873 llegadas 11-dic 08:31-08:37; 166902 11-dic 10:41; 166957 11-dic 11:20; EM P-M 167615 12-dic 09:27 y 167911 12-dic 11:58, llegada por correo 14-dic 09:06). CVC 360 de 386 códigos con factura; EM G-XG 27 de 30; EM P-M 35 de 37. Ninguna en la página.",
+     "estado": "18-dic 13:27 (Gmail facturas@refacomocotlan.com.mx, \"GUIA\"): dos envíos por 3 Guerras: GLZ03308186 \"DOMICILIO CUERNAVACA\" enviado 18-dic, 2 tarimas (32 y 25 cajas); GLZ03311942 \"DOMICILIO 10070\" enviado 17-dic, 2 tarimas (una con 18 cajas; otra con 2 paquetes y 32 cajas), el correo no dice la bodega (probable Edo. Méx., no confirmado). El correo no dice pedido ni facturas: probable 61, que se pagó 15-dic; no hay pago visto del 62. | pagado 15-dic (Angel 11:19 CVC cliente 8544 $211,522.11 y 11:20 EM cliente 11174 $101,570.26, Banco Azteca a Refacom Banamex ***516; REFACOM \"RECIBIDO\" 11:33); esperando envío. | facturado completo: 17 facturas (CVC 14 = $230,534.37; EM G-XG 166770 $56,690.92 + EM P-M 167615/167911 $51,946.40 = $108,637.32). Lupita (WhatsApp 14-dic 15:51-15:52) dice pedidos listos: cliente 8544 (CVC) facturas $230,534.42 y cliente 11174 (EM) $108,637.32, iguales a la suma de los CFDI; ya no se esperan más facturas del 61. Pago que pide REFACOM (para Angel): CVC $211,522.11 y EM $101,570.26 (con descuentos y flete anterior $4,473.85 / $4,000.58). Ninguna en la página. | facturado parcial: 17 facturas (EM G-XG 166770; CVC 166772, 166773 del 10-dic 18:08 y 166824, 166836, 166839, 166844, 166846, 166847, 166851, 166864, 166872, 166873 llegadas 11-dic 08:31-08:37; 166902 11-dic 10:41; 166957 11-dic 11:20; EM P-M 167615 12-dic 09:27 y 167911 12-dic 11:58, llegada por correo 14-dic 09:06). CVC 360 de 386 códigos con factura; EM G-XG 27 de 30; EM P-M 35 de 37. Ninguna en la página.",
      "docs": [
       {
        "tipo": "factura",
@@ -299908,21 +299908,21 @@
    "marca": "ALESSIA/REFACOM",
    "tipo": "facturado sin llegar después de 5 días hábiles",
    "nivel": "alta",
-   "detalle": "ALESSIA facturas del 10-dic: 302041 (EM G-XG, $1,537,058.79) y 302131 (CVC, $1,066,656.24); 302603 (EM P-M, 11-dic, $429,852.47) cumple 5 días hábiles hoy. Eliezer dijo 16-dic que verificaba las entregas y no ha dado fecha; se le volvió a preguntar 17-dic 08:00 y 09:47 por las de diciembre del 62. REFACOM: facturas del 10 al 12-dic (CVC $230,534.37, EM $108,637.32), pagadas 15-dic, sin aviso de envío ni llegada. Revisado en los grupos de llegadas y en la página 18-dic 09:15."
+   "detalle": "18-dic 15:20: REFACOM ya mandó guías (GLZ03308186 a Cuernavaca, enviado 18-dic; GLZ03311942, enviado 17-dic, bodega no dicha; probable 61, sin confirmar); falta que lleguen. ALESSIA sin cambio. | ALESSIA facturas del 10-dic: 302041 (EM G-XG, $1,537,058.79) y 302131 (CVC, $1,066,656.24); 302603 (EM P-M, 11-dic, $429,852.47) cumple 5 días hábiles hoy. Eliezer dijo 16-dic que verificaba las entregas y no ha dado fecha; se le volvió a preguntar 17-dic 08:00 y 09:47 por las de diciembre del 62. REFACOM: facturas del 10 al 12-dic (CVC $230,534.37, EM $108,637.32), pagadas 15-dic, sin aviso de envío ni llegada. Revisado en los grupos de llegadas y en la página 18-dic 09:15."
   },
   {
    "pedido": "62",
    "marca": "TMMP",
    "tipo": "sin cotizar después de 2 días hábiles",
    "nivel": "alta",
-   "detalle": "CVC y EDOMEX mandados 16-dic 08:00, sin cotización ni respuesta. Pedida otra vez en el grupo 18-dic 09:18. Víctor contestó 09:24: \"en un momento las envío\". A las 11:15 no habían llegado. 18-dic 13:15: siguen sin llegar."
+   "detalle": "CVC y EDOMEX mandados 16-dic 08:00, sin cotización ni respuesta. Pedida otra vez en el grupo 18-dic 09:18. Víctor contestó 09:24: \"en un momento las envío\". A las 11:15 no habían llegado. 18-dic 13:15: siguen sin llegar. 18-dic 15:15: igual."
   },
   {
    "pedido": "62",
    "marca": "KINGMOTO",
    "tipo": "sin cotizar después de 2 días hábiles",
    "nivel": "alta",
-   "detalle": "EM P-M mandado 16-dic 08:01; nuestra cuenta volvió a pedir la cotización 17-dic 08:00 y Sofía Liu no contestó esa parte. No se repitió hoy porque se pidió ayer. KINGMOTO cierra del 24 al 27-dic y del 31-dic al 3-ene. 18-dic 11:20: sin mensajes nuevos de Sofía Liu; la tabla de Izcalli que mandó 17-dic 16:55 (30848, 30847, 30638, 30637) son pedidos 60 y 61, no el 62. 18-dic 13:15: igual."
+   "detalle": "EM P-M mandado 16-dic 08:01; nuestra cuenta volvió a pedir la cotización 17-dic 08:00 y Sofía Liu no contestó esa parte. No se repitió hoy porque se pidió ayer. KINGMOTO cierra del 24 al 27-dic y del 31-dic al 3-ene. 18-dic 11:20: sin mensajes nuevos de Sofía Liu; la tabla de Izcalli que mandó 17-dic 16:55 (30848, 30847, 30638, 30637) son pedidos 60 y 61, no el 62. 18-dic 13:15: igual. 18-dic 15:15: igual."
   },
   {
    "pedido": "62",
@@ -300265,7 +300265,7 @@
    "marca": "ITALIKA",
    "tipo": "solicitud por pagar, se cancela el domingo 20-dic 11:17",
    "nivel": "alta",
-   "detalle": "S-5151088 ($32,617.96, 17-dic 11:17) en espera de depósito; se cancela sola a las 72 h (20-dic 11:17). El correo no trae detalle; no cuadra con el total de lista de ningún archivo (CVC $67,974.91, EM $16,085.02 con IVA). Ver en el portal ITALIKA a qué bodega corresponde y si falta la otra solicitud. Pago para Angel."
+   "detalle": "S-5151088 ($32,617.96, 17-dic 11:17) en espera de depósito; se cancela sola a las 72 h (20-dic 11:17). El correo no trae detalle; no cuadra con el total de lista de ningún archivo (CVC $67,974.91, EM $16,085.02 con IVA). Ver en el portal ITALIKA a qué bodega corresponde y si falta la otra solicitud. Pago para Angel. 18-dic 15:20: sin aviso de pago en Gmail (Banco Azteca / ITALIKA); avisado a Angel por notificación."
   },
   {
    "pedido": "62",
@@ -300304,17 +300304,17 @@
   }
  ],
  "ultima_corrida": {
-  "fecha": "2026-12-18T13:20",
-  "resultado": "completa (2 documentos nuevos: facturas WINMEX 40191 y 40192 del pedido 61; nada confirmado; sin mensajes a proveedores)",
+  "fecha": "2026-12-18T15:20",
+  "resultado": "completa (sin documentos nuevos; REFACOM mandó 2 guías de 3 Guerras; nada confirmado; sin mensajes a proveedores)",
   "revisado": [
-   "WhatsApp MCP desde 18-dic 11:15: ningún grupo de proveedor con mensajes nuevos. ENTRADA CUERNA 12:58 (faltantes SAYTO 308951). ENTRADA EDOMEX sin mensajes nuevos.",
-   "Gmail (conector) desde 18-dic 11:00: WINMEX 40191 y 40192.",
+   "WhatsApp MCP desde 18-dic 13:15: ningún grupo de proveedor ni de llegadas con mensajes nuevos.",
+   "Gmail (conector) desde 18-dic 13:00: guías REFACOM GLZ03308186 y GLZ03311942. Sin aviso de pago de ITALIKA S-5151088.",
    "Portal ALESSIA: no se abrió.",
-   "Página: commit 18-dic 12:04 solo completó destinos vacíos; sin documentos nuevos."
+   "Página: panel sin cambios desde el 18-dic 12:04."
   ],
   "hecho": [
-   "40191 y 40192 leídas código por código (XML) y cotejadas contra 66528 y 66529; columna facturado del 61 WINMEX llena; originales en C:\\FXMOTO\\muestras\\facturas\\WINMEX.",
-   "Nota PARA CHAT ENVIOS en la bitácora."
+   "Guías anotadas en REFACOM 61 y en la alerta de facturado sin llegar.",
+   "Notificación a Angel: ITALIKA S-5151088 se cancela el domingo 20-dic 11:17 si no se paga."
   ],
   "no_hecho": [
    "KINGMOTO EM P-M del 62: no se repitió la petición de cotización (ya mandada 17-dic 08:00, sin respuesta).",
