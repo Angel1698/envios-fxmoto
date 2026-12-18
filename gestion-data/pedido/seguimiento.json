@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T15:20",
+ "actualizado": "2026-12-18T17:20",
  "reglas": "Ver SEGUIMIENTO.md",
  "pedidos": {
   "62": {
@@ -64990,7 +64990,7 @@
      "nota": "mandado 16-dic 08:00-08:01 por WhatsApp (grupo 120363429332657346@g.us); archivos: C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363429332657346@g.us\\1-ALESSIA-F_62_ANTICIPADO-2027_CUERNAVACA_16-12-2026_3EB07695AF2B32DEC2091F.xlsm; C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363429332657346@g.us\\1-ALESSIA-F_62_ANTICIPADO-2027_EDOMEX_GRANDE-XG_16-12-2026_3EB0D7E7ECE3F9C9A0EE24.xlsm; C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363429332657346@g.us\\1-ALESSIA-F_62_ANTICIPADO-2027_EDOMEX_PEQ-MED_16-12-2026_3EB0272050B91061CE47D7.xlsm; C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363429332657346@g.us\\1-ALESSIA-F_62_CUERNAVACA_16-12-2026_3EB00D489B9E75DC02D1AC.xlsm; C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363429332657346@g.us\\1-ALESSIA-F_62_EDOMEX_GRANDE-XG_16-12-2026_3EB03BA99E97E0A37C55DF.xlsm; C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363429332657346@g.us\\1-ALESSIA-F_62_EDOMEX_PEQ-MED_16-12-2026_3EB03EAD6FAFA163700B3F.xlsm · 3 archivos de diciembre y 3 ANTICIPADO-2027 (entrega a finales de enero, se pagan en diciembre; que no se mezclen). Eliezer 08:02: \"Confirmo de recibido, verifico el tema de las entregas y les informo\". | 17-dic 10:17: Angel mandó en el grupo un pedido aparte \"1-ALESSIA MOTOFIX pedido final 17-12-2026.xlsm\" (\"pedido de refaccionaria\", archivo de la tienda, fuera del pedido Full 62); no se cargaron sus líneas al seguimiento. 17-dic 07:50 Eliezer mandó PED ANGEL DANIEL DIC.xlsx (detalle de las 12 proformas por hoja). | 17-dic 17:13: ver alerta ALESSIA 304938/304934."
     },
     "ITALIKA": {
-     "estado": "solicitud S-5151088 subida 17-dic 11:17 ($32,617.96, bodega sin identificar), en espera de pago; falta la segunda solicitud (o es una sola).",
+     "estado": "solicitud S-5151088 ($32,617.96) pagada 18-dic 15:19; bodega y detalle sin identificar, en espera del correo con el número de pedido; falta la segunda solicitud (o es una sola).",
      "docs": [
       {
        "tipo": "solicitud",
@@ -64998,8 +64998,8 @@
        "archivo": null,
        "fecha": "2026-12-17",
        "total": 32617.96,
-       "estado": "en espera de depósito",
-       "fuente": "Gmail info@italika.com.mx 17-dic 11:17 \"No.Solicitud: S-5151088\"; pago referenciado BAZ, cancelación automática a las 72 h (20-dic 11:17; el correo también dice límite 22-dic 23:59). Entrega 11 días naturales después del pago. El correo no trae detalle ni bodega.",
+       "estado": "pagada 18-dic 15:19 (sin detalle ni bodega; no se cuenta en camino hasta tener el detalle)",
+       "fuente": "Gmail info@italika.com.mx 17-dic 11:17 \"No.Solicitud: S-5151088\"; pago referenciado BAZ, cancelación automática a las 72 h (20-dic 11:17; el correo también dice límite 22-dic 23:59). Entrega 11 días naturales después del pago. El correo no trae detalle ni bodega. | Pago: Gmail notificaciones@bancoazteca.com.mx 18-dic 15:19, Pago Servicios ITALIKA $32,617.96, referencia 1005198515108848264256 (la misma del correo de la solicitud), folio 136604566.",
        "en_pagina": false,
        "llego": false,
        "items": [],
@@ -299915,14 +299915,14 @@
    "marca": "TMMP",
    "tipo": "sin cotizar después de 2 días hábiles",
    "nivel": "alta",
-   "detalle": "CVC y EDOMEX mandados 16-dic 08:00, sin cotización ni respuesta. Pedida otra vez en el grupo 18-dic 09:18. Víctor contestó 09:24: \"en un momento las envío\". A las 11:15 no habían llegado. 18-dic 13:15: siguen sin llegar. 18-dic 15:15: igual."
+   "detalle": "CVC y EDOMEX mandados 16-dic 08:00, sin cotización ni respuesta. Pedida otra vez en el grupo 18-dic 09:18. Víctor contestó 09:24: \"en un momento las envío\". A las 11:15 no habían llegado. 18-dic 13:15: siguen sin llegar. 18-dic 15:15: igual. 18-dic 17:20: igual."
   },
   {
    "pedido": "62",
    "marca": "KINGMOTO",
    "tipo": "sin cotizar después de 2 días hábiles",
    "nivel": "alta",
-   "detalle": "EM P-M mandado 16-dic 08:01; nuestra cuenta volvió a pedir la cotización 17-dic 08:00 y Sofía Liu no contestó esa parte. No se repitió hoy porque se pidió ayer. KINGMOTO cierra del 24 al 27-dic y del 31-dic al 3-ene. 18-dic 11:20: sin mensajes nuevos de Sofía Liu; la tabla de Izcalli que mandó 17-dic 16:55 (30848, 30847, 30638, 30637) son pedidos 60 y 61, no el 62. 18-dic 13:15: igual. 18-dic 15:15: igual."
+   "detalle": "EM P-M mandado 16-dic 08:01; nuestra cuenta volvió a pedir la cotización 17-dic 08:00 y Sofía Liu no contestó esa parte. No se repitió hoy porque se pidió ayer. KINGMOTO cierra del 24 al 27-dic y del 31-dic al 3-ene. 18-dic 11:20: sin mensajes nuevos de Sofía Liu; la tabla de Izcalli que mandó 17-dic 16:55 (30848, 30847, 30638, 30637) son pedidos 60 y 61, no el 62. 18-dic 13:15: igual. 18-dic 15:15: igual. 18-dic 17:20: igual."
   },
   {
    "pedido": "62",
@@ -300263,9 +300263,9 @@
   {
    "pedido": "62",
    "marca": "ITALIKA",
-   "tipo": "solicitud por pagar, se cancela el domingo 20-dic 11:17",
-   "nivel": "alta",
-   "detalle": "S-5151088 ($32,617.96, 17-dic 11:17) en espera de depósito; se cancela sola a las 72 h (20-dic 11:17). El correo no trae detalle; no cuadra con el total de lista de ningún archivo (CVC $67,974.91, EM $16,085.02 con IVA). Ver en el portal ITALIKA a qué bodega corresponde y si falta la otra solicitud. Pago para Angel. 18-dic 15:20: sin aviso de pago en Gmail (Banco Azteca / ITALIKA); avisado a Angel por notificación."
+   "tipo": "solicitud pagada; bodega y detalle sin identificar",
+   "nivel": "media",
+   "detalle": "S-5151088 ($32,617.96) pagada 18-dic 15:19 (Banco Azteca, folio 136604566; misma referencia de la solicitud): ya no se cancela. ITALIKA la libera el día hábil siguiente y entrega en 11 días naturales después del pago. El correo no dice bodega ni códigos y el total no cuadra con ningún archivo del 62 (CVC $67,974.91, EM $16,085.02 con IVA, a precio de lista): identificarla con el correo del número de pedido y ver si falta la otra solicitud. Mientras no tenga detalle, el cálculo del pedido no la cuenta en camino."
   },
   {
    "pedido": "62",
@@ -300304,21 +300304,20 @@
   }
  ],
  "ultima_corrida": {
-  "fecha": "2026-12-18T15:20",
-  "resultado": "completa (sin documentos nuevos; REFACOM mandó 2 guías de 3 Guerras; nada confirmado; sin mensajes a proveedores)",
+  "fecha": "2026-12-18T17:20",
+  "resultado": "completa (sin documentos nuevos de proveedor; pago de ITALIKA S-5151088 visto en el correo; nada confirmado; sin mensajes a proveedores)",
   "revisado": [
-   "WhatsApp MCP desde 18-dic 13:15: ningún grupo de proveedor ni de llegadas con mensajes nuevos.",
-   "Gmail (conector) desde 18-dic 13:00: guías REFACOM GLZ03308186 y GLZ03311942. Sin aviso de pago de ITALIKA S-5151088.",
+   "WhatsApp MCP desde 18-dic 15:15: ningún grupo de proveedor ni de llegadas con mensajes nuevos.",
+   "Gmail (conector) desde 18-dic 15:00: solo el pago de ITALIKA.",
    "Portal ALESSIA: no se abrió.",
    "Página: panel sin cambios desde el 18-dic 12:04."
   ],
   "hecho": [
-   "Guías anotadas en REFACOM 61 y en la alerta de facturado sin llegar.",
-   "Notificación a Angel: ITALIKA S-5151088 se cancela el domingo 20-dic 11:17 si no se paga."
+   "ITALIKA S-5151088 marcada pagada; la alerta alta de cancelación del 20-dic se quitó y quedó una media por la bodega sin identificar."
   ],
   "no_hecho": [
-   "KINGMOTO EM P-M del 62: no se repitió la petición de cotización (ya mandada 17-dic 08:00, sin respuesta).",
-   "TMMP: no se insistió, Víctor contestó hoy 09:24 que las manda.",
+   "TMMP: no se repitió la petición (ya se pidió hoy 09:18 y Víctor contestó que las manda).",
+   "KINGMOTO EM P-M del 62: no se repitió la petición (mandada 17-dic 08:00, sin respuesta).",
    "SAYTO 292037/292039/292042 sin confirmar: piezas de más; para Angel."
   ]
  }
