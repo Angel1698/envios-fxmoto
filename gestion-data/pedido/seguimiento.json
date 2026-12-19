@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T11:20",
+ "actualizado": "2026-12-19T13:20",
  "reglas": "Ver SEGUIMIENTO.md",
  "pedidos": {
   "62": {
@@ -299909,21 +299909,21 @@
    "marca": "ALESSIA/REFACOM",
    "tipo": "facturado sin llegar después de 5 días hábiles",
    "nivel": "alta",
-   "detalle": "19-dic 11:17: igual, sin llegada ni fecha. | 19-dic 09:15: sin llegada ni fecha nueva. | 18-dic 15:20: REFACOM ya mandó guías (GLZ03308186 a Cuernavaca, enviado 18-dic; GLZ03311942, enviado 17-dic, bodega no dicha; probable 61, sin confirmar); falta que lleguen. ALESSIA sin cambio. | ALESSIA facturas del 10-dic: 302041 (EM G-XG, $1,537,058.79) y 302131 (CVC, $1,066,656.24); 302603 (EM P-M, 11-dic, $429,852.47) cumple 5 días hábiles hoy. Eliezer dijo 16-dic que verificaba las entregas y no ha dado fecha; se le volvió a preguntar 17-dic 08:00 y 09:47 por las de diciembre del 62. REFACOM: facturas del 10 al 12-dic (CVC $230,534.37, EM $108,637.32), pagadas 15-dic, sin aviso de envío ni llegada. Revisado en los grupos de llegadas y en la página 18-dic 09:15."
+   "detalle": "19-dic 13:20: igual, sin llegada ni fecha. | 19-dic 11:17: igual, sin llegada ni fecha. | 19-dic 09:15: sin llegada ni fecha nueva. | 18-dic 15:20: REFACOM ya mandó guías (GLZ03308186 a Cuernavaca, enviado 18-dic; GLZ03311942, enviado 17-dic, bodega no dicha; probable 61, sin confirmar); falta que lleguen. ALESSIA sin cambio. | ALESSIA facturas del 10-dic: 302041 (EM G-XG, $1,537,058.79) y 302131 (CVC, $1,066,656.24); 302603 (EM P-M, 11-dic, $429,852.47) cumple 5 días hábiles hoy. Eliezer dijo 16-dic que verificaba las entregas y no ha dado fecha; se le volvió a preguntar 17-dic 08:00 y 09:47 por las de diciembre del 62. REFACOM: facturas del 10 al 12-dic (CVC $230,534.37, EM $108,637.32), pagadas 15-dic, sin aviso de envío ni llegada. Revisado en los grupos de llegadas y en la página 18-dic 09:15."
   },
   {
    "pedido": "62",
    "marca": "TMMP",
    "tipo": "sin cotizar después de 2 días hábiles",
    "nivel": "alta",
-   "detalle": "CVC y EDOMEX mandados 16-dic 08:00, sin cotización ni respuesta. Pedida otra vez en el grupo 18-dic 09:18. Víctor contestó 09:24: \"en un momento las envío\". A las 11:15 no habían llegado. 18-dic 13:15: siguen sin llegar. 18-dic 15:15: igual. 18-dic 17:20: igual. 18-dic 19:15: igual. 19-dic 09:15: siguen sin llegar (no se repitió la petición: se hizo ayer y Víctor dijo que las mandaba). 19-dic 11:17: igual."
+   "detalle": "CVC y EDOMEX mandados 16-dic 08:00, sin cotización ni respuesta. Pedida otra vez en el grupo 18-dic 09:18. Víctor contestó 09:24: \"en un momento las envío\". A las 11:15 no habían llegado. 18-dic 13:15: siguen sin llegar. 18-dic 15:15: igual. 18-dic 17:20: igual. 18-dic 19:15: igual. 19-dic 09:15: siguen sin llegar (no se repitió la petición: se hizo ayer y Víctor dijo que las mandaba). 19-dic 11:17: igual. 19-dic 13:20: igual."
   },
   {
    "pedido": "62",
    "marca": "KINGMOTO",
    "tipo": "sin cotizar después de 2 días hábiles",
    "nivel": "alta",
-   "detalle": "19-dic 09:54 Sofía Liu contestó: \"del Grande les habia comentado que no tengo el producto y de otro solo 2 prudcutos mandaran su uber el dia de hoy?\". No dice cuáles 2 códigos ni manda cotización (pedimos 20 códigos en EM P-M). La sesión WhatsApp le avisó a Angel (#75); sin respuesta suya a las 11:17. No se contestó al proveedor: si se manda Uber hoy lo decide Angel. | EM P-M mandado 16-dic 08:01; nuestra cuenta volvió a pedir la cotización 17-dic 08:00 y Sofía Liu no contestó esa parte. No se repitió hoy porque se pidió ayer. KINGMOTO cierra del 24 al 27-dic y del 31-dic al 3-ene. 18-dic 11:20: sin mensajes nuevos de Sofía Liu; la tabla de Izcalli que mandó 17-dic 16:55 (30848, 30847, 30638, 30637) son pedidos 60 y 61, no el 62. 18-dic 13:15: igual. 18-dic 15:15: igual. 18-dic 17:20: igual. 18-dic 19:15: igual. 19-dic 09:17: pedida otra vez en el grupo (EM P-M, para hoy); sin respuesta todavía."
+   "detalle": "19-dic 13:20: sin respuesta de Angel (#75) ni mensaje nuevo de Sofía Liu. | 19-dic 09:54 Sofía Liu contestó: \"del Grande les habia comentado que no tengo el producto y de otro solo 2 prudcutos mandaran su uber el dia de hoy?\". No dice cuáles 2 códigos ni manda cotización (pedimos 20 códigos en EM P-M). La sesión WhatsApp le avisó a Angel (#75); sin respuesta suya a las 11:17. No se contestó al proveedor: si se manda Uber hoy lo decide Angel. | EM P-M mandado 16-dic 08:01; nuestra cuenta volvió a pedir la cotización 17-dic 08:00 y Sofía Liu no contestó esa parte. No se repitió hoy porque se pidió ayer. KINGMOTO cierra del 24 al 27-dic y del 31-dic al 3-ene. 18-dic 11:20: sin mensajes nuevos de Sofía Liu; la tabla de Izcalli que mandó 17-dic 16:55 (30848, 30847, 30638, 30637) son pedidos 60 y 61, no el 62. 18-dic 13:15: igual. 18-dic 15:15: igual. 18-dic 17:20: igual. 18-dic 19:15: igual. 19-dic 09:17: pedida otra vez en el grupo (EM P-M, para hoy); sin respuesta todavía."
   },
   {
    "pedido": "62",
@@ -300312,21 +300312,20 @@
   }
  ],
  "ultima_corrida": {
-  "fecha": "2026-12-19T11:20",
-  "resultado": "completa (sin documentos de mercancía nuevos; 2 notas de cargo de flete REFACOM; nada confirmado; ningún mensaje a proveedores)",
+  "fecha": "2026-12-19T13:20",
+  "resultado": "completa (sin documentos nuevos; nada confirmado; ningún mensaje a proveedores)",
   "revisado": [
-   "WhatsApp MCP desde 19-dic 09:20: solo KINGMOTO trae mensaje nuevo (Sofía Liu 09:54); los otros 7 grupos de proveedores y los 2 de llegadas sin mensajes nuevos.",
-   "Gmail (conector) desde 18-dic 21:00: de proveedores solo REFACOM 117972 y 117973 (flete).",
+   "WhatsApp MCP desde 19-dic 11:20: ningún grupo de proveedor ni de llegadas con mensajes nuevos (último: KINGMOTO 09:54).",
+   "Gmail (conector) desde 19-dic 11:15: nada de proveedores.",
    "Portal ALESSIA: no se abrió (navegador de la app cerrado).",
    "Página: ningún documento pendiente del 61 o 62 aparece nuevo en el panel."
   ],
   "hecho": [
-   "Notas de cargo REFACOM 117972 y 117973 guardadas y anotadas.",
-   "KINGMOTO EM P-M (62): anotada la respuesta de Sofía Liu."
+   "Alertas del 61 (sin llegar) y del 62 TMMP y KINGMOTO revisadas: siguen igual."
   ],
   "no_hecho": [
-   "KINGMOTO: no se contestó lo del Uber de hoy (lo decide Angel, #75).",
-   "TMMP (62) sin cotizar: pedida 18-dic, Víctor dijo que las mandaba.",
+   "KINGMOTO: sigue sin contestar lo del Uber de hoy (lo decide Angel, #75 abierto).",
+   "TMMP (62) sin cotizar: pedida 18-dic, Víctor dijo que las mandaba; no se repitió hoy.",
    "SAYTO 292037/292039/292042 sin confirmar: piezas de más; para Angel.",
    "ALESSIA 302041, 302131 y 302603 (61) sin fecha de entrega."
   ]
