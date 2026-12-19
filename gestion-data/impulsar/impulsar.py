@@ -267,6 +267,9 @@ def cmd_armar():
     CO3 = L(os.path.join(HERE, 'competencia3.json')) if os.path.exists(os.path.join(HERE, 'competencia3.json')) else {}
     VER3 = L(os.path.join(HERE, 'verificacion3.json')) if os.path.exists(os.path.join(HERE, 'verificacion3.json')) else {}
     VER = L(os.path.join(HERE, 'verificacion.json')) if os.path.exists(os.path.join(HERE, 'verificacion.json')) else {}
+    # Búsqueda nueva (19-dic): solo Full, rango de precio menor al nuestro, revisada por foto (competencia5 + ver5_ids)
+    CO5 = L(os.path.join(HERE, 'competencia5.json')) if os.path.exists(os.path.join(HERE, 'competencia5.json')) else {}
+    V5 = L(os.path.join(HERE, 'ver5_ids.json')) if os.path.exists(os.path.join(HERE, 'ver5_ids.json')) else {}
     LP, meta, REN = listas(); PZ = piezas(); info['listas'] = meta
     HER = hermanas(PZ)
     A = L(os.path.join(GD, 'activos.json')); ci = A['cols']; ACT = {}
@@ -309,6 +312,25 @@ def cmd_armar():
                  'u_car': b['u_car'], 'cargo_u': b['cargo_u'], 'cargo': b['cargo'], 'antig': b['antig'], 'agotar': b['agotar'],
                  'dias_vender': dias_vender, 'costo': cst, 'piezas': det, 'falta': falt, 'meta': meta_u, 'motivo': motivo,
                  'comp': comp_rev(CO.get(mlm), VER.get(mlm), CO2.get(mlm), VER2.get(mlm), CO3.get(mlm), VER3.get(mlm), COG.get(mlm), VERG.get(mlm))}
+            c5 = CO5.get(mlm)
+            if c5 is not None:
+                si = set((V5.get(mlm) or {}).get('si', []))
+                ok = [x for x in c5.get('todos', []) if x.get('id') in si]
+                cc = r['comp'] or {'busquedas': [], 'candidatos': 0}
+                cc.update({'revisado': True, 'metodo': 'rango', 'fecha5': c5.get('fecha'), 'busquedas5': c5.get('busquedas', []),
+                           'buscado_en': c5.get('precio')})
+                if ok:
+                    bb = min(ok, key=lambda x: x['p'])
+                    cc['full'] = {'precio': bb['p'], 'titulo': bb['t'], 'url': 'https://articulo.mercadolibre.com.mx/' + bb['id'].replace('MLM', 'MLM-'),
+                                  'img': 'https://http2.mlstatic.com/' + bb['img'] if bb.get('img') else None, 'vendedor': bb.get('vend'),
+                                  'ventas': bb.get('ventas'), 'iguales': len(ok), 'id': bb['id'], 'en_full': True}
+                else:
+                    cc['sin_full_barato'] = True
+                    if (cc.get('full') or {}).get('precio') and c5.get('precio') and cc['full']['precio'] >= c5['precio']:
+                        pass
+                    elif cc.get('full'):
+                        cc.pop('full')
+                r['comp'] = cc
             # Publicaciones propias del mismo producto (mismas piezas): se compiten entre sí
             her = []
             for hc in HER(cml):
@@ -348,7 +370,10 @@ def cmd_armar():
                         obj = round(cf - 1, 2)
                         r['alta_comp'] = {'comp': cf, 'p0': p0, 'pcost': r['precio_costo'], 'ni_al_costo': r['precio_costo'] > obj,
                                           'sug': max(r['precio_costo'], obj)}
-                    if cf and p['precio'] < cf and not (r.get('v30') or 0):
+                    # Sin competidor Full más barato (búsqueda nueva) y vende 0-3 en 30 días
+                    if (r.get('comp') or {}).get('sin_full_barato') and (r.get('v30') or 0) <= 3:
+                        r['barato_sinventa'] = True
+                    elif cf and p['precio'] < cf and (r.get('v30') or 0) <= 3:
                         r['barato_sinventa'] = True
                     if meta_u is not None:
                         pm = precio_para(meta_u, cst, p['envio'], pc)

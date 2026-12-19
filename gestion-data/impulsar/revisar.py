@@ -12,7 +12,7 @@ import json, os, sys, io, urllib.request, textwrap, concurrent.futures as cf
 from PIL import Image, ImageDraw, ImageFont
 HERE = os.path.dirname(os.path.abspath(__file__))
 SUF = ''
-for _v in ('--v2', '--v3', '--vG'):
+for _v in ('--v2', '--v3', '--vG', '--v5'):
     if _v in sys.argv: sys.argv.remove(_v); SUF = _v[-1]
 V2 = bool(SUF)
 OUT = os.path.join(HERE, 'revision' + SUF); os.makedirs(OUT, exist_ok=True)
@@ -49,12 +49,12 @@ def hojas(n=4, solo_pend=True):
     C = L(COMPF); V = ver()
     todo = [m for m in C if m in B and (not solo_pend or m not in V) and (C[m].get('full') or C[m].get('nofull') or C[m].get('own') or C[m].get('google'))]
     # descarga en paralelo
-    names = [B[m]['img'] for m in todo] + [c['img'] for m in todo for c in (C[m].get('full', []) + C[m].get('nofull', []) + C[m].get('own', []) + C[m].get('google', []))]
+    names = [B[m]['img'] for m in todo] + [c['img'] for m in todo for c in (C[m].get('full', []) + C[m].get('nofull', []) + C[m].get('own', []) + C[m].get('google', []) + C[m].get('full2', []))]
     with cf.ThreadPoolExecutor(12) as ex: list(ex.map(img, set(n_ for n_ in names if n_ and not n_.startswith('data:'))))
     W, CW, RH = 1850, 205, 250
     k = 0
     for i in range(0, len(todo), n):
-        NF = 1 if SUF == 'G' else 3
+        NF = 1 if SUF in ('G', '5') else 3
         grp = todo[i:i + n]; H = RH * NF * len(grp)
         sheet = Image.new('RGB', (W, H), 'white'); d = ImageDraw.Draw(sheet)
         for j, m in enumerate(grp):
@@ -66,13 +66,13 @@ def hojas(n=4, solo_pend=True):
             d.text((6, y + 198), f"${r.get('precio') or '-'}", font=FB, fill=(180, 0, 0))
             pz = ' + '.join(f"{p[0]}" + (f" x{p[2]:g}" if p[2] != 1 else '') for p in (r.get('piezas') or []))
             for t, ln in enumerate(textwrap.wrap(r['titulo'], 26)[:6] + textwrap.wrap(pz, 26)[:2]): d.text((6, y + 218 + t * 15), ln, font=F, fill='black' if t < 6 else (0, 0, 160))
-            filas = (('google', 'G', (200, 90, 0)),) if SUF == 'G' else (('full', 'F', (0, 120, 0)), ('nofull', 'N', (90, 90, 90)), ('own', 'T', (20, 60, 200)))
+            filas = (('full', 'F', (0, 120, 0)),) if SUF == '5' else (('google', 'G', (200, 90, 0)),) if SUF == 'G' else (('full', 'F', (0, 120, 0)), ('nofull', 'N', (90, 90, 90)), ('own', 'T', (20, 60, 200)))
             for fila, (lado, pre, col) in enumerate(filas):
                 yy = y + fila * RH; x = CW
                 cand = c.get(lado, [])
                 if not cand: d.text((x + 10, yy + 100), {'F': 'Sin candidatos con Full', 'N': 'Sin candidatos sin Full', 'T': 'Sin publicaciones tuyas en la búsqueda', 'G': 'Sin resultados en Google'}[pre], font=FB, fill=col)
                 for q, cc in enumerate(cand[:8]):
-                    lab = f'{pre}{q + 1}'
+                    lab = f'{pre}{q + 1 + (8 if lado == "full2" else 0)}'
                     d.rectangle([x, yy, x + CW - 5, yy + RH - 8], outline=col, width=2)
                     ci = img(cc.get('img'), 150)
                     if ci: sheet.paste(ci, (x + 25, yy + 4))
