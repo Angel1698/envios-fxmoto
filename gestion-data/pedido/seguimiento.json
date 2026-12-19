@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T17:20",
+ "actualizado": "2026-12-18T19:15",
  "reglas": "Ver SEGUIMIENTO.md",
  "pedidos": {
   "62": {
@@ -69644,7 +69644,7 @@
      "nota": "mandado 16-dic 08:01 por WhatsApp (grupo 120363411910418010@g.us); archivos: C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363411910418010@g.us\\4-MRM-F_62_CUERNAVACA_16-12-2026_3EB09FFDA93C443EE5BF58.xlsx; C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363411910418010@g.us\\4-MRM-F_62_EDOMEX_GRANDE-XG_16-12-2026_3EB0771A9FB4964BDA7342.xlsx; C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363411910418010@g.us\\4-MRM-F_62_EDOMEX_PEQ-MED_16-12-2026_3EB090D4BA87206060DCDE.xlsx | 16-dic 14:01-14:11 OV 456305 (CVC), 456326 (EM G-XG), 456321 (EM P-M). 14:24 nuestra cuenta (chat de pedidos): CVC correcta, 456326 al doble, pidió corregir. 14:30-14:32 Julio Corzo/Moto Repuestos: se duplicaron las 2 de EM; las cancela y rehace. Seguimiento 15:15: 456321 sí cuadra con el archivo P-M (68 pz). EM G-XG: columna cotizado queda vacía hasta la OV corregida."
     },
     "REFACOM": {
-     "estado": "facturado 17 facturas (17 y 18-dic): CVC 15 facturas $215,437.09, 367 de 393 códigos/4,047 pz; EM G-XG 170671 $23,801.39, 19 de 22 códigos/89 pz; EM P-M 170788 $21,370.09, 23 de 25 códigos/241 pz (faltan ASI-4401-0334 1, F13011729 1). Nada ha llegado; sin fecha de entrega.",
+     "estado": "facturado completo y pagado 18-dic: Lupita 17:26 dice pedidos listos con facturas cliente 8544 (CVC) $215,437.29 y cliente 11174 (EM) $45,171.48; las 17 facturas recibidas suman $215,437.09 y $45,171.48, ya no se esperan más. Pagado por Angel 17:26-17:27: CVC $201,471.69 y EM $48,736.25 (comprobantes en el grupo; REFACOM \"RECIBIDO\" 17:33). Falta guía y llegada. | facturado 17 facturas (17 y 18-dic): CVC 15 facturas $215,437.09, 367 de 393 códigos/4,047 pz; EM G-XG 170671 $23,801.39, 19 de 22 códigos/89 pz; EM P-M 170788 $21,370.09, 23 de 25 códigos/241 pz (faltan ASI-4401-0334 1, F13011729 1). Nada ha llegado; sin fecha de entrega.",
      "docs": [
       {
        "tipo": "factura",
@@ -299915,14 +299915,14 @@
    "marca": "TMMP",
    "tipo": "sin cotizar después de 2 días hábiles",
    "nivel": "alta",
-   "detalle": "CVC y EDOMEX mandados 16-dic 08:00, sin cotización ni respuesta. Pedida otra vez en el grupo 18-dic 09:18. Víctor contestó 09:24: \"en un momento las envío\". A las 11:15 no habían llegado. 18-dic 13:15: siguen sin llegar. 18-dic 15:15: igual. 18-dic 17:20: igual."
+   "detalle": "CVC y EDOMEX mandados 16-dic 08:00, sin cotización ni respuesta. Pedida otra vez en el grupo 18-dic 09:18. Víctor contestó 09:24: \"en un momento las envío\". A las 11:15 no habían llegado. 18-dic 13:15: siguen sin llegar. 18-dic 15:15: igual. 18-dic 17:20: igual. 18-dic 19:15: igual."
   },
   {
    "pedido": "62",
    "marca": "KINGMOTO",
    "tipo": "sin cotizar después de 2 días hábiles",
    "nivel": "alta",
-   "detalle": "EM P-M mandado 16-dic 08:01; nuestra cuenta volvió a pedir la cotización 17-dic 08:00 y Sofía Liu no contestó esa parte. No se repitió hoy porque se pidió ayer. KINGMOTO cierra del 24 al 27-dic y del 31-dic al 3-ene. 18-dic 11:20: sin mensajes nuevos de Sofía Liu; la tabla de Izcalli que mandó 17-dic 16:55 (30848, 30847, 30638, 30637) son pedidos 60 y 61, no el 62. 18-dic 13:15: igual. 18-dic 15:15: igual. 18-dic 17:20: igual."
+   "detalle": "EM P-M mandado 16-dic 08:01; nuestra cuenta volvió a pedir la cotización 17-dic 08:00 y Sofía Liu no contestó esa parte. No se repitió hoy porque se pidió ayer. KINGMOTO cierra del 24 al 27-dic y del 31-dic al 3-ene. 18-dic 11:20: sin mensajes nuevos de Sofía Liu; la tabla de Izcalli que mandó 17-dic 16:55 (30848, 30847, 30638, 30637) son pedidos 60 y 61, no el 62. 18-dic 13:15: igual. 18-dic 15:15: igual. 18-dic 17:20: igual. 18-dic 19:15: igual."
   },
   {
    "pedido": "62",
@@ -300291,9 +300291,9 @@
   {
    "pedido": "62",
    "marca": "REFACOM",
-   "tipo": "códigos sin factura todavía",
+   "tipo": "códigos no surtidos (facturación cerrada)",
    "nivel": "media",
-   "detalle": "18-dic 11:20: EM P-M ya facturado (170788), 2 de 25 códigos sin factura: ASI-4401-0334 1, F13011729 1. Sin cambio: CVC 26 de 393 códigos, EM G-XG 3 de 22. | 18-dic 09:15: CVC 26 de 393 códigos sin factura (ENSOG-7106-0001 35, ENDIR-3213-0009 13, ENCIL-2704-1013A 10, CAL-3214-0101 8 y 22 más; ver lineas); EM G-XG los mismos 3; EM P-M los 25 códigos/243 pz. REFACOM sigue facturando (última 17-dic 19:07); no se pidió todavía. | Al 17-dic 19:13 (REFACOM sigue facturando; revisar en la siguiente corrida): CVC 58 de 393 códigos sin factura; EM G-XG 3 de 22: ASI-4401-0041 2, ENBAS-1103-1028 36, F13010343 1 (los mismos 3 que no facturó en el 61; si no los factura serían 2 pedidos seguidos, a Descontinuados); EM P-M los 25 códigos/243 pz. Detalle en lineas."
+   "detalle": "18-dic 19:15: cerrado por REFACOM (17:26); sus totales cuadran con las 17 facturas recibidas (diferencia $0.20 en CVC, $0.00 en EM). No surtidos finales: CVC 26 de 393 códigos/101 pz, EM G-XG 3 de 22/39 pz, EM P-M 2 de 25/2 pz. Sin factura también en el 61 (2 pedidos seguidos, a Descontinuados según la regla): CUERNAVACA 19: BLR-6302-9002, E04040217, ENB1650000067P, ENCAB-1200-0323, ENCIL-2704-1013A, ENCLA-3203-505A, ENPIS-2705-006C, ENSOG-7106-0001, ENTAB-2801-211, ENTAN-8623-1303, ENTEN-001, F06020088, F08010195, F09020326, F11030118, FLO-2145-0325, MTR-3001-0152, POR-2411-0275, YIDEFU-J8; EDOMEX GRANDE-XG 3: ASI-4401-0041, ENBAS-1103-1028, F13010343; EDOMEX PEQ-MED 2: ASI-4401-0334, F13011729. | 18-dic 11:20: EM P-M ya facturado (170788), 2 de 25 códigos sin factura: ASI-4401-0334 1, F13011729 1. Sin cambio: CVC 26 de 393 códigos, EM G-XG 3 de 22. | 18-dic 09:15: CVC 26 de 393 códigos sin factura (ENSOG-7106-0001 35, ENDIR-3213-0009 13, ENCIL-2704-1013A 10, CAL-3214-0101 8 y 22 más; ver lineas); EM G-XG los mismos 3; EM P-M los 25 códigos/243 pz. REFACOM sigue facturando (última 17-dic 19:07); no se pidió todavía. | Al 17-dic 19:13 (REFACOM sigue facturando; revisar en la siguiente corrida): CVC 58 de 393 códigos sin factura; EM G-XG 3 de 22: ASI-4401-0041 2, ENBAS-1103-1028 36, F13010343 1 (los mismos 3 que no facturó en el 61; si no los factura serían 2 pedidos seguidos, a Descontinuados); EM P-M los 25 códigos/243 pz. Detalle en lineas."
   },
   {
    "pedido": "61",
@@ -300304,20 +300304,20 @@
   }
  ],
  "ultima_corrida": {
-  "fecha": "2026-12-18T17:20",
-  "resultado": "completa (sin documentos nuevos de proveedor; pago de ITALIKA S-5151088 visto en el correo; nada confirmado; sin mensajes a proveedores)",
+  "fecha": "2026-12-18T19:15",
+  "resultado": "completa (sin documentos nuevos; REFACOM 62 cerrado y pagado; nada confirmado; sin mensajes a proveedores)",
   "revisado": [
-   "WhatsApp MCP desde 18-dic 15:15: ningún grupo de proveedor ni de llegadas con mensajes nuevos.",
-   "Gmail (conector) desde 18-dic 15:00: solo el pago de ITALIKA.",
+   "WhatsApp MCP desde 18-dic 17:20: solo REFACOM con mensajes nuevos; grupos de llegadas sin novedades.",
+   "Gmail (conector) desde 18-dic 17:20: solo los 2 avisos de pago a REFACOM.",
    "Portal ALESSIA: no se abrió.",
    "Página: panel sin cambios desde el 18-dic 12:04."
   ],
   "hecho": [
-   "ITALIKA S-5151088 marcada pagada; la alerta alta de cancelación del 20-dic se quitó y quedó una media por la bodega sin identificar."
+   "REFACOM 62: total del proveedor comparado con las 17 facturas, cuadra; no surtidos finales y repetidos del 61 anotados."
   ],
   "no_hecho": [
-   "TMMP: no se repitió la petición (ya se pidió hoy 09:18 y Víctor contestó que las manda).",
-   "KINGMOTO EM P-M del 62: no se repitió la petición (mandada 17-dic 08:00, sin respuesta).",
+   "Mensajes a proveedores: la corrida empezó 19:15, fuera del horario de 9:00 a 19:00.",
+   "TMMP (62) y KINGMOTO EM P-M (62) siguen sin cotizar.",
    "SAYTO 292037/292039/292042 sin confirmar: piezas de más; para Angel."
   ]
  }
