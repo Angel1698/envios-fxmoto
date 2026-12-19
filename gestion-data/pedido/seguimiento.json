@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T13:20",
+ "actualizado": "2026-12-19T15:20",
  "reglas": "Ver SEGUIMIENTO.md",
  "pedidos": {
   "62": {
@@ -101226,7 +101226,7 @@
      "nota": "9-dic 16:25: archivos y mensaje mandados por WhatsApp (grupo PEDIDOS del proveedor), autorizado por Angel 16:23. | 9-dic 16:34-16:35 Eliezer: recepción de pedidos hasta el 17-dic, entrega en días hábiles durante el mes; proformas \"mañana a primera hora\" (10-dic). | 10-dic 08:37-08:40 Eliezer mandó 6 proformas (CEDIS y Bodega 304 por archivo) y la tabla de pedidos PED ANGEL DANIEL-9.xlsx (pide revisarla para pasar a surtir). Cotejo: todos los códigos en su archivo, precios = lista 9-dic, direcciones correctas; piezas de más solo por redondeo a caja (69 códigos, ninguno más de una caja; mayor ESP-106 200 vs 183). No se confirmó: ALESSIA tiene abierta la alerta alta de la factura 299221. 09:2x acuse mandado en el grupo. | 10-dic 09:27 Angel autorizó en el grupo las 6 proformas (\"pueden pasar a surtir; facturar cada una por separado\"); Eliezer 09:33 \"Enterado\". 10:39 factura 302041 (= proforma 270687, EM G-XG) por correo. | 10-dic 12:06 y 12:26 por correo facturas 302131 (= proforma 270664, CVC CEDIS) y 302153 (= 270724, EM P-M Bod. 304). | 10-dic 14:18 Angel preguntó en el grupo la entrega de 302041 y la facturación de 270713; 14:26 Eliezer: por cierre anual todo queda facturado entre el 16 y 18-dic, entrega 7 a 10 días máximo después de la liberación, sin fecha exacta. | 10-dic 15:16 por correo facturas 302286 (= proforma 270676, CVC Bod. 304) y 302288 (= 270699, EM G-XG Bod. 304), idénticas a sus proformas. Solo falta facturar 270713 (EM P-M CEDIS). | 15-dic 12:08-12:10 (ENTRADA Y COTEJO EM): llegadas ALESSIA pedido 61 autorizadas por Jesica (131 cajas = 302288, 28 cajas = 302153), con \"Falta: no vino lista de empaque\"; Jesica reporta que la plataforma solo muestra ~50 fotos de cajas al revisar (tema de la página, para el chat de envíos)."
     },
     "ITALIKA": {
-     "estado": "surtido completo: EDOMEX 2601461 (15-dic, 164 de 165; falta F13010973 1) y CUERNAVACA 2601466 (16-dic 19:24, 813 de 814; falta F02030409 1), los dos en camino | EDOMEX surtido: pedido 2601461 (= S-5150558, 164 de 165 pz; falta F13010973 1) del 15-dic, en camino; CUERNAVACA S-5150557 sin aviso de surtido | enviado",
+     "estado": "llegó parcial: EDOMEX 2601461 llegó 19-dic 14:00 a Izcalli (24 bultos, 164 pz surtidas según ITALIKA; falta en la página); CUERNAVACA 2601466 (813 de 814 pz) por llegar. | surtido completo: EDOMEX 2601461 (15-dic, 164 de 165; falta F13010973 1) y CUERNAVACA 2601466 (16-dic 19:24, 813 de 814; falta F02030409 1), los dos en camino | EDOMEX surtido: pedido 2601461 (= S-5150558, 164 de 165 pz; falta F13010973 1) del 15-dic, en camino; CUERNAVACA S-5150557 sin aviso de surtido | enviado",
      "docs": [
       {
        "tipo": "solicitud",
@@ -102612,11 +102612,11 @@
        "archivo": "EDOMEX",
        "fecha": "2026-12-15",
        "total": null,
-       "estado": "surtido (en camino; ITALIKA dice 2 a 7 días naturales)",
+       "estado": "llegó 19-dic 14:00 a Izcalli (24 bultos: 22 cajas + 2 bolsas, recibió y autorizó Pablo en la plataforma de llegadas, pedido 61); falta en la página. Sin conteo por código todavía.",
        "fuente": "Gmail info@italika.com.mx 15-dic 06:34 'Información pedido 2601461' (solicitud S-5150558: 100 items, 165 pz pedidos, 164 surtidos). Copia en C:\\FXMOTO\\muestras\\facturas\\ITALIKA\\ITALIKA_pedido_2601461_EDOMEX_p61.md",
        "solicitud": "S-5150558",
        "en_pagina": false,
-       "llego": false,
+       "llego": true,
        "items": [
         [
          "F01010019",
@@ -103014,7 +103014,8 @@
          "F16020134",
          2
         ]
-       ]
+       ],
+       "fuente_llegada": "WhatsApp ENTRADA Y COTEJO EM 19-dic 14:14, captura C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-19\\120363393735899125@g.us\\image_201408_A5B61BA0AFD10CF4DAB6B59989DF7A20.jpg"
       },
       {
        "tipo": "pedido ITALIKA",
@@ -299909,21 +299910,21 @@
    "marca": "ALESSIA/REFACOM",
    "tipo": "facturado sin llegar después de 5 días hábiles",
    "nivel": "alta",
-   "detalle": "19-dic 13:20: igual, sin llegada ni fecha. | 19-dic 11:17: igual, sin llegada ni fecha. | 19-dic 09:15: sin llegada ni fecha nueva. | 18-dic 15:20: REFACOM ya mandó guías (GLZ03308186 a Cuernavaca, enviado 18-dic; GLZ03311942, enviado 17-dic, bodega no dicha; probable 61, sin confirmar); falta que lleguen. ALESSIA sin cambio. | ALESSIA facturas del 10-dic: 302041 (EM G-XG, $1,537,058.79) y 302131 (CVC, $1,066,656.24); 302603 (EM P-M, 11-dic, $429,852.47) cumple 5 días hábiles hoy. Eliezer dijo 16-dic que verificaba las entregas y no ha dado fecha; se le volvió a preguntar 17-dic 08:00 y 09:47 por las de diciembre del 62. REFACOM: facturas del 10 al 12-dic (CVC $230,534.37, EM $108,637.32), pagadas 15-dic, sin aviso de envío ni llegada. Revisado en los grupos de llegadas y en la página 18-dic 09:15."
+   "detalle": "19-dic 15:20: igual, sin llegada ni fecha. | 19-dic 13:20: igual, sin llegada ni fecha. | 19-dic 11:17: igual, sin llegada ni fecha. | 19-dic 09:15: sin llegada ni fecha nueva. | 18-dic 15:20: REFACOM ya mandó guías (GLZ03308186 a Cuernavaca, enviado 18-dic; GLZ03311942, enviado 17-dic, bodega no dicha; probable 61, sin confirmar); falta que lleguen. ALESSIA sin cambio. | ALESSIA facturas del 10-dic: 302041 (EM G-XG, $1,537,058.79) y 302131 (CVC, $1,066,656.24); 302603 (EM P-M, 11-dic, $429,852.47) cumple 5 días hábiles hoy. Eliezer dijo 16-dic que verificaba las entregas y no ha dado fecha; se le volvió a preguntar 17-dic 08:00 y 09:47 por las de diciembre del 62. REFACOM: facturas del 10 al 12-dic (CVC $230,534.37, EM $108,637.32), pagadas 15-dic, sin aviso de envío ni llegada. Revisado en los grupos de llegadas y en la página 18-dic 09:15."
   },
   {
    "pedido": "62",
    "marca": "TMMP",
    "tipo": "sin cotizar después de 2 días hábiles",
    "nivel": "alta",
-   "detalle": "CVC y EDOMEX mandados 16-dic 08:00, sin cotización ni respuesta. Pedida otra vez en el grupo 18-dic 09:18. Víctor contestó 09:24: \"en un momento las envío\". A las 11:15 no habían llegado. 18-dic 13:15: siguen sin llegar. 18-dic 15:15: igual. 18-dic 17:20: igual. 18-dic 19:15: igual. 19-dic 09:15: siguen sin llegar (no se repitió la petición: se hizo ayer y Víctor dijo que las mandaba). 19-dic 11:17: igual. 19-dic 13:20: igual."
+   "detalle": "CVC y EDOMEX mandados 16-dic 08:00, sin cotización ni respuesta. Pedida otra vez en el grupo 18-dic 09:18. Víctor contestó 09:24: \"en un momento las envío\". A las 11:15 no habían llegado. 18-dic 13:15: siguen sin llegar. 18-dic 15:15: igual. 18-dic 17:20: igual. 18-dic 19:15: igual. 19-dic 09:15: siguen sin llegar (no se repitió la petición: se hizo ayer y Víctor dijo que las mandaba). 19-dic 11:17: igual. 19-dic 13:20: igual. 19-dic 15:20: igual."
   },
   {
    "pedido": "62",
    "marca": "KINGMOTO",
    "tipo": "sin cotizar después de 2 días hábiles",
    "nivel": "alta",
-   "detalle": "19-dic 13:20: sin respuesta de Angel (#75) ni mensaje nuevo de Sofía Liu. | 19-dic 09:54 Sofía Liu contestó: \"del Grande les habia comentado que no tengo el producto y de otro solo 2 prudcutos mandaran su uber el dia de hoy?\". No dice cuáles 2 códigos ni manda cotización (pedimos 20 códigos en EM P-M). La sesión WhatsApp le avisó a Angel (#75); sin respuesta suya a las 11:17. No se contestó al proveedor: si se manda Uber hoy lo decide Angel. | EM P-M mandado 16-dic 08:01; nuestra cuenta volvió a pedir la cotización 17-dic 08:00 y Sofía Liu no contestó esa parte. No se repitió hoy porque se pidió ayer. KINGMOTO cierra del 24 al 27-dic y del 31-dic al 3-ene. 18-dic 11:20: sin mensajes nuevos de Sofía Liu; la tabla de Izcalli que mandó 17-dic 16:55 (30848, 30847, 30638, 30637) son pedidos 60 y 61, no el 62. 18-dic 13:15: igual. 18-dic 15:15: igual. 18-dic 17:20: igual. 18-dic 19:15: igual. 19-dic 09:17: pedida otra vez en el grupo (EM P-M, para hoy); sin respuesta todavía."
+   "detalle": "19-dic 15:20: igual (#75 abierto, sin respuesta de Angel). | 19-dic 13:20: sin respuesta de Angel (#75) ni mensaje nuevo de Sofía Liu. | 19-dic 09:54 Sofía Liu contestó: \"del Grande les habia comentado que no tengo el producto y de otro solo 2 prudcutos mandaran su uber el dia de hoy?\". No dice cuáles 2 códigos ni manda cotización (pedimos 20 códigos en EM P-M). La sesión WhatsApp le avisó a Angel (#75); sin respuesta suya a las 11:17. No se contestó al proveedor: si se manda Uber hoy lo decide Angel. | EM P-M mandado 16-dic 08:01; nuestra cuenta volvió a pedir la cotización 17-dic 08:00 y Sofía Liu no contestó esa parte. No se repitió hoy porque se pidió ayer. KINGMOTO cierra del 24 al 27-dic y del 31-dic al 3-ene. 18-dic 11:20: sin mensajes nuevos de Sofía Liu; la tabla de Izcalli que mandó 17-dic 16:55 (30848, 30847, 30638, 30637) son pedidos 60 y 61, no el 62. 18-dic 13:15: igual. 18-dic 15:15: igual. 18-dic 17:20: igual. 18-dic 19:15: igual. 19-dic 09:17: pedida otra vez en el grupo (EM P-M, para hoy); sin respuesta todavía."
   },
   {
    "pedido": "62",
@@ -300189,7 +300190,7 @@
    "marca": "ITALIKA",
    "tipo": "documento no está en la página",
    "nivel": "alta",
-   "detalle": "Pedido ITALIKA 2601461 (solicitud S-5150558, EDOMEX, 100 items/164 pz surtidas de 165; correo 15-dic 06:34) no está en la página. Nota PARA CHAT ENVIOS en la bitácora 15-dic 09:25; copia en C:\\FXMOTO\\muestras\\facturas\\ITALIKA\\ITALIKA_pedido_2601461_EDOMEX_p61.md. Llega en 2 a 7 días naturales."
+   "detalle": "19-dic 15:20: ya llegó a Izcalli (19-dic 14:00, 24 bultos, autorizada por Pablo) y sigue sin estar en la página. | Pedido ITALIKA 2601461 (solicitud S-5150558, EDOMEX, 100 items/164 pz surtidas de 165; correo 15-dic 06:34) no está en la página. Nota PARA CHAT ENVIOS en la bitácora 15-dic 09:25; copia en C:\\FXMOTO\\muestras\\facturas\\ITALIKA\\ITALIKA_pedido_2601461_EDOMEX_p61.md. Llega en 2 a 7 días naturales."
   },
   {
    "pedido": "61",
@@ -300312,16 +300313,17 @@
   }
  ],
  "ultima_corrida": {
-  "fecha": "2026-12-19T13:20",
-  "resultado": "completa (sin documentos nuevos; nada confirmado; ningún mensaje a proveedores)",
+  "fecha": "2026-12-19T15:20",
+  "resultado": "completa (sin documentos nuevos; llegó ITALIKA 2601461 a Izcalli; nada confirmado; ningún mensaje a proveedores)",
   "revisado": [
-   "WhatsApp MCP desde 19-dic 11:20: ningún grupo de proveedor ni de llegadas con mensajes nuevos (último: KINGMOTO 09:54).",
-   "Gmail (conector) desde 19-dic 11:15: nada de proveedores.",
-   "Portal ALESSIA: no se abrió (navegador de la app cerrado).",
-   "Página: ningún documento pendiente del 61 o 62 aparece nuevo en el panel."
+   "WhatsApp MCP desde 19-dic 13:20: ningún grupo de proveedor con mensajes nuevos; ENTRADA Y COTEJO EM 14:14: ITALIKA registrada.",
+   "Gmail (conector) desde 19-dic 13:15: nada de proveedores.",
+   "Portal ALESSIA: no se abrió ni se revisó.",
+   "Página: sin cambios del panel desde la corrida anterior; ningún documento pendiente del 61 o 62 aparece nuevo."
   ],
   "hecho": [
-   "Alertas del 61 (sin llegar) y del 62 TMMP y KINGMOTO revisadas: siguen igual."
+   "ITALIKA 2601461 (61 EDOMEX, 164 pz surtidas) marcada como llegada 19-dic 14:00; sin conteo por código, por eso la columna llegó de lineas sigue vacía.",
+   "Nota de la llegada PARA CHAT ENVIOS en la bitácora de la PC."
   ],
   "no_hecho": [
    "KINGMOTO: sigue sin contestar lo del Uber de hoy (lo decide Angel, #75 abierto).",
