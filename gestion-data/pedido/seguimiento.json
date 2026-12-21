@@ -86498,7 +86498,7 @@
         ]
        ],
        "cotejo": "221 códigos/2,632 pz, idéntica código por código a la proforma 270687 (CEDIS, EM G-XG). Total XML $1,537,058.97 / PDF $1,537,058.79.",
-       "llego_bodega": "21-dic 11:01 a Izcalli, 108 cajas declaradas, en captura (Jesica). Las etiquetas dicen 176 cajas (87 del almacén 700 y 89 del 800); al corte 13:20 iban 86 escaneadas. Cajas por aclarar: la oficina ya lo preguntó en el grupo 12:32. No está en el DATA de la página."
+       "llego_bodega": "21-dic 11:01 a Izcalli, 108 cajas declaradas, en captura (Jesica). Las etiquetas dicen 176 cajas (87 del almacén 700 y 89 del 800); al corte 13:15 iban 86 escaneadas. Cajas por aclarar: la oficina ya lo preguntó en el grupo 12:32. No está en el DATA de la página."
       },
       {
        "tipo": "factura",
@@ -89075,7 +89075,7 @@
         ]
        ],
        "cotejo": "640 códigos/5,431 pz, idéntica código por código a la proforma 270664 (CEDIS, CUERNAVACA) (comparación por huella del XML). Total XML $1,066,656.24 / proforma $1,066,655.60.",
-       "llego_bodega": "21-dic 12:21 a Cuernavaca, 234 cajas declaradas, en captura (Yuridia); nota: 2 cajas sin etiqueta. Al corte 13:20 iban 42 escaneadas. No está en el DATA de la página."
+       "llego_bodega": "21-dic 12:21 a Cuernavaca, 234 cajas declaradas, en captura (Yuridia); nota: 2 cajas sin etiqueta. Al corte 13:15 iban 42 escaneadas. No está en el DATA de la página."
       },
       {
        "tipo": "factura",
@@ -90733,7 +90733,7 @@
          1.0
         ]
        ],
-       "llego_bodega": "21-dic 10:04 a Izcalli, 108 cajas, por autorizar (Jesica, plataforma de llegadas). Al corte 13:20 faltaba escanear la caja 5 del almacén 700. No está en el DATA de la página: 'llego' se marca cuando se suba (si no, el cálculo dejaría de contarla)."
+       "llego_bodega": "21-dic 10:04 a Izcalli, 108 cajas, por autorizar (Jesica, plataforma de llegadas). Al corte 13:15 faltaba escanear la caja 5 del almacén 700. No está en el DATA de la página: 'llego' se marca cuando se suba (si no, el cálculo dejaría de contarla)."
       }
      ],
      "lineas": [
@@ -300895,7 +300895,7 @@
    "marca": "SAYTO",
    "tipo": "documento no está en la página",
    "nivel": "alta",
-   "detalle": "21-dic 13:13: dos facturas más, sin llegar: 309643 EDOMEX PEQ-MED ($22,602.22, 21 códigos/164 pz; correo 11:18) y 309678 CUERNAVACA ($64,553.00, 123 códigos/784 pz; correo 12:20). Notas PARA CHAT ENVIOS 21-dic 13:30. | 21-dic 11:17: factura 309635 EDOMEX GRANDE-XG ($30,970.64, 21 códigos/153 pz; correo 21-dic 10:50), sin llegar. Nota PARA CHAT ENVIOS 21-dic 11:20."
+   "detalle": "21-dic 13:13: dos facturas más, sin llegar: 309643 EDOMEX PEQ-MED ($22,602.22, 21 códigos/164 pz; correo 11:18) y 309678 CUERNAVACA ($64,553.00, 123 códigos/784 pz; correo 12:20). Notas PARA CHAT ENVIOS 21-dic 13:18. | 21-dic 11:17: factura 309635 EDOMEX GRANDE-XG ($30,970.64, 21 códigos/153 pz; correo 21-dic 10:50), sin llegar. Nota PARA CHAT ENVIOS 21-dic 11:20."
   },
   {
    "pedido": "62",
@@ -301133,7 +301133,7 @@
    "marca": "ALESSIA",
    "tipo": "documento no está en la página",
    "nivel": "alta",
-   "detalle": "21-dic 13:13: 302041, 302603 y 302131 llegaron hoy y siguen sin estar en el DATA de la página. Nota PARA CHAT ENVIOS 21-dic 13:30. | 16-dic 13:25: 302286 (= 270676, CVC) llegó 16-dic 12:49 y ya está en la página (C-ALESSIA-302286). Siguen fuera y sin llegar: 302041 (= 270687, EM G-XG CEDIS), 302603 (= 270713, EM P-M CEDIS) y 302131 (= 270664, CVC CEDIS). | 15-dic: 302288 (EM G-XG) y 302153 (EM P-M) ya están en la página (llegaron 15-dic). Siguen fuera y sin llegar: 302041 (= 270687, EM G-XG), 302603 (= 270713, EM P-M), 302131 (= 270664, CVC) y 302286 (= 270676, CVC). | Facturas CFDI del 10-dic, ninguna en la página de envíos: 302041 (= proforma 270687, EM G-XG CEDIS, $1,537,058.79), 302131 (= 270664, CUERNAVACA CEDIS, $1,066,656.24, 640 códigos/5,431 pz), 302153 (= 270724, EM P-M Bod. 304, $127,129.72, 46/346), 302286 (= 270676, CUERNAVACA Bod. 304, $256,483.76, 210/1,150) y 302288 (= 270699, EM G-XG Bod. 304, $325,522.44, 47/523). Notas PARA CHAT ENVIOS en la bitácora (11:25, 13:35 y 17:3x). 302041 original en C:\\FXMOTO\\muestras\\facturas\\ALESSIA\\; las demás siguen en Gmail. 11-dic 08:55: llegó 302603 (= 270713, EM P-M CEDIS, $429,852.47, 94/1,157, idéntica a la proforma; original en C:\\FXMOTO\\muestras\\facturas\\ALESSIA\\), tampoco en la página; nota PARA CHAT ENVIOS 11-dic. Con esta, las 6 proformas del 61 están facturadas. | 15-dic 11:25: 302288 (131 bultos) y 302153 (28 cajas) llegaron a la bodega EM hoy 10:15 (acuses en el grupo ENTRADA Y COTEJO); falta que la bodega las registre en la página. Listas de empaque copiadas a C:\\FXMOTO\\muestras\\facturas\\ALESSIA\\. | 15-dic 12:08: 302288 y 302153 registradas y autorizadas en llegadas (pedido 61); aún no en el DATA del panel. Siguen sin llegar 302041, 302131, 302286 y 302603."
+   "detalle": "21-dic 13:13: 302041, 302603 y 302131 llegaron hoy y siguen sin estar en el DATA de la página. Nota PARA CHAT ENVIOS 21-dic 13:18. | 16-dic 13:25: 302286 (= 270676, CVC) llegó 16-dic 12:49 y ya está en la página (C-ALESSIA-302286). Siguen fuera y sin llegar: 302041 (= 270687, EM G-XG CEDIS), 302603 (= 270713, EM P-M CEDIS) y 302131 (= 270664, CVC CEDIS). | 15-dic: 302288 (EM G-XG) y 302153 (EM P-M) ya están en la página (llegaron 15-dic). Siguen fuera y sin llegar: 302041 (= 270687, EM G-XG), 302603 (= 270713, EM P-M), 302131 (= 270664, CVC) y 302286 (= 270676, CVC). | Facturas CFDI del 10-dic, ninguna en la página de envíos: 302041 (= proforma 270687, EM G-XG CEDIS, $1,537,058.79), 302131 (= 270664, CUERNAVACA CEDIS, $1,066,656.24, 640 códigos/5,431 pz), 302153 (= 270724, EM P-M Bod. 304, $127,129.72, 46/346), 302286 (= 270676, CUERNAVACA Bod. 304, $256,483.76, 210/1,150) y 302288 (= 270699, EM G-XG Bod. 304, $325,522.44, 47/523). Notas PARA CHAT ENVIOS en la bitácora (11:25, 13:35 y 17:3x). 302041 original en C:\\FXMOTO\\muestras\\facturas\\ALESSIA\\; las demás siguen en Gmail. 11-dic 08:55: llegó 302603 (= 270713, EM P-M CEDIS, $429,852.47, 94/1,157, idéntica a la proforma; original en C:\\FXMOTO\\muestras\\facturas\\ALESSIA\\), tampoco en la página; nota PARA CHAT ENVIOS 11-dic. Con esta, las 6 proformas del 61 están facturadas. | 15-dic 11:25: 302288 (131 bultos) y 302153 (28 cajas) llegaron a la bodega EM hoy 10:15 (acuses en el grupo ENTRADA Y COTEJO); falta que la bodega las registre en la página. Listas de empaque copiadas a C:\\FXMOTO\\muestras\\facturas\\ALESSIA\\. | 15-dic 12:08: 302288 y 302153 registradas y autorizadas en llegadas (pedido 61); aún no en el DATA del panel. Siguen sin llegar 302041, 302131, 302286 y 302603."
   },
   {
    "pedido": "59",
@@ -301317,7 +301317,7 @@
   "revisado": [
    "WhatsApp MCP: grupos de proveedor y de llegadas hasta 21-dic 13:13.",
    "Gmail (conector) desde 19-dic: SAYTO 309643 y 309678; complemento de pago ALESSIA 269787 (no es mercancía, no se abrió).",
-   "Plataforma de llegadas (registro de bodega) 21-dic 13:20.",
+   "Plataforma de llegadas (registro de bodega) 21-dic 13:15.",
    "Página: panel de envíos sin cambios desde 19-dic.",
    "Portal ALESSIA: no se revisó."
   ],
