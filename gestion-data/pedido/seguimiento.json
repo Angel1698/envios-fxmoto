@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T11:17",
+ "actualizado": "2026-12-21T13:13",
  "reglas": "Ver SEGUIMIENTO.md",
  "pedidos": {
   "62": {
@@ -15491,7 +15491,7 @@
        "subtotal": 891625.36,
        "total": 1034285.44,
        "proforma": "272591",
-       "estado": "facturada (en camino; sin fecha de entrega)",
+       "estado": "facturada",
        "fuente": "Gmail facturacion@alessia.com.mx 17-dic 21:35 UTC (CFDI 304936 15:34, Pedido SAP 272591, \"ENVIO 4\")",
        "en_pagina": false,
        "llego": false,
@@ -16234,7 +16234,8 @@
          "VAF-017",
          3.0
         ]
-       ]
+       ],
+       "estado_detalle": "en camino; sin fecha de entrega"
       },
       {
        "tipo": "factura",
@@ -16244,7 +16245,7 @@
        "subtotal": 2603598.21,
        "total": 3020174.13,
        "proforma": "272872",
-       "estado": "facturada (en camino; sin fecha de entrega)",
+       "estado": "facturada",
        "fuente": "Gmail facturacion@alessia.com.mx 17-dic 21:45 UTC (CFDI 304937 15:35, Pedido SAP 272872, \"ENVIO 4\")",
        "en_pagina": false,
        "llego": false,
@@ -17487,7 +17488,8 @@
          "VAF-021",
          2.0
         ]
-       ]
+       ],
+       "estado_detalle": "en camino; sin fecha de entrega"
       },
       {
        "tipo": "factura",
@@ -17497,7 +17499,7 @@
        "subtotal": 2363933.15,
        "total": 2742163.35,
        "proforma": "272695",
-       "estado": "facturada (en camino; sin fecha de entrega)",
+       "estado": "facturada",
        "fuente": "Gmail facturacion@alessia.com.mx 17-dic 21:56 UTC (CFDI 304948 15:50, Pedido SAP 272695, \"ENVIO 1 CUERNAVACA. CALLE EUGENIO J CAÑAS 4\")",
        "en_pagina": false,
        "llego": false,
@@ -22228,7 +22230,8 @@
          "VEN-004",
          1.0
         ]
-       ]
+       ],
+       "estado_detalle": "en camino; sin fecha de entrega"
       },
       {
        "tipo": "factura",
@@ -22239,7 +22242,7 @@
        "subtotal": 4078900.57,
        "total": 4731524.64,
        "proforma": "272918",
-       "estado": "facturada (ANTICIPADO-2027: entrega a finales de enero según lo confirmado en el grupo 17-dic)",
+       "estado": "facturada",
        "fuente": "Gmail facturacion@alessia.com.mx 17-dic (CFDI 305056 17:45, Pedido SAP 272918, \"ENVIO 4\", UUID ebfdf480-294c-48a6-91be-06d1567e3af1)",
        "en_pagina": false,
        "llego": false,
@@ -23030,7 +23033,8 @@
          "VAF-021",
          4
         ]
-       ]
+       ],
+       "estado_detalle": "ANTICIPADO-2027: entrega a finales de enero según lo confirmado en el grupo 17-dic"
       },
       {
        "tipo": "factura",
@@ -23041,7 +23045,7 @@
        "subtotal": 1406921.52,
        "total": 1632028.92,
        "proforma": "272762",
-       "estado": "facturada (ANTICIPADO-2027: entrega a finales de enero según lo confirmado en el grupo 17-dic)",
+       "estado": "facturada",
        "fuente": "Gmail facturacion@alessia.com.mx 17-dic (CFDI 305059 17:48, Pedido SAP 272762, \"ENVIO 4\", UUID a430c31b-c111-4c81-b22b-58a371b2d441)",
        "en_pagina": false,
        "llego": false,
@@ -23560,7 +23564,8 @@
          "VAF-017",
          3
         ]
-       ]
+       ],
+       "estado_detalle": "ANTICIPADO-2027: entrega a finales de enero según lo confirmado en el grupo 17-dic"
       },
       {
        "tipo": "factura",
@@ -23571,7 +23576,7 @@
        "subtotal": 223306.68,
        "total": 259035.79,
        "proforma": "272596",
-       "estado": "facturada (en camino; sin fecha de entrega)",
+       "estado": "facturada",
        "fuente": "Gmail facturacion@alessia.com.mx 17-dic (CFDI 305134 18:28, Pedido SAP 272596, \"ENVIO 4\", UUID 841299df-0543-4a12-a931-825a9d5ba1e9)",
        "en_pagina": false,
        "llego": false,
@@ -23866,7 +23871,8 @@
          "SOP-028",
          1
         ]
-       ]
+       ],
+       "estado_detalle": "en camino; sin fecha de entrega"
       },
       {
        "tipo": "factura",
@@ -23877,7 +23883,7 @@
        "subtotal": 672411.72,
        "total": 779998.05,
        "proforma": "272746",
-       "estado": "facturada (en camino; sin fecha de entrega)",
+       "estado": "facturada",
        "fuente": "Gmail facturacion@alessia.com.mx 17-dic (CFDI 305146 18:34, Pedido SAP 272746, \"ENVIO 1 CUERNAVACA\", UUID 7073da76-70e5-44ff-af3f-4e920a39178b)",
        "en_pagina": false,
        "llego": false,
@@ -25568,7 +25574,8 @@
          "VAR-CGM-01",
          3
         ]
-       ]
+       ],
+       "estado_detalle": "en camino; sin fecha de entrega"
       },
       {
        "tipo": "factura",
@@ -25579,7 +25586,7 @@
        "subtotal": 1977751.94,
        "total": 2294192.25,
        "proforma": "272955",
-       "estado": "facturada (ANTICIPADO-2027: entrega a finales de enero según lo confirmado en el grupo 17-dic)",
+       "estado": "facturada",
        "fuente": "Gmail facturacion@alessia.com.mx 18-dic (CFDI 305241 07:40, Pedido SAP 272955, embarque ENVIO CUERNAVACA, PPD 30 días, UUID 97a7f5d8-0d07-400d-95cc-9cf3cb571d6a)",
        "en_pagina": false,
        "llego": false,
@@ -26862,7 +26869,8 @@
          "VAL-036",
          24
         ]
-       ]
+       ],
+       "estado_detalle": "ANTICIPADO-2027: entrega a finales de enero según lo confirmado en el grupo 17-dic"
       },
       {
        "tipo": "factura",
@@ -26873,7 +26881,7 @@
        "subtotal": 4752631.78,
        "total": 5513052.86,
        "proforma": "272935",
-       "estado": "facturada (ANTICIPADO-2027: entrega a finales de enero según lo confirmado en el grupo 17-dic)",
+       "estado": "facturada",
        "fuente": "Gmail facturacion@alessia.com.mx 18-dic (CFDI 305257 08:03, Pedido SAP 272935, embarque ENVIO CUERNAVACA, PPD 30 días, UUID 4c4ff566-8ca1-4d0d-b27d-568b4c2af883)",
        "en_pagina": false,
        "llego": false,
@@ -29896,7 +29904,8 @@
          "VAL-V001",
          11
         ]
-       ]
+       ],
+       "estado_detalle": "ANTICIPADO-2027: entrega a finales de enero según lo confirmado en el grupo 17-dic"
       },
       {
        "tipo": "factura",
@@ -29907,7 +29916,7 @@
        "subtotal": 603010.06,
        "total": 699491.7,
        "proforma": "272773",
-       "estado": "facturada (ANTICIPADO-2027: entrega a finales de enero según lo confirmado en el grupo 17-dic)",
+       "estado": "facturada",
        "fuente": "Gmail facturacion@alessia.com.mx 18-dic (CFDI 305258 08:07, Pedido SAP 272773, embarque ENVIO 4 Revolución 85, Izcalli, PPD 30 días, UUID 0b057263-c5a9-4466-aa9b-3981e1164e6a)",
        "en_pagina": false,
        "llego": false,
@@ -30202,7 +30211,8 @@
          "SOP-028",
          6
         ]
-       ]
+       ],
+       "estado_detalle": "ANTICIPADO-2027: entrega a finales de enero según lo confirmado en el grupo 17-dic"
       },
       {
        "tipo": "factura",
@@ -30213,7 +30223,7 @@
        "subtotal": 566242.76,
        "total": 656841.7,
        "proforma": "272897",
-       "estado": "facturada (en camino; sin fecha de entrega)",
+       "estado": "facturada",
        "fuente": "Gmail facturacion@alessia.com.mx 18-dic (CFDI 305259 08:09, Pedido SAP 272897, embarque ENVIO 4 Revolución 85, Izcalli, PPD 30 días, UUID 74719da2-77c3-4009-b9f7-3292eb4f6c96)",
        "en_pagina": false,
        "llego": false,
@@ -30584,7 +30594,8 @@
          "TAG-065",
          21
         ]
-       ]
+       ],
+       "estado_detalle": "en camino; sin fecha de entrega"
       },
       {
        "tipo": "factura",
@@ -30595,7 +30606,7 @@
        "subtotal": 1227796.74,
        "total": 1424244.2,
        "proforma": "272933",
-       "estado": "facturada (ANTICIPADO-2027: entrega a finales de enero según lo confirmado en el grupo 17-dic)",
+       "estado": "facturada",
        "fuente": "Gmail facturacion@alessia.com.mx 18-dic (CFDI 305260 08:11, Pedido SAP 272933, embarque ENVIO 4 Revolución 85, Izcalli, PPD 30 días, UUID 6a5bcd7b-046e-478d-8249-0bd79db2fc71)",
        "en_pagina": false,
        "llego": false,
@@ -30950,7 +30961,8 @@
          "TAG-065",
          8
         ]
-       ]
+       ],
+       "estado_detalle": "ANTICIPADO-2027: entrega a finales de enero según lo confirmado en el grupo 17-dic"
       }
      ],
      "lineas": [
@@ -68016,7 +68028,7 @@
        "fecha": "2026-12-16",
        "subtotal": 45375.32,
        "total": 52635.34,
-       "estado": "confirmada 17-dic 10:18 por nuestra cuenta en el grupo; pagada 10:19 ($118,813.58 por las 3 OV). Por llegar (llegadas Cuernavaca); sin fecha de entrega.",
+       "estado": "confirmada",
        "fuente": "WhatsApp PEDIDOS Fxmoto MRM RODA (Moto Repuestos 16-dic 14:01); original C:\\FXMOTO\\muestras\\facturas\\MRM\\OV_MRM_456305_CUERNAVACA_p62.pdf",
        "en_pagina": false,
        "llego": false,
@@ -68359,7 +68371,8 @@
         ]
        ],
        "cotejo": "correcta: 84 de 95 códigos del archivo CUERNAVACA, 424 de 483 pz; cantidades = pedido; precios = lista dic-2026 (0 fuera de ±2%), dcto 17.55% (30%/50% en promoción); envío Eugenio J. Cañas 4, La Pradera. 11 códigos/59 pz sin cotizar. Pasa el cotejo, pero no se confirma: MRM tiene abiertas las OV de EM (duplicadas) y el chat de pedidos ya lo lleva con Angel (#59).",
-       "pago": "pagado 2026-12-17 10:19 (contado, junto con 456408/456409)"
+       "pago": "pagado 2026-12-17 10:19 (contado, junto con 456408/456409)",
+       "estado_detalle": "confirmada 17-dic 10:18 por nuestra cuenta en el grupo; pagada 10:19 ($118,813.58 por las 3 OV). Por llegar (llegadas Cuernavaca); sin fecha de entrega."
       },
       {
        "tipo": "OV",
@@ -68506,7 +68519,7 @@
        "fecha": "2026-12-16",
        "subtotal": 45819.1,
        "total": 53150.16,
-       "estado": "confirmada 17-dic 10:18 por nuestra cuenta en el grupo (\"Confirmamos las tres OV: 456305 ... 456408 y 456409\"); pagada 10:19 ($118,813.58 por las 3 OV, Banco Azteca a Moto Repuestos Monterrey BBVA ***406, correo Banco Azteca 10:19). Corregida y reenviada por MRM 17-dic 09:59/10:02: pago contado, envío Revolución 85, Francisco Villa, Cuautitlán Izcalli CP 54743. Por llegar (llegadas Edo. Méx. \"por llegar\" desde 10:10); sin fecha de entrega.",
+       "estado": "confirmada",
        "fuente": "WhatsApp PEDIDOS Fxmoto MRM RODA (Moto Repuestos 16-dic 19:05); original C:\\FXMOTO\\muestras\\facturas\\MRM\\OV_MRM_456409_EDOMEX_GRANDE-XG_p62.pdf | corregida: C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-17\\120363411910418010@g.us\\OV_000456409_MRM013759_-_ANGEL_DANIEL_REYES_RUIZ_3EB0561F6B15D05A7F9B7A.pdf",
        "en_pagina": false,
        "llego": false,
@@ -68589,7 +68602,8 @@
         ]
        ],
        "cotejo": "19 de 19 códigos del archivo EM G-XG, 141 pz = pedido (ya no viene al doble); precios = lista MRM 9-dic (0 fuera de ±2%), dcto 17.55% (46-7310-001 32.10%); 48-5504-001 8 pz existencia \"Incompleto\" (fuera del total: disponible $45,819.10 + no disponible $1,279.62). NO pasa: \"Dirección de envío\" Eugenio J. Cañas 4, La Pradera, Cuernavaca (debe ser Revolución 85 Izcalli) y \"Pago: 30 DIAS\" (se les dijo contado 16-dic 12:21). | 17-dic versión corregida: mismos códigos, piezas y total; \"Pago: Contado\" y dirección de envío Izcalli: ya pasa.",
-       "pago": "pagado 2026-12-17 10:19 (contado, $118,813.58 junto con 456305 y la otra OV de EM)"
+       "pago": "pagado 2026-12-17 10:19 (contado, $118,813.58 junto con 456305 y la otra OV de EM)",
+       "estado_detalle": "confirmada 17-dic 10:18 por nuestra cuenta en el grupo (\"Confirmamos las tres OV: 456305 ... 456408 y 456409\"); pagada 10:19 ($118,813.58 por las 3 OV, Banco Azteca a Moto Repuestos Monterrey BBVA ***406, correo Banco Azteca 10:19). Corregida y reenviada por MRM 17-dic 09:59/10:02: pago contado, envío Revolución 85, Francisco Villa, Cuautitlán Izcalli CP 54743. Por llegar (llegadas Edo. Méx. \"por llegar\" desde 10:10); sin fecha de entrega."
       },
       {
        "tipo": "OV",
@@ -68598,7 +68612,7 @@
        "fecha": "2026-12-16",
        "subtotal": 11231.1,
        "total": 13028.08,
-       "estado": "confirmada 17-dic 10:18 por nuestra cuenta en el grupo (\"Confirmamos las tres OV: 456305 ... 456408 y 456409\"); pagada 10:19 ($118,813.58 por las 3 OV, Banco Azteca a Moto Repuestos Monterrey BBVA ***406, correo Banco Azteca 10:19). Corregida y reenviada por MRM 17-dic 09:59/10:02: pago contado, envío Revolución 85, Francisco Villa, Cuautitlán Izcalli CP 54743. Por llegar (llegadas Edo. Méx. \"por llegar\" desde 10:10); sin fecha de entrega.",
+       "estado": "confirmada",
        "fuente": "WhatsApp PEDIDOS Fxmoto MRM RODA (Moto Repuestos 16-dic 19:05); original C:\\FXMOTO\\muestras\\facturas\\MRM\\OV_MRM_456408_EDOMEX_PEQ-MED_p62.pdf | corregida: C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-17\\120363411910418010@g.us\\OV_000456408_MRM013759_-_ANGEL_DANIEL_REYES_RUIZ_3EB09F5DBBECD44FF17DB1.pdf",
        "en_pagina": false,
        "llego": false,
@@ -68645,7 +68659,8 @@
         ]
        ],
        "cotejo": "10 de 10 códigos del archivo EM P-M, 68 pz = pedido; precios = lista MRM 9-dic (0 fuera de ±2%). NO pasa: dirección de envío Cuernavaca (debe ser Izcalli) y pago 30 días. | 17-dic versión corregida: mismos códigos, piezas y total; \"Pago: Contado\" y dirección de envío Izcalli: ya pasa.",
-       "pago": "pagado 2026-12-17 10:19 (contado, $118,813.58 junto con 456305 y la otra OV de EM)"
+       "pago": "pagado 2026-12-17 10:19 (contado, $118,813.58 junto con 456305 y la otra OV de EM)",
+       "estado_detalle": "confirmada 17-dic 10:18 por nuestra cuenta en el grupo (\"Confirmamos las tres OV: 456305 ... 456408 y 456409\"); pagada 10:19 ($118,813.58 por las 3 OV, Banco Azteca a Moto Repuestos Monterrey BBVA ***406, correo Banco Azteca 10:19). Corregida y reenviada por MRM 17-dic 09:59/10:02: pago contado, envío Revolución 85, Francisco Villa, Cuautitlán Izcalli CP 54743. Por llegar (llegadas Edo. Méx. \"por llegar\" desde 10:10); sin fecha de entrega."
       }
      ],
      "lineas": [
@@ -75068,7 +75083,7 @@
      "nota": "mandado 16-dic 08:01 por WhatsApp (grupo 120363430160694998@g.us); archivos: C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363430160694998@g.us\\2-REFACOM-F_62_CUERNAVACA_16-12-2026_3EB0139FF3801DA17CDC92.xlsx; C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363430160694998@g.us\\2-REFACOM-F_62_EDOMEX_GRANDE-XG_16-12-2026_3EB0C1EE9573F154F21B88.xlsx; C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363430160694998@g.us\\2-REFACOM-F_62_EDOMEX_PEQ-MED_16-12-2026_3EB0AF8D6FDD0C321DC372.xlsx · pedidos EM G-XG y P-M facturados por separado. | 16-dic 10:07 \"RECIBIDO\" (sin fecha de entrega)."
     },
     "SAYTO": {
-     "estado": "facturado parcial (1 de 3): EM G-XG 309635 (21-dic, $30,970.64 = cotización 292037), por llegar; EM P-M 292039 y CVC 292042 sin factura. | cotizado (3 de 3, Gmail 16-dic 14:58-15:02): EM G-XG 292037 $30,970.65, EM P-M 292039 $24,113.42, CVC 292042 $65,131.24 (total $120,215.31); sin confirmar (alertas SAYTO abiertas; piezas de más en VFCN13, VFCN18, LQSA07, CICN36, LUCN84, MECN07). | 17-dic 19:22 nuestra cuenta le dijo a Gonzalo que los códigos de los back orders ya vienen en 292037 y 292042; no es confirmación escrita de las cotizaciones.",
+     "estado": "facturado 3 de 3 (21-dic): EM G-XG 309635 $30,970.64, EM P-M 309643 $22,602.22, CVC 309678 $64,553.00 (total $118,125.86); por llegar, sin guía. | facturado parcial (1 de 3): EM G-XG 309635 (21-dic, $30,970.64 = cotización 292037), por llegar; EM P-M 292039 y CVC 292042 sin factura. | cotizado (3 de 3, Gmail 16-dic 14:58-15:02): EM G-XG 292037 $30,970.65, EM P-M 292039 $24,113.42, CVC 292042 $65,131.24 (total $120,215.31); sin confirmar (alertas SAYTO abiertas; piezas de más en VFCN13, VFCN18, LQSA07, CICN36, LUCN84, MECN07). | 17-dic 19:22 nuestra cuenta le dijo a Gonzalo que los códigos de los back orders ya vienen en 292037 y 292042; no es confirmación escrita de las cotizaciones.",
      "docs": [
       {
        "tipo": "cotización",
@@ -75256,7 +75271,7 @@
        "fecha": "2026-12-16",
        "subtotal": 24455.8,
        "total": 24113.42,
-       "estado": "recibida (sin confirmar: SAYTO tiene alertas abiertas — 61 sin estar en la página y duplicada del 59; además trae piezas de más); SAYTO suele facturar sin confirmación escrita",
+       "estado": "facturada (309643, 21-dic 11:18); no se confirmó por escrito | recibida (sin confirmar: SAYTO tiene alertas abiertas — 61 sin estar en la página y duplicada del 59; además trae piezas de más); SAYTO suele facturar sin confirmación escrita",
        "fuente": "Gmail pedidos@sayto.com.mx 16-dic 14:59 \"Pedido 292039\" (cliente 334873); original C:\\FXMOTO\\muestras\\facturas\\SAYTO\\PEDIDO_SAYTO_292039_EDOMEX_PM_p62.pdf",
        "en_pagina": false,
        "llego": false,
@@ -75428,7 +75443,7 @@
        "fecha": "2026-12-16",
        "subtotal": 66056.02,
        "total": 65131.24,
-       "estado": "recibida (sin confirmar: SAYTO tiene alertas abiertas — 61 sin estar en la página y duplicada del 59; además trae piezas de más); SAYTO suele facturar sin confirmación escrita",
+       "estado": "facturada (309678, 21-dic 12:20); no se confirmó por escrito | recibida (sin confirmar: SAYTO tiene alertas abiertas — 61 sin estar en la página y duplicada del 59; además trae piezas de más); SAYTO suele facturar sin confirmación escrita",
        "fuente": "Gmail pedidos@sayto.com.mx 16-dic 15:02 \"Pedido 292042\" (cliente 334873); original C:\\FXMOTO\\muestras\\facturas\\SAYTO\\PEDIDO_SAYTO_292042_CUERNAVACA_p62.pdf",
        "en_pagina": false,
        "llego": false,
@@ -76118,7 +76133,7 @@
        "fecha": "2026-12-21",
        "subtotal": 26698.83,
        "total": 30970.64,
-       "estado": "facturada (sin guía ni fecha de entrega)",
+       "estado": "facturada",
        "fuente": "Gmail facturas@sayto.com.mx 21-dic 10:50 \"Factura Importadora Sayto\" (CFDI 309635, UUID 7D01FB1B-FB0A-5697-AE65-51DC5A287430, PEDIDO 292037, 12037 EDMX, entrega Revolución 85 Cuautitlán Izcalli, Tresguerras tarima, PPD 1 mes); original C:\\FXMOTO\\muestras\\facturas\\SAYTO\\FACTURA_SAYTO_309635_EDOMEX_GXG_p62.pdf/.xml",
        "en_pagina": false,
        "llego": false,
@@ -76208,7 +76223,616 @@
          10.0
         ]
        ],
-       "cotejo": "21 códigos/153 pz, iguales código por código a lo disponible de la cotización 292037 (diferencia $0.01); trae las 11 pz de más ya avisadas (VFCN13 20 vs 14, VFCN18 10 vs 5); no trae el backorder (19 códigos/38 pz)."
+       "cotejo": "21 códigos/153 pz, iguales código por código a lo disponible de la cotización 292037 (diferencia $0.01); trae las 11 pz de más ya avisadas (VFCN13 20 vs 14, VFCN18 10 vs 5); no trae el backorder (19 códigos/38 pz).",
+       "estado_detalle": "sin guía ni fecha de entrega"
+      },
+      {
+       "tipo": "factura",
+       "numero": "309643",
+       "archivo": "EDOMEX PEQ-MED",
+       "fecha": "2026-12-21",
+       "subtotal": 19484.67,
+       "total": 22602.22,
+       "estado": "facturada",
+       "estado_detalle": "sin guía ni fecha de entrega",
+       "fuente": "Gmail facturas@sayto.com.mx 21-dic 11:18 \"Factura Importadora Sayto\" (CFDI 309643, UUID 8B6F59B9-2BE6-5604-B2F8-8908005DE5B2, PEDIDO 292039, 12038 EDMX, entrega Revolución 85 Cuautitlán Izcalli, Tresguerras tarima, PPD 1 mes); original C:\\FXMOTO\\muestras\\facturas\\SAYTO\\FACTURA_SAYTO_309643_EDOMEX_PM_p62.pdf/.xml",
+       "en_pagina": false,
+       "llego": false,
+       "items": [
+        [
+         "AMCN83",
+         4.0
+        ],
+        [
+         "FACN02",
+         6.0
+        ],
+        [
+         "LQSA07",
+         12.0
+        ],
+        [
+         "SACN57",
+         6.0
+        ],
+        [
+         "SACN135",
+         1.0
+        ],
+        [
+         "TPCN15",
+         27.0
+        ],
+        [
+         "TPCN29",
+         2.0
+        ],
+        [
+         "TPCN37",
+         4.0
+        ],
+        [
+         "TPCN64",
+         8.0
+        ],
+        [
+         "TPCN79",
+         12.0
+        ],
+        [
+         "TPCN81",
+         2.0
+        ],
+        [
+         "TPCN85",
+         5.0
+        ],
+        [
+         "TPCN96",
+         3.0
+        ],
+        [
+         "TPCN108",
+         3.0
+        ],
+        [
+         "TPCN109",
+         2.0
+        ],
+        [
+         "TPCN116",
+         23.0
+        ],
+        [
+         "TPCN117",
+         18.0
+        ],
+        [
+         "TPCN121",
+         7.0
+        ],
+        [
+         "TPCN201",
+         12.0
+        ],
+        [
+         "TPCN208",
+         2.0
+        ],
+        [
+         "TQCN38N",
+         5.0
+        ]
+       ],
+       "cotejo": "21 códigos/164 pz, cantidades iguales a lo disponible de la cotización 292039. No se facturaron 4 códigos/12 pz que sí estaban cotizados: TPCN133 9, SACN22 1, TPCN40 1, TPCN235 1. Trae 11 pz de más: LQSA07 12 vs 1 pedida (la factura dice caja c/12). No trae el backorder (13 códigos/37 pz)."
+      },
+      {
+       "tipo": "factura",
+       "numero": "309678",
+       "archivo": "CUERNAVACA",
+       "fecha": "2026-12-21",
+       "subtotal": 55649.14,
+       "total": 64553.0,
+       "estado": "facturada",
+       "estado_detalle": "sin guía ni fecha de entrega",
+       "fuente": "Gmail facturas@sayto.com.mx 21-dic 12:20 \"Factura Importadora Sayto\" (CFDI 309678, UUID DD3F8C5E-66B9-5CCC-80DA-322D7061D6A2, PEDIDO 292042, 12039 CVC, entrega Eugenio J. Cañas 4, La Pradera, Tresguerras tarima, PPD 1 mes); original C:\\FXMOTO\\muestras\\facturas\\SAYTO\\FACTURA_SAYTO_309678_CUERNAVACA_p62.pdf/.xml",
+       "en_pagina": false,
+       "llego": false,
+       "items": [
+        [
+         "ANCN104",
+         1.0
+        ],
+        [
+         "ANCN108",
+         2.0
+        ],
+        [
+         "ANCN116",
+         4.0
+        ],
+        [
+         "ANCN120",
+         2.0
+        ],
+        [
+         "ARCN54",
+         3.0
+        ],
+        [
+         "BLCN02",
+         1.0
+        ],
+        [
+         "BMCN17",
+         1.0
+        ],
+        [
+         "BMCN25",
+         6.0
+        ],
+        [
+         "BOCN30",
+         1.0
+        ],
+        [
+         "CDCN15",
+         1.0
+        ],
+        [
+         "CDCN17",
+         3.0
+        ],
+        [
+         "CICN15",
+         7.0
+        ],
+        [
+         "CICN32",
+         12.0
+        ],
+        [
+         "CICN35",
+         6.0
+        ],
+        [
+         "CICN36",
+         44.0
+        ],
+        [
+         "CKCN40",
+         2.0
+        ],
+        [
+         "CLCN05",
+         2.0
+        ],
+        [
+         "CYCN93",
+         1.0
+        ],
+        [
+         "CYCN120",
+         5.0
+        ],
+        [
+         "CYCN199",
+         1.0
+        ],
+        [
+         "DFCN17",
+         4.0
+        ],
+        [
+         "DICN26",
+         5.0
+        ],
+        [
+         "DICN43",
+         3.0
+        ],
+        [
+         "DICN45",
+         1.0
+        ],
+        [
+         "EJCN121",
+         2.0
+        ],
+        [
+         "EJCN123",
+         2.0
+        ],
+        [
+         "EMCN47",
+         4.0
+        ],
+        [
+         "EMCN77",
+         4.0
+        ],
+        [
+         "EMCN90",
+         11.0
+        ],
+        [
+         "ENCN60",
+         10.0
+        ],
+        [
+         "ENCN85",
+         3.0
+        ],
+        [
+         "KTSA14",
+         1.0
+        ],
+        [
+         "KTSA25",
+         3.0
+        ],
+        [
+         "KTSA52",
+         6.0
+        ],
+        [
+         "KTSA59",
+         1.0
+        ],
+        [
+         "ESCN57",
+         7.0
+        ],
+        [
+         "ETCN41",
+         6.0
+        ],
+        [
+         "FICN14",
+         1.0
+        ],
+        [
+         "FICN25",
+         18.0
+        ],
+        [
+         "FICN34",
+         5.0
+        ],
+        [
+         "FICN45",
+         10.0
+        ],
+        [
+         "FICN49",
+         12.0
+        ],
+        [
+         "FICN55",
+         6.0
+        ],
+        [
+         "FICN72",
+         1.0
+        ],
+        [
+         "FICN82",
+         7.0
+        ],
+        [
+         "FICN88",
+         4.0
+        ],
+        [
+         "FICN95",
+         4.0
+        ],
+        [
+         "FICN100",
+         10.0
+        ],
+        [
+         "FICN105",
+         6.0
+        ],
+        [
+         "GCCN05",
+         15.0
+        ],
+        [
+         "GCCN07",
+         22.0
+        ],
+        [
+         "GCCN08",
+         1.0
+        ],
+        [
+         "GPCN06",
+         2.0
+        ],
+        [
+         "GPCN21",
+         10.0
+        ],
+        [
+         "GPCN22",
+         6.0
+        ],
+        [
+         "GPCN24",
+         9.0
+        ],
+        [
+         "GPCN25",
+         22.0
+        ],
+        [
+         "IDCN07",
+         2.0
+        ],
+        [
+         "LECN09",
+         18.0
+        ],
+        [
+         "LUCN37",
+         44.0
+        ],
+        [
+         "LUCN84",
+         8.0
+        ],
+        [
+         "LUCN116",
+         50.0
+        ],
+        [
+         "LUCN117",
+         2.0
+        ],
+        [
+         "MACN46",
+         11.0
+        ],
+        [
+         "MACN132",
+         4.0
+        ],
+        [
+         "MECN04",
+         6.0
+        ],
+        [
+         "MECN06",
+         5.0
+        ],
+        [
+         "MECN07",
+         5.0
+        ],
+        [
+         "MECN08",
+         6.0
+        ],
+        [
+         "MRCN03",
+         1.0
+        ],
+        [
+         "PCCA02",
+         9.0
+        ],
+        [
+         "PICN18",
+         16.0
+        ],
+        [
+         "PRCN18",
+         6.0
+        ],
+        [
+         "PRCN22",
+         6.0
+        ],
+        [
+         "PRCN34",
+         2.0
+        ],
+        [
+         "PSCN45",
+         1.0
+        ],
+        [
+         "PSCN47",
+         4.0
+        ],
+        [
+         "PTCN53",
+         6.0
+        ],
+        [
+         "PTCN88",
+         1.0
+        ],
+        [
+         "RACN13",
+         8.0
+        ],
+        [
+         "RACN14",
+         14.0
+        ],
+        [
+         "RACN19",
+         1.0
+        ],
+        [
+         "ACSA62",
+         3.0
+        ],
+        [
+         "ALAP01",
+         4.0
+        ],
+        [
+         "AMCN124",
+         4.0
+        ],
+        [
+         "AMCN168",
+         1.0
+        ],
+        [
+         "AMCN186",
+         3.0
+        ],
+        [
+         "ANCN29",
+         4.0
+        ],
+        [
+         "ANCN33",
+         5.0
+        ],
+        [
+         "ANCN36",
+         2.0
+        ],
+        [
+         "ANCN37",
+         6.0
+        ],
+        [
+         "ANCN42",
+         2.0
+        ],
+        [
+         "ANCN97",
+         3.0
+        ],
+        [
+         "RCCN11",
+         4.0
+        ],
+        [
+         "RTCN27",
+         2.0
+        ],
+        [
+         "SNCN07",
+         15.0
+        ],
+        [
+         "SNCN08",
+         2.0
+        ],
+        [
+         "SNCN10",
+         1.0
+        ],
+        [
+         "SNCN47",
+         14.0
+        ],
+        [
+         "SNCN64",
+         3.0
+        ],
+        [
+         "SNCN71",
+         2.0
+        ],
+        [
+         "SWCN130",
+         4.0
+        ],
+        [
+         "SWCN158",
+         3.0
+        ],
+        [
+         "SWCN162",
+         31.0
+        ],
+        [
+         "TACN10",
+         3.0
+        ],
+        [
+         "TLCN23",
+         2.0
+        ],
+        [
+         "TCCN04",
+         1.0
+        ],
+        [
+         "TLCN05",
+         2.0
+        ],
+        [
+         "TLCN14",
+         18.0
+        ],
+        [
+         "TLCN18",
+         5.0
+        ],
+        [
+         "TLCN21",
+         3.0
+        ],
+        [
+         "TLCN24",
+         3.0
+        ],
+        [
+         "TLCN28",
+         4.0
+        ],
+        [
+         "TLCN40",
+         1.0
+        ],
+        [
+         "TZCN06",
+         1.0
+        ],
+        [
+         "TZCN10",
+         4.0
+        ],
+        [
+         "TZCN27",
+         4.0
+        ],
+        [
+         "VACN01",
+         4.0
+        ],
+        [
+         "VACN10",
+         2.0
+        ],
+        [
+         "VACN24",
+         2.0
+        ],
+        [
+         "VACN26",
+         6.0
+        ],
+        [
+         "VACN27",
+         11.0
+        ],
+        [
+         "WRCN44",
+         5.0
+        ]
+       ],
+       "cotejo": "123 códigos/784 pz, cantidades iguales a lo disponible de la cotización 292042. No se facturaron 5 códigos/8 pz que sí estaban cotizados: TLCN17 3, BOCN25 2, ANCN112 1, CLCN03 1, AMCN28 1. Trae 5 pz de más ya avisadas: CICN36 44 vs 42, LUCN84 8 vs 7, MECN07 5 vs 3. No trae el backorder (37 códigos/138 pz)."
       }
      ],
      "lineas": [
@@ -76217,7 +76841,7 @@
        "ACSA62",
        3.0,
        3.0,
-       null,
+       3.0,
        null
       ],
       [
@@ -76225,7 +76849,7 @@
        "ALAP01",
        4.0,
        4.0,
-       null,
+       4.0,
        null
       ],
       [
@@ -76233,7 +76857,7 @@
        "AMCN124",
        4.0,
        4.0,
-       null,
+       4.0,
        null
       ],
       [
@@ -76241,7 +76865,7 @@
        "AMCN168",
        1.0,
        1.0,
-       null,
+       1.0,
        null
       ],
       [
@@ -76249,7 +76873,7 @@
        "AMCN186",
        3.0,
        3.0,
-       null,
+       3.0,
        null
       ],
       [
@@ -76257,7 +76881,7 @@
        "AMCN28",
        1.0,
        1.0,
-       null,
+       0.0,
        null
       ],
       [
@@ -76273,7 +76897,7 @@
        "ANCN104",
        1.0,
        1.0,
-       null,
+       1.0,
        null
       ],
       [
@@ -76281,7 +76905,7 @@
        "ANCN108",
        2.0,
        2.0,
-       null,
+       2.0,
        null
       ],
       [
@@ -76289,7 +76913,7 @@
        "ANCN112",
        1.0,
        1.0,
-       null,
+       0.0,
        null
       ],
       [
@@ -76297,7 +76921,7 @@
        "ANCN116",
        4.0,
        4.0,
-       null,
+       4.0,
        null
       ],
       [
@@ -76305,7 +76929,7 @@
        "ANCN120",
        2.0,
        2.0,
-       null,
+       2.0,
        null
       ],
       [
@@ -76313,7 +76937,7 @@
        "ANCN29",
        4.0,
        4.0,
-       null,
+       4.0,
        null
       ],
       [
@@ -76321,7 +76945,7 @@
        "ANCN33",
        5.0,
        5.0,
-       null,
+       5.0,
        null
       ],
       [
@@ -76329,7 +76953,7 @@
        "ANCN36",
        2.0,
        2.0,
-       null,
+       2.0,
        null
       ],
       [
@@ -76337,7 +76961,7 @@
        "ANCN37",
        6.0,
        6.0,
-       null,
+       6.0,
        null
       ],
       [
@@ -76345,7 +76969,7 @@
        "ANCN42",
        2.0,
        2.0,
-       null,
+       2.0,
        null
       ],
       [
@@ -76361,7 +76985,7 @@
        "ANCN97",
        3.0,
        3.0,
-       null,
+       3.0,
        null
       ],
       [
@@ -76369,7 +76993,7 @@
        "ARCN54",
        3.0,
        3.0,
-       null,
+       3.0,
        null
       ],
       [
@@ -76377,7 +77001,7 @@
        "BLCN02",
        1.0,
        1.0,
-       null,
+       1.0,
        null
       ],
       [
@@ -76385,7 +77009,7 @@
        "BMCN17",
        1.0,
        1.0,
-       null,
+       1.0,
        null
       ],
       [
@@ -76393,7 +77017,7 @@
        "BMCN25",
        6.0,
        6.0,
-       null,
+       6.0,
        null
       ],
       [
@@ -76417,7 +77041,7 @@
        "BOCN25",
        2.0,
        2.0,
-       null,
+       0.0,
        null
       ],
       [
@@ -76425,7 +77049,7 @@
        "BOCN30",
        1.0,
        1.0,
-       null,
+       1.0,
        null
       ],
       [
@@ -76441,7 +77065,7 @@
        "CDCN15",
        1.0,
        1.0,
-       null,
+       1.0,
        null
       ],
       [
@@ -76449,7 +77073,7 @@
        "CDCN17",
        3.0,
        3.0,
-       null,
+       3.0,
        null
       ],
       [
@@ -76465,7 +77089,7 @@
        "CICN15",
        7.0,
        7.0,
-       null,
+       7.0,
        null
       ],
       [
@@ -76473,7 +77097,7 @@
        "CICN32",
        12.0,
        12.0,
-       null,
+       12.0,
        null
       ],
       [
@@ -76481,7 +77105,7 @@
        "CICN35",
        6.0,
        6.0,
-       null,
+       6.0,
        null
       ],
       [
@@ -76489,7 +77113,7 @@
        "CICN36",
        42.0,
        44.0,
-       null,
+       44.0,
        null
       ],
       [
@@ -76497,7 +77121,7 @@
        "CKCN40",
        2.0,
        2.0,
-       null,
+       2.0,
        null
       ],
       [
@@ -76505,7 +77129,7 @@
        "CLCN03",
        1.0,
        1.0,
-       null,
+       0.0,
        null
       ],
       [
@@ -76513,7 +77137,7 @@
        "CLCN05",
        2.0,
        2.0,
-       null,
+       2.0,
        null
       ],
       [
@@ -76553,7 +77177,7 @@
        "CYCN120",
        5.0,
        5.0,
-       null,
+       5.0,
        null
       ],
       [
@@ -76561,7 +77185,7 @@
        "CYCN199",
        1.0,
        1.0,
-       null,
+       1.0,
        null
       ],
       [
@@ -76569,7 +77193,7 @@
        "CYCN93",
        1.0,
        1.0,
-       null,
+       1.0,
        null
       ],
       [
@@ -76577,7 +77201,7 @@
        "DFCN17",
        4.0,
        4.0,
-       null,
+       4.0,
        null
       ],
       [
@@ -76585,7 +77209,7 @@
        "DICN26",
        5.0,
        5.0,
-       null,
+       5.0,
        null
       ],
       [
@@ -76593,7 +77217,7 @@
        "DICN43",
        3.0,
        3.0,
-       null,
+       3.0,
        null
       ],
       [
@@ -76601,7 +77225,7 @@
        "DICN45",
        1.0,
        1.0,
-       null,
+       1.0,
        null
       ],
       [
@@ -76617,7 +77241,7 @@
        "EJCN121",
        2.0,
        2.0,
-       null,
+       2.0,
        null
       ],
       [
@@ -76625,7 +77249,7 @@
        "EJCN123",
        2.0,
        2.0,
-       null,
+       2.0,
        null
       ],
       [
@@ -76633,7 +77257,7 @@
        "EMCN47",
        4.0,
        4.0,
-       null,
+       4.0,
        null
       ],
       [
@@ -76641,7 +77265,7 @@
        "EMCN77",
        4.0,
        4.0,
-       null,
+       4.0,
        null
       ],
       [
@@ -76649,7 +77273,7 @@
        "EMCN90",
        11.0,
        11.0,
-       null,
+       11.0,
        null
       ],
       [
@@ -76665,7 +77289,7 @@
        "ENCN60",
        10.0,
        10.0,
-       null,
+       10.0,
        null
       ],
       [
@@ -76681,7 +77305,7 @@
        "ENCN85",
        3.0,
        3.0,
-       null,
+       3.0,
        null
       ],
       [
@@ -76689,7 +77313,7 @@
        "ESCN57",
        7.0,
        7.0,
-       null,
+       7.0,
        null
       ],
       [
@@ -76697,7 +77321,7 @@
        "ETCN41",
        6.0,
        6.0,
-       null,
+       6.0,
        null
       ],
       [
@@ -76713,7 +77337,7 @@
        "FICN100",
        10.0,
        10.0,
-       null,
+       10.0,
        null
       ],
       [
@@ -76721,7 +77345,7 @@
        "FICN105",
        6.0,
        6.0,
-       null,
+       6.0,
        null
       ],
       [
@@ -76729,7 +77353,7 @@
        "FICN14",
        1.0,
        1.0,
-       null,
+       1.0,
        null
       ],
       [
@@ -76745,7 +77369,7 @@
        "FICN25",
        18.0,
        18.0,
-       null,
+       18.0,
        null
       ],
       [
@@ -76753,7 +77377,7 @@
        "FICN34",
        5.0,
        5.0,
-       null,
+       5.0,
        null
       ],
       [
@@ -76761,7 +77385,7 @@
        "FICN45",
        10.0,
        10.0,
-       null,
+       10.0,
        null
       ],
       [
@@ -76769,7 +77393,7 @@
        "FICN49",
        12.0,
        12.0,
-       null,
+       12.0,
        null
       ],
       [
@@ -76777,7 +77401,7 @@
        "FICN55",
        6.0,
        6.0,
-       null,
+       6.0,
        null
       ],
       [
@@ -76785,7 +77409,7 @@
        "FICN72",
        1.0,
        1.0,
-       null,
+       1.0,
        null
       ],
       [
@@ -76793,7 +77417,7 @@
        "FICN82",
        7.0,
        7.0,
-       null,
+       7.0,
        null
       ],
       [
@@ -76809,7 +77433,7 @@
        "FICN88",
        4.0,
        4.0,
-       null,
+       4.0,
        null
       ],
       [
@@ -76817,7 +77441,7 @@
        "FICN95",
        4.0,
        4.0,
-       null,
+       4.0,
        null
       ],
       [
@@ -76825,7 +77449,7 @@
        "GCCN05",
        15.0,
        15.0,
-       null,
+       15.0,
        null
       ],
       [
@@ -76833,7 +77457,7 @@
        "GCCN07",
        22.0,
        22.0,
-       null,
+       22.0,
        null
       ],
       [
@@ -76841,7 +77465,7 @@
        "GCCN08",
        1.0,
        1.0,
-       null,
+       1.0,
        null
       ],
       [
@@ -76849,7 +77473,7 @@
        "GPCN06",
        2.0,
        2.0,
-       null,
+       2.0,
        null
       ],
       [
@@ -76865,7 +77489,7 @@
        "GPCN21",
        10.0,
        10.0,
-       null,
+       10.0,
        null
       ],
       [
@@ -76873,7 +77497,7 @@
        "GPCN22",
        6.0,
        6.0,
-       null,
+       6.0,
        null
       ],
       [
@@ -76881,7 +77505,7 @@
        "GPCN24",
        9.0,
        9.0,
-       null,
+       9.0,
        null
       ],
       [
@@ -76889,7 +77513,7 @@
        "GPCN25",
        22.0,
        22.0,
-       null,
+       22.0,
        null
       ],
       [
@@ -76913,7 +77537,7 @@
        "IDCN07",
        2.0,
        2.0,
-       null,
+       2.0,
        null
       ],
       [
@@ -76921,7 +77545,7 @@
        "KTSA14",
        1.0,
        1.0,
-       null,
+       1.0,
        null
       ],
       [
@@ -76929,7 +77553,7 @@
        "KTSA25",
        3.0,
        3.0,
-       null,
+       3.0,
        null
       ],
       [
@@ -76953,7 +77577,7 @@
        "KTSA52",
        6.0,
        6.0,
-       null,
+       6.0,
        null
       ],
       [
@@ -76961,7 +77585,7 @@
        "KTSA59",
        1.0,
        1.0,
-       null,
+       1.0,
        null
       ],
       [
@@ -76969,7 +77593,7 @@
        "LECN09",
        18.0,
        18.0,
-       null,
+       18.0,
        null
       ],
       [
@@ -76977,7 +77601,7 @@
        "LUCN116",
        50.0,
        50.0,
-       null,
+       50.0,
        null
       ],
       [
@@ -76985,7 +77609,7 @@
        "LUCN117",
        2.0,
        2.0,
-       null,
+       2.0,
        null
       ],
       [
@@ -76993,7 +77617,7 @@
        "LUCN37",
        44.0,
        44.0,
-       null,
+       44.0,
        null
       ],
       [
@@ -77009,7 +77633,7 @@
        "LUCN84",
        7.0,
        8.0,
-       null,
+       8.0,
        null
       ],
       [
@@ -77017,7 +77641,7 @@
        "MACN132",
        4.0,
        4.0,
-       null,
+       4.0,
        null
       ],
       [
@@ -77025,7 +77649,7 @@
        "MACN46",
        11.0,
        11.0,
-       null,
+       11.0,
        null
       ],
       [
@@ -77033,7 +77657,7 @@
        "MECN04",
        6.0,
        6.0,
-       null,
+       6.0,
        null
       ],
       [
@@ -77041,7 +77665,7 @@
        "MECN06",
        5.0,
        5.0,
-       null,
+       5.0,
        null
       ],
       [
@@ -77049,7 +77673,7 @@
        "MECN07",
        3.0,
        5.0,
-       null,
+       5.0,
        null
       ],
       [
@@ -77057,7 +77681,7 @@
        "MECN08",
        6.0,
        6.0,
-       null,
+       6.0,
        null
       ],
       [
@@ -77065,7 +77689,7 @@
        "MRCN03",
        1.0,
        1.0,
-       null,
+       1.0,
        null
       ],
       [
@@ -77073,7 +77697,7 @@
        "PCCA02",
        9.0,
        9.0,
-       null,
+       9.0,
        null
       ],
       [
@@ -77097,7 +77721,7 @@
        "PICN18",
        16.0,
        16.0,
-       null,
+       16.0,
        null
       ],
       [
@@ -77105,7 +77729,7 @@
        "PRCN18",
        6.0,
        6.0,
-       null,
+       6.0,
        null
       ],
       [
@@ -77113,7 +77737,7 @@
        "PRCN22",
        6.0,
        6.0,
-       null,
+       6.0,
        null
       ],
       [
@@ -77121,7 +77745,7 @@
        "PRCN34",
        2.0,
        2.0,
-       null,
+       2.0,
        null
       ],
       [
@@ -77145,7 +77769,7 @@
        "PSCN45",
        1.0,
        1.0,
-       null,
+       1.0,
        null
       ],
       [
@@ -77153,7 +77777,7 @@
        "PSCN47",
        4.0,
        4.0,
-       null,
+       4.0,
        null
       ],
       [
@@ -77177,7 +77801,7 @@
        "PTCN53",
        6.0,
        6.0,
-       null,
+       6.0,
        null
       ],
       [
@@ -77185,7 +77809,7 @@
        "PTCN88",
        1.0,
        1.0,
-       null,
+       1.0,
        null
       ],
       [
@@ -77193,7 +77817,7 @@
        "RACN13",
        8.0,
        8.0,
-       null,
+       8.0,
        null
       ],
       [
@@ -77201,7 +77825,7 @@
        "RACN14",
        14.0,
        14.0,
-       null,
+       14.0,
        null
       ],
       [
@@ -77209,7 +77833,7 @@
        "RACN19",
        1.0,
        1.0,
-       null,
+       1.0,
        null
       ],
       [
@@ -77225,7 +77849,7 @@
        "RCCN11",
        4.0,
        4.0,
-       null,
+       4.0,
        null
       ],
       [
@@ -77233,7 +77857,7 @@
        "RTCN27",
        2.0,
        2.0,
-       null,
+       2.0,
        null
       ],
       [
@@ -77241,7 +77865,7 @@
        "SNCN07",
        15.0,
        15.0,
-       null,
+       15.0,
        null
       ],
       [
@@ -77249,7 +77873,7 @@
        "SNCN08",
        2.0,
        2.0,
-       null,
+       2.0,
        null
       ],
       [
@@ -77257,7 +77881,7 @@
        "SNCN10",
        1.0,
        1.0,
-       null,
+       1.0,
        null
       ],
       [
@@ -77273,7 +77897,7 @@
        "SNCN47",
        14.0,
        14.0,
-       null,
+       14.0,
        null
       ],
       [
@@ -77281,7 +77905,7 @@
        "SNCN64",
        3.0,
        3.0,
-       null,
+       3.0,
        null
       ],
       [
@@ -77289,7 +77913,7 @@
        "SNCN71",
        2.0,
        2.0,
-       null,
+       2.0,
        null
       ],
       [
@@ -77297,7 +77921,7 @@
        "SWCN130",
        4.0,
        4.0,
-       null,
+       4.0,
        null
       ],
       [
@@ -77305,7 +77929,7 @@
        "SWCN158",
        3.0,
        3.0,
-       null,
+       3.0,
        null
       ],
       [
@@ -77313,7 +77937,7 @@
        "SWCN162",
        31.0,
        31.0,
-       null,
+       31.0,
        null
       ],
       [
@@ -77345,7 +77969,7 @@
        "TACN10",
        3.0,
        3.0,
-       null,
+       3.0,
        null
       ],
       [
@@ -77369,7 +77993,7 @@
        "TCCN04",
        1.0,
        1.0,
-       null,
+       1.0,
        null
       ],
       [
@@ -77385,7 +78009,7 @@
        "TLCN05",
        2.0,
        2.0,
-       null,
+       2.0,
        null
       ],
       [
@@ -77393,7 +78017,7 @@
        "TLCN14",
        18.0,
        18.0,
-       null,
+       18.0,
        null
       ],
       [
@@ -77401,7 +78025,7 @@
        "TLCN17",
        3.0,
        3.0,
-       null,
+       0.0,
        null
       ],
       [
@@ -77409,7 +78033,7 @@
        "TLCN18",
        5.0,
        5.0,
-       null,
+       5.0,
        null
       ],
       [
@@ -77417,7 +78041,7 @@
        "TLCN21",
        3.0,
        3.0,
-       null,
+       3.0,
        null
       ],
       [
@@ -77425,7 +78049,7 @@
        "TLCN23",
        2.0,
        2.0,
-       null,
+       2.0,
        null
       ],
       [
@@ -77433,7 +78057,7 @@
        "TLCN24",
        3.0,
        3.0,
-       null,
+       3.0,
        null
       ],
       [
@@ -77441,7 +78065,7 @@
        "TLCN28",
        4.0,
        4.0,
-       null,
+       4.0,
        null
       ],
       [
@@ -77449,7 +78073,7 @@
        "TLCN40",
        1.0,
        1.0,
-       null,
+       1.0,
        null
       ],
       [
@@ -77457,7 +78081,7 @@
        "TZCN06",
        1.0,
        1.0,
-       null,
+       1.0,
        null
       ],
       [
@@ -77465,7 +78089,7 @@
        "TZCN10",
        4.0,
        4.0,
-       null,
+       4.0,
        null
       ],
       [
@@ -77473,7 +78097,7 @@
        "TZCN27",
        4.0,
        4.0,
-       null,
+       4.0,
        null
       ],
       [
@@ -77481,7 +78105,7 @@
        "VACN01",
        4.0,
        4.0,
-       null,
+       4.0,
        null
       ],
       [
@@ -77489,7 +78113,7 @@
        "VACN10",
        2.0,
        2.0,
-       null,
+       2.0,
        null
       ],
       [
@@ -77497,7 +78121,7 @@
        "VACN24",
        2.0,
        2.0,
-       null,
+       2.0,
        null
       ],
       [
@@ -77505,7 +78129,7 @@
        "VACN26",
        6.0,
        6.0,
-       null,
+       6.0,
        null
       ],
       [
@@ -77513,7 +78137,7 @@
        "VACN27",
        11.0,
        11.0,
-       null,
+       11.0,
        null
       ],
       [
@@ -77529,7 +78153,7 @@
        "WRCN44",
        5.0,
        5.0,
-       null,
+       5.0,
        null
       ],
       [
@@ -77857,7 +78481,7 @@
        "AMCN83",
        4.0,
        4.0,
-       null,
+       4.0,
        null
       ],
       [
@@ -77865,7 +78489,7 @@
        "FACN02",
        6.0,
        6.0,
-       null,
+       6.0,
        null
       ],
       [
@@ -77881,7 +78505,7 @@
        "LQSA07",
        1.0,
        12.0,
-       null,
+       12.0,
        null
       ],
       [
@@ -77897,7 +78521,7 @@
        "SACN135",
        1.0,
        1.0,
-       null,
+       1.0,
        null
       ],
       [
@@ -77905,7 +78529,7 @@
        "SACN22",
        2.0,
        1.0,
-       null,
+       0.0,
        null
       ],
       [
@@ -77913,7 +78537,7 @@
        "SACN57",
        6.0,
        6.0,
-       null,
+       6.0,
        null
       ],
       [
@@ -77921,7 +78545,7 @@
        "TPCN108",
        3.0,
        3.0,
-       null,
+       3.0,
        null
       ],
       [
@@ -77929,7 +78553,7 @@
        "TPCN109",
        2.0,
        2.0,
-       null,
+       2.0,
        null
       ],
       [
@@ -77953,7 +78577,7 @@
        "TPCN116",
        23.0,
        23.0,
-       null,
+       23.0,
        null
       ],
       [
@@ -77961,7 +78585,7 @@
        "TPCN117",
        18.0,
        18.0,
-       null,
+       18.0,
        null
       ],
       [
@@ -77977,7 +78601,7 @@
        "TPCN121",
        7.0,
        7.0,
-       null,
+       7.0,
        null
       ],
       [
@@ -77985,7 +78609,7 @@
        "TPCN133",
        9.0,
        9.0,
-       null,
+       0.0,
        null
       ],
       [
@@ -77993,7 +78617,7 @@
        "TPCN15",
        27.0,
        27.0,
-       null,
+       27.0,
        null
       ],
       [
@@ -78009,7 +78633,7 @@
        "TPCN201",
        12.0,
        12.0,
-       null,
+       12.0,
        null
       ],
       [
@@ -78025,7 +78649,7 @@
        "TPCN208",
        2.0,
        2.0,
-       null,
+       2.0,
        null
       ],
       [
@@ -78033,7 +78657,7 @@
        "TPCN235",
        1.0,
        1.0,
-       null,
+       0.0,
        null
       ],
       [
@@ -78041,7 +78665,7 @@
        "TPCN29",
        2.0,
        2.0,
-       null,
+       2.0,
        null
       ],
       [
@@ -78057,7 +78681,7 @@
        "TPCN37",
        4.0,
        4.0,
-       null,
+       4.0,
        null
       ],
       [
@@ -78065,7 +78689,7 @@
        "TPCN40",
        1.0,
        1.0,
-       null,
+       0.0,
        null
       ],
       [
@@ -78089,7 +78713,7 @@
        "TPCN64",
        8.0,
        8.0,
-       null,
+       8.0,
        null
       ],
       [
@@ -78097,7 +78721,7 @@
        "TPCN79",
        12.0,
        12.0,
-       null,
+       12.0,
        null
       ],
       [
@@ -78105,7 +78729,7 @@
        "TPCN81",
        2.0,
        2.0,
-       null,
+       2.0,
        null
       ],
       [
@@ -78113,7 +78737,7 @@
        "TPCN85",
        5.0,
        5.0,
-       null,
+       5.0,
        null
       ],
       [
@@ -78121,7 +78745,7 @@
        "TPCN96",
        3.0,
        3.0,
-       null,
+       3.0,
        null
       ],
       [
@@ -78145,7 +78769,7 @@
        "TQCN38N",
        5.0,
        5.0,
-       null,
+       5.0,
        null
       ]
      ],
@@ -79839,7 +80463,7 @@
    "nota": "Pedido 61 mandado 9-dic 16:25 por WhatsApp (ALESSIA, REFACOM, SAYTO, MRM, KINGMOTO, Moto Azcapotzalco, WINMEX, TMMP; 22 archivos). ITALIKA pendiente de carga masiva. 26,234 pz, $5,502,272 de lista. Listas: ALESSIA 9-dic, MRM/WINMEX/TMMP 9-dic, REFACOM 1-dic, SAYTO/Moto Azcapotzalco 1-nov, KINGMOTO 8-nov, ITALIKA oct. ITALIKA confirmado 9-dic 21:20: CVC solicitud 5150557 $116,982.97 (295 cod); EDOMEX solicitud 5150558 $39,861.33 (100 cod). Pago referenciado pendiente (3 días). ALESSIA: 6 proformas recibidas y aprobadas 10-dic 09:27 ($3,742,702.43 con IVA, 1,234 códigos, 11,239 pz; 80% de las piezas). MRM: OV 455392/455395/455397 autorizadas 10-dic 10:06 ($170,587.02 con IVA, contado; se pidió 3% pronto pago). 10-dic 11:39: Angel pagó ITALIKA ($156,844.30) y MRM ($170,587.02).",
    "proveedores": {
     "ALESSIA": {
-     "estado": "llegó parcial: 302288 y 302153 (EM, 15-dic) y 302286 (CVC Bod. 304, 16-dic 12:49) en la página. Faltan por llegar 302041 y 302603 (EM CEDIS) y 302131 (CVC CEDIS); Eliezer 16-dic 08:02 \"verifico el tema de las entregas y les informo\".",
+     "estado": "llegó, en captura (21-dic): 302603 y 302041 (EM, Izcalli) y 302131 (CVC) ya están en bodega; falta terminar el conteo de cajas y subirlas a la página. Con esto las 6 facturas del 61 están recibidas. | llegó parcial: 302288 y 302153 (EM, 15-dic) y 302286 (CVC Bod. 304, 16-dic 12:49) en la página. Faltan por llegar 302041 y 302603 (EM CEDIS) y 302131 (CVC CEDIS); Eliezer 16-dic 08:02 \"verifico el tema de las entregas y les informo\".",
      "docs": [
       {
        "tipo": "proforma",
@@ -85873,7 +86497,8 @@
          1.0
         ]
        ],
-       "cotejo": "221 códigos/2,632 pz, idéntica código por código a la proforma 270687 (CEDIS, EM G-XG). Total XML $1,537,058.97 / PDF $1,537,058.79."
+       "cotejo": "221 códigos/2,632 pz, idéntica código por código a la proforma 270687 (CEDIS, EM G-XG). Total XML $1,537,058.97 / PDF $1,537,058.79.",
+       "llego_bodega": "21-dic 11:01 a Izcalli, 108 cajas declaradas, en captura (Jesica). Las etiquetas dicen 176 cajas (87 del almacén 700 y 89 del 800); al corte 13:20 iban 86 escaneadas. Cajas por aclarar: la oficina ya lo preguntó en el grupo 12:32. No está en el DATA de la página."
       },
       {
        "tipo": "factura",
@@ -88449,7 +89074,8 @@
          5.0
         ]
        ],
-       "cotejo": "640 códigos/5,431 pz, idéntica código por código a la proforma 270664 (CEDIS, CUERNAVACA) (comparación por huella del XML). Total XML $1,066,656.24 / proforma $1,066,655.60."
+       "cotejo": "640 códigos/5,431 pz, idéntica código por código a la proforma 270664 (CEDIS, CUERNAVACA) (comparación por huella del XML). Total XML $1,066,656.24 / proforma $1,066,655.60.",
+       "llego_bodega": "21-dic 12:21 a Cuernavaca, 234 cajas declaradas, en captura (Yuridia); nota: 2 cajas sin etiqueta. Al corte 13:20 iban 42 escaneadas. No está en el DATA de la página."
       },
       {
        "tipo": "factura",
@@ -90106,7 +90732,8 @@
          "TAG-062",
          1.0
         ]
-       ]
+       ],
+       "llego_bodega": "21-dic 10:04 a Izcalli, 108 cajas, por autorizar (Jesica, plataforma de llegadas). Al corte 13:20 faltaba escanear la caja 5 del almacén 700. No está en el DATA de la página: 'llego' se marca cuando se suba (si no, el cálculo dejaría de contarla)."
       }
      ],
      "lineas": [
@@ -108445,7 +109072,8 @@
          12
         ]
        ],
-       "cotejo": "NO confirmada (alertas KINGMOTO abiertas). Cotejo: 4 de 19 códigos (24 de 58 pz). MZ-499 10 (3 negro/7 rojo = lo pedido) a $503.00 c/IVA vs $680 lista (-26%, más barato); \"764\" cubre manijas viene naranja y pedimos negro (MZ-764-NG); MZ-789 1 y MZ-106 12 iguales. Sin cotizar 15 códigos (MZ-1703 aceite 13, faros MZ-625/1074/1369, escapes, salpicaderas, MZ-1020-PL, MZ-496 x3)."
+       "cotejo": "NO confirmada (alertas KINGMOTO abiertas). Cotejo: 4 de 19 códigos (24 de 58 pz). MZ-499 10 (3 negro/7 rojo = lo pedido) a $503.00 c/IVA vs $680 lista (-26%, más barato); \"764\" cubre manijas viene naranja y pedimos negro (MZ-764-NG); MZ-789 1 y MZ-106 12 iguales. Sin cotizar 15 códigos (MZ-1703 aceite 13, faros MZ-625/1074/1369, escapes, salpicaderas, MZ-1020-PL, MZ-496 x3).",
+       "llego_confirmado": "21-dic 12:43 Pablo (ENTRADA Y COTEJO EM): sí llegaron los 10 MZ-499 (3 negros y 7 rojos) y el cubre manijas naranja (764; se pidió negro)"
       }
      ],
      "lineas": [
@@ -109255,7 +109883,7 @@
        3.0,
        3.0,
        null,
-       null
+       3.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -109263,7 +109891,7 @@
        7.0,
        7.0,
        null,
-       null
+       7.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -112965,7 +113593,7 @@
      "nota": "9-dic 16:25: archivos y mensaje mandados por WhatsApp (grupo PEDIDOS del proveedor), autorizado por Angel 16:23. | 10-dic 09:41 se pidieron las proformas; 09:53-09:58 llegaron OV 455392 (CVC), 455395 (EM G-XG), 455397 (EM P-M) y por error la OV 455312 de otra clienta (Norma Angélica Villavicencio). 10:04 acuse y se pidió 3% pronto pago; 10:06 Angel autorizó; 10:07 MRM: pronto pago ya aplicado, de contado. 11:19 Angel pagó $170,587.02 (bitácora)."
     },
     "REFACOM": {
-     "estado": "18-dic 13:27 (Gmail facturas@refacomocotlan.com.mx, \"GUIA\"): dos envíos por 3 Guerras: GLZ03308186 \"DOMICILIO CUERNAVACA\" enviado 18-dic, 2 tarimas (32 y 25 cajas); GLZ03311942 \"DOMICILIO 10070\" enviado 17-dic, 2 tarimas (una con 18 cajas; otra con 2 paquetes y 32 cajas), el correo no dice la bodega (probable Edo. Méx., no confirmado). El correo no dice pedido ni facturas: probable 61, que se pagó 15-dic; no hay pago visto del 62. | pagado 15-dic (Angel 11:19 CVC cliente 8544 $211,522.11 y 11:20 EM cliente 11174 $101,570.26, Banco Azteca a Refacom Banamex ***516; REFACOM \"RECIBIDO\" 11:33); esperando envío. | facturado completo: 17 facturas (CVC 14 = $230,534.37; EM G-XG 166770 $56,690.92 + EM P-M 167615/167911 $51,946.40 = $108,637.32). Lupita (WhatsApp 14-dic 15:51-15:52) dice pedidos listos: cliente 8544 (CVC) facturas $230,534.42 y cliente 11174 (EM) $108,637.32, iguales a la suma de los CFDI; ya no se esperan más facturas del 61. Pago que pide REFACOM (para Angel): CVC $211,522.11 y EM $101,570.26 (con descuentos y flete anterior $4,473.85 / $4,000.58). Ninguna en la página. | facturado parcial: 17 facturas (EM G-XG 166770; CVC 166772, 166773 del 10-dic 18:08 y 166824, 166836, 166839, 166844, 166846, 166847, 166851, 166864, 166872, 166873 llegadas 11-dic 08:31-08:37; 166902 11-dic 10:41; 166957 11-dic 11:20; EM P-M 167615 12-dic 09:27 y 167911 12-dic 11:58, llegada por correo 14-dic 09:06). CVC 360 de 386 códigos con factura; EM G-XG 27 de 30; EM P-M 35 de 37. Ninguna en la página.",
+     "estado": "llegó parcial (21-dic): CVC 14 facturas (2 tarimas, autorizada) y EM P-M 167615/167911 (2 tarimas, en captura). Falta registro de llegada de EM G-XG 166770 ($56,690.92, 27 códigos/150 pz). | 18-dic 13:27 (Gmail facturas@refacomocotlan.com.mx, \"GUIA\"): dos envíos por 3 Guerras: GLZ03308186 \"DOMICILIO CUERNAVACA\" enviado 18-dic, 2 tarimas (32 y 25 cajas); GLZ03311942 \"DOMICILIO 10070\" enviado 17-dic, 2 tarimas (una con 18 cajas; otra con 2 paquetes y 32 cajas), el correo no dice la bodega (probable Edo. Méx., no confirmado). El correo no dice pedido ni facturas: probable 61, que se pagó 15-dic; no hay pago visto del 62. | pagado 15-dic (Angel 11:19 CVC cliente 8544 $211,522.11 y 11:20 EM cliente 11174 $101,570.26, Banco Azteca a Refacom Banamex ***516; REFACOM \"RECIBIDO\" 11:33); esperando envío. | facturado completo: 17 facturas (CVC 14 = $230,534.37; EM G-XG 166770 $56,690.92 + EM P-M 167615/167911 $51,946.40 = $108,637.32). Lupita (WhatsApp 14-dic 15:51-15:52) dice pedidos listos: cliente 8544 (CVC) facturas $230,534.42 y cliente 11174 (EM) $108,637.32, iguales a la suma de los CFDI; ya no se esperan más facturas del 61. Pago que pide REFACOM (para Angel): CVC $211,522.11 y EM $101,570.26 (con descuentos y flete anterior $4,473.85 / $4,000.58). Ninguna en la página. | facturado parcial: 17 facturas (EM G-XG 166770; CVC 166772, 166773 del 10-dic 18:08 y 166824, 166836, 166839, 166844, 166846, 166847, 166851, 166864, 166872, 166873 llegadas 11-dic 08:31-08:37; 166902 11-dic 10:41; 166957 11-dic 11:20; EM P-M 167615 12-dic 09:27 y 167911 12-dic 11:58, llegada por correo 14-dic 09:06). CVC 360 de 386 códigos con factura; EM G-XG 27 de 30; EM P-M 35 de 37. Ninguna en la página.",
      "docs": [
       {
        "tipo": "factura",
@@ -113098,7 +113726,7 @@
        "estado": "facturada",
        "fuente": "Gmail REFACOM (cfdi@mail.facturadigital.com.mx) 10-dic 18:08, XML CFDI 18:01:42 UUID f86fba78-8842-45e6-bc36-22644e548a2c, PPD, 29 códigos/177 pz. Bodega por cruce de códigos: los 29 códigos están en el archivo CUERNAVACA del pedido 61 (el XML no trae domicilio de entrega).",
        "en_pagina": true,
-       "llego": false,
+       "llego": true,
        "original": "Gmail; no copiado a C:\\FXMOTO\\muestras\\facturas\\REFACOM\\",
        "items": [
         [
@@ -113217,7 +113845,8 @@
          "HER-9000-0032",
          5
         ]
-       ]
+       ],
+       "llego_bodega": "21-dic 11:57 a Cuernavaca, 2 tarimas, autorizada 12:06 (Yuridia, plataforma de llegadas); sin conteo por código todavía"
       },
       {
        "tipo": "factura",
@@ -113228,7 +113857,7 @@
        "estado": "facturada",
        "fuente": "Gmail REFACOM (cfdi@mail.facturadigital.com.mx) 10-dic 18:08, XML CFDI 18:01:44 UUID a41aced0-4446-4a04-b70e-2a3234db64e3, PPD, 32 códigos/432 pz. Bodega por cruce de códigos: los 32 códigos están en el archivo CUERNAVACA del pedido 61 (el XML no trae domicilio de entrega).",
        "en_pagina": true,
-       "llego": false,
+       "llego": true,
        "original": "Gmail; no copiado a C:\\FXMOTO\\muestras\\facturas\\REFACOM\\",
        "items": [
         [
@@ -113359,7 +113988,8 @@
          "SWI-1123-079",
          6
         ]
-       ]
+       ],
+       "llego_bodega": "21-dic 11:57 a Cuernavaca, 2 tarimas, autorizada 12:06 (Yuridia, plataforma de llegadas); sin conteo por código todavía"
       },
       {
        "tipo": "factura",
@@ -113370,7 +114000,7 @@
        "estado": "facturada",
        "fuente": "Gmail REFACOM (cfdi@mail.facturadigital.com.mx) 11-dic 08:31-08:37, XML CFDI 18:52 del 10-dic UUID ff0f4075-9a72-407f-8ca3-9b64a03d000e, PPD, 33 códigos/2272 pz. Bodega por cruce de códigos: todos en el archivo CUERNAVACA del pedido 61 (el XML no trae domicilio).",
        "en_pagina": true,
-       "llego": false,
+       "llego": true,
        "original": "C:\\FXMOTO\\muestras\\facturas\\REFACOM\\FACTURA_REFACOM_166824_CUERNAVACA_p61.xml",
        "items": [
         [
@@ -113505,7 +114135,8 @@
          "VAR-1321-0001",
          23.0
         ]
-       ]
+       ],
+       "llego_bodega": "21-dic 11:57 a Cuernavaca, 2 tarimas, autorizada 12:06 (Yuridia, plataforma de llegadas); sin conteo por código todavía"
       },
       {
        "tipo": "factura",
@@ -113516,7 +114147,7 @@
        "estado": "facturada",
        "fuente": "Gmail REFACOM (cfdi@mail.facturadigital.com.mx) 11-dic 08:31-08:37, XML CFDI 18:55 del 10-dic UUID 7738c679-bb08-402b-bdcc-e82cf1a49543, PPD, 29 códigos/203 pz. Bodega por cruce de códigos: todos en el archivo CUERNAVACA del pedido 61 (el XML no trae domicilio).",
        "en_pagina": true,
-       "llego": false,
+       "llego": true,
        "original": "C:\\FXMOTO\\muestras\\facturas\\REFACOM\\FACTURA_REFACOM_166836_CUERNAVACA_p61.xml",
        "items": [
         [
@@ -113635,7 +114266,8 @@
          "TAB-2801-369",
          4.0
         ]
-       ]
+       ],
+       "llego_bodega": "21-dic 11:57 a Cuernavaca, 2 tarimas, autorizada 12:06 (Yuridia, plataforma de llegadas); sin conteo por código todavía"
       },
       {
        "tipo": "factura",
@@ -113646,7 +114278,7 @@
        "estado": "facturada",
        "fuente": "Gmail REFACOM (cfdi@mail.facturadigital.com.mx) 11-dic 08:31-08:37, XML CFDI 18:55 del 10-dic UUID 3ee3ae82-3db3-4a25-a673-a75370b5c083, PPD, 31 códigos/390 pz. Bodega por cruce de códigos: todos en el archivo CUERNAVACA del pedido 61 (el XML no trae domicilio).",
        "en_pagina": true,
-       "llego": false,
+       "llego": true,
        "original": "C:\\FXMOTO\\muestras\\facturas\\REFACOM\\FACTURA_REFACOM_166839_CUERNAVACA_p61.xml",
        "items": [
         [
@@ -113773,7 +114405,8 @@
          "RLY-3104-0006",
          1.0
         ]
-       ]
+       ],
+       "llego_bodega": "21-dic 11:57 a Cuernavaca, 2 tarimas, autorizada 12:06 (Yuridia, plataforma de llegadas); sin conteo por código todavía"
       },
       {
        "tipo": "factura",
@@ -113784,7 +114417,7 @@
        "estado": "facturada",
        "fuente": "Gmail REFACOM (cfdi@mail.facturadigital.com.mx) 11-dic 08:31-08:37, XML CFDI 18:55 del 10-dic UUID c1f59be6-1b40-41a5-81d0-57b9ca324e5e, PPD, 33 códigos/234 pz. Bodega por cruce de códigos: todos en el archivo CUERNAVACA del pedido 61 (el XML no trae domicilio).",
        "en_pagina": true,
-       "llego": false,
+       "llego": true,
        "original": "C:\\FXMOTO\\muestras\\facturas\\REFACOM\\FACTURA_REFACOM_166844_CUERNAVACA_p61.xml",
        "items": [
         [
@@ -113919,7 +114552,8 @@
          "F04010043",
          1.0
         ]
-       ]
+       ],
+       "llego_bodega": "21-dic 11:57 a Cuernavaca, 2 tarimas, autorizada 12:06 (Yuridia, plataforma de llegadas); sin conteo por código todavía"
       },
       {
        "tipo": "factura",
@@ -113930,7 +114564,7 @@
        "estado": "facturada",
        "fuente": "Gmail REFACOM (cfdi@mail.facturadigital.com.mx) 11-dic 08:31-08:37, XML CFDI 18:55 del 10-dic UUID 91819a98-fe98-48fd-b2ed-11658225a823, PPD, 33 códigos/233 pz. Bodega por cruce de códigos: todos en el archivo CUERNAVACA del pedido 61 (el XML no trae domicilio).",
        "en_pagina": true,
-       "llego": false,
+       "llego": true,
        "original": "C:\\FXMOTO\\muestras\\facturas\\REFACOM\\FACTURA_REFACOM_166846_CUERNAVACA_p61.xml",
        "items": [
         [
@@ -114065,7 +114699,8 @@
          "F04030354",
          5.0
         ]
-       ]
+       ],
+       "llego_bodega": "21-dic 11:57 a Cuernavaca, 2 tarimas, autorizada 12:06 (Yuridia, plataforma de llegadas); sin conteo por código todavía"
       },
       {
        "tipo": "factura",
@@ -114076,7 +114711,7 @@
        "estado": "facturada",
        "fuente": "Gmail REFACOM (cfdi@mail.facturadigital.com.mx) 11-dic 08:31-08:37, XML CFDI 18:55 del 10-dic UUID d8274e9c-2b00-40b2-9e1b-34c4e93c3400, PPD, 35 códigos/465 pz. Bodega por cruce de códigos: todos en el archivo CUERNAVACA del pedido 61 (el XML no trae domicilio).",
        "en_pagina": true,
-       "llego": false,
+       "llego": true,
        "original": "C:\\FXMOTO\\muestras\\facturas\\REFACOM\\FACTURA_REFACOM_166847_CUERNAVACA_p61.xml",
        "items": [
         [
@@ -114219,7 +114854,8 @@
          "MAN-1110-0006",
          2.0
         ]
-       ]
+       ],
+       "llego_bodega": "21-dic 11:57 a Cuernavaca, 2 tarimas, autorizada 12:06 (Yuridia, plataforma de llegadas); sin conteo por código todavía"
       },
       {
        "tipo": "factura",
@@ -114230,7 +114866,7 @@
        "estado": "facturada",
        "fuente": "Gmail REFACOM (cfdi@mail.facturadigital.com.mx) 11-dic 08:31-08:37, XML CFDI 18:55 del 10-dic UUID fb73d4d3-90db-4927-b912-c10e6df3da42, PPD, 32 códigos/299 pz. Bodega por cruce de códigos: todos en el archivo CUERNAVACA del pedido 61 (el XML no trae domicilio).",
        "en_pagina": true,
-       "llego": false,
+       "llego": true,
        "original": "C:\\FXMOTO\\muestras\\facturas\\REFACOM\\FACTURA_REFACOM_166851_CUERNAVACA_p61.xml",
        "items": [
         [
@@ -114361,7 +114997,8 @@
          "ENCLA-3203-001",
          15.0
         ]
-       ]
+       ],
+       "llego_bodega": "21-dic 11:57 a Cuernavaca, 2 tarimas, autorizada 12:06 (Yuridia, plataforma de llegadas); sin conteo por código todavía"
       },
       {
        "tipo": "factura",
@@ -114372,14 +115009,15 @@
        "estado": "facturada",
        "fuente": "Gmail REFACOM (cfdi@mail.facturadigital.com.mx) 11-dic 08:31-08:37, XML CFDI 18:58 del 10-dic UUID 5b470326-18f4-4ded-bd21-35b258ce4f36, PPD, 1 códigos/12 pz. Bodega por cruce de códigos: todos en el archivo CUERNAVACA del pedido 61 (el XML no trae domicilio).",
        "en_pagina": true,
-       "llego": false,
+       "llego": true,
        "original": "C:\\FXMOTO\\muestras\\facturas\\REFACOM\\FACTURA_REFACOM_166864_CUERNAVACA_p61.xml",
        "items": [
         [
          "ENCLU-7202-0121",
          12.0
         ]
-       ]
+       ],
+       "llego_bodega": "21-dic 11:57 a Cuernavaca, 2 tarimas, autorizada 12:06 (Yuridia, plataforma de llegadas); sin conteo por código todavía"
       },
       {
        "tipo": "factura",
@@ -114390,7 +115028,7 @@
        "estado": "facturada",
        "fuente": "Gmail REFACOM (cfdi@mail.facturadigital.com.mx) 11-dic 08:31-08:37, XML CFDI 19:01 del 10-dic UUID a1de934e-049a-4528-b627-c5239d033e70, PPD, 30 códigos/322 pz. Bodega por cruce de códigos: todos en el archivo CUERNAVACA del pedido 61 (el XML no trae domicilio).",
        "en_pagina": true,
-       "llego": false,
+       "llego": true,
        "original": "C:\\FXMOTO\\muestras\\facturas\\REFACOM\\FACTURA_REFACOM_166872_CUERNAVACA_p61.xml",
        "items": [
         [
@@ -114513,7 +115151,8 @@
          "TAN-8623-1008",
          20.0
         ]
-       ]
+       ],
+       "llego_bodega": "21-dic 11:57 a Cuernavaca, 2 tarimas, autorizada 12:06 (Yuridia, plataforma de llegadas); sin conteo por código todavía"
       },
       {
        "tipo": "factura",
@@ -114524,7 +115163,7 @@
        "estado": "facturada",
        "fuente": "Gmail REFACOM (cfdi@mail.facturadigital.com.mx) 11-dic 08:31-08:37, XML CFDI 19:01 del 10-dic UUID 26b6214b-0541-40df-bb4a-d32fc914d1b2, PPD, 35 códigos/425 pz. Bodega por cruce de códigos: todos en el archivo CUERNAVACA del pedido 61 (el XML no trae domicilio).",
        "en_pagina": true,
-       "llego": false,
+       "llego": true,
        "original": "C:\\FXMOTO\\muestras\\facturas\\REFACOM\\FACTURA_REFACOM_166873_CUERNAVACA_p61.xml",
        "items": [
         [
@@ -114667,7 +115306,8 @@
          "ESP-4213-0024",
          3.0
         ]
-       ]
+       ],
+       "llego_bodega": "21-dic 11:57 a Cuernavaca, 2 tarimas, autorizada 12:06 (Yuridia, plataforma de llegadas); sin conteo por código todavía"
       },
       {
        "tipo": "factura",
@@ -114679,7 +115319,7 @@
        "estado": "facturada",
        "fuente": "Gmail REFACOM (cfdi@mail.facturadigital.com.mx) 11-dic 10:41, XML CFDI 08:57 del 11-dic UUID 8bdd1fd2-f028-4cc4-8ec7-3617c0c928bd, PPD, 3 códigos/30 pz. Bodega por cruce de códigos: los 3 en el archivo CUERNAVACA del pedido 61 (el XML no trae domicilio).",
        "en_pagina": true,
-       "llego": false,
+       "llego": true,
        "original": "C:\\FXMOTO\\muestras\\facturas\\REFACOM\\FACTURA_REFACOM_166902_CUERNAVACA_p61.xml",
        "items": [
         [
@@ -114694,7 +115334,8 @@
          "ENREG-3102-0030",
          2.0
         ]
-       ]
+       ],
+       "llego_bodega": "21-dic 11:57 a Cuernavaca, 2 tarimas, autorizada 12:06 (Yuridia, plataforma de llegadas); sin conteo por código todavía"
       },
       {
        "tipo": "factura",
@@ -114706,7 +115347,7 @@
        "estado": "facturada",
        "fuente": "Gmail REFACOM (cfdi@mail.facturadigital.com.mx) 11-dic 11:20, XML CFDI 10:50 del 11-dic UUID 363b40d8-3137-4d03-910b-9e4d99438920, PPD, condiciones 008544-01 (cliente CVC), 4 códigos/30 pz. Bodega: domicilio del PDF Eugenio J. Cañas 4 y los 4 códigos en el archivo CUERNAVACA del pedido 61 (piezas iguales a lo pedido).",
        "en_pagina": true,
-       "llego": false,
+       "llego": true,
        "original": "C:\\FXMOTO\\muestras\\facturas\\REFACOM\\FACTURA_REFACOM_166957_CUERNAVACA_p61.xml",
        "items": [
         [
@@ -114725,7 +115366,8 @@
          "ENRAY-1511-0036",
          4.0
         ]
-       ]
+       ],
+       "llego_bodega": "21-dic 11:57 a Cuernavaca, 2 tarimas, autorizada 12:06 (Yuridia, plataforma de llegadas); sin conteo por código todavía"
       },
       {
        "tipo": "factura",
@@ -114737,7 +115379,7 @@
        "estado": "facturada",
        "fuente": "Gmail REFACOM (cfdi@mail.facturadigital.com.mx) 12-dic 09:58, XML CFDI 09:27:58 del 12-dic UUID 0ddc01f4-a3f8-4002-a6e9-d946cdba3caa, PPD, 33 códigos/787 pz. Bodega: domicilio del PDF Revolución 85, Francisco Villa, Cuautitlán Izcalli y los 33 códigos en el archivo EDOMEX PEQ-MED del pedido 61 (piezas iguales a lo pedido).",
        "en_pagina": true,
-       "llego": false,
+       "llego": true,
        "original": "C:\\FXMOTO\\muestras\\facturas\\REFACOM\\REFACOM_167615.xml (y .pdf)",
        "items": [
         [
@@ -114872,7 +115514,8 @@
          "TERMOSEAT-XL",
          2.0
         ]
-       ]
+       ],
+       "llego_bodega": "21-dic 13:05 a Izcalli, 2 tarimas, en captura (Pablo, plataforma de llegadas); sin conteo por código todavía"
       },
       {
        "tipo": "factura",
@@ -114884,7 +115527,7 @@
        "estado": "facturada",
        "fuente": "Gmail REFACOM (cfdi@mail.facturadigital.com.mx) 14-dic 09:06, XML CFDI 11:58:49 del 12-dic UUID d889df6c-847d-4614-af5c-51e79ce063dc, PPD, cliente 011174, 2 códigos/13 pz. Bodega: domicilio del PDF Revolución 85, Francisco Villa, Cuautitlán Izcalli y los 2 códigos en el archivo EDOMEX PEQ-MED del pedido 61.",
        "en_pagina": true,
-       "llego": false,
+       "llego": true,
        "original": "C:\\FXMOTO\\muestras\\facturas\\REFACOM\\REFACOM_167911.xml (y .pdf)",
        "items": [
         [
@@ -114895,7 +115538,8 @@
          "FAR-3211-0090D",
          3.0
         ]
-       ]
+       ],
+       "llego_bodega": "21-dic 13:05 a Izcalli, 2 tarimas, en captura (Pablo, plataforma de llegadas); sin conteo por código todavía"
       }
      ],
      "lineas": [
@@ -300227,24 +300871,31 @@
  "alertas": [
   {
    "pedido": "61",
-   "marca": "ALESSIA/REFACOM",
+   "marca": "ALESSIA",
+   "tipo": "cajas por aclarar en la llegada",
+   "nivel": "alta",
+   "detalle": "21-dic 13:13: 302041 (EM G-XG, $1,537,058.79) se registró con 108 cajas y las etiquetas dicen 176 (87 alm 700 + 89 alm 800); 86 escaneadas al corte, captura abierta. 302603 (EM P-M): falta la caja 5 del alm 700. 302131 (CVC): 234 cajas, captura abierta, 2 sin etiqueta. La oficina ya preguntó en el grupo de Izcalli 12:32; falta que confirmen cuántas cajas llegaron. No se escribió a ALESSIA."
+  },
+  {
+   "pedido": "61",
+   "marca": "REFACOM",
    "tipo": "facturado sin llegar después de 5 días hábiles",
    "nivel": "alta",
-   "detalle": "21-dic 11:17: igual, sin novedad. | 21-dic 09:16: igual, sin llegada ni fecha. | 19-dic 19:15: igual, sin llegada ni fecha. | 19-dic 17:20: igual, sin llegada ni fecha. | 19-dic 15:20: igual, sin llegada ni fecha. | 19-dic 13:20: igual, sin llegada ni fecha. | 19-dic 11:17: igual, sin llegada ni fecha. | 19-dic 09:15: sin llegada ni fecha nueva. | 18-dic 15:20: REFACOM ya mandó guías (GLZ03308186 a Cuernavaca, enviado 18-dic; GLZ03311942, enviado 17-dic, bodega no dicha; probable 61, sin confirmar); falta que lleguen. ALESSIA sin cambio. | ALESSIA facturas del 10-dic: 302041 (EM G-XG, $1,537,058.79) y 302131 (CVC, $1,066,656.24); 302603 (EM P-M, 11-dic, $429,852.47) cumple 5 días hábiles hoy. Eliezer dijo 16-dic que verificaba las entregas y no ha dado fecha; se le volvió a preguntar 17-dic 08:00 y 09:47 por las de diciembre del 62. REFACOM: facturas del 10 al 12-dic (CVC $230,534.37, EM $108,637.32), pagadas 15-dic, sin aviso de envío ni llegada. Revisado en los grupos de llegadas y en la página 18-dic 09:15."
+   "detalle": "21-dic 13:13: ya llegaron ALESSIA 302603 y 302041 (Izcalli), 302131 (Cuernavaca) y REFACOM CVC (14 facturas) y EM P-M (167615/167911). Solo falta el registro de llegada de REFACOM 166770 (EM G-XG, 10-dic, $56,690.92, 27 códigos/150 pz); puede venir en las 2 tarimas que Izcalli está capturando desde las 13:05, sin confirmar."
   },
   {
    "pedido": "62",
    "marca": "TMMP",
    "tipo": "cotizaciones por confirmar (para Angel)",
    "nivel": "alta",
-   "detalle": "21-dic 11:17: igual, sin novedad. | 21-dic 09:16: 3731350 CVC $18,915.75 y 3731351 EDOMEX $7,746.04 (total $26,661.79) cuadran en códigos y piezas (falta REM1853 1 pz). No se confirmaron porque: Angel tiene abierta la pregunta #47 de aprobar/pagar, los precios quedan fuera del ±2% (más baratos que la lista 9-dic), el documento no trae domicilio de entrega y Víctor no ha contestado la fecha de entrega del 61 que se le preguntó 16-dic. Recomendación: aprobarlas. Se le mandó acuse a Víctor."
+   "detalle": "21-dic 13:13: igual, #47 sin respuesta de Angel. | 21-dic 11:17: igual, sin novedad. | 21-dic 09:16: 3731350 CVC $18,915.75 y 3731351 EDOMEX $7,746.04 (total $26,661.79) cuadran en códigos y piezas (falta REM1853 1 pz). No se confirmaron porque: Angel tiene abierta la pregunta #47 de aprobar/pagar, los precios quedan fuera del ±2% (más baratos que la lista 9-dic), el documento no trae domicilio de entrega y Víctor no ha contestado la fecha de entrega del 61 que se le preguntó 16-dic. Recomendación: aprobarlas. Se le mandó acuse a Víctor."
   },
   {
    "pedido": "62",
    "marca": "SAYTO",
    "tipo": "documento no está en la página",
    "nivel": "alta",
-   "detalle": "21-dic 11:17: factura 309635 EDOMEX GRANDE-XG ($30,970.64, 21 códigos/153 pz; correo 21-dic 10:50), sin llegar. Nota PARA CHAT ENVIOS 21-dic 11:20."
+   "detalle": "21-dic 13:13: dos facturas más, sin llegar: 309643 EDOMEX PEQ-MED ($22,602.22, 21 códigos/164 pz; correo 11:18) y 309678 CUERNAVACA ($64,553.00, 123 códigos/784 pz; correo 12:20). Notas PARA CHAT ENVIOS 21-dic 13:30. | 21-dic 11:17: factura 309635 EDOMEX GRANDE-XG ($30,970.64, 21 códigos/153 pz; correo 21-dic 10:50), sin llegar. Nota PARA CHAT ENVIOS 21-dic 11:20."
   },
   {
    "pedido": "62",
@@ -300265,7 +300916,7 @@
    "marca": "KINGMOTO",
    "tipo": "sin cotizar después de 2 días hábiles",
    "nivel": "alta",
-   "detalle": "21-dic 11:17: igual, sin novedad. | 21-dic 09:16: igual; Sofía Liu sin mensajes nuevos desde 19-dic 09:54 y #75 (Uber) sin respuesta de Angel. KINGMOTO cierra 24 al 27-dic. | 19-dic 19:15: igual (#75 abierto, sin respuesta de Angel). | 19-dic 17:20: igual (#75 abierto, sin respuesta de Angel). | 19-dic 15:20: igual (#75 abierto, sin respuesta de Angel). | 19-dic 13:20: sin respuesta de Angel (#75) ni mensaje nuevo de Sofía Liu. | 19-dic 09:54 Sofía Liu contestó: \"del Grande les habia comentado que no tengo el producto y de otro solo 2 prudcutos mandaran su uber el dia de hoy?\". No dice cuáles 2 códigos ni manda cotización (pedimos 20 códigos en EM P-M). La sesión WhatsApp le avisó a Angel (#75); sin respuesta suya a las 11:17. No se contestó al proveedor: si se manda Uber hoy lo decide Angel. | EM P-M mandado 16-dic 08:01; nuestra cuenta volvió a pedir la cotización 17-dic 08:00 y Sofía Liu no contestó esa parte. No se repitió hoy porque se pidió ayer. KINGMOTO cierra del 24 al 27-dic y del 31-dic al 3-ene. 18-dic 11:20: sin mensajes nuevos de Sofía Liu; la tabla de Izcalli que mandó 17-dic 16:55 (30848, 30847, 30638, 30637) son pedidos 60 y 61, no el 62. 18-dic 13:15: igual. 18-dic 15:15: igual. 18-dic 17:20: igual. 18-dic 19:15: igual. 19-dic 09:17: pedida otra vez en el grupo (EM P-M, para hoy); sin respuesta todavía."
+   "detalle": "21-dic 13:13: igual, #75 sin respuesta. Sofía Liu 11:26 solo recordó las notas por pagar antes del cierre de mes (Angel, #70). | 21-dic 11:17: igual, sin novedad. | 21-dic 09:16: igual; Sofía Liu sin mensajes nuevos desde 19-dic 09:54 y #75 (Uber) sin respuesta de Angel. KINGMOTO cierra 24 al 27-dic. | 19-dic 19:15: igual (#75 abierto, sin respuesta de Angel). | 19-dic 17:20: igual (#75 abierto, sin respuesta de Angel). | 19-dic 15:20: igual (#75 abierto, sin respuesta de Angel). | 19-dic 13:20: sin respuesta de Angel (#75) ni mensaje nuevo de Sofía Liu. | 19-dic 09:54 Sofía Liu contestó: \"del Grande les habia comentado que no tengo el producto y de otro solo 2 prudcutos mandaran su uber el dia de hoy?\". No dice cuáles 2 códigos ni manda cotización (pedimos 20 códigos en EM P-M). La sesión WhatsApp le avisó a Angel (#75); sin respuesta suya a las 11:17. No se contestó al proveedor: si se manda Uber hoy lo decide Angel. | EM P-M mandado 16-dic 08:01; nuestra cuenta volvió a pedir la cotización 17-dic 08:00 y Sofía Liu no contestó esa parte. No se repitió hoy porque se pidió ayer. KINGMOTO cierra del 24 al 27-dic y del 31-dic al 3-ene. 18-dic 11:20: sin mensajes nuevos de Sofía Liu; la tabla de Izcalli que mandó 17-dic 16:55 (30848, 30847, 30638, 30637) son pedidos 60 y 61, no el 62. 18-dic 13:15: igual. 18-dic 15:15: igual. 18-dic 17:20: igual. 18-dic 19:15: igual. 19-dic 09:17: pedida otra vez en el grupo (EM P-M, para hoy); sin respuesta todavía."
   },
   {
    "pedido": "62",
@@ -300482,7 +301133,7 @@
    "marca": "ALESSIA",
    "tipo": "documento no está en la página",
    "nivel": "alta",
-   "detalle": "16-dic 13:25: 302286 (= 270676, CVC) llegó 16-dic 12:49 y ya está en la página (C-ALESSIA-302286). Siguen fuera y sin llegar: 302041 (= 270687, EM G-XG CEDIS), 302603 (= 270713, EM P-M CEDIS) y 302131 (= 270664, CVC CEDIS). | 15-dic: 302288 (EM G-XG) y 302153 (EM P-M) ya están en la página (llegaron 15-dic). Siguen fuera y sin llegar: 302041 (= 270687, EM G-XG), 302603 (= 270713, EM P-M), 302131 (= 270664, CVC) y 302286 (= 270676, CVC). | Facturas CFDI del 10-dic, ninguna en la página de envíos: 302041 (= proforma 270687, EM G-XG CEDIS, $1,537,058.79), 302131 (= 270664, CUERNAVACA CEDIS, $1,066,656.24, 640 códigos/5,431 pz), 302153 (= 270724, EM P-M Bod. 304, $127,129.72, 46/346), 302286 (= 270676, CUERNAVACA Bod. 304, $256,483.76, 210/1,150) y 302288 (= 270699, EM G-XG Bod. 304, $325,522.44, 47/523). Notas PARA CHAT ENVIOS en la bitácora (11:25, 13:35 y 17:3x). 302041 original en C:\\FXMOTO\\muestras\\facturas\\ALESSIA\\; las demás siguen en Gmail. 11-dic 08:55: llegó 302603 (= 270713, EM P-M CEDIS, $429,852.47, 94/1,157, idéntica a la proforma; original en C:\\FXMOTO\\muestras\\facturas\\ALESSIA\\), tampoco en la página; nota PARA CHAT ENVIOS 11-dic. Con esta, las 6 proformas del 61 están facturadas. | 15-dic 11:25: 302288 (131 bultos) y 302153 (28 cajas) llegaron a la bodega EM hoy 10:15 (acuses en el grupo ENTRADA Y COTEJO); falta que la bodega las registre en la página. Listas de empaque copiadas a C:\\FXMOTO\\muestras\\facturas\\ALESSIA\\. | 15-dic 12:08: 302288 y 302153 registradas y autorizadas en llegadas (pedido 61); aún no en el DATA del panel. Siguen sin llegar 302041, 302131, 302286 y 302603."
+   "detalle": "21-dic 13:13: 302041, 302603 y 302131 llegaron hoy y siguen sin estar en el DATA de la página. Nota PARA CHAT ENVIOS 21-dic 13:30. | 16-dic 13:25: 302286 (= 270676, CVC) llegó 16-dic 12:49 y ya está en la página (C-ALESSIA-302286). Siguen fuera y sin llegar: 302041 (= 270687, EM G-XG CEDIS), 302603 (= 270713, EM P-M CEDIS) y 302131 (= 270664, CVC CEDIS). | 15-dic: 302288 (EM G-XG) y 302153 (EM P-M) ya están en la página (llegaron 15-dic). Siguen fuera y sin llegar: 302041 (= 270687, EM G-XG), 302603 (= 270713, EM P-M), 302131 (= 270664, CVC) y 302286 (= 270676, CVC). | Facturas CFDI del 10-dic, ninguna en la página de envíos: 302041 (= proforma 270687, EM G-XG CEDIS, $1,537,058.79), 302131 (= 270664, CUERNAVACA CEDIS, $1,066,656.24, 640 códigos/5,431 pz), 302153 (= 270724, EM P-M Bod. 304, $127,129.72, 46/346), 302286 (= 270676, CUERNAVACA Bod. 304, $256,483.76, 210/1,150) y 302288 (= 270699, EM G-XG Bod. 304, $325,522.44, 47/523). Notas PARA CHAT ENVIOS en la bitácora (11:25, 13:35 y 17:3x). 302041 original en C:\\FXMOTO\\muestras\\facturas\\ALESSIA\\; las demás siguen en Gmail. 11-dic 08:55: llegó 302603 (= 270713, EM P-M CEDIS, $429,852.47, 94/1,157, idéntica a la proforma; original en C:\\FXMOTO\\muestras\\facturas\\ALESSIA\\), tampoco en la página; nota PARA CHAT ENVIOS 11-dic. Con esta, las 6 proformas del 61 están facturadas. | 15-dic 11:25: 302288 (131 bultos) y 302153 (28 cajas) llegaron a la bodega EM hoy 10:15 (acuses en el grupo ENTRADA Y COTEJO); falta que la bodega las registre en la página. Listas de empaque copiadas a C:\\FXMOTO\\muestras\\facturas\\ALESSIA\\. | 15-dic 12:08: 302288 y 302153 registradas y autorizadas en llegadas (pedido 61); aún no en el DATA del panel. Siguen sin llegar 302041, 302131, 302286 y 302603."
   },
   {
    "pedido": "59",
@@ -300517,7 +301168,7 @@
    "marca": "KINGMOTO",
    "tipo": "diferencias al recibir 30846/30942",
    "nivel": "media",
-   "detalle": "18-dic: 30846 y 30942 ya están en la página. 3 MZ-1298 de la 30846 no se cargaron porque la cotización no dice el color; MZ-2600 llegaron en dorado; MZ-1148 de la 30942 llegó 1 verde + 1 rojo (se pidieron 2 verdes). MZ-302 llegó en lugar de MZ-301 (3 + 5 pz). | 17-dic 14:42 Sofía Liu mandó 30846 y 30942 corregidas ($33,023 y $32,912). 30846: MZ-1298 ahora 3 pz pero la descripción dice 28 por colores (10az 3ver 2nja 10negro 3rojo); MZ-557 10 de 13. 30942: MZ-1298 13 pz con colores 2nja 11negro 6rojo (=19); MZ-2600 10 amarillo (pedimos dorado; Sofía dice que es lo mismo). Revisar al separar en Cuernavaca qué llegó realmente. Antes: 17-dic 09:36-09:38 Sofía Liu aclaró colores de la 30942 (p62): MZ-2600 dorado = amarillo; MZ-1298 no hay rojo, cantidad 13 correcta, \"se va a revisar\". 30846 y 30942 se entregan hoy 17-dic; revisar al llegar colores y las diferencias del cotejo. | 17-dic 08:00 Angel confirmó 30846 (CVC) y 30942 (p62) para entrega hoy. 30847/30848 (EM) ya en la página desde 16-dic 22:15. Revisar al llegar las diferencias del cotejo (MZ-302 por MZ-301, precios MZ-807/229/1137/499, colores). | 16-dic 17:11: Sofía Liu anuncia entrega mañana 17-dic de 30846 (p61 CVC) y 30942 (p62 CVC, nueva) sin que estén confirmadas; Angel lo lleva (#42/#62). | Llegaron 14-dic 12:19-12:21: 30846 CVC (53 claves/478 pz de 89 códigos/518 pz, $42,353.00), 30847 EM G-XG (MZ-1536 1, $275.00; falta MZ-1169), 30848 EM P-M (4 de 19 códigos, 24 de 58 pz, $6,185.00). No cuadran: MZ-302 fuera del archivo (pedimos MZ-301), MZ-807 +16% ($243.60 vs $210), MZ-229 -6.7%, MZ-1137 -2.4%, MZ-499 -26%, colores distintos (MZ-2600 amarillo vs dorado; 764 naranja vs negro). Además hay alertas KINGMOTO abiertas, así que no se confirma desde el seguimiento. Sofía entrega el 17-dic junto con 30637/30638 (p60, ya confirmadas por Angel 9-dic) y pregunta si habrá añadido (#40). | 15-dic: 30847/30848 (EM) llegaron a Izcalli sin confirmar (registradas 19:10 en la plataforma); no están en la página. Revisar contra las fotos del recibo (MZ-1169 faltaba en 30847)."
+   "detalle": "21-dic 12:43 (Pablo): de la 30848 sí llegaron los 10 MZ-499 (3 negros, 7 rojos) y el cubre manijas naranja (764; se pidió negro). En la página solo están 2 de sus 4 códigos. | 18-dic: 30846 y 30942 ya están en la página. 3 MZ-1298 de la 30846 no se cargaron porque la cotización no dice el color; MZ-2600 llegaron en dorado; MZ-1148 de la 30942 llegó 1 verde + 1 rojo (se pidieron 2 verdes). MZ-302 llegó en lugar de MZ-301 (3 + 5 pz). | 17-dic 14:42 Sofía Liu mandó 30846 y 30942 corregidas ($33,023 y $32,912). 30846: MZ-1298 ahora 3 pz pero la descripción dice 28 por colores (10az 3ver 2nja 10negro 3rojo); MZ-557 10 de 13. 30942: MZ-1298 13 pz con colores 2nja 11negro 6rojo (=19); MZ-2600 10 amarillo (pedimos dorado; Sofía dice que es lo mismo). Revisar al separar en Cuernavaca qué llegó realmente. Antes: 17-dic 09:36-09:38 Sofía Liu aclaró colores de la 30942 (p62): MZ-2600 dorado = amarillo; MZ-1298 no hay rojo, cantidad 13 correcta, \"se va a revisar\". 30846 y 30942 se entregan hoy 17-dic; revisar al llegar colores y las diferencias del cotejo. | 17-dic 08:00 Angel confirmó 30846 (CVC) y 30942 (p62) para entrega hoy. 30847/30848 (EM) ya en la página desde 16-dic 22:15. Revisar al llegar las diferencias del cotejo (MZ-302 por MZ-301, precios MZ-807/229/1137/499, colores). | 16-dic 17:11: Sofía Liu anuncia entrega mañana 17-dic de 30846 (p61 CVC) y 30942 (p62 CVC, nueva) sin que estén confirmadas; Angel lo lleva (#42/#62). | Llegaron 14-dic 12:19-12:21: 30846 CVC (53 claves/478 pz de 89 códigos/518 pz, $42,353.00), 30847 EM G-XG (MZ-1536 1, $275.00; falta MZ-1169), 30848 EM P-M (4 de 19 códigos, 24 de 58 pz, $6,185.00). No cuadran: MZ-302 fuera del archivo (pedimos MZ-301), MZ-807 +16% ($243.60 vs $210), MZ-229 -6.7%, MZ-1137 -2.4%, MZ-499 -26%, colores distintos (MZ-2600 amarillo vs dorado; 764 naranja vs negro). Además hay alertas KINGMOTO abiertas, así que no se confirma desde el seguimiento. Sofía entrega el 17-dic junto con 30637/30638 (p60, ya confirmadas por Angel 9-dic) y pregunta si habrá añadido (#40). | 15-dic: 30847/30848 (EM) llegaron a Izcalli sin confirmar (registradas 19:10 en la plataforma); no están en la página. Revisar contra las fotos del recibo (MZ-1169 faltaba en 30847)."
   },
   {
    "pedido": "61",
@@ -300571,9 +301222,9 @@
   {
    "pedido": "62",
    "marca": "SAYTO",
-   "tipo": "cotizaciones sin confirmar; piezas de más",
+   "tipo": "facturado sin confirmación; piezas de más",
    "nivel": "media",
-   "detalle": "21-dic 11:17: SAYTO facturó la 292037 (309635) sin confirmación escrita, con VFCN13 20 vs 14 y VFCN18 10 vs 5. Siguen sin factura ni confirmación 292039 y 292042. | Pedidos SAYTO 292037 (EM G-XG $30,970.65), 292039 (EM P-M $24,113.42), 292042 (CVC $65,131.24), Gmail 16-dic 14:58-15:02. Todos los códigos en su archivo, precios = lista nov. Piezas de más (disponible+backorder vs pedido; sin dato de empaque): VFCN13 20 vs 14, VFCN18 10 vs 5 (G-XG); LQSA07 12 vs 1 (P-M); CICN36 44 vs 42, LUCN84 8 vs 7, MECN07 5 vs 3, LUCN61 4 vs 1 en backorder (CVC). Backorder: G-XG 19 códigos/38 pz, P-M 13/37, CVC 37/138. No se confirmaron (alertas SAYTO abiertas); para Angel."
+   "detalle": "21-dic 13:13: SAYTO ya facturó las 3 sin confirmación escrita ($118,125.86 en total). Piezas de más facturadas: VFCN13 +6, VFCN18 +5 (G-XG), LQSA07 +11 (P-M, caja de 12), CICN36 +2, LUCN84 +1, MECN07 +2 (CVC). Para Angel. | 21-dic 11:17: SAYTO facturó la 292037 (309635) sin confirmación escrita, con VFCN13 20 vs 14 y VFCN18 10 vs 5. Siguen sin factura ni confirmación 292039 y 292042. | Pedidos SAYTO 292037 (EM G-XG $30,970.65), 292039 (EM P-M $24,113.42), 292042 (CVC $65,131.24), Gmail 16-dic 14:58-15:02. Todos los códigos en su archivo, precios = lista nov. Piezas de más (disponible+backorder vs pedido; sin dato de empaque): VFCN13 20 vs 14, VFCN18 10 vs 5 (G-XG); LQSA07 12 vs 1 (P-M); CICN36 44 vs 42, LUCN84 8 vs 7, MECN07 5 vs 3, LUCN61 4 vs 1 en backorder (CVC). Backorder: G-XG 19 códigos/38 pz, P-M 13/37, CVC 37/138. No se confirmaron (alertas SAYTO abiertas); para Angel."
   },
   {
    "pedido": "61",
@@ -300651,26 +301302,36 @@
    "tipo": "notas de cargo de flete",
    "nivel": "media",
    "detalle": "19-dic 09:18 (Gmail cfdi@mail.facturadigital.com.mx): notas de cargo 117972 ($7,982.51, UUID cfe9dddf-fa4b-42fc-a254-f9bb40ea087e) y 117973 ($8,166.71, UUID 83ea5ad3-f15c-4419-997b-2a0a51d859ac), concepto \"COORDINACION DE ENTREGA DE MERCANCIA\", total $16,149.22. Son los mismos importes que Lupita sumó como \"envío anterior\" el 18-dic 17:26: $7,982.51 al cliente 8544 (Cuernavaca) y $8,166.71 al cliente 11174 (Edo. Méx.), dentro de los depósitos que Angel hizo ese día ($201,471.69 y $48,736.25). Los CFDI no dicen pedido ni guía (probable flete de las guías GLZ03308186 y GLZ03311942, sin confirmar). No es mercancía: no va a la página. XML en C:\\FXMOTO\\muestras\\facturas\\REFACOM\\. Solo para contabilidad."
+  },
+  {
+   "pedido": "62",
+   "marca": "SAYTO",
+   "tipo": "códigos no surtidos",
+   "nivel": "media",
+   "detalle": "21-dic, pedido contra las 3 facturas. EDOMEX GRANDE-XG: 19 de 40 códigos incompletos (38 pz), 19 sin nada; tampoco facturados en el 61 (16): MOCN10, RNCN26, RNCN43, SACN125, SACN36, SACN56, TPCN124, TPCN125, TPCN152, TPCN154, TPCN185, TPCN206, TPCN33, TPCN35, TQCN06B, TQCN07R. EDOMEX PEQ-MED: 16 de 37 códigos incompletos (49 pz), 16 sin nada; tampoco facturados en el 61 (15): FACN52, SACN114, SACN22, TPCN11, TPCN111, TPCN120, TPCN133, TPCN188, TPCN207, TPCN235, TPCN40, TPCN48, TPCN57, TPCN97, TQCN04R. CUERNAVACA: 42 de 165 códigos incompletos (143 pz), 42 sin nada; tampoco facturados en el 61 (34): AMCN28, ANCN06, ANCN112, ANCN65, BMCN31, BOCN13, BOCN25, CDDI76, CLCN03, CLCN11, CLCN25, CVCN17, CYCN105, ENCN15, ENCN61, FICN02, FICN146, GPCN07, GPCN39, LUCN61, PECN108, PECN123, PRCN40, PTCN135, PTCN155, RCCN08, SNCN15, SWCN166, SWCN17, SWCN63, TBCN08, TBCN26, TCCN05, TLCN17. Ojo: el back order del 61 se canceló de nuestra parte el 17-dic; revisar antes de mover a Descontinuados."
   }
  ],
  "ultima_corrida": {
-  "fecha": "2026-12-21T11:17",
-  "resultado": "completa (1 documento nuevo: factura SAYTO 309635 del 62; nada confirmado; ningún mensaje a proveedores)",
+  "fecha": "2026-12-21T13:13",
+  "resultado": "completa (2 documentos nuevos: facturas SAYTO 309643 y 309678 del 62; llegó casi todo lo atrasado del 61; nada confirmado; ningún mensaje a proveedores)",
   "revisado": [
-   "WhatsApp MCP desde 21-dic 09:16: sin mensajes nuevos en los grupos de proveedor ni de llegadas.",
-   "Gmail (conector) desde 19-dic: factura SAYTO 309635 (21-dic 10:50); nada más de proveedores.",
-   "Portal ALESSIA: no se revisó (el navegador de la app está cerrado).",
-   "Página: panel de envíos sin cambios desde la corrida anterior."
+   "WhatsApp MCP: grupos de proveedor y de llegadas hasta 21-dic 13:13.",
+   "Gmail (conector) desde 19-dic: SAYTO 309643 y 309678; complemento de pago ALESSIA 269787 (no es mercancía, no se abrió).",
+   "Plataforma de llegadas (registro de bodega) 21-dic 13:20.",
+   "Página: panel de envíos sin cambios desde 19-dic.",
+   "Portal ALESSIA: no se revisó."
   ],
   "hecho": [
-   "SAYTO 309635 leída del XML y cotejada con 292037; originales en C:\\FXMOTO\\muestras\\facturas\\SAYTO\\.",
-   "Nota PARA CHAT ENVIOS en la bitácora."
+   "SAYTO 309643 y 309678 leídas del XML y cotejadas con 292039 y 292042; originales en C:\\FXMOTO\\muestras\\facturas\\SAYTO\\.",
+   "Llegadas de hoy anotadas: ALESSIA 302603, 302041, 302131; REFACOM CVC (14 facturas) y EM 167615/167911.",
+   "Estado de 13 facturas (12 ALESSIA, 1 SAYTO) y 3 OV MRM del 62 corregido a 'facturada'/'confirmada': con el texto extra el cálculo del pedido no las contaba en camino. El detalle quedó en estado_detalle.",
+   "Notas PARA CHAT ENVIOS en la bitácora."
   ],
   "no_hecho": [
    "TMMP 62 sin confirmar: para Angel (#47).",
-   "KINGMOTO: Angel no ha contestado lo del Uber (#75).",
-   "SAYTO 292039/292042 sin confirmar: piezas de más; para Angel.",
-   "ALESSIA 302041, 302131 y 302603 (61) sin fecha de entrega."
+   "KINGMOTO: Angel no ha contestado lo del Uber (#75) ni las notas por pagar (#70).",
+   "'Llegó' por código de lo recibido hoy: hasta que bodega termine y se suba a la página.",
+   "REFACOM 166770 (EM G-XG) sin registro de llegada."
   ]
  }
 }
