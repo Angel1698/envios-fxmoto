@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T15:14",
+ "actualizado": "2026-12-21T17:13",
  "reglas": "Ver SEGUIMIENTO.md",
  "pedidos": {
   "62": {
@@ -300911,7 +300911,7 @@
    "marca": "KINGMOTO",
    "tipo": "sin cotizar después de 2 días hábiles",
    "nivel": "alta",
-   "detalle": "21-dic 15:14: igual, #75 y #70 sin respuesta de Angel. | 21-dic 13:13: igual, #75 sin respuesta. Sofía Liu 11:26 solo recordó las notas por pagar antes del cierre de mes (Angel, #70). | 21-dic 11:17: igual, sin novedad. | 21-dic 09:16: igual; Sofía Liu sin mensajes nuevos desde 19-dic 09:54 y #75 (Uber) sin respuesta de Angel. KINGMOTO cierra 24 al 27-dic. | 19-dic 19:15: igual (#75 abierto, sin respuesta de Angel). | 19-dic 17:20: igual (#75 abierto, sin respuesta de Angel). | 19-dic 15:20: igual (#75 abierto, sin respuesta de Angel). | 19-dic 13:20: sin respuesta de Angel (#75) ni mensaje nuevo de Sofía Liu. | 19-dic 09:54 Sofía Liu contestó: \"del Grande les habia comentado que no tengo el producto y de otro solo 2 prudcutos mandaran su uber el dia de hoy?\". No dice cuáles 2 códigos ni manda cotización (pedimos 20 códigos en EM P-M). La sesión WhatsApp le avisó a Angel (#75); sin respuesta suya a las 11:17. No se contestó al proveedor: si se manda Uber hoy lo decide Angel. | EM P-M mandado 16-dic 08:01; nuestra cuenta volvió a pedir la cotización 17-dic 08:00 y Sofía Liu no contestó esa parte. No se repitió hoy porque se pidió ayer. KINGMOTO cierra del 24 al 27-dic y del 31-dic al 3-ene. 18-dic 11:20: sin mensajes nuevos de Sofía Liu; la tabla de Izcalli que mandó 17-dic 16:55 (30848, 30847, 30638, 30637) son pedidos 60 y 61, no el 62. 18-dic 13:15: igual. 18-dic 15:15: igual. 18-dic 17:20: igual. 18-dic 19:15: igual. 19-dic 09:17: pedida otra vez en el grupo (EM P-M, para hoy); sin respuesta todavía."
+   "detalle": "21-dic 17:13: Angel pagó en el grupo 15:57 $39,583.33 (cotizaciones CVC 30846/30942 menos saldo a favor, e Izcalli 30848, 30847, 30638 y 30637; transferencia Banco Azteca 15:58 a Motozone) y pidió factura de diciembre; Sofía Liu 16:04-16:10 dice que las facturas se piden al número de facturación (mandó datos) y que no facturan fuera del mes de pago (para Angel). 16:43 mandó catálogo Diciembre III #4 (lista de precios, no es documento del pedido). El 62 sigue sin cotización y #75 (Uber) sin respuesta. | 21-dic 15:14: igual, #75 y #70 sin respuesta de Angel. | 21-dic 13:13: igual, #75 sin respuesta. Sofía Liu 11:26 solo recordó las notas por pagar antes del cierre de mes (Angel, #70). | 21-dic 11:17: igual, sin novedad. | 21-dic 09:16: igual; Sofía Liu sin mensajes nuevos desde 19-dic 09:54 y #75 (Uber) sin respuesta de Angel. KINGMOTO cierra 24 al 27-dic. | 19-dic 19:15: igual (#75 abierto, sin respuesta de Angel). | 19-dic 17:20: igual (#75 abierto, sin respuesta de Angel). | 19-dic 15:20: igual (#75 abierto, sin respuesta de Angel). | 19-dic 13:20: sin respuesta de Angel (#75) ni mensaje nuevo de Sofía Liu. | 19-dic 09:54 Sofía Liu contestó: \"del Grande les habia comentado que no tengo el producto y de otro solo 2 prudcutos mandaran su uber el dia de hoy?\". No dice cuáles 2 códigos ni manda cotización (pedimos 20 códigos en EM P-M). La sesión WhatsApp le avisó a Angel (#75); sin respuesta suya a las 11:17. No se contestó al proveedor: si se manda Uber hoy lo decide Angel. | EM P-M mandado 16-dic 08:01; nuestra cuenta volvió a pedir la cotización 17-dic 08:00 y Sofía Liu no contestó esa parte. No se repitió hoy porque se pidió ayer. KINGMOTO cierra del 24 al 27-dic y del 31-dic al 3-ene. 18-dic 11:20: sin mensajes nuevos de Sofía Liu; la tabla de Izcalli que mandó 17-dic 16:55 (30848, 30847, 30638, 30637) son pedidos 60 y 61, no el 62. 18-dic 13:15: igual. 18-dic 15:15: igual. 18-dic 17:20: igual. 18-dic 19:15: igual. 19-dic 09:17: pedida otra vez en el grupo (EM P-M, para hoy); sin respuesta todavía."
   },
   {
    "pedido": "62",
@@ -301300,22 +301300,22 @@
   }
  ],
  "ultima_corrida": {
-  "fecha": "2026-12-21T15:14",
-  "resultado": "completa (sin cotizaciones ni facturas nuevas; una guía REFACOM; 7 llegadas ya están en la página; nada confirmado; ningún mensaje a proveedores)",
+  "fecha": "2026-12-21T17:13",
+  "resultado": "completa (sin documentos nuevos de pedido; nada confirmado; ningún mensaje a proveedores)",
   "revisado": [
-   "WhatsApp MCP: grupos de proveedor y de llegadas hasta 21-dic 15:14.",
-   "Gmail (conector) último día: solo la guía REFACOM GLZ03314817.",
-   "Página: DATA del panel con los repartos del 21-dic.",
+   "WhatsApp MCP: grupos de proveedor y de llegadas hasta 21-dic 17:13.",
+   "Gmail (conector) desde 15:14: solo pago Banco Azteca a Motozone (KINGMOTO) y la guía REFACOM GLZ03314817 ya anotada.",
+   "Página: DATA del panel sin cambios en los documentos pendientes (302041, SAYTO 309643/309678, REFACOM 170680/170788, TMMP, ITALIKA 2601466, MAZ G-163941, WINMEX 40191/40192, ALESSIA 62).",
    "Portal ALESSIA: no se revisó."
   ],
   "hecho": [
-   "Marcadas en la página y llegadas, con llegó por código: REFACOM 61 (17 facturas), ALESSIA 302131 y 302603, ITALIKA 2601461, MRM 456409.",
-   "ALESSIA 302041 anotada como llegada parcial (108 de 654 bultos)."
+   "KINGMOTO: anotado el pago de Angel 15:57 y lo que pidió Sofía Liu sobre facturas (alerta del 62).",
+   "ALESSIA: Eliezer mandó 16:44 la lista de empaque del 270713 (302603), ya usada en la página (commit b6134baa); la sesión ya le pidió la del 270664 (302131)."
   ],
   "no_hecho": [
    "TMMP 62 sin confirmar: para Angel (#47).",
-   "KINGMOTO: Uber (#75) y notas por pagar (#70), para Angel.",
-   "Llegó por código de 302041: hasta que llegue el resto y se suba a la página."
+   "KINGMOTO 62 sin cotizar; #75 (Uber) y solicitud de factura por el número de facturación, para Angel.",
+   "Llegó por código de 302041: hasta que llegue el resto (mañana 22-dic 9-10) y se suba a la página."
   ]
  }
 }
