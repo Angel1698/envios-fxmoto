@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T09:16",
+ "actualizado": "2026-12-21T11:17",
  "reglas": "Ver SEGUIMIENTO.md",
  "pedidos": {
   "62": {
@@ -75068,7 +75068,7 @@
      "nota": "mandado 16-dic 08:01 por WhatsApp (grupo 120363430160694998@g.us); archivos: C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363430160694998@g.us\\2-REFACOM-F_62_CUERNAVACA_16-12-2026_3EB0139FF3801DA17CDC92.xlsx; C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363430160694998@g.us\\2-REFACOM-F_62_EDOMEX_GRANDE-XG_16-12-2026_3EB0C1EE9573F154F21B88.xlsx; C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363430160694998@g.us\\2-REFACOM-F_62_EDOMEX_PEQ-MED_16-12-2026_3EB0AF8D6FDD0C321DC372.xlsx · pedidos EM G-XG y P-M facturados por separado. | 16-dic 10:07 \"RECIBIDO\" (sin fecha de entrega)."
     },
     "SAYTO": {
-     "estado": "cotizado (3 de 3, Gmail 16-dic 14:58-15:02): EM G-XG 292037 $30,970.65, EM P-M 292039 $24,113.42, CVC 292042 $65,131.24 (total $120,215.31); sin confirmar (alertas SAYTO abiertas; piezas de más en VFCN13, VFCN18, LQSA07, CICN36, LUCN84, MECN07). | 17-dic 19:22 nuestra cuenta le dijo a Gonzalo que los códigos de los back orders ya vienen en 292037 y 292042; no es confirmación escrita de las cotizaciones.",
+     "estado": "facturado parcial (1 de 3): EM G-XG 309635 (21-dic, $30,970.64 = cotización 292037), por llegar; EM P-M 292039 y CVC 292042 sin factura. | cotizado (3 de 3, Gmail 16-dic 14:58-15:02): EM G-XG 292037 $30,970.65, EM P-M 292039 $24,113.42, CVC 292042 $65,131.24 (total $120,215.31); sin confirmar (alertas SAYTO abiertas; piezas de más en VFCN13, VFCN18, LQSA07, CICN36, LUCN84, MECN07). | 17-dic 19:22 nuestra cuenta le dijo a Gonzalo que los códigos de los back orders ya vienen en 292037 y 292042; no es confirmación escrita de las cotizaciones.",
      "docs": [
       {
        "tipo": "cotización",
@@ -75077,7 +75077,7 @@
        "fecha": "2026-12-16",
        "subtotal": 31410.39,
        "total": 30970.65,
-       "estado": "recibida (sin confirmar: SAYTO tiene alertas abiertas — 61 sin estar en la página y duplicada del 59; además trae piezas de más); SAYTO suele facturar sin confirmación escrita",
+       "estado": "facturada (309635, 21-dic 10:50); no se confirmó por escrito | recibida (sin confirmar: SAYTO tiene alertas abiertas — 61 sin estar en la página y duplicada del 59; además trae piezas de más); SAYTO suele facturar sin confirmación escrita",
        "fuente": "Gmail pedidos@sayto.com.mx 16-dic 14:58 \"Pedido 292037\" (cliente 334873); original C:\\FXMOTO\\muestras\\facturas\\SAYTO\\PEDIDO_SAYTO_292037_EDOMEX_GXG_p62.pdf",
        "en_pagina": false,
        "llego": false,
@@ -76110,6 +76110,105 @@
         ]
        ],
        "cotejo": "128 códigos/792 pz disponibles + 37 códigos/138 pz en backorder; los 165 códigos están en el archivo CUERNAVACA; disponible+backorder = lo pedido salvo CICN36 44 vs 42, LUCN84 8 vs 7, MECN07 5 vs 3, LUCN61 4 vs 1 (backorder) (de más; sin dato de empaque); precios = lista nov (0 fuera de ±2%), 15% dcto x volumen; surtimiento 76.52%; envío Eugenio J. Cañas 4, La Pradera."
+      },
+      {
+       "tipo": "factura",
+       "numero": "309635",
+       "archivo": "EDOMEX GRANDE-XG",
+       "fecha": "2026-12-21",
+       "subtotal": 26698.83,
+       "total": 30970.64,
+       "estado": "facturada (sin guía ni fecha de entrega)",
+       "fuente": "Gmail facturas@sayto.com.mx 21-dic 10:50 \"Factura Importadora Sayto\" (CFDI 309635, UUID 7D01FB1B-FB0A-5697-AE65-51DC5A287430, PEDIDO 292037, 12037 EDMX, entrega Revolución 85 Cuautitlán Izcalli, Tresguerras tarima, PPD 1 mes); original C:\\FXMOTO\\muestras\\facturas\\SAYTO\\FACTURA_SAYTO_309635_EDOMEX_GXG_p62.pdf/.xml",
+       "en_pagina": false,
+       "llego": false,
+       "items": [
+        [
+         "ASCN45",
+         1.0
+        ],
+        [
+         "BPCN13",
+         6.0
+        ],
+        [
+         "MOCN03",
+         5.0
+        ],
+        [
+         "RNCN16",
+         1.0
+        ],
+        [
+         "RNCN68",
+         1.0
+        ],
+        [
+         "SACN06",
+         3.0
+        ],
+        [
+         "SACN31",
+         57.0
+        ],
+        [
+         "SACN63",
+         2.0
+        ],
+        [
+         "SACN98",
+         9.0
+        ],
+        [
+         "SACN101",
+         1.0
+        ],
+        [
+         "SACN103",
+         1.0
+        ],
+        [
+         "SACN137",
+         1.0
+        ],
+        [
+         "TPCN06",
+         2.0
+        ],
+        [
+         "TPCN83",
+         6.0
+        ],
+        [
+         "TPCN166",
+         7.0
+        ],
+        [
+         "TPCN172",
+         7.0
+        ],
+        [
+         "TPCN190",
+         4.0
+        ],
+        [
+         "TQCN02R",
+         2.0
+        ],
+        [
+         "TQCN07N",
+         7.0
+        ],
+        [
+         "VFCN13",
+         20.0
+        ],
+        [
+         "VFCN18",
+         10.0
+        ]
+       ],
+       "cotejo": "21 códigos/153 pz, iguales código por código a lo disponible de la cotización 292037 (diferencia $0.01); trae las 11 pz de más ya avisadas (VFCN13 20 vs 14, VFCN18 10 vs 5); no trae el backorder (19 códigos/38 pz)."
       }
      ],
      "lineas": [
@@ -77438,7 +77537,7 @@
        "ASCN45",
        1.0,
        1.0,
-       null,
+       1.0,
        null
       ],
       [
@@ -77446,7 +77545,7 @@
        "BPCN13",
        6.0,
        6.0,
-       null,
+       6.0,
        null
       ],
       [
@@ -77454,7 +77553,7 @@
        "MOCN03",
        5.0,
        5.0,
-       null,
+       5.0,
        null
       ],
       [
@@ -77470,7 +77569,7 @@
        "RNCN16",
        1.0,
        1.0,
-       null,
+       1.0,
        null
       ],
       [
@@ -77502,7 +77601,7 @@
        "RNCN68",
        1.0,
        1.0,
-       null,
+       1.0,
        null
       ],
       [
@@ -77510,7 +77609,7 @@
        "SACN06",
        3.0,
        3.0,
-       null,
+       3.0,
        null
       ],
       [
@@ -77518,7 +77617,7 @@
        "SACN101",
        1.0,
        1.0,
-       null,
+       1.0,
        null
       ],
       [
@@ -77526,7 +77625,7 @@
        "SACN103",
        1.0,
        1.0,
-       null,
+       1.0,
        null
       ],
       [
@@ -77542,7 +77641,7 @@
        "SACN137",
        1.0,
        1.0,
-       null,
+       1.0,
        null
       ],
       [
@@ -77558,7 +77657,7 @@
        "SACN31",
        57.0,
        57.0,
-       null,
+       57.0,
        null
       ],
       [
@@ -77590,7 +77689,7 @@
        "SACN63",
        2.0,
        2.0,
-       null,
+       2.0,
        null
       ],
       [
@@ -77598,7 +77697,7 @@
        "SACN98",
        9.0,
        9.0,
-       null,
+       9.0,
        null
       ],
       [
@@ -77606,7 +77705,7 @@
        "TPCN06",
        2.0,
        2.0,
-       null,
+       2.0,
        null
       ],
       [
@@ -77646,7 +77745,7 @@
        "TPCN166",
        7.0,
        7.0,
-       null,
+       7.0,
        null
       ],
       [
@@ -77654,7 +77753,7 @@
        "TPCN172",
        7.0,
        7.0,
-       null,
+       7.0,
        null
       ],
       [
@@ -77670,7 +77769,7 @@
        "TPCN190",
        4.0,
        4.0,
-       null,
+       4.0,
        null
       ],
       [
@@ -77702,7 +77801,7 @@
        "TPCN83",
        6.0,
        6.0,
-       null,
+       6.0,
        null
       ],
       [
@@ -77710,7 +77809,7 @@
        "TQCN02R",
        2.0,
        2.0,
-       null,
+       2.0,
        null
       ],
       [
@@ -77726,7 +77825,7 @@
        "TQCN07N",
        7.0,
        7.0,
-       null,
+       7.0,
        null
       ],
       [
@@ -77742,7 +77841,7 @@
        "VFCN13",
        14.0,
        20.0,
-       null,
+       20.0,
        null
       ],
       [
@@ -77750,7 +77849,7 @@
        "VFCN18",
        5.0,
        10.0,
-       null,
+       10.0,
        null
       ],
       [
@@ -300131,14 +300230,21 @@
    "marca": "ALESSIA/REFACOM",
    "tipo": "facturado sin llegar después de 5 días hábiles",
    "nivel": "alta",
-   "detalle": "21-dic 09:16: igual, sin llegada ni fecha. | 19-dic 19:15: igual, sin llegada ni fecha. | 19-dic 17:20: igual, sin llegada ni fecha. | 19-dic 15:20: igual, sin llegada ni fecha. | 19-dic 13:20: igual, sin llegada ni fecha. | 19-dic 11:17: igual, sin llegada ni fecha. | 19-dic 09:15: sin llegada ni fecha nueva. | 18-dic 15:20: REFACOM ya mandó guías (GLZ03308186 a Cuernavaca, enviado 18-dic; GLZ03311942, enviado 17-dic, bodega no dicha; probable 61, sin confirmar); falta que lleguen. ALESSIA sin cambio. | ALESSIA facturas del 10-dic: 302041 (EM G-XG, $1,537,058.79) y 302131 (CVC, $1,066,656.24); 302603 (EM P-M, 11-dic, $429,852.47) cumple 5 días hábiles hoy. Eliezer dijo 16-dic que verificaba las entregas y no ha dado fecha; se le volvió a preguntar 17-dic 08:00 y 09:47 por las de diciembre del 62. REFACOM: facturas del 10 al 12-dic (CVC $230,534.37, EM $108,637.32), pagadas 15-dic, sin aviso de envío ni llegada. Revisado en los grupos de llegadas y en la página 18-dic 09:15."
+   "detalle": "21-dic 11:17: igual, sin novedad. | 21-dic 09:16: igual, sin llegada ni fecha. | 19-dic 19:15: igual, sin llegada ni fecha. | 19-dic 17:20: igual, sin llegada ni fecha. | 19-dic 15:20: igual, sin llegada ni fecha. | 19-dic 13:20: igual, sin llegada ni fecha. | 19-dic 11:17: igual, sin llegada ni fecha. | 19-dic 09:15: sin llegada ni fecha nueva. | 18-dic 15:20: REFACOM ya mandó guías (GLZ03308186 a Cuernavaca, enviado 18-dic; GLZ03311942, enviado 17-dic, bodega no dicha; probable 61, sin confirmar); falta que lleguen. ALESSIA sin cambio. | ALESSIA facturas del 10-dic: 302041 (EM G-XG, $1,537,058.79) y 302131 (CVC, $1,066,656.24); 302603 (EM P-M, 11-dic, $429,852.47) cumple 5 días hábiles hoy. Eliezer dijo 16-dic que verificaba las entregas y no ha dado fecha; se le volvió a preguntar 17-dic 08:00 y 09:47 por las de diciembre del 62. REFACOM: facturas del 10 al 12-dic (CVC $230,534.37, EM $108,637.32), pagadas 15-dic, sin aviso de envío ni llegada. Revisado en los grupos de llegadas y en la página 18-dic 09:15."
   },
   {
    "pedido": "62",
    "marca": "TMMP",
    "tipo": "cotizaciones por confirmar (para Angel)",
    "nivel": "alta",
-   "detalle": "21-dic 09:16: 3731350 CVC $18,915.75 y 3731351 EDOMEX $7,746.04 (total $26,661.79) cuadran en códigos y piezas (falta REM1853 1 pz). No se confirmaron porque: Angel tiene abierta la pregunta #47 de aprobar/pagar, los precios quedan fuera del ±2% (más baratos que la lista 9-dic), el documento no trae domicilio de entrega y Víctor no ha contestado la fecha de entrega del 61 que se le preguntó 16-dic. Recomendación: aprobarlas. Se le mandó acuse a Víctor."
+   "detalle": "21-dic 11:17: igual, sin novedad. | 21-dic 09:16: 3731350 CVC $18,915.75 y 3731351 EDOMEX $7,746.04 (total $26,661.79) cuadran en códigos y piezas (falta REM1853 1 pz). No se confirmaron porque: Angel tiene abierta la pregunta #47 de aprobar/pagar, los precios quedan fuera del ±2% (más baratos que la lista 9-dic), el documento no trae domicilio de entrega y Víctor no ha contestado la fecha de entrega del 61 que se le preguntó 16-dic. Recomendación: aprobarlas. Se le mandó acuse a Víctor."
+  },
+  {
+   "pedido": "62",
+   "marca": "SAYTO",
+   "tipo": "documento no está en la página",
+   "nivel": "alta",
+   "detalle": "21-dic 11:17: factura 309635 EDOMEX GRANDE-XG ($30,970.64, 21 códigos/153 pz; correo 21-dic 10:50), sin llegar. Nota PARA CHAT ENVIOS 21-dic 11:20."
   },
   {
    "pedido": "62",
@@ -300159,7 +300265,7 @@
    "marca": "KINGMOTO",
    "tipo": "sin cotizar después de 2 días hábiles",
    "nivel": "alta",
-   "detalle": "21-dic 09:16: igual; Sofía Liu sin mensajes nuevos desde 19-dic 09:54 y #75 (Uber) sin respuesta de Angel. KINGMOTO cierra 24 al 27-dic. | 19-dic 19:15: igual (#75 abierto, sin respuesta de Angel). | 19-dic 17:20: igual (#75 abierto, sin respuesta de Angel). | 19-dic 15:20: igual (#75 abierto, sin respuesta de Angel). | 19-dic 13:20: sin respuesta de Angel (#75) ni mensaje nuevo de Sofía Liu. | 19-dic 09:54 Sofía Liu contestó: \"del Grande les habia comentado que no tengo el producto y de otro solo 2 prudcutos mandaran su uber el dia de hoy?\". No dice cuáles 2 códigos ni manda cotización (pedimos 20 códigos en EM P-M). La sesión WhatsApp le avisó a Angel (#75); sin respuesta suya a las 11:17. No se contestó al proveedor: si se manda Uber hoy lo decide Angel. | EM P-M mandado 16-dic 08:01; nuestra cuenta volvió a pedir la cotización 17-dic 08:00 y Sofía Liu no contestó esa parte. No se repitió hoy porque se pidió ayer. KINGMOTO cierra del 24 al 27-dic y del 31-dic al 3-ene. 18-dic 11:20: sin mensajes nuevos de Sofía Liu; la tabla de Izcalli que mandó 17-dic 16:55 (30848, 30847, 30638, 30637) son pedidos 60 y 61, no el 62. 18-dic 13:15: igual. 18-dic 15:15: igual. 18-dic 17:20: igual. 18-dic 19:15: igual. 19-dic 09:17: pedida otra vez en el grupo (EM P-M, para hoy); sin respuesta todavía."
+   "detalle": "21-dic 11:17: igual, sin novedad. | 21-dic 09:16: igual; Sofía Liu sin mensajes nuevos desde 19-dic 09:54 y #75 (Uber) sin respuesta de Angel. KINGMOTO cierra 24 al 27-dic. | 19-dic 19:15: igual (#75 abierto, sin respuesta de Angel). | 19-dic 17:20: igual (#75 abierto, sin respuesta de Angel). | 19-dic 15:20: igual (#75 abierto, sin respuesta de Angel). | 19-dic 13:20: sin respuesta de Angel (#75) ni mensaje nuevo de Sofía Liu. | 19-dic 09:54 Sofía Liu contestó: \"del Grande les habia comentado que no tengo el producto y de otro solo 2 prudcutos mandaran su uber el dia de hoy?\". No dice cuáles 2 códigos ni manda cotización (pedimos 20 códigos en EM P-M). La sesión WhatsApp le avisó a Angel (#75); sin respuesta suya a las 11:17. No se contestó al proveedor: si se manda Uber hoy lo decide Angel. | EM P-M mandado 16-dic 08:01; nuestra cuenta volvió a pedir la cotización 17-dic 08:00 y Sofía Liu no contestó esa parte. No se repitió hoy porque se pidió ayer. KINGMOTO cierra del 24 al 27-dic y del 31-dic al 3-ene. 18-dic 11:20: sin mensajes nuevos de Sofía Liu; la tabla de Izcalli que mandó 17-dic 16:55 (30848, 30847, 30638, 30637) son pedidos 60 y 61, no el 62. 18-dic 13:15: igual. 18-dic 15:15: igual. 18-dic 17:20: igual. 18-dic 19:15: igual. 19-dic 09:17: pedida otra vez en el grupo (EM P-M, para hoy); sin respuesta todavía."
   },
   {
    "pedido": "62",
@@ -300467,7 +300573,7 @@
    "marca": "SAYTO",
    "tipo": "cotizaciones sin confirmar; piezas de más",
    "nivel": "media",
-   "detalle": "Pedidos SAYTO 292037 (EM G-XG $30,970.65), 292039 (EM P-M $24,113.42), 292042 (CVC $65,131.24), Gmail 16-dic 14:58-15:02. Todos los códigos en su archivo, precios = lista nov. Piezas de más (disponible+backorder vs pedido; sin dato de empaque): VFCN13 20 vs 14, VFCN18 10 vs 5 (G-XG); LQSA07 12 vs 1 (P-M); CICN36 44 vs 42, LUCN84 8 vs 7, MECN07 5 vs 3, LUCN61 4 vs 1 en backorder (CVC). Backorder: G-XG 19 códigos/38 pz, P-M 13/37, CVC 37/138. No se confirmaron (alertas SAYTO abiertas); para Angel."
+   "detalle": "21-dic 11:17: SAYTO facturó la 292037 (309635) sin confirmación escrita, con VFCN13 20 vs 14 y VFCN18 10 vs 5. Siguen sin factura ni confirmación 292039 y 292042. | Pedidos SAYTO 292037 (EM G-XG $30,970.65), 292039 (EM P-M $24,113.42), 292042 (CVC $65,131.24), Gmail 16-dic 14:58-15:02. Todos los códigos en su archivo, precios = lista nov. Piezas de más (disponible+backorder vs pedido; sin dato de empaque): VFCN13 20 vs 14, VFCN18 10 vs 5 (G-XG); LQSA07 12 vs 1 (P-M); CICN36 44 vs 42, LUCN84 8 vs 7, MECN07 5 vs 3, LUCN61 4 vs 1 en backorder (CVC). Backorder: G-XG 19 códigos/38 pz, P-M 13/37, CVC 37/138. No se confirmaron (alertas SAYTO abiertas); para Angel."
   },
   {
    "pedido": "61",
@@ -300548,23 +300654,22 @@
   }
  ],
  "ultima_corrida": {
-  "fecha": "2026-12-21T09:16",
-  "resultado": "completa (2 documentos nuevos: cotizaciones TMMP del 62; nada confirmado; 1 acuse mandado)",
+  "fecha": "2026-12-21T11:17",
+  "resultado": "completa (1 documento nuevo: factura SAYTO 309635 del 62; nada confirmado; ningún mensaje a proveedores)",
   "revisado": [
-   "WhatsApp MCP desde 19-dic 19:15: solo TMMP con mensajes nuevos (21-dic 08:10-08:11); los demás grupos de proveedor y los de llegadas, sin novedad.",
-   "Gmail (conector) desde 19-dic: nada nuevo de proveedores.",
-   "Portal ALESSIA: no se revisó (el navegador de la app está cerrado; no hay sesión abierta a la vista).",
-   "Página: sin cambios en el panel de envíos desde la corrida anterior (solo impulsar y rgp)."
+   "WhatsApp MCP desde 21-dic 09:16: sin mensajes nuevos en los grupos de proveedor ni de llegadas.",
+   "Gmail (conector) desde 19-dic: factura SAYTO 309635 (21-dic 10:50); nada más de proveedores.",
+   "Portal ALESSIA: no se revisó (el navegador de la app está cerrado).",
+   "Página: panel de envíos sin cambios desde la corrida anterior."
   ],
   "hecho": [
-   "TMMP 3731350 y 3731351 leídas código por código y cotejadas; originales en C:\\FXMOTO\\muestras\\facturas\\TMMP\\.",
-   "Acuse a Víctor en PEDIDOS TMMP 21-dic 09:16 (sin confirmar).",
+   "SAYTO 309635 leída del XML y cotejada con 292037; originales en C:\\FXMOTO\\muestras\\facturas\\SAYTO\\.",
    "Nota PARA CHAT ENVIOS en la bitácora."
   ],
   "no_hecho": [
    "TMMP 62 sin confirmar: para Angel (#47).",
    "KINGMOTO: Angel no ha contestado lo del Uber (#75).",
-   "SAYTO 292037/292039/292042 sin confirmar: piezas de más; para Angel.",
+   "SAYTO 292039/292042 sin confirmar: piezas de más; para Angel.",
    "ALESSIA 302041, 302131 y 302603 (61) sin fecha de entrega."
   ]
  }
