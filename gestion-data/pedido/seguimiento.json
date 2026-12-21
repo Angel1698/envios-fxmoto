@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T19:15",
+ "actualizado": "2026-12-21T09:16",
  "reglas": "Ver SEGUIMIENTO.md",
  "pedidos": {
   "62": {
@@ -78053,14 +78053,235 @@
      "nota": "mandado 16-dic 08:01 por WhatsApp (grupo 120363430084730056@g.us); archivos: C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363430084730056@g.us\\3-SAYTO-F_62_CUERNAVACA_16-12-2026_3EB0F8D0DE7CEEFEC1BBE4.xlsx; C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363430084730056@g.us\\3-SAYTO-F_62_EDOMEX_GRANDE-XG_16-12-2026_3EB0CFA09F99A921FBC5E4.xlsx; C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363430084730056@g.us\\3-SAYTO-F_62_EDOMEX_PEQ-MED_16-12-2026_3EB0F07B0CDAC1279AAC52.xlsx · pedidos EM G-XG y P-M facturados por separado. | 16-dic 09:57 Gonzalo: \"muchas gracias por sus pedidos, los trabajo\" (sin fecha de entrega). | 16-dic 14:58-15:02 (Gmail pedidos@sayto.com.mx): pedidos 292037 (EM G-XG), 292039 (EM P-M), 292042 (CVC) leídos código por código."
     },
     "TMMP": {
-     "estado": "enviado; sin cotización después de 2 días hábiles, pedida otra vez en el grupo 18-dic 09:18; Víctor 09:24: \"en un momento las envío\"",
-     "docs": [],
+     "estado": "cotizado (2 de 2, 21-dic 08:10): CVC 3731350 $18,915.75 y EDOMEX 3731351 $7,746.04 (total $26,661.79); sin confirmar, para Angel (#47). Falta REM1853 1 pz.",
+     "docs": [
+      {
+       "tipo": "cotización",
+       "numero": "3731350",
+       "archivo": "CUERNAVACA",
+       "fecha": "2026-12-20",
+       "total": 18915.75,
+       "estado": "recibida (sin confirmar: para Angel, #47)",
+       "fuente": "WhatsApp PEDIDOS TMMP 21-dic 08:10-08:11 (Víctor); C:\\FXMOTO\\muestras\\facturas\\TMMP\\COTIZACION_TMMP_3731350_CUERNAVACA_p62.pdf",
+       "en_pagina": false,
+       "llego": false,
+       "items": [
+        [
+         "REM1068",
+         2.0
+        ],
+        [
+         "REM2185",
+         4.0
+        ],
+        [
+         "REM381",
+         9.0
+        ],
+        [
+         "REM3369",
+         4.0
+        ],
+        [
+         "REM1057",
+         2.0
+        ],
+        [
+         "REM2375",
+         11.0
+        ],
+        [
+         "REM2343",
+         3.0
+        ],
+        [
+         "REM3039",
+         6.0
+        ],
+        [
+         "REM401",
+         6.0
+        ],
+        [
+         "REM1684",
+         15.0
+        ],
+        [
+         "REM3306",
+         18.0
+        ],
+        [
+         "REM3302",
+         3.0
+        ],
+        [
+         "REM3345",
+         3.0
+        ],
+        [
+         "REM821",
+         5.0
+        ],
+        [
+         "REM295",
+         27.0
+        ],
+        [
+         "REM1719",
+         2.0
+        ],
+        [
+         "REM730",
+         29.0
+        ],
+        [
+         "REM891",
+         1.0
+        ],
+        [
+         "REM2910",
+         2.0
+        ],
+        [
+         "REM300",
+         2.0
+        ],
+        [
+         "REM2870",
+         6.0
+        ],
+        [
+         "REM3360",
+         2.0
+        ],
+        [
+         "REM4467",
+         3.0
+        ],
+        [
+         "REM3175",
+         3.0
+        ],
+        [
+         "REM2097",
+         2.0
+        ],
+        [
+         "REM2183",
+         1.0
+        ],
+        [
+         "REM169",
+         19.0
+        ],
+        [
+         "REM2378",
+         2.0
+        ],
+        [
+         "REM2898",
+         10.0
+        ],
+        [
+         "REM2383",
+         15.0
+        ],
+        [
+         "REM2899",
+         6.0
+        ],
+        [
+         "REM3318",
+         8.0
+        ],
+        [
+         "REM3227",
+         1.0
+        ],
+        [
+         "REM2168",
+         22.0
+        ],
+        [
+         "REM1964",
+         2.0
+        ],
+        [
+         "REM3729",
+         3.0
+        ],
+        [
+         "REM2436",
+         3.0
+        ],
+        [
+         "REM2137",
+         2.0
+        ],
+        [
+         "REM1440",
+         2.0
+        ],
+        [
+         "REM857",
+         4.0
+        ],
+        [
+         "REM2538",
+         15.0
+        ]
+       ],
+       "cotejo": "cotejo 21-dic 09:16: 41 de 42 códigos, 285 de 286 pz, cantidades iguales, nada fuera del pedido; falta REM1853 1 pz. Precio neto (27% desc., sin IVA) entre 75% y 100% de la lista TMMP 9-dic: varios fuera del ±2%, todos a favor. Sin domicilio de entrega (solo el fiscal, Bosques de Cuernavaca). La cotización trae 41 partidas (el aviso de la sesión WhatsApp decía 46). No confirmada."
+      },
+      {
+       "tipo": "cotización",
+       "numero": "3731351",
+       "archivo": "EDOMEX",
+       "fecha": "2026-12-20",
+       "total": 7746.04,
+       "estado": "recibida (sin confirmar: para Angel, #47)",
+       "fuente": "WhatsApp PEDIDOS TMMP 21-dic 08:10-08:11 (Víctor); C:\\FXMOTO\\muestras\\facturas\\TMMP\\COTIZACION_TMMP_3731351_EDOMEX_p62.pdf",
+       "en_pagina": false,
+       "llego": false,
+       "items": [
+        [
+         "REM2844",
+         5.0
+        ],
+        [
+         "REM3529",
+         2.0
+        ],
+        [
+         "REM395",
+         2.0
+        ],
+        [
+         "REM1684",
+         13.0
+        ],
+        [
+         "REM2623",
+         2.0
+        ],
+        [
+         "REM2626",
+         3.0
+        ],
+        [
+         "REM910",
+         5.0
+        ]
+       ],
+       "cotejo": "cotejo 21-dic 09:16: 7 de 7 códigos y 32 de 32 pz iguales al archivo EDOMEX. Precio neto (27% desc., sin IVA) entre 83% y 98% de la lista TMMP 9-dic, a favor. Archivo titulado IZCALLI; el documento solo trae el domicilio fiscal de Cuernavaca. No confirmada."
+      }
+     ],
      "lineas": [
       [
        "CUERNAVACA",
        "REM1057",
        2.0,
-       null,
+       2.0,
        null,
        null
       ],
@@ -78068,7 +78289,7 @@
        "CUERNAVACA",
        "REM1068",
        2.0,
-       null,
+       2.0,
        null,
        null
       ],
@@ -78076,7 +78297,7 @@
        "CUERNAVACA",
        "REM1440",
        2.0,
-       null,
+       2.0,
        null,
        null
       ],
@@ -78084,7 +78305,7 @@
        "CUERNAVACA",
        "REM1684",
        15.0,
-       null,
+       15.0,
        null,
        null
       ],
@@ -78092,7 +78313,7 @@
        "CUERNAVACA",
        "REM169",
        19.0,
-       null,
+       19.0,
        null,
        null
       ],
@@ -78100,7 +78321,7 @@
        "CUERNAVACA",
        "REM1719",
        2.0,
-       null,
+       2.0,
        null,
        null
       ],
@@ -78108,7 +78329,7 @@
        "CUERNAVACA",
        "REM1853",
        1.0,
-       null,
+       0.0,
        null,
        null
       ],
@@ -78116,7 +78337,7 @@
        "CUERNAVACA",
        "REM1964",
        2.0,
-       null,
+       2.0,
        null,
        null
       ],
@@ -78124,7 +78345,7 @@
        "CUERNAVACA",
        "REM2097",
        2.0,
-       null,
+       2.0,
        null,
        null
       ],
@@ -78132,7 +78353,7 @@
        "CUERNAVACA",
        "REM2137",
        2.0,
-       null,
+       2.0,
        null,
        null
       ],
@@ -78140,7 +78361,7 @@
        "CUERNAVACA",
        "REM2168",
        22.0,
-       null,
+       22.0,
        null,
        null
       ],
@@ -78148,7 +78369,7 @@
        "CUERNAVACA",
        "REM2183",
        1.0,
-       null,
+       1.0,
        null,
        null
       ],
@@ -78156,7 +78377,7 @@
        "CUERNAVACA",
        "REM2185",
        4.0,
-       null,
+       4.0,
        null,
        null
       ],
@@ -78164,7 +78385,7 @@
        "CUERNAVACA",
        "REM2343",
        3.0,
-       null,
+       3.0,
        null,
        null
       ],
@@ -78172,7 +78393,7 @@
        "CUERNAVACA",
        "REM2375",
        11.0,
-       null,
+       11.0,
        null,
        null
       ],
@@ -78180,7 +78401,7 @@
        "CUERNAVACA",
        "REM2378",
        2.0,
-       null,
+       2.0,
        null,
        null
       ],
@@ -78188,7 +78409,7 @@
        "CUERNAVACA",
        "REM2383",
        15.0,
-       null,
+       15.0,
        null,
        null
       ],
@@ -78196,7 +78417,7 @@
        "CUERNAVACA",
        "REM2436",
        3.0,
-       null,
+       3.0,
        null,
        null
       ],
@@ -78204,7 +78425,7 @@
        "CUERNAVACA",
        "REM2538",
        15.0,
-       null,
+       15.0,
        null,
        null
       ],
@@ -78212,7 +78433,7 @@
        "CUERNAVACA",
        "REM2870",
        6.0,
-       null,
+       6.0,
        null,
        null
       ],
@@ -78220,7 +78441,7 @@
        "CUERNAVACA",
        "REM2898",
        10.0,
-       null,
+       10.0,
        null,
        null
       ],
@@ -78228,7 +78449,7 @@
        "CUERNAVACA",
        "REM2899",
        6.0,
-       null,
+       6.0,
        null,
        null
       ],
@@ -78236,7 +78457,7 @@
        "CUERNAVACA",
        "REM2910",
        2.0,
-       null,
+       2.0,
        null,
        null
       ],
@@ -78244,7 +78465,7 @@
        "CUERNAVACA",
        "REM295",
        27.0,
-       null,
+       27.0,
        null,
        null
       ],
@@ -78252,7 +78473,7 @@
        "CUERNAVACA",
        "REM300",
        2.0,
-       null,
+       2.0,
        null,
        null
       ],
@@ -78260,7 +78481,7 @@
        "CUERNAVACA",
        "REM3039",
        6.0,
-       null,
+       6.0,
        null,
        null
       ],
@@ -78268,7 +78489,7 @@
        "CUERNAVACA",
        "REM3175",
        3.0,
-       null,
+       3.0,
        null,
        null
       ],
@@ -78276,7 +78497,7 @@
        "CUERNAVACA",
        "REM3227",
        1.0,
-       null,
+       1.0,
        null,
        null
       ],
@@ -78284,7 +78505,7 @@
        "CUERNAVACA",
        "REM3302",
        3.0,
-       null,
+       3.0,
        null,
        null
       ],
@@ -78292,7 +78513,7 @@
        "CUERNAVACA",
        "REM3306",
        18.0,
-       null,
+       18.0,
        null,
        null
       ],
@@ -78300,7 +78521,7 @@
        "CUERNAVACA",
        "REM3318",
        8.0,
-       null,
+       8.0,
        null,
        null
       ],
@@ -78308,7 +78529,7 @@
        "CUERNAVACA",
        "REM3345",
        3.0,
-       null,
+       3.0,
        null,
        null
       ],
@@ -78316,7 +78537,7 @@
        "CUERNAVACA",
        "REM3360",
        2.0,
-       null,
+       2.0,
        null,
        null
       ],
@@ -78324,7 +78545,7 @@
        "CUERNAVACA",
        "REM3369",
        4.0,
-       null,
+       4.0,
        null,
        null
       ],
@@ -78332,7 +78553,7 @@
        "CUERNAVACA",
        "REM3729",
        3.0,
-       null,
+       3.0,
        null,
        null
       ],
@@ -78340,7 +78561,7 @@
        "CUERNAVACA",
        "REM381",
        9.0,
-       null,
+       9.0,
        null,
        null
       ],
@@ -78348,7 +78569,7 @@
        "CUERNAVACA",
        "REM401",
        6.0,
-       null,
+       6.0,
        null,
        null
       ],
@@ -78356,7 +78577,7 @@
        "CUERNAVACA",
        "REM4467",
        3.0,
-       null,
+       3.0,
        null,
        null
       ],
@@ -78364,7 +78585,7 @@
        "CUERNAVACA",
        "REM730",
        29.0,
-       null,
+       29.0,
        null,
        null
       ],
@@ -78372,7 +78593,7 @@
        "CUERNAVACA",
        "REM821",
        5.0,
-       null,
+       5.0,
        null,
        null
       ],
@@ -78380,7 +78601,7 @@
        "CUERNAVACA",
        "REM857",
        4.0,
-       null,
+       4.0,
        null,
        null
       ],
@@ -78388,7 +78609,7 @@
        "CUERNAVACA",
        "REM891",
        1.0,
-       null,
+       1.0,
        null,
        null
       ],
@@ -78396,7 +78617,7 @@
        "EDOMEX",
        "REM1684",
        13.0,
-       null,
+       13.0,
        null,
        null
       ],
@@ -78404,7 +78625,7 @@
        "EDOMEX",
        "REM2623",
        2.0,
-       null,
+       2.0,
        null,
        null
       ],
@@ -78412,7 +78633,7 @@
        "EDOMEX",
        "REM2626",
        3.0,
-       null,
+       3.0,
        null,
        null
       ],
@@ -78420,7 +78641,7 @@
        "EDOMEX",
        "REM2844",
        5.0,
-       null,
+       5.0,
        null,
        null
       ],
@@ -78428,7 +78649,7 @@
        "EDOMEX",
        "REM3529",
        2.0,
-       null,
+       2.0,
        null,
        null
       ],
@@ -78436,7 +78657,7 @@
        "EDOMEX",
        "REM395",
        2.0,
-       null,
+       2.0,
        null,
        null
       ],
@@ -78444,7 +78665,7 @@
        "EDOMEX",
        "REM910",
        5.0,
-       null,
+       5.0,
        null,
        null
       ]
@@ -299910,21 +300131,35 @@
    "marca": "ALESSIA/REFACOM",
    "tipo": "facturado sin llegar después de 5 días hábiles",
    "nivel": "alta",
-   "detalle": "19-dic 19:15: igual, sin llegada ni fecha. | 19-dic 17:20: igual, sin llegada ni fecha. | 19-dic 15:20: igual, sin llegada ni fecha. | 19-dic 13:20: igual, sin llegada ni fecha. | 19-dic 11:17: igual, sin llegada ni fecha. | 19-dic 09:15: sin llegada ni fecha nueva. | 18-dic 15:20: REFACOM ya mandó guías (GLZ03308186 a Cuernavaca, enviado 18-dic; GLZ03311942, enviado 17-dic, bodega no dicha; probable 61, sin confirmar); falta que lleguen. ALESSIA sin cambio. | ALESSIA facturas del 10-dic: 302041 (EM G-XG, $1,537,058.79) y 302131 (CVC, $1,066,656.24); 302603 (EM P-M, 11-dic, $429,852.47) cumple 5 días hábiles hoy. Eliezer dijo 16-dic que verificaba las entregas y no ha dado fecha; se le volvió a preguntar 17-dic 08:00 y 09:47 por las de diciembre del 62. REFACOM: facturas del 10 al 12-dic (CVC $230,534.37, EM $108,637.32), pagadas 15-dic, sin aviso de envío ni llegada. Revisado en los grupos de llegadas y en la página 18-dic 09:15."
+   "detalle": "21-dic 09:16: igual, sin llegada ni fecha. | 19-dic 19:15: igual, sin llegada ni fecha. | 19-dic 17:20: igual, sin llegada ni fecha. | 19-dic 15:20: igual, sin llegada ni fecha. | 19-dic 13:20: igual, sin llegada ni fecha. | 19-dic 11:17: igual, sin llegada ni fecha. | 19-dic 09:15: sin llegada ni fecha nueva. | 18-dic 15:20: REFACOM ya mandó guías (GLZ03308186 a Cuernavaca, enviado 18-dic; GLZ03311942, enviado 17-dic, bodega no dicha; probable 61, sin confirmar); falta que lleguen. ALESSIA sin cambio. | ALESSIA facturas del 10-dic: 302041 (EM G-XG, $1,537,058.79) y 302131 (CVC, $1,066,656.24); 302603 (EM P-M, 11-dic, $429,852.47) cumple 5 días hábiles hoy. Eliezer dijo 16-dic que verificaba las entregas y no ha dado fecha; se le volvió a preguntar 17-dic 08:00 y 09:47 por las de diciembre del 62. REFACOM: facturas del 10 al 12-dic (CVC $230,534.37, EM $108,637.32), pagadas 15-dic, sin aviso de envío ni llegada. Revisado en los grupos de llegadas y en la página 18-dic 09:15."
   },
   {
    "pedido": "62",
    "marca": "TMMP",
-   "tipo": "sin cotizar después de 2 días hábiles",
+   "tipo": "cotizaciones por confirmar (para Angel)",
    "nivel": "alta",
-   "detalle": "CVC y EDOMEX mandados 16-dic 08:00, sin cotización ni respuesta. Pedida otra vez en el grupo 18-dic 09:18. Víctor contestó 09:24: \"en un momento las envío\". A las 11:15 no habían llegado. 18-dic 13:15: siguen sin llegar. 18-dic 15:15: igual. 18-dic 17:20: igual. 18-dic 19:15: igual. 19-dic 09:15: siguen sin llegar (no se repitió la petición: se hizo ayer y Víctor dijo que las mandaba). 19-dic 11:17: igual. 19-dic 13:20: igual. 19-dic 15:20: igual. 19-dic 17:20: igual. 19-dic 19:15: igual."
+   "detalle": "21-dic 09:16: 3731350 CVC $18,915.75 y 3731351 EDOMEX $7,746.04 (total $26,661.79) cuadran en códigos y piezas (falta REM1853 1 pz). No se confirmaron porque: Angel tiene abierta la pregunta #47 de aprobar/pagar, los precios quedan fuera del ±2% (más baratos que la lista 9-dic), el documento no trae domicilio de entrega y Víctor no ha contestado la fecha de entrega del 61 que se le preguntó 16-dic. Recomendación: aprobarlas. Se le mandó acuse a Víctor."
+  },
+  {
+   "pedido": "62",
+   "marca": "TMMP",
+   "tipo": "documento no está en la página",
+   "nivel": "media",
+   "detalle": "Cotizaciones 3731350 (CVC, 41 códigos/285 pz) y 3731351 (EDOMEX, 7 códigos/32 pz), sin confirmar. Nota PARA CHAT ENVIOS 21-dic 09:16."
+  },
+  {
+   "pedido": "60/61/62",
+   "marca": "TMMP",
+   "tipo": "candidato a Descontinuados (3 pedidos sin surtir)",
+   "nivel": "media",
+   "detalle": "REM1853 (CUERNAVACA, 1 pz por pedido) no se cotizó en el 60, 61 ni 62."
   },
   {
    "pedido": "62",
    "marca": "KINGMOTO",
    "tipo": "sin cotizar después de 2 días hábiles",
    "nivel": "alta",
-   "detalle": "19-dic 19:15: igual (#75 abierto, sin respuesta de Angel). | 19-dic 17:20: igual (#75 abierto, sin respuesta de Angel). | 19-dic 15:20: igual (#75 abierto, sin respuesta de Angel). | 19-dic 13:20: sin respuesta de Angel (#75) ni mensaje nuevo de Sofía Liu. | 19-dic 09:54 Sofía Liu contestó: \"del Grande les habia comentado que no tengo el producto y de otro solo 2 prudcutos mandaran su uber el dia de hoy?\". No dice cuáles 2 códigos ni manda cotización (pedimos 20 códigos en EM P-M). La sesión WhatsApp le avisó a Angel (#75); sin respuesta suya a las 11:17. No se contestó al proveedor: si se manda Uber hoy lo decide Angel. | EM P-M mandado 16-dic 08:01; nuestra cuenta volvió a pedir la cotización 17-dic 08:00 y Sofía Liu no contestó esa parte. No se repitió hoy porque se pidió ayer. KINGMOTO cierra del 24 al 27-dic y del 31-dic al 3-ene. 18-dic 11:20: sin mensajes nuevos de Sofía Liu; la tabla de Izcalli que mandó 17-dic 16:55 (30848, 30847, 30638, 30637) son pedidos 60 y 61, no el 62. 18-dic 13:15: igual. 18-dic 15:15: igual. 18-dic 17:20: igual. 18-dic 19:15: igual. 19-dic 09:17: pedida otra vez en el grupo (EM P-M, para hoy); sin respuesta todavía."
+   "detalle": "21-dic 09:16: igual; Sofía Liu sin mensajes nuevos desde 19-dic 09:54 y #75 (Uber) sin respuesta de Angel. KINGMOTO cierra 24 al 27-dic. | 19-dic 19:15: igual (#75 abierto, sin respuesta de Angel). | 19-dic 17:20: igual (#75 abierto, sin respuesta de Angel). | 19-dic 15:20: igual (#75 abierto, sin respuesta de Angel). | 19-dic 13:20: sin respuesta de Angel (#75) ni mensaje nuevo de Sofía Liu. | 19-dic 09:54 Sofía Liu contestó: \"del Grande les habia comentado que no tengo el producto y de otro solo 2 prudcutos mandaran su uber el dia de hoy?\". No dice cuáles 2 códigos ni manda cotización (pedimos 20 códigos en EM P-M). La sesión WhatsApp le avisó a Angel (#75); sin respuesta suya a las 11:17. No se contestó al proveedor: si se manda Uber hoy lo decide Angel. | EM P-M mandado 16-dic 08:01; nuestra cuenta volvió a pedir la cotización 17-dic 08:00 y Sofía Liu no contestó esa parte. No se repitió hoy porque se pidió ayer. KINGMOTO cierra del 24 al 27-dic y del 31-dic al 3-ene. 18-dic 11:20: sin mensajes nuevos de Sofía Liu; la tabla de Izcalli que mandó 17-dic 16:55 (30848, 30847, 30638, 30637) son pedidos 60 y 61, no el 62. 18-dic 13:15: igual. 18-dic 15:15: igual. 18-dic 17:20: igual. 18-dic 19:15: igual. 19-dic 09:17: pedida otra vez en el grupo (EM P-M, para hoy); sin respuesta todavía."
   },
   {
    "pedido": "62",
@@ -300313,21 +300548,22 @@
   }
  ],
  "ultima_corrida": {
-  "fecha": "2026-12-19T19:15",
-  "resultado": "completa (sin documentos nuevos; nada confirmado; ningún mensaje a proveedores)",
+  "fecha": "2026-12-21T09:16",
+  "resultado": "completa (2 documentos nuevos: cotizaciones TMMP del 62; nada confirmado; 1 acuse mandado)",
   "revisado": [
-   "WhatsApp MCP desde 19-dic 17:15: ningún grupo de proveedor ni de llegadas con mensajes nuevos.",
-   "Gmail (conector) desde 19-dic 14:15: nada de proveedores.",
+   "WhatsApp MCP desde 19-dic 19:15: solo TMMP con mensajes nuevos (21-dic 08:10-08:11); los demás grupos de proveedor y los de llegadas, sin novedad.",
+   "Gmail (conector) desde 19-dic: nada nuevo de proveedores.",
    "Portal ALESSIA: no se revisó (el navegador de la app está cerrado; no hay sesión abierta a la vista).",
-   "Página: sin cambios en production desde la corrida anterior."
+   "Página: sin cambios en el panel de envíos desde la corrida anterior (solo impulsar y rgp)."
   ],
   "hecho": [
-   "Solo se actualizaron las alertas abiertas.",
-   "Fuera de horario (9:00 a 19:00): no se escribió a proveedores."
+   "TMMP 3731350 y 3731351 leídas código por código y cotejadas; originales en C:\\FXMOTO\\muestras\\facturas\\TMMP\\.",
+   "Acuse a Víctor en PEDIDOS TMMP 21-dic 09:16 (sin confirmar).",
+   "Nota PARA CHAT ENVIOS en la bitácora."
   ],
   "no_hecho": [
-   "KINGMOTO: Angel no ha contestado lo del Uber de hoy (#75 abierto).",
-   "TMMP (62) sin cotizar: pedida 18-dic, Víctor dijo que las mandaba; toca volver a pedirla el lunes 21-dic.",
+   "TMMP 62 sin confirmar: para Angel (#47).",
+   "KINGMOTO: Angel no ha contestado lo del Uber (#75).",
    "SAYTO 292037/292039/292042 sin confirmar: piezas de más; para Angel.",
    "ALESSIA 302041, 302131 y 302603 (61) sin fecha de entrega."
   ]
