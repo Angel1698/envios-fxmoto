@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T09:17",
+ "actualizado": "2026-12-22T11:15",
  "reglas": "Ver SEGUIMIENTO.md",
  "pedidos": {
   "62": {
@@ -300879,7 +300879,7 @@
    "marca": "ALESSIA",
    "tipo": "llegada parcial; falta el resto",
    "nivel": "alta",
-   "detalle": "22-dic 09:17: sin aviso de llegada todavía de las 546 cajas de 302041 (esperadas hoy 9-10 en Izcalli). Eliezer 09:15: la lista de empaque del pedido 270664 (factura 302131, CVC) va en la caja 20 del almacén 100. | 21-dic 15:14: 302041 (EM G-XG, $1,537,058.79): la bodega dice que son 654 bultos y llegaron 108 (19 cajas + 89 atados de llantas); faltan 546. Eliezer 14:20: llegan mañana 22-dic de 9 a 10 y ya pidió la lista de empaque. 302603 completa (108 cajas). 302131 (CVC, 234 cajas): escaneo en curso y 2 cajas sin etiqueta."
+   "detalle": "22-dic 11:15: sigue sin aviso de llegada en los grupos de recibo de las 546 cajas de 302041 (esperadas 9-10 en Izcalli); 302041 sigue fuera de la página. | 22-dic 09:17: sin aviso de llegada todavía de las 546 cajas de 302041 (esperadas hoy 9-10 en Izcalli). Eliezer 09:15: la lista de empaque del pedido 270664 (factura 302131, CVC) va en la caja 20 del almacén 100. | 21-dic 15:14: 302041 (EM G-XG, $1,537,058.79): la bodega dice que son 654 bultos y llegaron 108 (19 cajas + 89 atados de llantas); faltan 546. Eliezer 14:20: llegan mañana 22-dic de 9 a 10 y ya pidió la lista de empaque. 302603 completa (108 cajas). 302131 (CVC, 234 cajas): escaneo en curso y 2 cajas sin etiqueta."
   },
   {
    "pedido": "62",
@@ -300914,7 +300914,7 @@
    "marca": "KINGMOTO",
    "tipo": "sin cotizar después de 2 días hábiles",
    "nivel": "alta",
-   "detalle": "21-dic 17:13: Angel pagó en el grupo 15:57 $39,583.33 (cotizaciones CVC 30846/30942 menos saldo a favor, e Izcalli 30848, 30847, 30638 y 30637; transferencia Banco Azteca 15:58 a Motozone) y pidió factura de diciembre; Sofía Liu 16:04-16:10 dice que las facturas se piden al número de facturación (mandó datos) y que no facturan fuera del mes de pago (para Angel). 16:43 mandó catálogo Diciembre III #4 (lista de precios, no es documento del pedido). El 62 sigue sin cotización y #75 (Uber) sin respuesta. | 21-dic 15:14: igual, #75 y #70 sin respuesta de Angel. | 21-dic 13:13: igual, #75 sin respuesta. Sofía Liu 11:26 solo recordó las notas por pagar antes del cierre de mes (Angel, #70). | 21-dic 11:17: igual, sin novedad. | 21-dic 09:16: igual; Sofía Liu sin mensajes nuevos desde 19-dic 09:54 y #75 (Uber) sin respuesta de Angel. KINGMOTO cierra 24 al 27-dic. | 19-dic 19:15: igual (#75 abierto, sin respuesta de Angel). | 19-dic 17:20: igual (#75 abierto, sin respuesta de Angel). | 19-dic 15:20: igual (#75 abierto, sin respuesta de Angel). | 19-dic 13:20: sin respuesta de Angel (#75) ni mensaje nuevo de Sofía Liu. | 19-dic 09:54 Sofía Liu contestó: \"del Grande les habia comentado que no tengo el producto y de otro solo 2 prudcutos mandaran su uber el dia de hoy?\". No dice cuáles 2 códigos ni manda cotización (pedimos 20 códigos en EM P-M). La sesión WhatsApp le avisó a Angel (#75); sin respuesta suya a las 11:17. No se contestó al proveedor: si se manda Uber hoy lo decide Angel. | EM P-M mandado 16-dic 08:01; nuestra cuenta volvió a pedir la cotización 17-dic 08:00 y Sofía Liu no contestó esa parte. No se repitió hoy porque se pidió ayer. KINGMOTO cierra del 24 al 27-dic y del 31-dic al 3-ene. 18-dic 11:20: sin mensajes nuevos de Sofía Liu; la tabla de Izcalli que mandó 17-dic 16:55 (30848, 30847, 30638, 30637) son pedidos 60 y 61, no el 62. 18-dic 13:15: igual. 18-dic 15:15: igual. 18-dic 17:20: igual. 18-dic 19:15: igual. 19-dic 09:17: pedida otra vez en el grupo (EM P-M, para hoy); sin respuesta todavía."
+   "detalle": "22-dic 11:15: el 62 sigue sin cotización (ningún mensaje de Sofía Liu desde 21-dic 16:43). Yuri abrió el grupo \"Facturacion Fxmoto de KingMoto\" (120363433732113176@g.us, 10:46-11:00): mandó desglose del pago $39,583.33, cotizaciones 30846, 30942, 30848, 30847, 30638, 30637 y el comprobante; Facturas KingMoto hará una factura por cada pago ($35,929 y $39,583). Facturas todavía no llegan. #75 sigue para Angel. | 21-dic 17:13: Angel pagó en el grupo 15:57 $39,583.33 (cotizaciones CVC 30846/30942 menos saldo a favor, e Izcalli 30848, 30847, 30638 y 30637; transferencia Banco Azteca 15:58 a Motozone) y pidió factura de diciembre; Sofía Liu 16:04-16:10 dice que las facturas se piden al número de facturación (mandó datos) y que no facturan fuera del mes de pago (para Angel). 16:43 mandó catálogo Diciembre III #4 (lista de precios, no es documento del pedido). El 62 sigue sin cotización y #75 (Uber) sin respuesta. | 21-dic 15:14: igual, #75 y #70 sin respuesta de Angel. | 21-dic 13:13: igual, #75 sin respuesta. Sofía Liu 11:26 solo recordó las notas por pagar antes del cierre de mes (Angel, #70). | 21-dic 11:17: igual, sin novedad. | 21-dic 09:16: igual; Sofía Liu sin mensajes nuevos desde 19-dic 09:54 y #75 (Uber) sin respuesta de Angel. KINGMOTO cierra 24 al 27-dic. | 19-dic 19:15: igual (#75 abierto, sin respuesta de Angel). | 19-dic 17:20: igual (#75 abierto, sin respuesta de Angel). | 19-dic 15:20: igual (#75 abierto, sin respuesta de Angel). | 19-dic 13:20: sin respuesta de Angel (#75) ni mensaje nuevo de Sofía Liu. | 19-dic 09:54 Sofía Liu contestó: \"del Grande les habia comentado que no tengo el producto y de otro solo 2 prudcutos mandaran su uber el dia de hoy?\". No dice cuáles 2 códigos ni manda cotización (pedimos 20 códigos en EM P-M). La sesión WhatsApp le avisó a Angel (#75); sin respuesta suya a las 11:17. No se contestó al proveedor: si se manda Uber hoy lo decide Angel. | EM P-M mandado 16-dic 08:01; nuestra cuenta volvió a pedir la cotización 17-dic 08:00 y Sofía Liu no contestó esa parte. No se repitió hoy porque se pidió ayer. KINGMOTO cierra del 24 al 27-dic y del 31-dic al 3-ene. 18-dic 11:20: sin mensajes nuevos de Sofía Liu; la tabla de Izcalli que mandó 17-dic 16:55 (30848, 30847, 30638, 30637) son pedidos 60 y 61, no el 62. 18-dic 13:15: igual. 18-dic 15:15: igual. 18-dic 17:20: igual. 18-dic 19:15: igual. 19-dic 09:17: pedida otra vez en el grupo (EM P-M, para hoy); sin respuesta todavía."
   },
   {
    "pedido": "62",
@@ -301292,7 +301292,7 @@
    "marca": "REFACOM",
    "tipo": "notas de cargo de flete",
    "nivel": "media",
-   "detalle": "19-dic 09:18 (Gmail cfdi@mail.facturadigital.com.mx): notas de cargo 117972 ($7,982.51, UUID cfe9dddf-fa4b-42fc-a254-f9bb40ea087e) y 117973 ($8,166.71, UUID 83ea5ad3-f15c-4419-997b-2a0a51d859ac), concepto \"COORDINACION DE ENTREGA DE MERCANCIA\", total $16,149.22. Son los mismos importes que Lupita sumó como \"envío anterior\" el 18-dic 17:26: $7,982.51 al cliente 8544 (Cuernavaca) y $8,166.71 al cliente 11174 (Edo. Méx.), dentro de los depósitos que Angel hizo ese día ($201,471.69 y $48,736.25). Los CFDI no dicen pedido ni guía (probable flete de las guías GLZ03308186 y GLZ03311942, sin confirmar). No es mercancía: no va a la página. XML en C:\\FXMOTO\\muestras\\facturas\\REFACOM\\. Solo para contabilidad."
+   "detalle": "22-dic 11:15: nota de cargo nueva 117990 (Gmail cfdi@mail.facturadigital.com.mx 22-dic 09:23; CFDI 08:34, UUID 74d986ce-bd59-4ad9-983e-e9ea9a35789e, PPD), mismo concepto \"COORDINACION DE ENTREGA DE MERCANCIA\", subtotal $3,068.88, total $3,559.90. No dice pedido, cliente ni guía (la dirección del receptor es la fiscal de Revolución 85); probable flete del pedido 62 (guía GLZ03314817 EM o la de CVC pendiente), sin confirmar. No es mercancía: no va a la página. Originales: C:\\FXMOTO\\muestras\\facturas\\REFACOM\\NC_CARGO_117990_REFACOM_22dic.pdf y .xml. Notas de cargo acumuladas 61/62: $19,709.12 (117972 + 117973 + 117990). Solo para contabilidad. | 19-dic 09:18 (Gmail cfdi@mail.facturadigital.com.mx): notas de cargo 117972 ($7,982.51, UUID cfe9dddf-fa4b-42fc-a254-f9bb40ea087e) y 117973 ($8,166.71, UUID 83ea5ad3-f15c-4419-997b-2a0a51d859ac), concepto \"COORDINACION DE ENTREGA DE MERCANCIA\", total $16,149.22. Son los mismos importes que Lupita sumó como \"envío anterior\" el 18-dic 17:26: $7,982.51 al cliente 8544 (Cuernavaca) y $8,166.71 al cliente 11174 (Edo. Méx.), dentro de los depósitos que Angel hizo ese día ($201,471.69 y $48,736.25). Los CFDI no dicen pedido ni guía (probable flete de las guías GLZ03308186 y GLZ03311942, sin confirmar). No es mercancía: no va a la página. XML en C:\\FXMOTO\\muestras\\facturas\\REFACOM\\. Solo para contabilidad."
   },
   {
    "pedido": "62",
@@ -301303,17 +301303,16 @@
   }
  ],
  "ultima_corrida": {
-  "fecha": "2026-12-22T09:17",
-  "resultado": "completa (sin cotizaciones ni facturas nuevas; SAYTO 62 en camino con guías; nada confirmado; ningún mensaje a proveedores)",
+  "fecha": "2026-12-22T11:15",
+  "resultado": "completa (1 documento nuevo: nota de cargo REFACOM 117990; nada confirmado; ningún mensaje a proveedores)",
   "revisado": [
-   "WhatsApp MCP: grupos de proveedor y de llegadas desde 21-dic 19:13 hasta 22-dic 09:15. Nuevo de proveedor: ALESSIA Eliezer 09:15 (lista de empaque del pedido 270664 en caja 20 del almacén 100). Llegadas: sin mensajes nuevos de Edo. Méx. ni Cuernavaca (MXCD05 09:10 solo pregunta de numeración del 332).",
-   "Gmail (conector) desde 21-dic 17:13: SAYTO \"Datos de Envío\" 309635/309643/309678 (21-dic 21:03, Tresguerras). Nada más de proveedores.",
-   "Página: commits desde 19:15 solo de reparto (332-337) e Impulsar; siguen fuera 302041, SAYTO 309635/309643/309678, REFACOM 170680/170788 y demás del 62, TMMP, ITALIKA 2601466, MAZ G-163941 y presupuestos 62, MRM 456305/456408.",
+   "WhatsApp MCP: grupos PEDIDOS y de llegadas desde 22-dic 09:15 hasta 11:13. Sin mensajes nuevos de proveedores en sus grupos (ALESSIA 09:15 ya visto). Nuevo grupo \"Facturacion Fxmoto de KingMoto\" de Yuri (facturas del pago $39,583.33; no hay documentos del proveedor todavía). Sin avisos de llegada de 302041 ni de SAYTO 62.",
+   "Gmail (conector) desde 22-dic 09:15: REFACOM nota de cargo 117990 (09:23). Nada más de proveedores.",
+   "Página: commits 09:17-10:42 solo de etiquetas/reparto 272 y RES-029; siguen fuera 302041, SAYTO 309635/309643/309678, REFACOM 170680/170788 y demás del 62, TMMP 3731350/3731351, ITALIKA 2601466, MAZ G-163941, MRM 456305/456408.",
    "Portal ALESSIA: no se revisó."
   ],
   "hecho": [
-   "SAYTO 62: facturas marcadas en camino con guía; PDFs de datos de envío guardados en C:\\FXMOTO\\muestras\\facturas\\SAYTO\\GUIA_SAYTO_3096xx_*_p62.pdf.",
-   "Nota PARA CHAT ENVIOS 22-dic 09:17 (guías SAYTO 62)."
+   "REFACOM 117990 leída (XML/PDF) y guardada en C:\\FXMOTO\\muestras\\facturas\\REFACOM\\NC_CARGO_117990_REFACOM_22dic.*; anotada en la alerta de notas de cargo (no es mercancía, no va a la página ni a la bitácora)."
   ],
   "no_hecho": [
    "TMMP 62 sin confirmar: para Angel (#47).",
