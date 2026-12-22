@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T11:15",
+ "actualizado": "2026-12-22T13:15",
  "reglas": "Ver SEGUIMIENTO.md",
  "pedidos": {
   "62": {
@@ -66112,7 +66112,7 @@
        "fecha": "2026-12-16",
        "subtotal": 28372.38,
        "total": 32912.0,
-       "estado": "llegó 17 dic 2026, 14:58; en la página C-KINGMOTO-30942 (alta 17-dic 20:30); MZ-2600 llegaron 10 en dorado, MZ-1148 1 verde + 1 rojo | llegó a Cuernavaca 17-dic (Yuri la registró 15:02 con el monto viejo $33,787, 43 claves/431 pz; falta autorizar); corregida 17-dic 14:42 a $32,912.00; sin factura; no está en la página. Antes: confirmada por Angel 17-dic 08:00 (entrega 17-dic). Colores aclarados por Sofía Liu 09:36-09:38: MZ-2600 \"es lo mismo dorado que amarillo\"; MZ-1298 \"no hay rojo\", fue error al corregir colores, la cantidad (13) es correcta; \"se va a revisar\". Revisar colores al llegar.",
+       "estado": "llegó 17 dic 2026, 14:58; en la página C-KINGMOTO-30942 (alta 17-dic 20:30); MZ-2600 llegaron 10 en dorado, MZ-1148 1 verde + 1 rojo | llegó a Cuernavaca 17-dic (Yuri la registró 15:02 con el monto viejo $33,787, 43 claves/431 pz; falta autorizar); corregida 17-dic 14:42 a $32,912.00; sin factura; no está en la página. Antes: confirmada por Angel 17-dic 08:00 (entrega 17-dic). Colores aclarados por Sofía Liu 09:36-09:38: MZ-2600 \"es lo mismo dorado que amarillo\"; MZ-1298 \"no hay rojo\", fue error al corregir colores, la cantidad (13) es correcta; \"se va a revisar\". Revisar colores al llegar. | 22-dic 13:15: facturada en MC-5785/MC-5786 (facturas por pago que juntan las 6 cotizaciones 30846/30942/30847/30848/30637/30638; piezas por código no cuadran 1 a 1); falta ligarla en la página (nota PARA CHAT ENVIOS).",
        "fuente": "WhatsApp PEDIDOS RACING - KINGMOTO, Sofía Liu 16-dic 17:12 | corregida: WhatsApp Sofía Liu 17-dic 14:42 (Cotización_30942 Cuerna 2.pdf)",
        "original": "C:\\FXMOTO\\muestras\\facturas\\KINGMOTO\\COTIZACION_KINGMOTO_30942_CUERNAVACA_p62_corregida.pdf",
        "en_pagina": true,
@@ -108806,7 +108806,7 @@
        "fecha": "2026-12-09",
        "subtotal": 28699.85,
        "total": 33023.0,
-       "estado": "llegó 17 dic 2026, 14:44; en la página C-KINGMOTO-30846 (alta 17-dic 20:30); faltan en la página los 3 MZ-1298 porque la cotización no dice el color (se quedan en bodega) | llegó a Cuernavaca 17-dic (Yuri la registró y autorizó en la plataforma 14:47, con el monto viejo $42,353); corregida 17-dic 14:42 a $33,023.00; sin factura; no está en la página. Antes: confirmada por Angel en el grupo 17-dic 08:00 (entrega anunciada 17-dic); antes: recibida (sin confirmar: alertas KINGMOTO abiertas y no pasa el cotejo; para Angel #42) | 16-dic 17:12 reenviada; entrega anunciada 17-dic.",
+       "estado": "llegó 17 dic 2026, 14:44; en la página C-KINGMOTO-30846 (alta 17-dic 20:30); faltan en la página los 3 MZ-1298 porque la cotización no dice el color (se quedan en bodega) | llegó a Cuernavaca 17-dic (Yuri la registró y autorizó en la plataforma 14:47, con el monto viejo $42,353); corregida 17-dic 14:42 a $33,023.00; sin factura; no está en la página. Antes: confirmada por Angel en el grupo 17-dic 08:00 (entrega anunciada 17-dic); antes: recibida (sin confirmar: alertas KINGMOTO abiertas y no pasa el cotejo; para Angel #42) | 16-dic 17:12 reenviada; entrega anunciada 17-dic. | 22-dic 13:15: facturada en MC-5785/MC-5786 (facturas por pago que juntan las 6 cotizaciones 30846/30942/30847/30848/30637/30638; piezas por código no cuadran 1 a 1); falta ligarla en la página (nota PARA CHAT ENVIOS).",
        "fuente": "WhatsApp PEDIDOS RACING - KINGMOTO, Sofía Liu 14-dic 12:19-12:21 (fechada 9-dic) | corregida: WhatsApp Sofía Liu 17-dic 14:42 (Cotización_30846 cuerna 1.pdf)",
        "original": "C:\\FXMOTO\\muestras\\facturas\\KINGMOTO\\COTIZACION_KINGMOTO_30846_CUERNAVACA_p61_corregida.pdf",
        "en_pagina": true,
@@ -109034,7 +109034,7 @@
        "fecha": "2026-12-09",
        "subtotal": 237.07,
        "total": 275.0,
-       "estado": "recibida (sin confirmar: alertas KINGMOTO abiertas y no pasa el cotejo; para Angel #42) | 15-dic: llegó a Izcalli (recibo EM lo registró en la plataforma 18:42-19:10; Pablo registró por error dos llegadas como Marfery y pidió corregir). No está en la página (DATA 19:15). Sin factura (KINGMOTO factura después). | 16-dic 22:15: dada de alta en la página (commit 067abda8, E-KINGMOTO-30847).",
+       "estado": "recibida (sin confirmar: alertas KINGMOTO abiertas y no pasa el cotejo; para Angel #42) | 15-dic: llegó a Izcalli (recibo EM lo registró en la plataforma 18:42-19:10; Pablo registró por error dos llegadas como Marfery y pidió corregir). No está en la página (DATA 19:15). Sin factura (KINGMOTO factura después). | 16-dic 22:15: dada de alta en la página (commit 067abda8, E-KINGMOTO-30847). | 22-dic 13:15: facturada en MC-5785/MC-5786 (facturas por pago que juntan las 6 cotizaciones 30846/30942/30847/30848/30637/30638; piezas por código no cuadran 1 a 1); falta ligarla en la página (nota PARA CHAT ENVIOS).",
        "fuente": "WhatsApp PEDIDOS RACING - KINGMOTO, Sofía Liu 14-dic 12:19-12:21 (fechada 9-dic)",
        "original": "C:\\FXMOTO\\muestras\\facturas\\KINGMOTO\\COTIZACION_KINGMOTO_30847_EDOMEX_GXG_p61.pdf",
        "en_pagina": true,
@@ -109054,7 +109054,7 @@
        "fecha": "2026-12-09",
        "subtotal": 5331.9,
        "total": 6185.0,
-       "estado": "recibida (sin confirmar: alertas KINGMOTO abiertas y no pasa el cotejo; para Angel #42) | 15-dic: llegó a Izcalli (recibo EM lo registró en la plataforma 18:42-19:10; Pablo registró por error dos llegadas como Marfery y pidió corregir). No está en la página (DATA 19:15). Sin factura (KINGMOTO factura después). | 16-dic 22:15: dada de alta en la página (commit 067abda8, E-KINGMOTO-30848).",
+       "estado": "recibida (sin confirmar: alertas KINGMOTO abiertas y no pasa el cotejo; para Angel #42) | 15-dic: llegó a Izcalli (recibo EM lo registró en la plataforma 18:42-19:10; Pablo registró por error dos llegadas como Marfery y pidió corregir). No está en la página (DATA 19:15). Sin factura (KINGMOTO factura después). | 16-dic 22:15: dada de alta en la página (commit 067abda8, E-KINGMOTO-30848). | 22-dic 13:15: facturada en MC-5785/MC-5786 (facturas por pago que juntan las 6 cotizaciones 30846/30942/30847/30848/30637/30638; piezas por código no cuadran 1 a 1); falta ligarla en la página (nota PARA CHAT ENVIOS).",
        "fuente": "WhatsApp PEDIDOS RACING - KINGMOTO, Sofía Liu 14-dic 12:19-12:21 (fechada 9-dic)",
        "original": "C:\\FXMOTO\\muestras\\facturas\\KINGMOTO\\COTIZACION_KINGMOTO_30848_EDOMEX_PM_p61.pdf",
        "en_pagina": true,
@@ -151022,7 +151022,7 @@
        "fecha": "2026-11-26",
        "total": 546.0,
        "subtotal": 470.69,
-       "estado": "confirmada | 15-dic: llegó a Izcalli (recibo EM lo registró en la plataforma 18:42-19:10; Pablo registró por error dos llegadas como Marfery y pidió corregir). No está en la página (DATA 19:15). Sin factura (KINGMOTO factura después). | 16-dic 22:10: dada de alta en la página como E-KINGMOTO-30637 (llegó 15-dic; en 30638 la bodega reportó MZ-499 3 azules y 1 negra).",
+       "estado": "confirmada | 15-dic: llegó a Izcalli (recibo EM lo registró en la plataforma 18:42-19:10; Pablo registró por error dos llegadas como Marfery y pidió corregir). No está en la página (DATA 19:15). Sin factura (KINGMOTO factura después). | 16-dic 22:10: dada de alta en la página como E-KINGMOTO-30637 (llegó 15-dic; en 30638 la bodega reportó MZ-499 3 azules y 1 negra). | 22-dic 13:15: facturada en MC-5785/MC-5786 (facturas por pago que juntan las 6 cotizaciones 30846/30942/30847/30848/30637/30638; piezas por código no cuadran 1 a 1); falta ligarla en la página (nota PARA CHAT ENVIOS).",
        "fuente": "WhatsApp PEDIDOS RACING - KINGMOTO, Sofía Liu 30-nov 09:47 (documentos fechados 26-nov) · archivo C:\\FXMOTO\\whatsapp-mcp\\media\\2026-11-30\\120363405261065483@g.us\\Cotización_30637_Racing_Edo_Gde_3EB0656CEC597102644ABD.pdf",
        "original": "C:\\FXMOTO\\muestras\\facturas\\KINGMOTO\\COTIZACION_KINGMOTO_30637_EDOMEX_GXG_p60.pdf",
        "en_pagina": true,
@@ -151042,7 +151042,7 @@
        "fecha": "2026-11-26",
        "total": 2572.0,
        "subtotal": 2217.23,
-       "estado": "confirmada | 15-dic: llegó a Izcalli (recibo EM lo registró en la plataforma 18:42-19:10; Pablo registró por error dos llegadas como Marfery y pidió corregir). No está en la página (DATA 19:15). Sin factura (KINGMOTO factura después). | 16-dic 22:10: dada de alta en la página como E-KINGMOTO-30638 (llegó 15-dic; en 30638 la bodega reportó MZ-499 3 azules y 1 negra).",
+       "estado": "confirmada | 15-dic: llegó a Izcalli (recibo EM lo registró en la plataforma 18:42-19:10; Pablo registró por error dos llegadas como Marfery y pidió corregir). No está en la página (DATA 19:15). Sin factura (KINGMOTO factura después). | 16-dic 22:10: dada de alta en la página como E-KINGMOTO-30638 (llegó 15-dic; en 30638 la bodega reportó MZ-499 3 azules y 1 negra). | 22-dic 13:15: facturada en MC-5785/MC-5786 (facturas por pago que juntan las 6 cotizaciones 30846/30942/30847/30848/30637/30638; piezas por código no cuadran 1 a 1); falta ligarla en la página (nota PARA CHAT ENVIOS).",
        "fuente": "WhatsApp PEDIDOS RACING - KINGMOTO, Sofía Liu 30-nov 09:47 (documentos fechados 26-nov) · archivo C:\\FXMOTO\\whatsapp-mcp\\media\\2026-11-30\\120363405261065483@g.us\\Cotización_30638_Racing_Edo_Mex_Med_3EB08DFAB8C4A99BDDF58F.pdf",
        "original": "C:\\FXMOTO\\muestras\\facturas\\KINGMOTO\\COTIZACION_KINGMOTO_30638_EDOMEX_PM_p60.pdf",
        "en_pagina": true,
@@ -300879,7 +300879,7 @@
    "marca": "ALESSIA",
    "tipo": "llegada parcial; falta el resto",
    "nivel": "alta",
-   "detalle": "22-dic 11:15: sigue sin aviso de llegada en los grupos de recibo de las 546 cajas de 302041 (esperadas 9-10 en Izcalli); 302041 sigue fuera de la página. | 22-dic 09:17: sin aviso de llegada todavía de las 546 cajas de 302041 (esperadas hoy 9-10 en Izcalli). Eliezer 09:15: la lista de empaque del pedido 270664 (factura 302131, CVC) va en la caja 20 del almacén 100. | 21-dic 15:14: 302041 (EM G-XG, $1,537,058.79): la bodega dice que son 654 bultos y llegaron 108 (19 cajas + 89 atados de llantas); faltan 546. Eliezer 14:20: llegan mañana 22-dic de 9 a 10 y ya pidió la lista de empaque. 302603 completa (108 cajas). 302131 (CVC, 234 cajas): escaneo en curso y 2 cajas sin etiqueta."
+   "detalle": "22-dic 13:15: Recibo Edo. Méx. (Cuautitlán) avisó 11:54 \"Llegó el complemento de Alessia\" (2º viaje de 302041; no dice cuántas cajas). Falta confirmar que llegaron las 546 cajas completas; 302041 sigue fuera de la página. | 22-dic 11:15: sigue sin aviso de llegada en los grupos de recibo de las 546 cajas de 302041 (esperadas 9-10 en Izcalli); 302041 sigue fuera de la página. | 22-dic 09:17: sin aviso de llegada todavía de las 546 cajas de 302041 (esperadas hoy 9-10 en Izcalli). Eliezer 09:15: la lista de empaque del pedido 270664 (factura 302131, CVC) va en la caja 20 del almacén 100. | 21-dic 15:14: 302041 (EM G-XG, $1,537,058.79): la bodega dice que son 654 bultos y llegaron 108 (19 cajas + 89 atados de llantas); faltan 546. Eliezer 14:20: llegan mañana 22-dic de 9 a 10 y ya pidió la lista de empaque. 302603 completa (108 cajas). 302131 (CVC, 234 cajas): escaneo en curso y 2 cajas sin etiqueta."
   },
   {
    "pedido": "62",
@@ -300893,7 +300893,7 @@
    "marca": "SAYTO",
    "tipo": "documento no está en la página",
    "nivel": "alta",
-   "detalle": "22-dic 09:17: las 3 en camino por Tresguerras (guías INH07610988, INH07611066, INH07611583; entrega tentativa hoy 22-dic); siguen fuera de la página. Nota PARA CHAT ENVIOS 22-dic 09:17. | 21-dic 13:13: dos facturas más, sin llegar: 309643 EDOMEX PEQ-MED ($22,602.22, 21 códigos/164 pz; correo 11:18) y 309678 CUERNAVACA ($64,553.00, 123 códigos/784 pz; correo 12:20). Notas PARA CHAT ENVIOS 21-dic 13:18. | 21-dic 11:17: factura 309635 EDOMEX GRANDE-XG ($30,970.64, 21 códigos/153 pz; correo 21-dic 10:50), sin llegar. Nota PARA CHAT ENVIOS 21-dic 11:20."
+   "detalle": "22-dic 13:15: sin aviso de llegada de las 3 (Tresguerras, entrega tentativa hoy). Gonzalo 12:13 mandó estado de cuenta de 309635/309643/309678 ($118,125.87; pago es de Angel, #77). Siguen fuera de la página. | 22-dic 09:17: las 3 en camino por Tresguerras (guías INH07610988, INH07611066, INH07611583; entrega tentativa hoy 22-dic); siguen fuera de la página. Nota PARA CHAT ENVIOS 22-dic 09:17. | 21-dic 13:13: dos facturas más, sin llegar: 309643 EDOMEX PEQ-MED ($22,602.22, 21 códigos/164 pz; correo 11:18) y 309678 CUERNAVACA ($64,553.00, 123 códigos/784 pz; correo 12:20). Notas PARA CHAT ENVIOS 21-dic 13:18. | 21-dic 11:17: factura 309635 EDOMEX GRANDE-XG ($30,970.64, 21 códigos/153 pz; correo 21-dic 10:50), sin llegar. Nota PARA CHAT ENVIOS 21-dic 11:20."
   },
   {
    "pedido": "62",
@@ -300914,7 +300914,7 @@
    "marca": "KINGMOTO",
    "tipo": "sin cotizar después de 2 días hábiles",
    "nivel": "alta",
-   "detalle": "22-dic 11:15: el 62 sigue sin cotización (ningún mensaje de Sofía Liu desde 21-dic 16:43). Yuri abrió el grupo \"Facturacion Fxmoto de KingMoto\" (120363433732113176@g.us, 10:46-11:00): mandó desglose del pago $39,583.33, cotizaciones 30846, 30942, 30848, 30847, 30638, 30637 y el comprobante; Facturas KingMoto hará una factura por cada pago ($35,929 y $39,583). Facturas todavía no llegan. #75 sigue para Angel. | 21-dic 17:13: Angel pagó en el grupo 15:57 $39,583.33 (cotizaciones CVC 30846/30942 menos saldo a favor, e Izcalli 30848, 30847, 30638 y 30637; transferencia Banco Azteca 15:58 a Motozone) y pidió factura de diciembre; Sofía Liu 16:04-16:10 dice que las facturas se piden al número de facturación (mandó datos) y que no facturan fuera del mes de pago (para Angel). 16:43 mandó catálogo Diciembre III #4 (lista de precios, no es documento del pedido). El 62 sigue sin cotización y #75 (Uber) sin respuesta. | 21-dic 15:14: igual, #75 y #70 sin respuesta de Angel. | 21-dic 13:13: igual, #75 sin respuesta. Sofía Liu 11:26 solo recordó las notas por pagar antes del cierre de mes (Angel, #70). | 21-dic 11:17: igual, sin novedad. | 21-dic 09:16: igual; Sofía Liu sin mensajes nuevos desde 19-dic 09:54 y #75 (Uber) sin respuesta de Angel. KINGMOTO cierra 24 al 27-dic. | 19-dic 19:15: igual (#75 abierto, sin respuesta de Angel). | 19-dic 17:20: igual (#75 abierto, sin respuesta de Angel). | 19-dic 15:20: igual (#75 abierto, sin respuesta de Angel). | 19-dic 13:20: sin respuesta de Angel (#75) ni mensaje nuevo de Sofía Liu. | 19-dic 09:54 Sofía Liu contestó: \"del Grande les habia comentado que no tengo el producto y de otro solo 2 prudcutos mandaran su uber el dia de hoy?\". No dice cuáles 2 códigos ni manda cotización (pedimos 20 códigos en EM P-M). La sesión WhatsApp le avisó a Angel (#75); sin respuesta suya a las 11:17. No se contestó al proveedor: si se manda Uber hoy lo decide Angel. | EM P-M mandado 16-dic 08:01; nuestra cuenta volvió a pedir la cotización 17-dic 08:00 y Sofía Liu no contestó esa parte. No se repitió hoy porque se pidió ayer. KINGMOTO cierra del 24 al 27-dic y del 31-dic al 3-ene. 18-dic 11:20: sin mensajes nuevos de Sofía Liu; la tabla de Izcalli que mandó 17-dic 16:55 (30848, 30847, 30638, 30637) son pedidos 60 y 61, no el 62. 18-dic 13:15: igual. 18-dic 15:15: igual. 18-dic 17:20: igual. 18-dic 19:15: igual. 19-dic 09:17: pedida otra vez en el grupo (EM P-M, para hoy); sin respuesta todavía."
+   "detalle": "22-dic 13:15: el 62 sigue sin cotización (Sofía Liu sin mensajes desde 21-dic 16:43). Facturas KingMoto mandó 11:44 MC-5785 ($35,929.00) y MC-5786 ($39,583.33), una por pago (ver alerta de facturas por pago). #75 sigue para Angel. | 22-dic 11:15: el 62 sigue sin cotización (ningún mensaje de Sofía Liu desde 21-dic 16:43). Yuri abrió el grupo \"Facturacion Fxmoto de KingMoto\" (120363433732113176@g.us, 10:46-11:00): mandó desglose del pago $39,583.33, cotizaciones 30846, 30942, 30848, 30847, 30638, 30637 y el comprobante; Facturas KingMoto hará una factura por cada pago ($35,929 y $39,583). Facturas todavía no llegan. #75 sigue para Angel. | 21-dic 17:13: Angel pagó en el grupo 15:57 $39,583.33 (cotizaciones CVC 30846/30942 menos saldo a favor, e Izcalli 30848, 30847, 30638 y 30637; transferencia Banco Azteca 15:58 a Motozone) y pidió factura de diciembre; Sofía Liu 16:04-16:10 dice que las facturas se piden al número de facturación (mandó datos) y que no facturan fuera del mes de pago (para Angel). 16:43 mandó catálogo Diciembre III #4 (lista de precios, no es documento del pedido). El 62 sigue sin cotización y #75 (Uber) sin respuesta. | 21-dic 15:14: igual, #75 y #70 sin respuesta de Angel. | 21-dic 13:13: igual, #75 sin respuesta. Sofía Liu 11:26 solo recordó las notas por pagar antes del cierre de mes (Angel, #70). | 21-dic 11:17: igual, sin novedad. | 21-dic 09:16: igual; Sofía Liu sin mensajes nuevos desde 19-dic 09:54 y #75 (Uber) sin respuesta de Angel. KINGMOTO cierra 24 al 27-dic. | 19-dic 19:15: igual (#75 abierto, sin respuesta de Angel). | 19-dic 17:20: igual (#75 abierto, sin respuesta de Angel). | 19-dic 15:20: igual (#75 abierto, sin respuesta de Angel). | 19-dic 13:20: sin respuesta de Angel (#75) ni mensaje nuevo de Sofía Liu. | 19-dic 09:54 Sofía Liu contestó: \"del Grande les habia comentado que no tengo el producto y de otro solo 2 prudcutos mandaran su uber el dia de hoy?\". No dice cuáles 2 códigos ni manda cotización (pedimos 20 códigos en EM P-M). La sesión WhatsApp le avisó a Angel (#75); sin respuesta suya a las 11:17. No se contestó al proveedor: si se manda Uber hoy lo decide Angel. | EM P-M mandado 16-dic 08:01; nuestra cuenta volvió a pedir la cotización 17-dic 08:00 y Sofía Liu no contestó esa parte. No se repitió hoy porque se pidió ayer. KINGMOTO cierra del 24 al 27-dic y del 31-dic al 3-ene. 18-dic 11:20: sin mensajes nuevos de Sofía Liu; la tabla de Izcalli que mandó 17-dic 16:55 (30848, 30847, 30638, 30637) son pedidos 60 y 61, no el 62. 18-dic 13:15: igual. 18-dic 15:15: igual. 18-dic 17:20: igual. 18-dic 19:15: igual. 19-dic 09:17: pedida otra vez en el grupo (EM P-M, para hoy); sin respuesta todavía."
   },
   {
    "pedido": "62",
@@ -301243,7 +301243,7 @@
    "marca": "REFACOM",
    "tipo": "documento no está en la página",
    "nivel": "alta",
-   "detalle": "21-dic 19:13: EM con guía GLZ03314817 (en camino); CVC sin guía, pedida en el grupo 17:56. | 18-dic 11:20: 170788 EM P-M ($21,370.09, 23 códigos/241 pz; correo 18-dic 10:43). Nota PARA CHAT ENVIOS 18-dic. | 18-dic 09:15: 170680 CVC ($39,632.52, 32 códigos/434 pz; correo 17-dic 19:27). Nota PARA CHAT ENVIOS 18-dic. | 17-dic 19:13: 12 facturas más por Gmail (18:37-19:04), ninguna en la página ni llegada. CVC (11, $124,434.50; cliente 8544): 170570 $33,033.14, 170574 $12,286.69, 170579 $13,235.91, 170586 $11,573.69, 170587 $179.02, 170588 $20,311.12, 170631 $366.21, 170633 $1,271.40, 170640 $5,481.21, 170642 $11,040.24, 170644 $15,655.87; EM G-XG (cliente 11174): 170671 $23,801.39. Nota PARA CHAT ENVIOS 17-dic 19:13. | 17-dic 17:13: llegaron por Gmail 170355 ($25,254.63, 33 códigos/348 pz) y 170356 ($26,048.16, 34 códigos/322 pz), las dos CVC; nota PARA CHAT ENVIOS 17-dic 17:13. | Factura 170240 (CVC, 17-dic 12:32, $67.28; F04030275 1, F14020451 1) por Gmail; no está en la página. Primera factura del 62. Nota PARA CHAT ENVIOS 17-dic 13:15."
+   "detalle": "22-dic 13:15: Lupita 12:22: el pedido del cliente 8544 (CVC) salió hoy, sin número de guía todavía (ya se pidió 21-dic 17:56; no se repite). | 21-dic 19:13: EM con guía GLZ03314817 (en camino); CVC sin guía, pedida en el grupo 17:56. | 18-dic 11:20: 170788 EM P-M ($21,370.09, 23 códigos/241 pz; correo 18-dic 10:43). Nota PARA CHAT ENVIOS 18-dic. | 18-dic 09:15: 170680 CVC ($39,632.52, 32 códigos/434 pz; correo 17-dic 19:27). Nota PARA CHAT ENVIOS 18-dic. | 17-dic 19:13: 12 facturas más por Gmail (18:37-19:04), ninguna en la página ni llegada. CVC (11, $124,434.50; cliente 8544): 170570 $33,033.14, 170574 $12,286.69, 170579 $13,235.91, 170586 $11,573.69, 170587 $179.02, 170588 $20,311.12, 170631 $366.21, 170633 $1,271.40, 170640 $5,481.21, 170642 $11,040.24, 170644 $15,655.87; EM G-XG (cliente 11174): 170671 $23,801.39. Nota PARA CHAT ENVIOS 17-dic 19:13. | 17-dic 17:13: llegaron por Gmail 170355 ($25,254.63, 33 códigos/348 pz) y 170356 ($26,048.16, 34 códigos/322 pz), las dos CVC; nota PARA CHAT ENVIOS 17-dic 17:13. | Factura 170240 (CVC, 17-dic 12:32, $67.28; F04030275 1, F14020451 1) por Gmail; no está en la página. Primera factura del 62. Nota PARA CHAT ENVIOS 17-dic 13:15."
   },
   {
    "pedido": "62",
@@ -301300,24 +301300,32 @@
    "tipo": "códigos no surtidos",
    "nivel": "media",
    "detalle": "21-dic, pedido contra las 3 facturas. EDOMEX GRANDE-XG: 19 de 40 códigos incompletos (38 pz), 19 sin nada; tampoco facturados en el 61 (16): MOCN10, RNCN26, RNCN43, SACN125, SACN36, SACN56, TPCN124, TPCN125, TPCN152, TPCN154, TPCN185, TPCN206, TPCN33, TPCN35, TQCN06B, TQCN07R. EDOMEX PEQ-MED: 16 de 37 códigos incompletos (49 pz), 16 sin nada; tampoco facturados en el 61 (15): FACN52, SACN114, SACN22, TPCN11, TPCN111, TPCN120, TPCN133, TPCN188, TPCN207, TPCN235, TPCN40, TPCN48, TPCN57, TPCN97, TQCN04R. CUERNAVACA: 42 de 165 códigos incompletos (143 pz), 42 sin nada; tampoco facturados en el 61 (34): AMCN28, ANCN06, ANCN112, ANCN65, BMCN31, BOCN13, BOCN25, CDDI76, CLCN03, CLCN11, CLCN25, CVCN17, CYCN105, ENCN15, ENCN61, FICN02, FICN146, GPCN07, GPCN39, LUCN61, PECN108, PECN123, PRCN40, PTCN135, PTCN155, RCCN08, SNCN15, SWCN166, SWCN17, SWCN63, TBCN08, TBCN26, TCCN05, TLCN17. Ojo: el back order del 61 se canceló de nuestra parte el 17-dic; revisar antes de mover a Descontinuados."
+  },
+  {
+   "pedido": "60/61/62",
+   "marca": "KINGMOTO",
+   "tipo": "facturas por pago; piezas por código distintas a las cotizaciones",
+   "nivel": "media",
+   "detalle": "22-dic 13:15: Facturas KingMoto (grupo Facturacion Fxmoto de KingMoto, 22-dic 11:44) mandó MC-5785 (CFDI 22-dic 11:11, $35,929.00, subtotal $30,973.30, PUE, saldo a favor del 8-dic) y MC-5786 (11:36, $39,583.33, subtotal $34,123.61, PUE, pago del 21-dic). Juntas = $75,512.33 = cotizaciones 30846 ($33,023) + 30942 ($32,912) CVC y 30847 ($275) + 30848 ($6,185) + 30637 ($546) + 30638 ($2,572) EM (menos $0.67). Cada factura mezcla bodegas y por código no cuadran con las cotizaciones (894 pz cotizadas vs 919 facturadas): MZ-2600 40→70, MZ-918 2→11, MZ-499 14→4, MZ-106 60→48, MZ-1148 4→6, MZ-1234 5→7, MZ-1137 2→4, MZ-934 2→4, MZ-2431 1→2, MZ-956 1→2, MZ-764 5→4, MZ-789 1→0. Es ajuste del proveedor para cuadrar el importe, no mercancía distinta (las 6 cotizaciones ya llegaron y están en la página). No se separaron por bodega ni se cambió 'llegó'. Para Angel/finanzas; no se escribió al proveedor. Originales en C:\\FXMOTO\\muestras\\facturas\\KINGMOTO\\FACTURA_KINGMOTO_MC-578x_22dic.*. Nota PARA CHAT ENVIOS 22-dic 13:15 (ligarlas a las 6 cotizaciones)."
   }
  ],
  "ultima_corrida": {
-  "fecha": "2026-12-22T11:15",
-  "resultado": "completa (1 documento nuevo: nota de cargo REFACOM 117990; nada confirmado; ningún mensaje a proveedores)",
+  "fecha": "2026-12-22T13:15",
+  "resultado": "completa (2 documentos nuevos: facturas KINGMOTO MC-5785 y MC-5786; nada confirmado; ningún mensaje a proveedores)",
   "revisado": [
-   "WhatsApp MCP: grupos PEDIDOS y de llegadas desde 22-dic 09:15 hasta 11:13. Sin mensajes nuevos de proveedores en sus grupos (ALESSIA 09:15 ya visto). Nuevo grupo \"Facturacion Fxmoto de KingMoto\" de Yuri (facturas del pago $39,583.33; no hay documentos del proveedor todavía). Sin avisos de llegada de 302041 ni de SAYTO 62.",
-   "Gmail (conector) desde 22-dic 09:15: REFACOM nota de cargo 117990 (09:23). Nada más de proveedores.",
-   "Página: commits 09:17-10:42 solo de etiquetas/reparto 272 y RES-029; siguen fuera 302041, SAYTO 309635/309643/309678, REFACOM 170680/170788 y demás del 62, TMMP 3731350/3731351, ITALIKA 2601466, MAZ G-163941, MRM 456305/456408.",
+   "WhatsApp MCP: grupos PEDIDOS y de llegadas desde 22-dic 11:13 hasta 13:13. KINGMOTO facturas MC-5785/MC-5786 (grupo de facturación, 11:44). Recibo EM 11:54: llegó el complemento de ALESSIA (302041). SAYTO: pago de Angel 11:26 y estado de cuenta de Gonzalo 12:13 (no es documento de pedido). REFACOM 12:22: CVC 8544 salió hoy, sin guía. ALESSIA, TMMP, WINMEX, MRM, Marfery, KINGMOTO pedidos: sin mensajes nuevos.",
+   "Gmail (conector) desde 22-dic 11:13: sin correos de proveedores (solo bancos, GitHub, publicidad).",
+   "Página: sin commits desde 11:16; siguen fuera 302041, SAYTO 309635/309643/309678, REFACOM 170680/170788 y demás del 62, TMMP 3731350/3731351, ITALIKA 2601466, MAZ G-163941, MRM 456305/456408, WINMEX WMO0000040041/40191; nuevas fuera: KINGMOTO MC-5785/MC-5786 (por ligar).",
    "Portal ALESSIA: no se revisó."
   ],
   "hecho": [
-   "REFACOM 117990 leída (XML/PDF) y guardada en C:\\FXMOTO\\muestras\\facturas\\REFACOM\\NC_CARGO_117990_REFACOM_22dic.*; anotada en la alerta de notas de cargo (no es mercancía, no va a la página ni a la bitácora)."
+   "KINGMOTO MC-5785 y MC-5786 leídas (XML) y cotejadas contra las 6 cotizaciones que pagan; originales en C:\\FXMOTO\\muestras\\facturas\\KINGMOTO\\; nota PARA CHAT ENVIOS 13:15 en la bitácora; alerta nueva (media) por diferencias de piezas por código."
   ],
   "no_hecho": [
    "TMMP 62 sin confirmar: para Angel (#47).",
-   "KINGMOTO 62 EM P-M sin cotizar; #75 para Angel.",
-   "REFACOM CVC (#8544) sigue sin guía; ya se pidió 21-dic 17:56, no se repite."
+   "KINGMOTO 62 sin cotizar; #75 para Angel.",
+   "REFACOM CVC (8544) salió hoy sin guía; ya se pidió 21-dic, no se repite.",
+   "302041: falta confirmación de que el complemento llegó completo."
   ]
  }
 }
