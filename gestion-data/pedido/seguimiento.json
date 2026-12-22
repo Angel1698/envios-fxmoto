@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T19:13",
+ "actualizado": "2026-12-22T09:17",
  "reglas": "Ver SEGUIMIENTO.md",
  "pedidos": {
   "62": {
@@ -75084,7 +75084,7 @@
      "nota": "mandado 16-dic 08:01 por WhatsApp (grupo 120363430160694998@g.us); archivos: C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363430160694998@g.us\\2-REFACOM-F_62_CUERNAVACA_16-12-2026_3EB0139FF3801DA17CDC92.xlsx; C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363430160694998@g.us\\2-REFACOM-F_62_EDOMEX_GRANDE-XG_16-12-2026_3EB0C1EE9573F154F21B88.xlsx; C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363430160694998@g.us\\2-REFACOM-F_62_EDOMEX_PEQ-MED_16-12-2026_3EB0AF8D6FDD0C321DC372.xlsx · pedidos EM G-XG y P-M facturados por separado. | 16-dic 10:07 \"RECIBIDO\" (sin fecha de entrega)."
     },
     "SAYTO": {
-     "estado": "facturado 3 de 3 (21-dic): EM G-XG 309635 $30,970.64, EM P-M 309643 $22,602.22, CVC 309678 $64,553.00 (total $118,125.86); por llegar, sin guía. | facturado parcial (1 de 3): EM G-XG 309635 (21-dic, $30,970.64 = cotización 292037), por llegar; EM P-M 292039 y CVC 292042 sin factura. | cotizado (3 de 3, Gmail 16-dic 14:58-15:02): EM G-XG 292037 $30,970.65, EM P-M 292039 $24,113.42, CVC 292042 $65,131.24 (total $120,215.31); sin confirmar (alertas SAYTO abiertas; piezas de más en VFCN13, VFCN18, LQSA07, CICN36, LUCN84, MECN07). | 17-dic 19:22 nuestra cuenta le dijo a Gonzalo que los códigos de los back orders ya vienen en 292037 y 292042; no es confirmación escrita de las cotizaciones.",
+     "estado": "22-dic 09:17: en camino (3 de 3), Tresguerras salió 21-dic, entrega tentativa 22-dic: EM G-XG 309635 guía INH07610988 (1 bulto), EM P-M 309643 guía INH07611066 (8 bultos), CVC 309678 guía INH07611583 (12 bultos). | facturado 3 de 3 (21-dic): EM G-XG 309635 $30,970.64, EM P-M 309643 $22,602.22, CVC 309678 $64,553.00 (total $118,125.86); por llegar, sin guía. | facturado parcial (1 de 3): EM G-XG 309635 (21-dic, $30,970.64 = cotización 292037), por llegar; EM P-M 292039 y CVC 292042 sin factura. | cotizado (3 de 3, Gmail 16-dic 14:58-15:02): EM G-XG 292037 $30,970.65, EM P-M 292039 $24,113.42, CVC 292042 $65,131.24 (total $120,215.31); sin confirmar (alertas SAYTO abiertas; piezas de más en VFCN13, VFCN18, LQSA07, CICN36, LUCN84, MECN07). | 17-dic 19:22 nuestra cuenta le dijo a Gonzalo que los códigos de los back orders ya vienen en 292037 y 292042; no es confirmación escrita de las cotizaciones.",
      "docs": [
       {
        "tipo": "cotización",
@@ -76134,8 +76134,8 @@
        "fecha": "2026-12-21",
        "subtotal": 26698.83,
        "total": 30970.64,
-       "estado": "facturada",
-       "fuente": "Gmail facturas@sayto.com.mx 21-dic 10:50 \"Factura Importadora Sayto\" (CFDI 309635, UUID 7D01FB1B-FB0A-5697-AE65-51DC5A287430, PEDIDO 292037, 12037 EDMX, entrega Revolución 85 Cuautitlán Izcalli, Tresguerras tarima, PPD 1 mes); original C:\\FXMOTO\\muestras\\facturas\\SAYTO\\FACTURA_SAYTO_309635_EDOMEX_GXG_p62.pdf/.xml",
+       "estado": "en camino",
+       "fuente": "Gmail facturas@sayto.com.mx 21-dic 10:50 \"Factura Importadora Sayto\" (CFDI 309635, UUID 7D01FB1B-FB0A-5697-AE65-51DC5A287430, PEDIDO 292037, 12037 EDMX, entrega Revolución 85 Cuautitlán Izcalli, Tresguerras tarima, PPD 1 mes); original C:\\FXMOTO\\muestras\\facturas\\SAYTO\\FACTURA_SAYTO_309635_EDOMEX_GXG_p62.pdf/.xml | Datos de envío: Gmail envios@sayto.com.mx 21-dic 21:03 \"Datos de Envío [309635]\": Tresguerras guía INH07610988, 1 bulto(s), salió 21-dic, entrega tentativa 22-dic a Revolución 85",
        "en_pagina": false,
        "llego": false,
        "items": [
@@ -76225,7 +76225,8 @@
         ]
        ],
        "cotejo": "21 códigos/153 pz, iguales código por código a lo disponible de la cotización 292037 (diferencia $0.01); trae las 11 pz de más ya avisadas (VFCN13 20 vs 14, VFCN18 10 vs 5); no trae el backorder (19 códigos/38 pz).",
-       "estado_detalle": "sin guía ni fecha de entrega"
+       "estado_detalle": "sin guía ni fecha de entrega",
+       "guia": "Tresguerras INH07610988"
       },
       {
        "tipo": "factura",
@@ -76234,9 +76235,9 @@
        "fecha": "2026-12-21",
        "subtotal": 19484.67,
        "total": 22602.22,
-       "estado": "facturada",
+       "estado": "en camino",
        "estado_detalle": "sin guía ni fecha de entrega",
-       "fuente": "Gmail facturas@sayto.com.mx 21-dic 11:18 \"Factura Importadora Sayto\" (CFDI 309643, UUID 8B6F59B9-2BE6-5604-B2F8-8908005DE5B2, PEDIDO 292039, 12038 EDMX, entrega Revolución 85 Cuautitlán Izcalli, Tresguerras tarima, PPD 1 mes); original C:\\FXMOTO\\muestras\\facturas\\SAYTO\\FACTURA_SAYTO_309643_EDOMEX_PM_p62.pdf/.xml",
+       "fuente": "Gmail facturas@sayto.com.mx 21-dic 11:18 \"Factura Importadora Sayto\" (CFDI 309643, UUID 8B6F59B9-2BE6-5604-B2F8-8908005DE5B2, PEDIDO 292039, 12038 EDMX, entrega Revolución 85 Cuautitlán Izcalli, Tresguerras tarima, PPD 1 mes); original C:\\FXMOTO\\muestras\\facturas\\SAYTO\\FACTURA_SAYTO_309643_EDOMEX_PM_p62.pdf/.xml | Datos de envío: Gmail envios@sayto.com.mx 21-dic 21:03 \"Datos de Envío [309643]\": Tresguerras guía INH07611066, 8 bulto(s), salió 21-dic, entrega tentativa 22-dic a Revolución 85",
        "en_pagina": false,
        "llego": false,
        "items": [
@@ -76325,7 +76326,8 @@
          5.0
         ]
        ],
-       "cotejo": "21 códigos/164 pz, cantidades iguales a lo disponible de la cotización 292039. No se facturaron 4 códigos/12 pz que sí estaban cotizados: TPCN133 9, SACN22 1, TPCN40 1, TPCN235 1. Trae 11 pz de más: LQSA07 12 vs 1 pedida (la factura dice caja c/12). No trae el backorder (13 códigos/37 pz)."
+       "cotejo": "21 códigos/164 pz, cantidades iguales a lo disponible de la cotización 292039. No se facturaron 4 códigos/12 pz que sí estaban cotizados: TPCN133 9, SACN22 1, TPCN40 1, TPCN235 1. Trae 11 pz de más: LQSA07 12 vs 1 pedida (la factura dice caja c/12). No trae el backorder (13 códigos/37 pz).",
+       "guia": "Tresguerras INH07611066"
       },
       {
        "tipo": "factura",
@@ -76334,9 +76336,9 @@
        "fecha": "2026-12-21",
        "subtotal": 55649.14,
        "total": 64553.0,
-       "estado": "facturada",
+       "estado": "en camino",
        "estado_detalle": "sin guía ni fecha de entrega",
-       "fuente": "Gmail facturas@sayto.com.mx 21-dic 12:20 \"Factura Importadora Sayto\" (CFDI 309678, UUID DD3F8C5E-66B9-5CCC-80DA-322D7061D6A2, PEDIDO 292042, 12039 CVC, entrega Eugenio J. Cañas 4, La Pradera, Tresguerras tarima, PPD 1 mes); original C:\\FXMOTO\\muestras\\facturas\\SAYTO\\FACTURA_SAYTO_309678_CUERNAVACA_p62.pdf/.xml",
+       "fuente": "Gmail facturas@sayto.com.mx 21-dic 12:20 \"Factura Importadora Sayto\" (CFDI 309678, UUID DD3F8C5E-66B9-5CCC-80DA-322D7061D6A2, PEDIDO 292042, 12039 CVC, entrega Eugenio J. Cañas 4, La Pradera, Tresguerras tarima, PPD 1 mes); original C:\\FXMOTO\\muestras\\facturas\\SAYTO\\FACTURA_SAYTO_309678_CUERNAVACA_p62.pdf/.xml | Datos de envío: Gmail envios@sayto.com.mx 21-dic 21:03 \"Datos de Envío [309678]\": Tresguerras guía INH07611583, 12 bulto(s), salió 21-dic, entrega tentativa 22-dic a Eugenio J. Cañas 4",
        "en_pagina": false,
        "llego": false,
        "items": [
@@ -76833,7 +76835,8 @@
          5.0
         ]
        ],
-       "cotejo": "123 códigos/784 pz, cantidades iguales a lo disponible de la cotización 292042. No se facturaron 5 códigos/8 pz que sí estaban cotizados: TLCN17 3, BOCN25 2, ANCN112 1, CLCN03 1, AMCN28 1. Trae 5 pz de más ya avisadas: CICN36 44 vs 42, LUCN84 8 vs 7, MECN07 5 vs 3. No trae el backorder (37 códigos/138 pz)."
+       "cotejo": "123 códigos/784 pz, cantidades iguales a lo disponible de la cotización 292042. No se facturaron 5 códigos/8 pz que sí estaban cotizados: TLCN17 3, BOCN25 2, ANCN112 1, CLCN03 1, AMCN28 1. Trae 5 pz de más ya avisadas: CICN36 44 vs 42, LUCN84 8 vs 7, MECN07 5 vs 3. No trae el backorder (37 códigos/138 pz).",
+       "guia": "Tresguerras INH07611583"
       }
      ],
      "lineas": [
@@ -300876,7 +300879,7 @@
    "marca": "ALESSIA",
    "tipo": "llegada parcial; falta el resto",
    "nivel": "alta",
-   "detalle": "21-dic 15:14: 302041 (EM G-XG, $1,537,058.79): la bodega dice que son 654 bultos y llegaron 108 (19 cajas + 89 atados de llantas); faltan 546. Eliezer 14:20: llegan mañana 22-dic de 9 a 10 y ya pidió la lista de empaque. 302603 completa (108 cajas). 302131 (CVC, 234 cajas): escaneo en curso y 2 cajas sin etiqueta."
+   "detalle": "22-dic 09:17: sin aviso de llegada todavía de las 546 cajas de 302041 (esperadas hoy 9-10 en Izcalli). Eliezer 09:15: la lista de empaque del pedido 270664 (factura 302131, CVC) va en la caja 20 del almacén 100. | 21-dic 15:14: 302041 (EM G-XG, $1,537,058.79): la bodega dice que son 654 bultos y llegaron 108 (19 cajas + 89 atados de llantas); faltan 546. Eliezer 14:20: llegan mañana 22-dic de 9 a 10 y ya pidió la lista de empaque. 302603 completa (108 cajas). 302131 (CVC, 234 cajas): escaneo en curso y 2 cajas sin etiqueta."
   },
   {
    "pedido": "62",
@@ -300890,7 +300893,7 @@
    "marca": "SAYTO",
    "tipo": "documento no está en la página",
    "nivel": "alta",
-   "detalle": "21-dic 13:13: dos facturas más, sin llegar: 309643 EDOMEX PEQ-MED ($22,602.22, 21 códigos/164 pz; correo 11:18) y 309678 CUERNAVACA ($64,553.00, 123 códigos/784 pz; correo 12:20). Notas PARA CHAT ENVIOS 21-dic 13:18. | 21-dic 11:17: factura 309635 EDOMEX GRANDE-XG ($30,970.64, 21 códigos/153 pz; correo 21-dic 10:50), sin llegar. Nota PARA CHAT ENVIOS 21-dic 11:20."
+   "detalle": "22-dic 09:17: las 3 en camino por Tresguerras (guías INH07610988, INH07611066, INH07611583; entrega tentativa hoy 22-dic); siguen fuera de la página. Nota PARA CHAT ENVIOS 22-dic 09:17. | 21-dic 13:13: dos facturas más, sin llegar: 309643 EDOMEX PEQ-MED ($22,602.22, 21 códigos/164 pz; correo 11:18) y 309678 CUERNAVACA ($64,553.00, 123 códigos/784 pz; correo 12:20). Notas PARA CHAT ENVIOS 21-dic 13:18. | 21-dic 11:17: factura 309635 EDOMEX GRANDE-XG ($30,970.64, 21 códigos/153 pz; correo 21-dic 10:50), sin llegar. Nota PARA CHAT ENVIOS 21-dic 11:20."
   },
   {
    "pedido": "62",
@@ -301300,21 +301303,22 @@
   }
  ],
  "ultima_corrida": {
-  "fecha": "2026-12-21T19:13",
-  "resultado": "completa (sin documentos nuevos de proveedor; nada confirmado; ningún mensaje a proveedores: ya pasaban las 19:00)",
+  "fecha": "2026-12-22T09:17",
+  "resultado": "completa (sin cotizaciones ni facturas nuevas; SAYTO 62 en camino con guías; nada confirmado; ningún mensaje a proveedores)",
   "revisado": [
-   "WhatsApp MCP: grupos de proveedor y de llegadas hasta 21-dic 19:13. Nuevo solo lo que escribió nuestra cuenta: REFACOM 17:56 (guía GLZ03314817 = EM #11174; se pidió la guía de CVC #8544) y ALESSIA 17:23 (dónde viene la copia del picking del 302131). KINGMOTO: catálogo 16:43, sin cotización.",
-   "Gmail (conector) desde 17:13: nada de proveedores (solo notificaciones ajenas).",
-   "Página: commits 15bcda2b y 52514349 (reparto/lista de empaque 302131); siguen fuera 302041, SAYTO 309635/309643/309678, REFACOM 170680/170788 y demás del 62, TMMP, ITALIKA 2601466, MAZ G-163941 y presupuestos 62, MRM 456305/456408.",
+   "WhatsApp MCP: grupos de proveedor y de llegadas desde 21-dic 19:13 hasta 22-dic 09:15. Nuevo de proveedor: ALESSIA Eliezer 09:15 (lista de empaque del pedido 270664 en caja 20 del almacén 100). Llegadas: sin mensajes nuevos de Edo. Méx. ni Cuernavaca (MXCD05 09:10 solo pregunta de numeración del 332).",
+   "Gmail (conector) desde 21-dic 17:13: SAYTO \"Datos de Envío\" 309635/309643/309678 (21-dic 21:03, Tresguerras). Nada más de proveedores.",
+   "Página: commits desde 19:15 solo de reparto (332-337) e Impulsar; siguen fuera 302041, SAYTO 309635/309643/309678, REFACOM 170680/170788 y demás del 62, TMMP, ITALIKA 2601466, MAZ G-163941 y presupuestos 62, MRM 456305/456408.",
    "Portal ALESSIA: no se revisó."
   ],
   "hecho": [
-   "REFACOM 62: anotado que la guía GLZ03314817 es de EM y que falta la de CVC."
+   "SAYTO 62: facturas marcadas en camino con guía; PDFs de datos de envío guardados en C:\\FXMOTO\\muestras\\facturas\\SAYTO\\GUIA_SAYTO_3096xx_*_p62.pdf.",
+   "Nota PARA CHAT ENVIOS 22-dic 09:17 (guías SAYTO 62)."
   ],
   "no_hecho": [
    "TMMP 62 sin confirmar: para Angel (#47).",
    "KINGMOTO 62 EM P-M sin cotizar; #75 para Angel.",
-   "Sin notas nuevas PARA CHAT ENVIOS: no hubo documentos nuevos."
+   "REFACOM CVC (#8544) sigue sin guía; ya se pidió 21-dic 17:56, no se repite."
   ]
  }
 }
