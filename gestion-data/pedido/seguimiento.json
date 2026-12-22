@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T17:13",
+ "actualizado": "2026-12-21T19:13",
  "reglas": "Ver SEGUIMIENTO.md",
  "pedidos": {
   "62": {
@@ -69661,7 +69661,7 @@
      "nota": "mandado 16-dic 08:01 por WhatsApp (grupo 120363411910418010@g.us); archivos: C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363411910418010@g.us\\4-MRM-F_62_CUERNAVACA_16-12-2026_3EB09FFDA93C443EE5BF58.xlsx; C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363411910418010@g.us\\4-MRM-F_62_EDOMEX_GRANDE-XG_16-12-2026_3EB0771A9FB4964BDA7342.xlsx; C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363411910418010@g.us\\4-MRM-F_62_EDOMEX_PEQ-MED_16-12-2026_3EB090D4BA87206060DCDE.xlsx | 16-dic 14:01-14:11 OV 456305 (CVC), 456326 (EM G-XG), 456321 (EM P-M). 14:24 nuestra cuenta (chat de pedidos): CVC correcta, 456326 al doble, pidió corregir. 14:30-14:32 Julio Corzo/Moto Repuestos: se duplicaron las 2 de EM; las cancela y rehace. Seguimiento 15:15: 456321 sí cuadra con el archivo P-M (68 pz). EM G-XG: columna cotizado queda vacía hasta la OV corregida."
     },
     "REFACOM": {
-     "estado": "enviado: guía 3 Guerras GLZ03314817 (correo 21-dic 14:38, salió 19-dic; atados de 3 y 2 cajas, 11 cajas y 4 paquetes); el correo no dice bodega ni pedido, probable parte del 62 por la fecha de pago, sin confirmar. | facturado completo y pagado 18-dic: Lupita 17:26 dice pedidos listos con facturas cliente 8544 (CVC) $215,437.29 y cliente 11174 (EM) $45,171.48; las 17 facturas recibidas suman $215,437.09 y $45,171.48, ya no se esperan más. Pagado por Angel 17:26-17:27: CVC $201,471.69 y EM $48,736.25 (comprobantes en el grupo; REFACOM \"RECIBIDO\" 17:33). Falta guía y llegada. | facturado 17 facturas (17 y 18-dic): CVC 15 facturas $215,437.09, 367 de 393 códigos/4,047 pz; EM G-XG 170671 $23,801.39, 19 de 22 códigos/89 pz; EM P-M 170788 $21,370.09, 23 de 25 códigos/241 pz (faltan ASI-4401-0334 1, F13011729 1). Nada ha llegado; sin fecha de entrega.",
+     "estado": "21-dic 19:13: enviado EM (cliente #11174): guía 3 Guerras GLZ03314817 es de Estado de México según nuestro mensaje en el grupo 17:56; CVC (cliente #8544) sin guía, se le pidió a Lupita 17:56 (sin respuesta a las 19:13). | enviado: guía 3 Guerras GLZ03314817 (correo 21-dic 14:38, salió 19-dic; atados de 3 y 2 cajas, 11 cajas y 4 paquetes); el correo no dice bodega ni pedido, probable parte del 62 por la fecha de pago, sin confirmar. | facturado completo y pagado 18-dic: Lupita 17:26 dice pedidos listos con facturas cliente 8544 (CVC) $215,437.29 y cliente 11174 (EM) $45,171.48; las 17 facturas recibidas suman $215,437.09 y $45,171.48, ya no se esperan más. Pagado por Angel 17:26-17:27: CVC $201,471.69 y EM $48,736.25 (comprobantes en el grupo; REFACOM \"RECIBIDO\" 17:33). Falta guía y llegada. | facturado 17 facturas (17 y 18-dic): CVC 15 facturas $215,437.09, 367 de 393 códigos/4,047 pz; EM G-XG 170671 $23,801.39, 19 de 22 códigos/89 pz; EM P-M 170788 $21,370.09, 23 de 25 códigos/241 pz (faltan ASI-4401-0334 1, F13011729 1). Nada ha llegado; sin fecha de entrega.",
      "docs": [
       {
        "tipo": "factura",
@@ -301240,7 +301240,7 @@
    "marca": "REFACOM",
    "tipo": "documento no está en la página",
    "nivel": "alta",
-   "detalle": "18-dic 11:20: 170788 EM P-M ($21,370.09, 23 códigos/241 pz; correo 18-dic 10:43). Nota PARA CHAT ENVIOS 18-dic. | 18-dic 09:15: 170680 CVC ($39,632.52, 32 códigos/434 pz; correo 17-dic 19:27). Nota PARA CHAT ENVIOS 18-dic. | 17-dic 19:13: 12 facturas más por Gmail (18:37-19:04), ninguna en la página ni llegada. CVC (11, $124,434.50; cliente 8544): 170570 $33,033.14, 170574 $12,286.69, 170579 $13,235.91, 170586 $11,573.69, 170587 $179.02, 170588 $20,311.12, 170631 $366.21, 170633 $1,271.40, 170640 $5,481.21, 170642 $11,040.24, 170644 $15,655.87; EM G-XG (cliente 11174): 170671 $23,801.39. Nota PARA CHAT ENVIOS 17-dic 19:13. | 17-dic 17:13: llegaron por Gmail 170355 ($25,254.63, 33 códigos/348 pz) y 170356 ($26,048.16, 34 códigos/322 pz), las dos CVC; nota PARA CHAT ENVIOS 17-dic 17:13. | Factura 170240 (CVC, 17-dic 12:32, $67.28; F04030275 1, F14020451 1) por Gmail; no está en la página. Primera factura del 62. Nota PARA CHAT ENVIOS 17-dic 13:15."
+   "detalle": "21-dic 19:13: EM con guía GLZ03314817 (en camino); CVC sin guía, pedida en el grupo 17:56. | 18-dic 11:20: 170788 EM P-M ($21,370.09, 23 códigos/241 pz; correo 18-dic 10:43). Nota PARA CHAT ENVIOS 18-dic. | 18-dic 09:15: 170680 CVC ($39,632.52, 32 códigos/434 pz; correo 17-dic 19:27). Nota PARA CHAT ENVIOS 18-dic. | 17-dic 19:13: 12 facturas más por Gmail (18:37-19:04), ninguna en la página ni llegada. CVC (11, $124,434.50; cliente 8544): 170570 $33,033.14, 170574 $12,286.69, 170579 $13,235.91, 170586 $11,573.69, 170587 $179.02, 170588 $20,311.12, 170631 $366.21, 170633 $1,271.40, 170640 $5,481.21, 170642 $11,040.24, 170644 $15,655.87; EM G-XG (cliente 11174): 170671 $23,801.39. Nota PARA CHAT ENVIOS 17-dic 19:13. | 17-dic 17:13: llegaron por Gmail 170355 ($25,254.63, 33 códigos/348 pz) y 170356 ($26,048.16, 34 códigos/322 pz), las dos CVC; nota PARA CHAT ENVIOS 17-dic 17:13. | Factura 170240 (CVC, 17-dic 12:32, $67.28; F04030275 1, F14020451 1) por Gmail; no está en la página. Primera factura del 62. Nota PARA CHAT ENVIOS 17-dic 13:15."
   },
   {
    "pedido": "62",
@@ -301300,22 +301300,21 @@
   }
  ],
  "ultima_corrida": {
-  "fecha": "2026-12-21T17:13",
-  "resultado": "completa (sin documentos nuevos de pedido; nada confirmado; ningún mensaje a proveedores)",
+  "fecha": "2026-12-21T19:13",
+  "resultado": "completa (sin documentos nuevos de proveedor; nada confirmado; ningún mensaje a proveedores: ya pasaban las 19:00)",
   "revisado": [
-   "WhatsApp MCP: grupos de proveedor y de llegadas hasta 21-dic 17:13.",
-   "Gmail (conector) desde 15:14: solo pago Banco Azteca a Motozone (KINGMOTO) y la guía REFACOM GLZ03314817 ya anotada.",
-   "Página: DATA del panel sin cambios en los documentos pendientes (302041, SAYTO 309643/309678, REFACOM 170680/170788, TMMP, ITALIKA 2601466, MAZ G-163941, WINMEX 40191/40192, ALESSIA 62).",
+   "WhatsApp MCP: grupos de proveedor y de llegadas hasta 21-dic 19:13. Nuevo solo lo que escribió nuestra cuenta: REFACOM 17:56 (guía GLZ03314817 = EM #11174; se pidió la guía de CVC #8544) y ALESSIA 17:23 (dónde viene la copia del picking del 302131). KINGMOTO: catálogo 16:43, sin cotización.",
+   "Gmail (conector) desde 17:13: nada de proveedores (solo notificaciones ajenas).",
+   "Página: commits 15bcda2b y 52514349 (reparto/lista de empaque 302131); siguen fuera 302041, SAYTO 309635/309643/309678, REFACOM 170680/170788 y demás del 62, TMMP, ITALIKA 2601466, MAZ G-163941 y presupuestos 62, MRM 456305/456408.",
    "Portal ALESSIA: no se revisó."
   ],
   "hecho": [
-   "KINGMOTO: anotado el pago de Angel 15:57 y lo que pidió Sofía Liu sobre facturas (alerta del 62).",
-   "ALESSIA: Eliezer mandó 16:44 la lista de empaque del 270713 (302603), ya usada en la página (commit b6134baa); la sesión ya le pidió la del 270664 (302131)."
+   "REFACOM 62: anotado que la guía GLZ03314817 es de EM y que falta la de CVC."
   ],
   "no_hecho": [
    "TMMP 62 sin confirmar: para Angel (#47).",
-   "KINGMOTO 62 sin cotizar; #75 (Uber) y solicitud de factura por el número de facturación, para Angel.",
-   "Llegó por código de 302041: hasta que llegue el resto (mañana 22-dic 9-10) y se suba a la página."
+   "KINGMOTO 62 EM P-M sin cotizar; #75 para Angel.",
+   "Sin notas nuevas PARA CHAT ENVIOS: no hubo documentos nuevos."
   ]
  }
 }
