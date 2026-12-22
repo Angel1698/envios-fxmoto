@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T15:45",
+ "actualizado": "2026-12-22T17:15",
  "reglas": "Ver SEGUIMIENTO.md",
  "pedidos": {
   "62": {
@@ -7,7 +7,7 @@
    "nota": "Pedido 62 mandado 16-dic 08:00-08:01 por WhatsApp (ALESSIA 6 archivos: 3 diciembre + 3 ANTICIPADO-2027; REFACOM, SAYTO, MRM, KINGMOTO, Moto Azcapotzalco 3 c/u; WINMEX y TMMP 2 c/u; 25 archivos). Líneas de gestion-data/pedido/pedido.json (calculado 16-dic 02:21); el seguimiento 16-dic 09:25 cotejó los 25 archivos mandados (media de WhatsApp) contra pedido.json: códigos y piezas iguales (Moto Azcapotzalco con sufijo -EST en el archivo). ITALIKA (CVC 265 pz, EM 46 pz) por subir a carga masiva. Detalle de decisiones: claude/PEDIDO_62_ALESSIA_REVISION_16DIC.md. Piezas: ALESSIA 103034, ITALIKA 311, KINGMOTO 756, MOTO AZCAPOTZALCO 299, MRM 688, REFACOM 4141, SAYTO 1304, TMMP 318, WINMEX 374.",
    "proveedores": {
     "ALESSIA": {
-     "estado": "facturado completo: 12 de 12 proformas (17 y 18-dic), iguales código por código. Diciembre 6 ($8,492,498.46): 304948 (272695) y 305146 (272746) CVC; 304936 (272591) y 305134 (272596) EM P-M; 304937 (272872) y 305259 (272897) EM G-XG. Anticipado 6 ($16,294,534.57, entrega a finales de enero): 305257 (272935) y 305241 (272955) CVC; 305059 (272762) y 305258 (272773) EM P-M; 305056 (272918) y 305260 (272933) EM G-XG. Nada ha llegado; sin fecha de entrega de las de diciembre. Fuera del pedido Full: 304938 y 305131 = refaccionaria (Jiutepec); 304934 y 305132 = promo \"pedido 20 años\" con nota de crédito por el 100%.",
+     "estado": "llegó parcial (22-dic 17:15): 305134 (= 272596, EM P-M) llegó a Izcalli 22-dic 13:35; faltan las otras 5 de diciembre y las 6 del anticipado. | facturado completo: 12 de 12 proformas (17 y 18-dic), iguales código por código. Diciembre 6 ($8,492,498.46): 304948 (272695) y 305146 (272746) CVC; 304936 (272591) y 305134 (272596) EM P-M; 304937 (272872) y 305259 (272897) EM G-XG. Anticipado 6 ($16,294,534.57, entrega a finales de enero): 305257 (272935) y 305241 (272955) CVC; 305059 (272762) y 305258 (272773) EM P-M; 305056 (272918) y 305260 (272933) EM G-XG. Nada ha llegado; sin fecha de entrega de las de diciembre. Fuera del pedido Full: 304938 y 305131 = refaccionaria (Jiutepec); 304934 y 305132 = promo \"pedido 20 años\" con nota de crédito por el 100%.",
      "docs": [
       {
        "tipo": "proforma",
@@ -7216,11 +7216,11 @@
        "fecha": "2026-12-16",
        "subtotal": 223306.68,
        "total": 259035.75,
-       "estado": "facturada (305134, 17-dic 18:28); confirmada por Angel en el grupo 17-dic 08:00 (facturar cada una por separado; se preguntó fecha de entrega de las de diciembre)",
+       "estado": "llegó 22-dic 13:35 a Izcalli (69 cajas, recibió Jesica, autorizada en llegadas 15:19, sin lista de empaque; fuente: captura de Pablo en ENTRADA Y COTEJO EM 16:13 y bitácora de la sesión WhatsApp); no está en la página · facturada (305134, 17-dic 18:28); confirmada por Angel en el grupo 17-dic 08:00 (facturar cada una por separado; se preguntó fecha de entrega de las de diciembre)",
        "fuente": "WhatsApp PEDIDOS Fxmoto Alessia (Eliezer) 16-dic 22:30; NORMAL_BOD_304_$259,035.75_PED-272596_1-ALESSIA-F_62_EDOMEX_PEQ-MED_16-12-2026_3EB0C35A753A016C468F07.pdf",
        "en_pagina": false,
        "en_llegadas": "17-dic 05:30 como documento por llegar",
-       "llego": false,
+       "llego": true,
        "items": [
         [
          "CLJ-013",
@@ -23576,10 +23576,10 @@
        "subtotal": 223306.68,
        "total": 259035.79,
        "proforma": "272596",
-       "estado": "facturada",
+       "estado": "llegó 22-dic 13:35 a Izcalli (69 cajas, recibió Jesica, autorizada en llegadas 15:19, sin lista de empaque; fuente: captura de Pablo en ENTRADA Y COTEJO EM 16:13 y bitácora de la sesión WhatsApp); no está en la página · facturada",
        "fuente": "Gmail facturacion@alessia.com.mx 17-dic (CFDI 305134 18:28, Pedido SAP 272596, \"ENVIO 4\", UUID 841299df-0543-4a12-a931-825a9d5ba1e9)",
        "en_pagina": false,
-       "llego": false,
+       "llego": true,
        "original": "C:\\FXMOTO\\muestras\\facturas\\ALESSIA\\FACTURA_ALESSIA_305134_EDOMEX_PM_p62.pdf y .xml",
        "cotejo": "= proforma 272596 código por código (72 códigos/932 pz, subtotal igual)",
        "items": [
@@ -68019,7 +68019,7 @@
      "nota": "mandado 16-dic 08:01 por WhatsApp (grupo 120363431497362406@g.us); archivos: C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363431497362406@g.us\\8-MOTOAZCAPO-F_62_CUERNAVACA_16-12-2026_3EB049F084CAF99989D558.xlsx; C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363431497362406@g.us\\8-MOTOAZCAPO-F_62_EDOMEX_GRANDE-XG_16-12-2026_3EB058B6F95A558A77EA58.xlsx; C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363431497362406@g.us\\8-MOTOAZCAPO-F_62_EDOMEX_PEQ-MED_16-12-2026_3EB0A2C75E0C91965CCE7A.xlsx · se preguntó si el de Cuernavaca alcanza el mínimo de envío."
     },
     "MRM": {
-     "estado": "llegó parcial: EM G-XG 456409 (21-dic) en la página; faltan CVC 456305 y EM P-M 456408, sin fecha de entrega. | proforma confirmada y pagada (17-dic 10:18-10:19): CVC 456305 $52,635.34, EM G-XG 456409 $53,150.16, EM P-M 456408 $13,028.08 (corregidas a Izcalli y contado); 456321/456326 canceladas. Se preguntó fecha de entrega.",
+     "estado": "llegó parcial (22-dic 17:15): EDOMEX completo (456409 21-dic, 456408 22-dic); falta CVC 456305 sin fecha. Facturas de 456409/456408 pedidas en el grupo 22-dic 17:15. | llegó parcial: EM G-XG 456409 (21-dic) en la página; faltan CVC 456305 y EM P-M 456408, sin fecha de entrega. | proforma confirmada y pagada (17-dic 10:18-10:19): CVC 456305 $52,635.34, EM G-XG 456409 $53,150.16, EM P-M 456408 $13,028.08 (corregidas a Izcalli y contado); 456321/456326 canceladas. Se preguntó fecha de entrega.",
      "docs": [
       {
        "tipo": "OV",
@@ -68613,10 +68613,10 @@
        "fecha": "2026-12-16",
        "subtotal": 11231.1,
        "total": 13028.08,
-       "estado": "confirmada",
+       "estado": "llegó 22-dic 16:39 a Izcalli (4 cajas, autorizada 16:44, sin factura; captura de Pablo 16:45); no está en la página · confirmada",
        "fuente": "WhatsApp PEDIDOS Fxmoto MRM RODA (Moto Repuestos 16-dic 19:05); original C:\\FXMOTO\\muestras\\facturas\\MRM\\OV_MRM_456408_EDOMEX_PEQ-MED_p62.pdf | corregida: C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-17\\120363411910418010@g.us\\OV_000456408_MRM013759_-_ANGEL_DANIEL_REYES_RUIZ_3EB09F5DBBECD44FF17DB1.pdf",
        "en_pagina": false,
-       "llego": false,
+       "llego": true,
        "items": [
         [
          "48-5008-001",
@@ -124894,7 +124894,7 @@
        "archivo": "EDOMEX",
        "fecha": "2026-12-15",
        "total": 9335.96,
-       "estado": "confirmada (autorizada por nuestra cuenta en el grupo 16-dic 08:00, mismo mensaje del pedido 62; se pidió fecha de entrega)",
+       "estado": "confirmada (autorizada por nuestra cuenta en el grupo 16-dic 08:00, mismo mensaje del pedido 62; se pidió fecha de entrega) | 22-dic 16:37: Recibo Edo. Méx. pide 'el número de la llegada' de 3699991 y 3700026 (probable que ya llegó; no hay captura de llegada). Sesión WhatsApp abrió #80 para Angel.",
        "fuente": "WhatsApp PEDIDOS TMMP 15-dic 14:01-14:02 (Víctor); C:\\FXMOTO\\muestras\\facturas\\TMMP\\COTIZACION_TMMP_3699991_EDOMEX_p61.pdf",
        "en_pagina": false,
        "llego": false,
@@ -124944,7 +124944,7 @@
        "archivo": "EDOMEX",
        "fecha": "2026-12-15",
        "total": 451.14,
-       "estado": "confirmada (autorizada por nuestra cuenta en el grupo 16-dic 08:00, mismo mensaje del pedido 62; se pidió fecha de entrega)",
+       "estado": "confirmada (autorizada por nuestra cuenta en el grupo 16-dic 08:00, mismo mensaje del pedido 62; se pidió fecha de entrega) | 22-dic 16:37: Recibo Edo. Méx. pide 'el número de la llegada' de 3699991 y 3700026 (probable que ya llegó; no hay captura de llegada). Sesión WhatsApp abrió #80 para Angel.",
        "fuente": "WhatsApp PEDIDOS TMMP 15-dic 14:01-14:02 (Víctor); C:\\FXMOTO\\muestras\\facturas\\TMMP\\COTIZACION_TMMP_3700026_EDOMEX_p61.pdf",
        "en_pagina": false,
        "llego": false,
@@ -300876,6 +300876,20 @@
  "alertas": [
   {
    "pedido": "62",
+   "marca": "ALESSIA",
+   "tipo": "llegó y no está en la página",
+   "nivel": "alta",
+   "detalle": "22-dic 17:15: factura 305134 (proforma 272596, EM P-M, 72 códigos/932 pz, $259,035.79) llegó a Izcalli 22-dic 13:35, 69 cajas, sin lista de empaque. Nota PARA CHAT ENVIOS ya escrita por la sesión WhatsApp (16:13). Lista de empaque pedida a Eliezer 17:15 (junto con la de 270687/302041, pedida desde 21-dic)."
+  },
+  {
+   "pedido": "62",
+   "marca": "MRM",
+   "tipo": "llegó y no está en la página; sin factura",
+   "nivel": "alta",
+   "detalle": "22-dic 17:15: OV 456408 (EM P-M, 10 códigos/68 pz, $13,028.08) llegó a Izcalli 22-dic 16:39, 4 cajas, sin factura. Nota PARA CHAT ENVIOS ya escrita por la sesión WhatsApp (16:45). Facturas de 456409 y 456408 pedidas en el grupo 17:15."
+  },
+  {
+   "pedido": "62",
    "marca": "TMMP",
    "tipo": "cotizaciones por confirmar (para Angel)",
    "nivel": "alta",
@@ -301187,7 +301201,7 @@
    "marca": "TMMP",
    "tipo": "cotizaciones confirmadas; no están en la página",
    "nivel": "media",
-   "detalle": "3699851 (CVC, $13,643.65), 3699991 y 3700026 (EM, $9,335.96 + $451.14) autorizadas en el grupo 16-dic 08:00; sin fecha de entrega ni en la página. Nota PARA CHAT ENVIOS del 15-dic 15:20."
+   "detalle": "22-dic 17:15: Recibo Edo. Méx. (16:37) pide número de llegada de 3699991 y 3700026: probablemente ya llegaron y no están en la página (#80 para Angel; nota PARA CHAT ENVIOS de la sesión WhatsApp). | 3699851 (CVC, $13,643.65), 3699991 y 3700026 (EM, $9,335.96 + $451.14) autorizadas en el grupo 16-dic 08:00; sin fecha de entrega ni en la página. Nota PARA CHAT ENVIOS del 15-dic 15:20."
   },
   {
    "pedido": "61",
@@ -301303,24 +301317,28 @@
   }
  ],
  "ultima_corrida": {
-  "fecha": "2026-12-22T15:45",
-  "resultado": "completa (sin documentos nuevos; ALESSIA 302041 llegó completa; nada confirmado; ningún mensaje a proveedores)",
+  "fecha": "2026-12-22T17:15",
+  "resultado": "completa (llegadas EM de ALESSIA 305134 y MRM 456408; 2 mensajes a proveedores; nada confirmado)",
   "revisado": [
-   "WhatsApp MCP: grupos PEDIDOS, Facturacion KingMoto y de llegadas desde 22-dic 13:13 hasta 15:41. Edo. Méx. 15:40: Pablo confirma que llegaron las 546 cajas del complemento de ALESSIA 302041 (completa). WINMEX 13:34: pide los pagos de los últimos pedidos (para Angel). Facturacion KingMoto: solo 'muchas gracias' de Yuri. ALESSIA, SAYTO, REFACOM, TMMP, MRM, Marfery, KINGMOTO pedidos: sin mensajes nuevos. Cuernavaca: sin avisos de llegada.",
-   "Gmail (conector) desde 22-dic 13:13: sin correos de proveedores del pedido (solo GitHub, bancos, Amazon, invitación ML y una lista de contenedor de tornillería de masudalonzo@gmail.com, que no es documento de pedido).",
-   "Página: sin commits desde 13:18; siguen fuera 302041 (ya llegó completa), SAYTO 309635/309643/309678, REFACOM 62, TMMP 3731350/3731351, ITALIKA 2601466, MAZ G-163941, MRM 456305/456408, WINMEX WMO0000040041/40191, KINGMOTO MC-5785/MC-5786.",
-   "Bitácora de la PC: la nota PARA CHAT ENVIOS de 302041 completa ya la dejó la sesión WhatsApp (15:40); no se repitió.",
+   "WhatsApp MCP desde 15:41: ENTRADA Y COTEJO EM: 2ª llegada ALESSIA 272596/305134 (13:35, 69 cajas), MRM 456408 (16:39, 4 cajas); piden número de llegada de TMMP 3699991/3700026 y Marfery. Grupos PEDIDOS de ALESSIA, SAYTO, REFACOM, TMMP, MRM, Marfery, KINGMOTO, WINMEX: sin mensajes nuevos de proveedores. Cuernavaca: sin avisos.",
+   "Gmail desde 15:45: sin correos de proveedores del pedido (solo bancos, promociones y correos de Angel a Mercado Libre).",
+   "Página: sin commits nuevos en production; siguen fuera 302041, 305134, MRM 456408, TMMP 3699991/3700026 y los de la corrida anterior.",
+   "Bitácora de la PC: la sesión WhatsApp ya dejó PARA CHAT ENVIOS de 305134, 456408 y TMMP; no se repitieron.",
    "Portal ALESSIA: no se revisó."
   ],
   "hecho": [
-   "ALESSIA 61 pasa a llegó completo; alerta de llegada parcial cerrada; alerta de 302041 fuera de la página actualizada."
+   "ALESSIA 62: 305134 marcada llegó (EM P-M).",
+   "MRM 62: 456408 marcada llegó; EDOMEX completo.",
+   "Mensaje a ALESSIA (Eliezer) 17:15: lista de empaque de 272596 y recordatorio de la de 270687.",
+   "Mensaje a MRM 17:15: facturas de 456409 y 456408."
   ],
   "no_hecho": [
    "TMMP 62 sin confirmar: para Angel (#47).",
    "KINGMOTO 62 sin cotizar; #75 para Angel.",
-   "REFACOM CVC (8544) salió hoy sin guía; ya se pidió 21-dic, no se repite.",
-   "SAYTO 62: entrega tentativa hoy, sin aviso de llegada todavía.",
-   "WINMEX pide pagos: para Angel."
+   "REFACOM CVC (8544) salió hoy sin guía; ya se pidió 21-dic.",
+   "SAYTO 62: sin aviso de llegada todavía.",
+   "WINMEX pide pagos: para Angel.",
+   "Número de llegada TMMP/Marfery (#80): para Angel / chat de envíos."
   ]
  }
 }
