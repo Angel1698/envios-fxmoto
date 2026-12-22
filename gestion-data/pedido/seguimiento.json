@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T13:15",
+ "actualizado": "2026-12-22T15:45",
  "reglas": "Ver SEGUIMIENTO.md",
  "pedidos": {
   "62": {
@@ -79400,7 +79400,7 @@
      "nota": "mandado 16-dic 08:00 por WhatsApp (grupo 120363426905778452@g.us); archivos: C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363426905778452@g.us\\7-TMMP-F_62_CUERNAVACA_16-12-2026_3EB0CCF8C61F3C9FD35A38.xlsx; C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363426905778452@g.us\\7-TMMP-F_62_EDOMEX_16-12-2026_3EB043BFF5B8D0F3E90171.xlsx · mismo mensaje de 08:00 autoriza las cotizaciones del 61."
     },
     "WINMEX": {
-     "estado": "llegó completo lo remisionado (17-dic, Izcalli): 66760 EM G-XG $14,996.57 y 66813 EM P-M $34,520.53, las 2 en la página. Total $49,517.10. Sin factura (WINMEX factura después del pago). Acuse de la 66813 mandado 18-dic 09:18.",
+     "estado": "22-dic 15:45: WINMEX (13:34) pide los pagos de los últimos pedidos; tema de pagos, para Angel (la sesión WhatsApp ya le avisó), no se contestó. | llegó completo lo remisionado (17-dic, Izcalli): 66760 EM G-XG $14,996.57 y 66813 EM P-M $34,520.53, las 2 en la página. Total $49,517.10. Sin factura (WINMEX factura después del pago). Acuse de la 66813 mandado 18-dic 09:18.",
      "docs": [
       {
        "tipo": "remisión",
@@ -80467,7 +80467,7 @@
    "nota": "Pedido 61 mandado 9-dic 16:25 por WhatsApp (ALESSIA, REFACOM, SAYTO, MRM, KINGMOTO, Moto Azcapotzalco, WINMEX, TMMP; 22 archivos). ITALIKA pendiente de carga masiva. 26,234 pz, $5,502,272 de lista. Listas: ALESSIA 9-dic, MRM/WINMEX/TMMP 9-dic, REFACOM 1-dic, SAYTO/Moto Azcapotzalco 1-nov, KINGMOTO 8-nov, ITALIKA oct. ITALIKA confirmado 9-dic 21:20: CVC solicitud 5150557 $116,982.97 (295 cod); EDOMEX solicitud 5150558 $39,861.33 (100 cod). Pago referenciado pendiente (3 días). ALESSIA: 6 proformas recibidas y aprobadas 10-dic 09:27 ($3,742,702.43 con IVA, 1,234 códigos, 11,239 pz; 80% de las piezas). MRM: OV 455392/455395/455397 autorizadas 10-dic 10:06 ($170,587.02 con IVA, contado; se pidió 3% pronto pago). 10-dic 11:39: Angel pagó ITALIKA ($156,844.30) y MRM ($170,587.02).",
    "proveedores": {
     "ALESSIA": {
-     "estado": "llegó parcial (21-dic): 5 de 6 facturas llegaron y están en la página. Falta el resto de la 302041 (EM G-XG): 546 de 654 bultos, anunciados para el 22-dic de 9 a 10. | llegó, en captura (21-dic): 302603 y 302041 (EM, Izcalli) y 302131 (CVC) ya están en bodega; falta terminar el conteo de cajas y subirlas a la página. Con esto las 6 facturas del 61 están recibidas. | llegó parcial: 302288 y 302153 (EM, 15-dic) y 302286 (CVC Bod. 304, 16-dic 12:49) en la página. Faltan por llegar 302041 y 302603 (EM CEDIS) y 302131 (CVC CEDIS); Eliezer 16-dic 08:02 \"verifico el tema de las entregas y les informo\".",
+     "estado": "llegó completo (22-dic 15:45): las 6 facturas del 61 llegaron. 302041 (EM G-XG): 108 bultos 21-dic + 546 cajas 22-dic (Recibo Edo. Méx. avisó 11:54; Pablo confirmó 15:40 que llegaron las 546 completas); falta subirla a la página. | llegó parcial (21-dic): 5 de 6 facturas llegaron y están en la página. Falta el resto de la 302041 (EM G-XG): 546 de 654 bultos, anunciados para el 22-dic de 9 a 10. | llegó, en captura (21-dic): 302603 y 302041 (EM, Izcalli) y 302131 (CVC) ya están en bodega; falta terminar el conteo de cajas y subirlas a la página. Con esto las 6 facturas del 61 están recibidas. | llegó parcial: 302288 y 302153 (EM, 15-dic) y 302286 (CVC Bod. 304, 16-dic 12:49) en la página. Faltan por llegar 302041 y 302603 (EM CEDIS) y 302131 (CVC CEDIS); Eliezer 16-dic 08:02 \"verifico el tema de las entregas y les informo\".",
      "docs": [
       {
        "tipo": "proforma",
@@ -83910,7 +83910,7 @@
        "fecha": "2026-12-10",
        "subtotal": 1325050.68,
        "total": 1537058.79,
-       "estado": "facturada (302041)",
+       "estado": "llegó completa a Izcalli (108 bultos 21-dic + 546 cajas 22-dic, confirmado por Pablo 22-dic 15:40); no está en la página (factura 302041)",
        "fuente": "WhatsApp PEDIDOS Alessia 10-dic 08:37-08:39 (Eliezer); original C:\\FXMOTO\\muestras\\facturas\\ALESSIA\\PED-270687 p61 EDOMEX GRANDE-XG CEDIS.pdf",
        "almacen": "CEDIS",
        "en_pagina": false,
@@ -85610,7 +85610,7 @@
        "fecha": "2026-12-10",
        "subtotal": 1325050.68,
        "total": 1537058.79,
-       "estado": "facturada",
+       "estado": "llegó completa a Izcalli (108 bultos 21-dic + 546 cajas 22-dic, confirmado por Pablo 22-dic 15:40); no está en la página",
        "fuente": "Gmail facturacion (Importador GRL) 10-dic 10:46, CFDI 302041 UUID 6e4e82fa-58f7-4a1b-8154-4dd9ace57d43, PPD; PDF dice Pedido SAP 270687 y envío Revolución 85 Izcalli; originales C:\\FXMOTO\\muestras\\facturas\\ALESSIA\\FACTURA_ALESSIA_302041_EDOMEX_GXG_p61.pdf/.xml",
        "proforma": "270687",
        "en_pagina": false,
@@ -300875,13 +300875,6 @@
  },
  "alertas": [
   {
-   "pedido": "61",
-   "marca": "ALESSIA",
-   "tipo": "llegada parcial; falta el resto",
-   "nivel": "alta",
-   "detalle": "22-dic 13:15: Recibo Edo. Méx. (Cuautitlán) avisó 11:54 \"Llegó el complemento de Alessia\" (2º viaje de 302041; no dice cuántas cajas). Falta confirmar que llegaron las 546 cajas completas; 302041 sigue fuera de la página. | 22-dic 11:15: sigue sin aviso de llegada en los grupos de recibo de las 546 cajas de 302041 (esperadas 9-10 en Izcalli); 302041 sigue fuera de la página. | 22-dic 09:17: sin aviso de llegada todavía de las 546 cajas de 302041 (esperadas hoy 9-10 en Izcalli). Eliezer 09:15: la lista de empaque del pedido 270664 (factura 302131, CVC) va en la caja 20 del almacén 100. | 21-dic 15:14: 302041 (EM G-XG, $1,537,058.79): la bodega dice que son 654 bultos y llegaron 108 (19 cajas + 89 atados de llantas); faltan 546. Eliezer 14:20: llegan mañana 22-dic de 9 a 10 y ya pidió la lista de empaque. 302603 completa (108 cajas). 302131 (CVC, 234 cajas): escaneo en curso y 2 cajas sin etiqueta."
-  },
-  {
    "pedido": "62",
    "marca": "TMMP",
    "tipo": "cotizaciones por confirmar (para Angel)",
@@ -301131,7 +301124,7 @@
    "marca": "ALESSIA",
    "tipo": "documento no está en la página",
    "nivel": "alta",
-   "detalle": "21-dic 15:14: solo queda fuera 302041 (EM G-XG, $1,537,058.79), con llegada parcial; 302131 y 302603 ya están en la página. Nota PARA CHAT ENVIOS 21-dic 13:18."
+   "detalle": "22-dic 15:45: 302041 (EM G-XG, $1,537,058.79) ya llegó completa (108 bultos 21-dic + 546 cajas 22-dic; Pablo, grupo ENTRADA Y COTEJO EM, 15:40: \"Llegaron las 546 completas\") y sigue fuera de la página. Nota PARA CHAT ENVIOS de la sesión WhatsApp 22-dic 15:40 (aplicar reparto). | 21-dic 15:14: solo queda fuera 302041 (EM G-XG, $1,537,058.79), con llegada parcial; 302131 y 302603 ya están en la página. Nota PARA CHAT ENVIOS 21-dic 13:18."
   },
   {
    "pedido": "59",
@@ -301310,22 +301303,24 @@
   }
  ],
  "ultima_corrida": {
-  "fecha": "2026-12-22T13:15",
-  "resultado": "completa (2 documentos nuevos: facturas KINGMOTO MC-5785 y MC-5786; nada confirmado; ningún mensaje a proveedores)",
+  "fecha": "2026-12-22T15:45",
+  "resultado": "completa (sin documentos nuevos; ALESSIA 302041 llegó completa; nada confirmado; ningún mensaje a proveedores)",
   "revisado": [
-   "WhatsApp MCP: grupos PEDIDOS y de llegadas desde 22-dic 11:13 hasta 13:13. KINGMOTO facturas MC-5785/MC-5786 (grupo de facturación, 11:44). Recibo EM 11:54: llegó el complemento de ALESSIA (302041). SAYTO: pago de Angel 11:26 y estado de cuenta de Gonzalo 12:13 (no es documento de pedido). REFACOM 12:22: CVC 8544 salió hoy, sin guía. ALESSIA, TMMP, WINMEX, MRM, Marfery, KINGMOTO pedidos: sin mensajes nuevos.",
-   "Gmail (conector) desde 22-dic 11:13: sin correos de proveedores (solo bancos, GitHub, publicidad).",
-   "Página: sin commits desde 11:16; siguen fuera 302041, SAYTO 309635/309643/309678, REFACOM 170680/170788 y demás del 62, TMMP 3731350/3731351, ITALIKA 2601466, MAZ G-163941, MRM 456305/456408, WINMEX WMO0000040041/40191; nuevas fuera: KINGMOTO MC-5785/MC-5786 (por ligar).",
+   "WhatsApp MCP: grupos PEDIDOS, Facturacion KingMoto y de llegadas desde 22-dic 13:13 hasta 15:41. Edo. Méx. 15:40: Pablo confirma que llegaron las 546 cajas del complemento de ALESSIA 302041 (completa). WINMEX 13:34: pide los pagos de los últimos pedidos (para Angel). Facturacion KingMoto: solo 'muchas gracias' de Yuri. ALESSIA, SAYTO, REFACOM, TMMP, MRM, Marfery, KINGMOTO pedidos: sin mensajes nuevos. Cuernavaca: sin avisos de llegada.",
+   "Gmail (conector) desde 22-dic 13:13: sin correos de proveedores del pedido (solo GitHub, bancos, Amazon, invitación ML y una lista de contenedor de tornillería de masudalonzo@gmail.com, que no es documento de pedido).",
+   "Página: sin commits desde 13:18; siguen fuera 302041 (ya llegó completa), SAYTO 309635/309643/309678, REFACOM 62, TMMP 3731350/3731351, ITALIKA 2601466, MAZ G-163941, MRM 456305/456408, WINMEX WMO0000040041/40191, KINGMOTO MC-5785/MC-5786.",
+   "Bitácora de la PC: la nota PARA CHAT ENVIOS de 302041 completa ya la dejó la sesión WhatsApp (15:40); no se repitió.",
    "Portal ALESSIA: no se revisó."
   ],
   "hecho": [
-   "KINGMOTO MC-5785 y MC-5786 leídas (XML) y cotejadas contra las 6 cotizaciones que pagan; originales en C:\\FXMOTO\\muestras\\facturas\\KINGMOTO\\; nota PARA CHAT ENVIOS 13:15 en la bitácora; alerta nueva (media) por diferencias de piezas por código."
+   "ALESSIA 61 pasa a llegó completo; alerta de llegada parcial cerrada; alerta de 302041 fuera de la página actualizada."
   ],
   "no_hecho": [
    "TMMP 62 sin confirmar: para Angel (#47).",
    "KINGMOTO 62 sin cotizar; #75 para Angel.",
    "REFACOM CVC (8544) salió hoy sin guía; ya se pidió 21-dic, no se repite.",
-   "302041: falta confirmación de que el complemento llegó completo."
+   "SAYTO 62: entrega tentativa hoy, sin aviso de llegada todavía.",
+   "WINMEX pide pagos: para Angel."
   ]
  }
 }
