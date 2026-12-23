@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T09:25",
+ "actualizado": "2026-12-23T11:25",
  "reglas": "Ver SEGUIMIENTO.md",
  "pedidos": {
   "62": {
@@ -67176,7 +67176,7 @@
        "fecha": "2026-12-16",
        "subtotal": 11875.8,
        "total": 13775.93,
-       "estado": "confirmada",
+       "estado": "confirmada | 23-dic 10:20: nuestra cuenta le dijo a Recibo Edo. Méx. que lo de Marfery debe ser C0543818 (G-XG) / C0543819 (P-M) y pidió confirmarlo con el documento que trae la mercancía; sin respuesta a las 11:20. No se marca llegada.",
        "fuente": "WhatsApp PEDIDOS Marfery 16-dic 13:11-13:12 (Marco); original C:\\FXMOTO\\muestras\\facturas\\MOTO AZCAPOTZALCO\\C0543818_EDOMEX_GRANDE-XG_p62.pdf",
        "en_pagina": false,
        "llego": false,
@@ -67208,7 +67208,7 @@
        "fecha": "2026-12-16",
        "subtotal": 5563.72,
        "total": 6453.9,
-       "estado": "confirmada",
+       "estado": "confirmada | 23-dic 10:20: nuestra cuenta le dijo a Recibo Edo. Méx. que lo de Marfery debe ser C0543818 (G-XG) / C0543819 (P-M) y pidió confirmarlo con el documento que trae la mercancía; sin respuesta a las 11:20. No se marca llegada.",
        "fuente": "WhatsApp PEDIDOS Marfery 16-dic 13:11-13:12 (Marco); original C:\\FXMOTO\\muestras\\facturas\\MOTO AZCAPOTZALCO\\C0543819_EDOMEX_PEQ-MED_p62.pdf",
        "en_pagina": false,
        "llego": false,
@@ -79899,7 +79899,7 @@
      "nota": "mandado 16-dic 08:00 por WhatsApp (grupo 120363426905778452@g.us); archivos: C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363426905778452@g.us\\7-TMMP-F_62_CUERNAVACA_16-12-2026_3EB0CCF8C61F3C9FD35A38.xlsx; C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363426905778452@g.us\\7-TMMP-F_62_EDOMEX_16-12-2026_3EB043BFF5B8D0F3E90171.xlsx · mismo mensaje de 08:00 autoriza las cotizaciones del 61."
     },
     "WINMEX": {
-     "estado": "22-dic 15:45: WINMEX (13:34) pide los pagos de los últimos pedidos; tema de pagos, para Angel (la sesión WhatsApp ya le avisó), no se contestó. | llegó completo lo remisionado (17-dic, Izcalli): 66760 EM G-XG $14,996.57 y 66813 EM P-M $34,520.53, las 2 en la página. Total $49,517.10. Sin factura (WINMEX factura después del pago). Acuse de la 66813 mandado 18-dic 09:18.",
+     "estado": "23-dic 11:20: WINMEX insiste 10:43 y 11:05 en los pagos faltantes antes de fin de año; pagos son de Angel (#78 de la sesión WhatsApp), no se contestó. | 22-dic 15:45: WINMEX (13:34) pide los pagos de los últimos pedidos; tema de pagos, para Angel (la sesión WhatsApp ya le avisó), no se contestó. | llegó completo lo remisionado (17-dic, Izcalli): 66760 EM G-XG $14,996.57 y 66813 EM P-M $34,520.53, las 2 en la página. Total $49,517.10. Sin factura (WINMEX factura después del pago). Acuse de la 66813 mandado 18-dic 09:18.",
      "docs": [
       {
        "tipo": "remisión",
@@ -125393,7 +125393,7 @@
        "archivo": "EDOMEX",
        "fecha": "2026-12-15",
        "total": 9335.96,
-       "estado": "confirmada (autorizada por nuestra cuenta en el grupo 16-dic 08:00, mismo mensaje del pedido 62; se pidió fecha de entrega) | 22-dic 16:37: Recibo Edo. Méx. pide 'el número de la llegada' de 3699991 y 3700026 (probable que ya llegó; no hay captura de llegada). Sesión WhatsApp abrió #80 para Angel.",
+       "estado": "confirmada (autorizada por nuestra cuenta en el grupo 16-dic 08:00, mismo mensaje del pedido 62; se pidió fecha de entrega) | 22-dic 16:37: Recibo Edo. Méx. pide 'el número de la llegada' de 3699991 y 3700026 (probable que ya llegó; no hay captura de llegada). Sesión WhatsApp abrió #80 para Angel. | 23-dic 10:20: nuestra cuenta (sesión WhatsApp) contestó a Recibo Edo. Méx. que lo de REMO son 3699991 y 3700026 (pedido 61) y Pablo 10:21 'se sube a plataforma': llegada a Izcalli muy probable, sin captura ni cotejo por código todavía; no se marca llegó.",
        "fuente": "WhatsApp PEDIDOS TMMP 15-dic 14:01-14:02 (Víctor); C:\\FXMOTO\\muestras\\facturas\\TMMP\\COTIZACION_TMMP_3699991_EDOMEX_p61.pdf",
        "en_pagina": false,
        "llego": false,
@@ -125443,7 +125443,7 @@
        "archivo": "EDOMEX",
        "fecha": "2026-12-15",
        "total": 451.14,
-       "estado": "confirmada (autorizada por nuestra cuenta en el grupo 16-dic 08:00, mismo mensaje del pedido 62; se pidió fecha de entrega) | 22-dic 16:37: Recibo Edo. Méx. pide 'el número de la llegada' de 3699991 y 3700026 (probable que ya llegó; no hay captura de llegada). Sesión WhatsApp abrió #80 para Angel.",
+       "estado": "confirmada (autorizada por nuestra cuenta en el grupo 16-dic 08:00, mismo mensaje del pedido 62; se pidió fecha de entrega) | 22-dic 16:37: Recibo Edo. Méx. pide 'el número de la llegada' de 3699991 y 3700026 (probable que ya llegó; no hay captura de llegada). Sesión WhatsApp abrió #80 para Angel. | 23-dic 10:20: nuestra cuenta (sesión WhatsApp) contestó a Recibo Edo. Méx. que lo de REMO son 3699991 y 3700026 (pedido 61) y Pablo 10:21 'se sube a plataforma': llegada a Izcalli muy probable, sin captura ni cotejo por código todavía; no se marca llegó.",
        "fuente": "WhatsApp PEDIDOS TMMP 15-dic 14:01-14:02 (Víctor); C:\\FXMOTO\\muestras\\facturas\\TMMP\\COTIZACION_TMMP_3700026_EDOMEX_p61.pdf",
        "en_pagina": false,
        "llego": false,
@@ -301816,26 +301816,24 @@
   }
  ],
  "ultima_corrida": {
-  "fecha": "2026-12-23T09:25",
-  "resultado": "completa (sin documentos nuevos de proveedores; 302041 ya en la página; acuse MRM mandado; nada confirmado)",
+  "fecha": "2026-12-23T11:25",
+  "resultado": "completa (sin documentos nuevos de proveedores; nada confirmado; sin mensajes a proveedores)",
   "revisado": [
-   "WhatsApp MCP desde 22-dic 19:15: ningún mensaje nuevo de ALESSIA, MRM, SAYTO, REFACOM, TMMP, KINGMOTO, WINMEX ni Marfery. Recibo Edo. Méx. 19:54-19:58: faltantes del envío 334 y piden número de pedido de REMO (3699991/3700026) y Marfery (#80, ya con Angel).",
-   "Gmail desde 22-dic 19:15: sin correos de proveedores del pedido; ITALIKA servicio al cliente folio 1272948 (23-dic 07:43): trámite de reembolso de una devolución, no es documento del pedido (finanzas).",
-   "Página (production): commit de15c35c 23-dic 00:37 subió E-ALESSIA-302041 (221 códigos/2,629 pz; LLA-2038 3 pz no vino). Siguen fuera 305134 (ALESSIA 62 EM P-M, llegó 22-dic), MRM 259354/456408 (llegó 22-dic), TMMP 3699991/3700026, SAYTO 309635/43/78, REFACOM 62, MAZ G-163941/42, ITALIKA 2601466.",
+   "WhatsApp MCP desde 23-dic 09:25: sin mensajes nuevos de ALESSIA, MRM, SAYTO, REFACOM, TMMP, KINGMOTO ni Marfery. WINMEX 10:43 y 11:05 pide pagos (para Angel, #78). ENTRADA Y COTEJO EM 10:20-10:21: nuestra cuenta indicó que REMO = TMMP 3699991/3700026 (p61) y Marfery probablemente C0543818/C0543819 (p62, pidió confirmar con el documento); Pablo lo sube a la plataforma.",
+   "Gmail desde 23-dic 09:25: sin correos de proveedores del pedido (solo alarmas, bancos y seguimiento ITALIKA folio 1272948 de devolución, finanzas).",
+   "Página (production): sin commits nuevos desde f4872f1e (09:21); siguen fuera los mismos documentos de la corrida anterior.",
    "Bitácora de la PC: sin documentos nuevos, no se agregaron notas.",
    "Portal ALESSIA: no se revisó."
   ],
   "hecho": [
-   "61 ALESSIA: 302041/270687 en_pagina y llegó por código (EM G-XG) con la página; alerta de página cerrada; alerta media nueva por LLA-2038 3 pz.",
-   "MRM 62: acuse de facturas 259359/259354/259363 en el grupo 09:20.",
-   "61 MOTO AZCAPOTZALCO: alerta alta actualizada a facturado sin llegar 5 días hábiles."
+   "Notas en TMMP 61 (3699991/3700026) y MOTO AZCAPOTZALCO 62 (C0543818/19): llegada probable a Izcalli, sin documento de cotejo.",
+   "WINMEX 62: anotado que insiste en pagos."
   ],
   "no_hecho": [
    "TMMP 62 sin confirmar: para Angel (#47).",
    "KINGMOTO 62 EM sin cotizar; #75 para Angel.",
    "REFACOM CVC (8544) salió 22-dic, sin guía (ya pedida 21-dic, no se repite).",
-   "MOTO AZCAPOTZALCO 62 sin factura; fecha de entrega sin respuesta.",
-   "Número de llegada TMMP/Marfery (#80): para Angel / chat de envíos.",
+   "MOTO AZCAPOTZALCO 62 sin factura; fecha de entrega sin respuesta; falta confirmar qué llegó a Izcalli.",
    "WINMEX y SAYTO piden pagos: para Angel."
   ]
  }
