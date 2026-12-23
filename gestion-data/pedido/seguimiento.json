@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T17:15",
+ "actualizado": "2026-12-22T19:15",
  "reglas": "Ver SEGUIMIENTO.md",
  "pedidos": {
   "62": {
@@ -68019,7 +68019,7 @@
      "nota": "mandado 16-dic 08:01 por WhatsApp (grupo 120363431497362406@g.us); archivos: C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363431497362406@g.us\\8-MOTOAZCAPO-F_62_CUERNAVACA_16-12-2026_3EB049F084CAF99989D558.xlsx; C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363431497362406@g.us\\8-MOTOAZCAPO-F_62_EDOMEX_GRANDE-XG_16-12-2026_3EB058B6F95A558A77EA58.xlsx; C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363431497362406@g.us\\8-MOTOAZCAPO-F_62_EDOMEX_PEQ-MED_16-12-2026_3EB0A2C75E0C91965CCE7A.xlsx · se preguntó si el de Cuernavaca alcanza el mínimo de envío."
     },
     "MRM": {
-     "estado": "llegó parcial (22-dic 17:15): EDOMEX completo (456409 21-dic, 456408 22-dic); falta CVC 456305 sin fecha. Facturas de 456409/456408 pedidas en el grupo 22-dic 17:15. | llegó parcial: EM G-XG 456409 (21-dic) en la página; faltan CVC 456305 y EM P-M 456408, sin fecha de entrega. | proforma confirmada y pagada (17-dic 10:18-10:19): CVC 456305 $52,635.34, EM G-XG 456409 $53,150.16, EM P-M 456408 $13,028.08 (corregidas a Izcalli y contado); 456321/456326 canceladas. Se preguntó fecha de entrega.",
+     "estado": "facturado completo (22-dic 19:15): FACT259359 CVC (OV 456305, Paquetexpress MTY01WW8842766, en camino), FACT259354 EM P-M (llegó 22-dic) y FACT259363 EM G-XG (llegó 21-dic, en la página). Falta que llegue CVC. | llegó parcial (22-dic 17:15): EDOMEX completo (456409 21-dic, 456408 22-dic); falta CVC 456305 sin fecha. Facturas de 456409/456408 pedidas en el grupo 22-dic 17:15. | llegó parcial: EM G-XG 456409 (21-dic) en la página; faltan CVC 456305 y EM P-M 456408, sin fecha de entrega. | proforma confirmada y pagada (17-dic 10:18-10:19): CVC 456305 $52,635.34, EM G-XG 456409 $53,150.16, EM P-M 456408 $13,028.08 (corregidas a Izcalli y contado); 456321/456326 canceladas. Se preguntó fecha de entrega.",
      "docs": [
       {
        "tipo": "OV",
@@ -68028,7 +68028,7 @@
        "fecha": "2026-12-16",
        "subtotal": 45375.32,
        "total": 52635.34,
-       "estado": "confirmada",
+       "estado": "facturada (FACT259359, 18-dic; Paquetexpress MTY01WW8842766, entrega estimada 22-dic según la sesión WhatsApp); no ha llegado a Cuernavaca",
        "fuente": "WhatsApp PEDIDOS Fxmoto MRM RODA (Moto Repuestos 16-dic 14:01); original C:\\FXMOTO\\muestras\\facturas\\MRM\\OV_MRM_456305_CUERNAVACA_p62.pdf",
        "en_pagina": false,
        "llego": false,
@@ -68372,7 +68372,8 @@
        ],
        "cotejo": "correcta: 84 de 95 códigos del archivo CUERNAVACA, 424 de 483 pz; cantidades = pedido; precios = lista dic-2026 (0 fuera de ±2%), dcto 17.55% (30%/50% en promoción); envío Eugenio J. Cañas 4, La Pradera. 11 códigos/59 pz sin cotizar. Pasa el cotejo, pero no se confirma: MRM tiene abiertas las OV de EM (duplicadas) y el chat de pedidos ya lo lleva con Angel (#59).",
        "pago": "pagado 2026-12-17 10:19 (contado, junto con 456408/456409)",
-       "estado_detalle": "confirmada 17-dic 10:18 por nuestra cuenta en el grupo; pagada 10:19 ($118,813.58 por las 3 OV). Por llegar (llegadas Cuernavaca); sin fecha de entrega."
+       "estado_detalle": "confirmada 17-dic 10:18 por nuestra cuenta en el grupo; pagada 10:19 ($118,813.58 por las 3 OV). Por llegar (llegadas Cuernavaca); sin fecha de entrega.",
+       "factura": "259359 (CFDI visto 22-dic 18:07)"
       },
       {
        "tipo": "OV",
@@ -68604,7 +68605,7 @@
        "cotejo": "19 de 19 códigos del archivo EM G-XG, 141 pz = pedido (ya no viene al doble); precios = lista MRM 9-dic (0 fuera de ±2%), dcto 17.55% (46-7310-001 32.10%); 48-5504-001 8 pz existencia \"Incompleto\" (fuera del total: disponible $45,819.10 + no disponible $1,279.62). NO pasa: \"Dirección de envío\" Eugenio J. Cañas 4, La Pradera, Cuernavaca (debe ser Revolución 85 Izcalli) y \"Pago: 30 DIAS\" (se les dijo contado 16-dic 12:21). | 17-dic versión corregida: mismos códigos, piezas y total; \"Pago: Contado\" y dirección de envío Izcalli: ya pasa.",
        "pago": "pagado 2026-12-17 10:19 (contado, $118,813.58 junto con 456305 y la otra OV de EM)",
        "estado_detalle": "confirmada 17-dic 10:18 por nuestra cuenta en el grupo (\"Confirmamos las tres OV: 456305 ... 456408 y 456409\"); pagada 10:19 ($118,813.58 por las 3 OV, Banco Azteca a Moto Repuestos Monterrey BBVA ***406, correo Banco Azteca 10:19). Corregida y reenviada por MRM 17-dic 09:59/10:02: pago contado, envío Revolución 85, Francisco Villa, Cuautitlán Izcalli CP 54743. Por llegar (llegadas Edo. Méx. \"por llegar\" desde 10:10); sin fecha de entrega.",
-       "factura": "259363 (número tomado de la página; el CFDI no se ha visto)"
+       "factura": "259363 (CFDI visto 22-dic 18:07)"
       },
       {
        "tipo": "OV",
@@ -68661,7 +68662,505 @@
        ],
        "cotejo": "10 de 10 códigos del archivo EM P-M, 68 pz = pedido; precios = lista MRM 9-dic (0 fuera de ±2%). NO pasa: dirección de envío Cuernavaca (debe ser Izcalli) y pago 30 días. | 17-dic versión corregida: mismos códigos, piezas y total; \"Pago: Contado\" y dirección de envío Izcalli: ya pasa.",
        "pago": "pagado 2026-12-17 10:19 (contado, $118,813.58 junto con 456305 y la otra OV de EM)",
-       "estado_detalle": "confirmada 17-dic 10:18 por nuestra cuenta en el grupo (\"Confirmamos las tres OV: 456305 ... 456408 y 456409\"); pagada 10:19 ($118,813.58 por las 3 OV, Banco Azteca a Moto Repuestos Monterrey BBVA ***406, correo Banco Azteca 10:19). Corregida y reenviada por MRM 17-dic 09:59/10:02: pago contado, envío Revolución 85, Francisco Villa, Cuautitlán Izcalli CP 54743. Por llegar (llegadas Edo. Méx. \"por llegar\" desde 10:10); sin fecha de entrega."
+       "estado_detalle": "confirmada 17-dic 10:18 por nuestra cuenta en el grupo (\"Confirmamos las tres OV: 456305 ... 456408 y 456409\"); pagada 10:19 ($118,813.58 por las 3 OV, Banco Azteca a Moto Repuestos Monterrey BBVA ***406, correo Banco Azteca 10:19). Corregida y reenviada por MRM 17-dic 09:59/10:02: pago contado, envío Revolución 85, Francisco Villa, Cuautitlán Izcalli CP 54743. Por llegar (llegadas Edo. Méx. \"por llegar\" desde 10:10); sin fecha de entrega.",
+       "factura": "259354 (CFDI visto 22-dic 18:07)"
+      },
+      {
+       "tipo": "factura",
+       "numero": "259359",
+       "archivo": "CUERNAVACA",
+       "fecha": "2026-12-18",
+       "total": 52635.34,
+       "estado": "en camino",
+       "fuente": "WhatsApp PEDIDOS Fxmoto MRM RODA (Moto Repuestos 22-dic 18:07, respuesta a lo pedido 17:19), PDF FACT259359 de OV 456305, Paquetexpress MTY01WW8842766; original C:\\FXMOTO\\muestras\\facturas\\MRM\\FACT_MRM_259359_CUERNAVACA_OV456305_p62.pdf (WhatsApp: C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-23\\120363411910418010@g.us\\factura_ang_3EB099C85320C408F36EA3.pdf)",
+       "en_pagina": false,
+       "llego": false,
+       "items": [
+        [
+         "01-0143-001",
+         1
+        ],
+        [
+         "07-2007-001",
+         2
+        ],
+        [
+         "07-5018-001",
+         1
+        ],
+        [
+         "07-5028-001",
+         9
+        ],
+        [
+         "07-7001-001",
+         2
+        ],
+        [
+         "14-7008-001",
+         2
+        ],
+        [
+         "15-7000-001",
+         3
+        ],
+        [
+         "16-3001-001",
+         7
+        ],
+        [
+         "20-2114-001",
+         4
+        ],
+        [
+         "20-2510-001",
+         6
+        ],
+        [
+         "20-3122-001",
+         2
+        ],
+        [
+         "20-5490-001",
+         5
+        ],
+        [
+         "20-5889-001",
+         1
+        ],
+        [
+         "20-7008-001",
+         3
+        ],
+        [
+         "20-7105-001",
+         4
+        ],
+        [
+         "20-7205-001",
+         1
+        ],
+        [
+         "20-7206-001",
+         1
+        ],
+        [
+         "20-7207-001",
+         3
+        ],
+        [
+         "20-7213-001",
+         6
+        ],
+        [
+         "21-2163-001",
+         10
+        ],
+        [
+         "21-7200-001",
+         5
+        ],
+        [
+         "21-7204-001",
+         3
+        ],
+        [
+         "24-3007-001",
+         1
+        ],
+        [
+         "24-3108-001",
+         1
+        ],
+        [
+         "24-5558-001",
+         33
+        ],
+        [
+         "25-1056-001",
+         2
+        ],
+        [
+         "25-3031-001",
+         10
+        ],
+        [
+         "25-4090-001",
+         4
+        ],
+        [
+         "25-5427-001",
+         5
+        ],
+        [
+         "26-6100-001",
+         4
+        ],
+        [
+         "26-6101-001",
+         2
+        ],
+        [
+         "28-2001-001",
+         2
+        ],
+        [
+         "28-6040-001",
+         4
+        ],
+        [
+         "29-5305-001",
+         1
+        ],
+        [
+         "29-7101-001",
+         1
+        ],
+        [
+         "29-7125-001",
+         1
+        ],
+        [
+         "32-4203-001",
+         40
+        ],
+        [
+         "32-5079-001",
+         14
+        ],
+        [
+         "32-5080-001",
+         5
+        ],
+        [
+         "32-5202-001",
+         4
+        ],
+        [
+         "34-2300-010",
+         1
+        ],
+        [
+         "34-4025-001",
+         8
+        ],
+        [
+         "35-5306-001",
+         1
+        ],
+        [
+         "35-5318-001",
+         1
+        ],
+        [
+         "35-5341-001",
+         2
+        ],
+        [
+         "35-5405-001",
+         5
+        ],
+        [
+         "36-1022-001",
+         2
+        ],
+        [
+         "36-1118-001",
+         6
+        ],
+        [
+         "36-3013-001",
+         4
+        ],
+        [
+         "36-5226-001",
+         12
+        ],
+        [
+         "37-7010-001",
+         5
+        ],
+        [
+         "37-7011-001",
+         2
+        ],
+        [
+         "38-2032-001",
+         7
+        ],
+        [
+         "38-5332-001",
+         2
+        ],
+        [
+         "39-5510-001",
+         5
+        ],
+        [
+         "41-5059-001",
+         1
+        ],
+        [
+         "42-2049-001",
+         11
+        ],
+        [
+         "42-3109-001",
+         2
+        ],
+        [
+         "42-4128-001",
+         2
+        ],
+        [
+         "42-5556-001",
+         1
+        ],
+        [
+         "42-5598-001",
+         10
+        ],
+        [
+         "42-8000-001",
+         4
+        ],
+        [
+         "42-9502-001",
+         7
+        ],
+        [
+         "42-9526-001",
+         2
+        ],
+        [
+         "43-1215-001",
+         5
+        ],
+        [
+         "43-4001-001",
+         4
+        ],
+        [
+         "43-6002-001",
+         3
+        ],
+        [
+         "43-6003-001",
+         31
+        ],
+        [
+         "43-7103-001",
+         7
+        ],
+        [
+         "43-7303-001",
+         1
+        ],
+        [
+         "45-5400-001",
+         1
+        ],
+        [
+         "46-7201-001",
+         2
+        ],
+        [
+         "46-7701-001",
+         5
+        ],
+        [
+         "47-5027-001",
+         5
+        ],
+        [
+         "47-7006-001",
+         8
+        ],
+        [
+         "48-3040-001",
+         2
+        ],
+        [
+         "50-2113-001",
+         2
+        ],
+        [
+         "50-2143-001",
+         1
+        ],
+        [
+         "50-5251-001",
+         2
+        ],
+        [
+         "50-5278-001",
+         2
+        ],
+        [
+         "50-5294-001",
+         2
+        ],
+        [
+         "50-5297-001",
+         2
+        ],
+        [
+         "52-5071-001",
+         6
+        ],
+        [
+         "99-5173-001",
+         1
+        ],
+        [
+         "99-5178-001",
+         15
+        ]
+       ],
+       "cotejo": "84 códigos/424 pz, iguales código por código a la OV 456305 (mismo total $52,635.34) + 01-0143-001 calendario MRM 2027 1 pz $0.01 de regalo (fuera del pedido). Envío Eugenio J. Cañas 4, Cuernavaca.",
+       "guia": "Paquetexpress MTY01WW8842766"
+      },
+      {
+       "tipo": "factura",
+       "numero": "259354",
+       "archivo": "EDOMEX PEQ-MED",
+       "fecha": "2026-12-18",
+       "total": 13028.08,
+       "estado": "llegó",
+       "fuente": "WhatsApp PEDIDOS Fxmoto MRM RODA (Moto Repuestos 22-dic 18:07, respuesta a lo pedido 17:19), PDF FACT259354 de OV 456408, Paquetexpress MTY01WW8842659; original C:\\FXMOTO\\muestras\\facturas\\MRM\\FACT_MRM_259354_EDOMEX_PEQ-MED_OV456408_p62.pdf (WhatsApp: C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-23\\120363411910418010@g.us\\angel_3EB060C7CA0A3F68751733.pdf (repetida en angel_3EB0CADC182CB273585717.pdf))",
+       "en_pagina": false,
+       "llego": true,
+       "items": [
+        [
+         "28-5027-001",
+         5
+        ],
+        [
+         "46-1046-001",
+         10
+        ],
+        [
+         "46-5168-001",
+         5
+        ],
+        [
+         "46-5251-001",
+         6
+        ],
+        [
+         "48-2093-001",
+         8
+        ],
+        [
+         "48-5008-001",
+         16
+        ],
+        [
+         "48-5172-001",
+         7
+        ],
+        [
+         "48-5509-001",
+         4
+        ],
+        [
+         "48-7014-001",
+         3
+        ],
+        [
+         "99-5179-001",
+         4
+        ]
+       ],
+       "cotejo": "10 códigos/68 pz, iguales código por código a la OV 456408 (mismo total $13,028.08). Envío Revolución 85 Izcalli.",
+       "guia": "Paquetexpress MTY01WW8842659"
+      },
+      {
+       "tipo": "factura",
+       "numero": "259363",
+       "archivo": "EDOMEX GRANDE-XG",
+       "fecha": "2026-12-18",
+       "total": 53150.16,
+       "estado": "llegó",
+       "fuente": "WhatsApp PEDIDOS Fxmoto MRM RODA (Moto Repuestos 22-dic 18:07, respuesta a lo pedido 17:19), PDF FACT259363 de OV 456409, Paquetexpress MTY01WW8842909; original C:\\FXMOTO\\muestras\\facturas\\MRM\\FACT_MRM_259363_EDOMEX_GRANDE-XG_OV456409_p62.pdf (WhatsApp: C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-23\\120363411910418010@g.us\\FACTURA_ANGEL_3EB06017D2229DA4D91ED8.pdf)",
+       "en_pagina": true,
+       "llego": true,
+       "items": [
+        [
+         "10-1024-001",
+         12
+        ],
+        [
+         "10-2014-001",
+         4
+        ],
+        [
+         "10-3001-001",
+         6
+        ],
+        [
+         "10-5012-001",
+         2
+        ],
+        [
+         "10-7002-001",
+         6
+        ],
+        [
+         "14-5006-001",
+         2
+        ],
+        [
+         "14-7001-001",
+         2
+        ],
+        [
+         "33-7007-001",
+         2
+        ],
+        [
+         "43-7210-001",
+         49
+        ],
+        [
+         "43-8003-001",
+         2
+        ],
+        [
+         "46-5401-001",
+         2
+        ],
+        [
+         "46-7310-001",
+         4
+        ],
+        [
+         "48-3002-001",
+         1
+        ],
+        [
+         "48-7000-001",
+         1
+        ],
+        [
+         "48-7011-001",
+         6
+        ],
+        [
+         "48-7130-001",
+         19
+        ],
+        [
+         "48-7156-001",
+         2
+        ],
+        [
+         "50-7113-001",
+         7
+        ]
+       ],
+       "cotejo": "18 códigos/129 pz, iguales a la OV 456409 sin 48-5504-001 8 pz (ya venía 'Incompleto' fuera del total en la OV); mismo total $53,150.16. Envío Revolución 85 Izcalli.",
+       "guia": "Paquetexpress MTY01WW8842909"
       }
      ],
      "lineas": [
@@ -68670,7 +69169,7 @@
        "07-2007-001",
        2.0,
        2.0,
-       null,
+       2.0,
        null
       ],
       [
@@ -68678,7 +69177,7 @@
        "07-5018-001",
        1.0,
        1.0,
-       null,
+       1.0,
        null
       ],
       [
@@ -68686,7 +69185,7 @@
        "07-5028-001",
        9.0,
        9.0,
-       null,
+       9.0,
        null
       ],
       [
@@ -68694,7 +69193,7 @@
        "07-7001-001",
        2.0,
        2.0,
-       null,
+       2.0,
        null
       ],
       [
@@ -68702,7 +69201,7 @@
        "14-7008-001",
        2.0,
        2.0,
-       null,
+       2.0,
        null
       ],
       [
@@ -68710,7 +69209,7 @@
        "15-7000-001",
        3.0,
        3.0,
-       null,
+       3.0,
        null
       ],
       [
@@ -68718,7 +69217,7 @@
        "16-3001-001",
        7.0,
        7.0,
-       null,
+       7.0,
        null
       ],
       [
@@ -68726,7 +69225,7 @@
        "20-2114-001",
        4.0,
        4.0,
-       null,
+       4.0,
        null
       ],
       [
@@ -68734,7 +69233,7 @@
        "20-2510-001",
        6.0,
        6.0,
-       null,
+       6.0,
        null
       ],
       [
@@ -68742,7 +69241,7 @@
        "20-3122-001",
        2.0,
        2.0,
-       null,
+       2.0,
        null
       ],
       [
@@ -68750,7 +69249,7 @@
        "20-5490-001",
        5.0,
        5.0,
-       null,
+       5.0,
        null
       ],
       [
@@ -68758,7 +69257,7 @@
        "20-5889-001",
        1.0,
        1.0,
-       null,
+       1.0,
        null
       ],
       [
@@ -68766,7 +69265,7 @@
        "20-7008-001",
        3.0,
        3.0,
-       null,
+       3.0,
        null
       ],
       [
@@ -68774,7 +69273,7 @@
        "20-7105-001",
        4.0,
        4.0,
-       null,
+       4.0,
        null
       ],
       [
@@ -68782,7 +69281,7 @@
        "20-7205-001",
        1.0,
        1.0,
-       null,
+       1.0,
        null
       ],
       [
@@ -68790,7 +69289,7 @@
        "20-7206-001",
        1.0,
        1.0,
-       null,
+       1.0,
        null
       ],
       [
@@ -68798,7 +69297,7 @@
        "20-7207-001",
        3.0,
        3.0,
-       null,
+       3.0,
        null
       ],
       [
@@ -68806,7 +69305,7 @@
        "20-7213-001",
        6.0,
        6.0,
-       null,
+       6.0,
        null
       ],
       [
@@ -68814,7 +69313,7 @@
        "20-7214-001",
        10.0,
        0.0,
-       null,
+       0.0,
        null
       ],
       [
@@ -68822,7 +69321,7 @@
        "21-2163-001",
        10.0,
        10.0,
-       null,
+       10.0,
        null
       ],
       [
@@ -68830,7 +69329,7 @@
        "21-7200-001",
        5.0,
        5.0,
-       null,
+       5.0,
        null
       ],
       [
@@ -68838,7 +69337,7 @@
        "21-7204-001",
        3.0,
        3.0,
-       null,
+       3.0,
        null
       ],
       [
@@ -68846,7 +69345,7 @@
        "24-3007-001",
        1.0,
        1.0,
-       null,
+       1.0,
        null
       ],
       [
@@ -68854,7 +69353,7 @@
        "24-3108-001",
        1.0,
        1.0,
-       null,
+       1.0,
        null
       ],
       [
@@ -68862,7 +69361,7 @@
        "24-5558-001",
        33.0,
        33.0,
-       null,
+       33.0,
        null
       ],
       [
@@ -68870,7 +69369,7 @@
        "25-1056-001",
        2.0,
        2.0,
-       null,
+       2.0,
        null
       ],
       [
@@ -68878,7 +69377,7 @@
        "25-3031-001",
        10.0,
        10.0,
-       null,
+       10.0,
        null
       ],
       [
@@ -68886,7 +69385,7 @@
        "25-4090-001",
        4.0,
        4.0,
-       null,
+       4.0,
        null
       ],
       [
@@ -68894,7 +69393,7 @@
        "25-5427-001",
        5.0,
        5.0,
-       null,
+       5.0,
        null
       ],
       [
@@ -68902,7 +69401,7 @@
        "26-6100-001",
        4.0,
        4.0,
-       null,
+       4.0,
        null
       ],
       [
@@ -68910,7 +69409,7 @@
        "26-6101-001",
        2.0,
        2.0,
-       null,
+       2.0,
        null
       ],
       [
@@ -68918,7 +69417,7 @@
        "27-5863-001",
        2.0,
        0.0,
-       null,
+       0.0,
        null
       ],
       [
@@ -68926,7 +69425,7 @@
        "28-2001-001",
        2.0,
        2.0,
-       null,
+       2.0,
        null
       ],
       [
@@ -68934,7 +69433,7 @@
        "28-2105-001",
        10.0,
        0.0,
-       null,
+       0.0,
        null
       ],
       [
@@ -68942,7 +69441,7 @@
        "28-6040-001",
        4.0,
        4.0,
-       null,
+       4.0,
        null
       ],
       [
@@ -68950,7 +69449,7 @@
        "29-5305-001",
        1.0,
        1.0,
-       null,
+       1.0,
        null
       ],
       [
@@ -68958,7 +69457,7 @@
        "29-5400-001",
        10.0,
        0.0,
-       null,
+       0.0,
        null
       ],
       [
@@ -68966,7 +69465,7 @@
        "29-7101-001",
        1.0,
        1.0,
-       null,
+       1.0,
        null
       ],
       [
@@ -68974,7 +69473,7 @@
        "29-7125-001",
        1.0,
        1.0,
-       null,
+       1.0,
        null
       ],
       [
@@ -68982,7 +69481,7 @@
        "31-5400-001",
        2.0,
        0.0,
-       null,
+       0.0,
        null
       ],
       [
@@ -68990,7 +69489,7 @@
        "32-4203-001",
        40.0,
        40.0,
-       null,
+       40.0,
        null
       ],
       [
@@ -68998,7 +69497,7 @@
        "32-5079-001",
        14.0,
        14.0,
-       null,
+       14.0,
        null
       ],
       [
@@ -69006,7 +69505,7 @@
        "32-5080-001",
        5.0,
        5.0,
-       null,
+       5.0,
        null
       ],
       [
@@ -69014,7 +69513,7 @@
        "32-5202-001",
        4.0,
        4.0,
-       null,
+       4.0,
        null
       ],
       [
@@ -69022,7 +69521,7 @@
        "34-2300-010",
        1.0,
        1.0,
-       null,
+       1.0,
        null
       ],
       [
@@ -69030,7 +69529,7 @@
        "34-4025-001",
        8.0,
        8.0,
-       null,
+       8.0,
        null
       ],
       [
@@ -69038,7 +69537,7 @@
        "35-5306-001",
        1.0,
        1.0,
-       null,
+       1.0,
        null
       ],
       [
@@ -69046,7 +69545,7 @@
        "35-5318-001",
        1.0,
        1.0,
-       null,
+       1.0,
        null
       ],
       [
@@ -69054,7 +69553,7 @@
        "35-5341-001",
        2.0,
        2.0,
-       null,
+       2.0,
        null
       ],
       [
@@ -69062,7 +69561,7 @@
        "35-5405-001",
        5.0,
        5.0,
-       null,
+       5.0,
        null
       ],
       [
@@ -69070,7 +69569,7 @@
        "36-1022-001",
        2.0,
        2.0,
-       null,
+       2.0,
        null
       ],
       [
@@ -69078,7 +69577,7 @@
        "36-1118-001",
        6.0,
        6.0,
-       null,
+       6.0,
        null
       ],
       [
@@ -69086,7 +69585,7 @@
        "36-3013-001",
        4.0,
        4.0,
-       null,
+       4.0,
        null
       ],
       [
@@ -69094,7 +69593,7 @@
        "36-5226-001",
        12.0,
        12.0,
-       null,
+       12.0,
        null
       ],
       [
@@ -69102,7 +69601,7 @@
        "37-7010-001",
        5.0,
        5.0,
-       null,
+       5.0,
        null
       ],
       [
@@ -69110,7 +69609,7 @@
        "37-7011-001",
        2.0,
        2.0,
-       null,
+       2.0,
        null
       ],
       [
@@ -69118,7 +69617,7 @@
        "38-2032-001",
        7.0,
        7.0,
-       null,
+       7.0,
        null
       ],
       [
@@ -69126,7 +69625,7 @@
        "38-5332-001",
        2.0,
        2.0,
-       null,
+       2.0,
        null
       ],
       [
@@ -69134,7 +69633,7 @@
        "39-5510-001",
        5.0,
        5.0,
-       null,
+       5.0,
        null
       ],
       [
@@ -69142,7 +69641,7 @@
        "41-5059-001",
        1.0,
        1.0,
-       null,
+       1.0,
        null
       ],
       [
@@ -69150,7 +69649,7 @@
        "42-2049-001",
        11.0,
        11.0,
-       null,
+       11.0,
        null
       ],
       [
@@ -69158,7 +69657,7 @@
        "42-2060-001",
        3.0,
        0.0,
-       null,
+       0.0,
        null
       ],
       [
@@ -69166,7 +69665,7 @@
        "42-3109-001",
        2.0,
        2.0,
-       null,
+       2.0,
        null
       ],
       [
@@ -69174,7 +69673,7 @@
        "42-4128-001",
        2.0,
        2.0,
-       null,
+       2.0,
        null
       ],
       [
@@ -69182,7 +69681,7 @@
        "42-4131-001",
        2.0,
        0.0,
-       null,
+       0.0,
        null
       ],
       [
@@ -69190,7 +69689,7 @@
        "42-5400-001",
        10.0,
        0.0,
-       null,
+       0.0,
        null
       ],
       [
@@ -69198,7 +69697,7 @@
        "42-5505-001",
        1.0,
        0.0,
-       null,
+       0.0,
        null
       ],
       [
@@ -69206,7 +69705,7 @@
        "42-5556-001",
        1.0,
        1.0,
-       null,
+       1.0,
        null
       ],
       [
@@ -69214,7 +69713,7 @@
        "42-5598-001",
        10.0,
        10.0,
-       null,
+       10.0,
        null
       ],
       [
@@ -69222,7 +69721,7 @@
        "42-8000-001",
        4.0,
        4.0,
-       null,
+       4.0,
        null
       ],
       [
@@ -69230,7 +69729,7 @@
        "42-9502-001",
        7.0,
        7.0,
-       null,
+       7.0,
        null
       ],
       [
@@ -69238,7 +69737,7 @@
        "42-9526-001",
        2.0,
        2.0,
-       null,
+       2.0,
        null
       ],
       [
@@ -69246,7 +69745,7 @@
        "42-9540-001",
        6.0,
        0.0,
-       null,
+       0.0,
        null
       ],
       [
@@ -69254,7 +69753,7 @@
        "43-1215-001",
        5.0,
        5.0,
-       null,
+       5.0,
        null
       ],
       [
@@ -69262,7 +69761,7 @@
        "43-4001-001",
        4.0,
        4.0,
-       null,
+       4.0,
        null
       ],
       [
@@ -69270,7 +69769,7 @@
        "43-6002-001",
        3.0,
        3.0,
-       null,
+       3.0,
        null
       ],
       [
@@ -69278,7 +69777,7 @@
        "43-6003-001",
        31.0,
        31.0,
-       null,
+       31.0,
        null
       ],
       [
@@ -69286,7 +69785,7 @@
        "43-7103-001",
        7.0,
        7.0,
-       null,
+       7.0,
        null
       ],
       [
@@ -69294,7 +69793,7 @@
        "43-7303-001",
        1.0,
        1.0,
-       null,
+       1.0,
        null
       ],
       [
@@ -69302,7 +69801,7 @@
        "45-5400-001",
        1.0,
        1.0,
-       null,
+       1.0,
        null
       ],
       [
@@ -69310,7 +69809,7 @@
        "46-7201-001",
        2.0,
        2.0,
-       null,
+       2.0,
        null
       ],
       [
@@ -69318,7 +69817,7 @@
        "46-7503-001",
        3.0,
        0.0,
-       null,
+       0.0,
        null
       ],
       [
@@ -69326,7 +69825,7 @@
        "46-7701-001",
        5.0,
        5.0,
-       null,
+       5.0,
        null
       ],
       [
@@ -69334,7 +69833,7 @@
        "47-5027-001",
        5.0,
        5.0,
-       null,
+       5.0,
        null
       ],
       [
@@ -69342,7 +69841,7 @@
        "47-7006-001",
        8.0,
        8.0,
-       null,
+       8.0,
        null
       ],
       [
@@ -69350,7 +69849,7 @@
        "48-3040-001",
        2.0,
        2.0,
-       null,
+       2.0,
        null
       ],
       [
@@ -69358,7 +69857,7 @@
        "50-2113-001",
        2.0,
        2.0,
-       null,
+       2.0,
        null
       ],
       [
@@ -69366,7 +69865,7 @@
        "50-2143-001",
        1.0,
        1.0,
-       null,
+       1.0,
        null
       ],
       [
@@ -69374,7 +69873,7 @@
        "50-5251-001",
        2.0,
        2.0,
-       null,
+       2.0,
        null
       ],
       [
@@ -69382,7 +69881,7 @@
        "50-5278-001",
        2.0,
        2.0,
-       null,
+       2.0,
        null
       ],
       [
@@ -69390,7 +69889,7 @@
        "50-5294-001",
        2.0,
        2.0,
-       null,
+       2.0,
        null
       ],
       [
@@ -69398,7 +69897,7 @@
        "50-5297-001",
        2.0,
        2.0,
-       null,
+       2.0,
        null
       ],
       [
@@ -69406,7 +69905,7 @@
        "52-5071-001",
        6.0,
        6.0,
-       null,
+       6.0,
        null
       ],
       [
@@ -69414,7 +69913,7 @@
        "99-5173-001",
        1.0,
        1.0,
-       null,
+       1.0,
        null
       ],
       [
@@ -69422,7 +69921,7 @@
        "99-5178-001",
        15.0,
        15.0,
-       null,
+       15.0,
        null
       ],
       [
@@ -69430,7 +69929,7 @@
        "10-1024-001",
        12.0,
        12.0,
-       null,
+       12.0,
        12.0
       ],
       [
@@ -69438,7 +69937,7 @@
        "10-2014-001",
        4.0,
        4.0,
-       null,
+       4.0,
        4.0
       ],
       [
@@ -69446,7 +69945,7 @@
        "10-3001-001",
        6.0,
        6.0,
-       null,
+       6.0,
        6.0
       ],
       [
@@ -69454,7 +69953,7 @@
        "10-5012-001",
        2.0,
        2.0,
-       null,
+       2.0,
        2.0
       ],
       [
@@ -69462,7 +69961,7 @@
        "10-7002-001",
        6.0,
        6.0,
-       null,
+       6.0,
        6.0
       ],
       [
@@ -69470,7 +69969,7 @@
        "14-5006-001",
        2.0,
        2.0,
-       null,
+       2.0,
        2.0
       ],
       [
@@ -69478,7 +69977,7 @@
        "14-7001-001",
        2.0,
        2.0,
-       null,
+       2.0,
        2.0
       ],
       [
@@ -69486,7 +69985,7 @@
        "33-7007-001",
        2.0,
        2.0,
-       null,
+       2.0,
        2.0
       ],
       [
@@ -69494,7 +69993,7 @@
        "43-7210-001",
        49.0,
        49.0,
-       null,
+       49.0,
        49.0
       ],
       [
@@ -69502,7 +70001,7 @@
        "43-8003-001",
        2.0,
        2.0,
-       null,
+       2.0,
        2.0
       ],
       [
@@ -69510,7 +70009,7 @@
        "46-5401-001",
        2.0,
        2.0,
-       null,
+       2.0,
        2.0
       ],
       [
@@ -69518,7 +70017,7 @@
        "46-7310-001",
        4.0,
        4.0,
-       null,
+       4.0,
        4.0
       ],
       [
@@ -69526,7 +70025,7 @@
        "48-3002-001",
        1.0,
        1.0,
-       null,
+       1.0,
        1.0
       ],
       [
@@ -69534,7 +70033,7 @@
        "48-5504-001",
        8.0,
        8.0,
-       null,
+       0.0,
        8.0
       ],
       [
@@ -69542,7 +70041,7 @@
        "48-7000-001",
        1.0,
        1.0,
-       null,
+       1.0,
        1.0
       ],
       [
@@ -69550,7 +70049,7 @@
        "48-7011-001",
        6.0,
        6.0,
-       null,
+       6.0,
        6.0
       ],
       [
@@ -69558,7 +70057,7 @@
        "48-7130-001",
        19.0,
        19.0,
-       null,
+       19.0,
        19.0
       ],
       [
@@ -69566,7 +70065,7 @@
        "48-7156-001",
        2.0,
        2.0,
-       null,
+       2.0,
        2.0
       ],
       [
@@ -69574,7 +70073,7 @@
        "50-7113-001",
        7.0,
        7.0,
-       null,
+       7.0,
        7.0
       ],
       [
@@ -69582,7 +70081,7 @@
        "28-5027-001",
        5.0,
        5.0,
-       null,
+       5.0,
        null
       ],
       [
@@ -69590,7 +70089,7 @@
        "46-1046-001",
        10.0,
        10.0,
-       null,
+       10.0,
        null
       ],
       [
@@ -69598,7 +70097,7 @@
        "46-5168-001",
        5.0,
        5.0,
-       null,
+       5.0,
        null
       ],
       [
@@ -69606,7 +70105,7 @@
        "46-5251-001",
        6.0,
        6.0,
-       null,
+       6.0,
        null
       ],
       [
@@ -69614,7 +70113,7 @@
        "48-2093-001",
        8.0,
        8.0,
-       null,
+       8.0,
        null
       ],
       [
@@ -69622,7 +70121,7 @@
        "48-5008-001",
        16.0,
        16.0,
-       null,
+       16.0,
        null
       ],
       [
@@ -69630,7 +70129,7 @@
        "48-5172-001",
        7.0,
        7.0,
-       null,
+       7.0,
        null
       ],
       [
@@ -69638,7 +70137,7 @@
        "48-5509-001",
        4.0,
        4.0,
-       null,
+       4.0,
        null
       ],
       [
@@ -69646,7 +70145,7 @@
        "48-7014-001",
        3.0,
        3.0,
-       null,
+       3.0,
        null
       ],
       [
@@ -69654,7 +70153,7 @@
        "99-5179-001",
        4.0,
        4.0,
-       null,
+       4.0,
        null
       ]
      ],
@@ -300879,14 +301378,14 @@
    "marca": "ALESSIA",
    "tipo": "llegó y no está en la página",
    "nivel": "alta",
-   "detalle": "22-dic 17:15: factura 305134 (proforma 272596, EM P-M, 72 códigos/932 pz, $259,035.79) llegó a Izcalli 22-dic 13:35, 69 cajas, sin lista de empaque. Nota PARA CHAT ENVIOS ya escrita por la sesión WhatsApp (16:13). Lista de empaque pedida a Eliezer 17:15 (junto con la de 270687/302041, pedida desde 21-dic)."
+   "detalle": "22-dic 19:15: Eliezer 17:20: la lista de empaque de 270687 (302041) va en la caja 67 del almacén 100 (antes dijo 66); nota PARA CHAT ENVIOS de la sesión WhatsApp 17:20. | 22-dic 19:15: Eliezer 17:21 va a verificar dónde pusieron el picking del 272596; sin respuesta todavía. | 22-dic 17:15: factura 305134 (proforma 272596, EM P-M, 72 códigos/932 pz, $259,035.79) llegó a Izcalli 22-dic 13:35, 69 cajas, sin lista de empaque. Nota PARA CHAT ENVIOS ya escrita por la sesión WhatsApp (16:13). Lista de empaque pedida a Eliezer 17:15 (junto con la de 270687/302041, pedida desde 21-dic)."
   },
   {
    "pedido": "62",
    "marca": "MRM",
-   "tipo": "llegó y no está en la página; sin factura",
+   "tipo": "llegó y no está en la página",
    "nivel": "alta",
-   "detalle": "22-dic 17:15: OV 456408 (EM P-M, 10 códigos/68 pz, $13,028.08) llegó a Izcalli 22-dic 16:39, 4 cajas, sin factura. Nota PARA CHAT ENVIOS ya escrita por la sesión WhatsApp (16:45). Facturas de 456409 y 456408 pedidas en el grupo 17:15."
+   "detalle": "22-dic 19:15: MRM mandó 18:07 las facturas FACT259354 (= OV 456408, EM P-M, 10 códigos/68 pz, $13,028.08, iguales código por código; llegó 22-dic 16:39) y FACT259363 (= OV 456409, EM G-XG, ya en la página) y FACT259359 (= OV 456305 CVC, 84 códigos/424 pz, $52,635.34, Paquetexpress MTY01WW8842766, sin llegada en Cuernavaca). En la página faltan 456408/259354 y 456305/259359. Notas PARA CHAT ENVIOS ya escritas por la sesión WhatsApp 18:07; originales en C:\\FXMOTO\\muestras\\facturas\\MRM\\. | 22-dic 17:15: OV 456408 (EM P-M, 10 códigos/68 pz, $13,028.08) llegó a Izcalli 22-dic 16:39, 4 cajas, sin factura. Nota PARA CHAT ENVIOS ya escrita por la sesión WhatsApp (16:45). Facturas de 456409 y 456408 pedidas en el grupo 17:15."
   },
   {
    "pedido": "62",
@@ -301317,28 +301816,27 @@
   }
  ],
  "ultima_corrida": {
-  "fecha": "2026-12-22T17:15",
-  "resultado": "completa (llegadas EM de ALESSIA 305134 y MRM 456408; 2 mensajes a proveedores; nada confirmado)",
+  "fecha": "2026-12-22T19:15",
+  "resultado": "completa (facturas MRM 259359/259354/259363 leídas; sin mensajes a proveedores: ya pasaron las 19:00; nada confirmado)",
   "revisado": [
-   "WhatsApp MCP desde 15:41: ENTRADA Y COTEJO EM: 2ª llegada ALESSIA 272596/305134 (13:35, 69 cajas), MRM 456408 (16:39, 4 cajas); piden número de llegada de TMMP 3699991/3700026 y Marfery. Grupos PEDIDOS de ALESSIA, SAYTO, REFACOM, TMMP, MRM, Marfery, KINGMOTO, WINMEX: sin mensajes nuevos de proveedores. Cuernavaca: sin avisos.",
-   "Gmail desde 15:45: sin correos de proveedores del pedido (solo bancos, promociones y correos de Angel a Mercado Libre).",
-   "Página: sin commits nuevos en production; siguen fuera 302041, 305134, MRM 456408, TMMP 3699991/3700026 y los de la corrida anterior.",
-   "Bitácora de la PC: la sesión WhatsApp ya dejó PARA CHAT ENVIOS de 305134, 456408 y TMMP; no se repitieron.",
+   "WhatsApp MCP desde 17:15: MRM 18:07 mandó 4 PDF = facturas FACT259359 (OV 456305 CVC), FACT259354 (OV 456408 EM P-M, repetida) y FACT259363 (OV 456409 EM G-XG); ALESSIA (Eliezer 17:20-17:21): lista de empaque de 270687 en caja 67 del almacén 100, verifica la del 272596. SAYTO, REFACOM, TMMP, KINGMOTO, WINMEX, Marfery: sin mensajes nuevos. Llegadas EM y Cuernavaca: sin avisos nuevos.",
+   "Gmail (navegador de la app) desde 17:15: sin correos de proveedores del pedido.",
+   "Página: sin commits nuevos en production; 259363 ya está; siguen fuera 259359, 259354/456408, 305134, 302041, TMMP 3699991/3700026 y SAYTO 62.",
+   "Bitácora de la PC: la sesión WhatsApp ya dejó PARA CHAT ENVIOS de las 3 facturas MRM y de lo de ALESSIA; no se repitieron.",
    "Portal ALESSIA: no se revisó."
   ],
   "hecho": [
-   "ALESSIA 62: 305134 marcada llegó (EM P-M).",
-   "MRM 62: 456408 marcada llegó; EDOMEX completo.",
-   "Mensaje a ALESSIA (Eliezer) 17:15: lista de empaque de 272596 y recordatorio de la de 270687.",
-   "Mensaje a MRM 17:15: facturas de 456409 y 456408."
+   "MRM 62: 3 facturas agregadas con detalle por código y facturado en lineas (CVC 84/424 pz = OV + calendario de regalo; EM P-M 10/68 = OV; EM G-XG 18/129 = OV sin 48-5504-001 8 pz 'Incompleto'). Originales en C:\\FXMOTO\\muestras\\facturas\\MRM\\."
   ],
   "no_hecho": [
+   "Sin mensajes: corrida después de las 19:00.",
    "TMMP 62 sin confirmar: para Angel (#47).",
    "KINGMOTO 62 sin cotizar; #75 para Angel.",
-   "REFACOM CVC (8544) salió hoy sin guía; ya se pidió 21-dic.",
-   "SAYTO 62: sin aviso de llegada todavía.",
+   "REFACOM CVC (8544) sin guía.",
+   "SAYTO 62: sin aviso de llegada.",
    "WINMEX pide pagos: para Angel.",
-   "Número de llegada TMMP/Marfery (#80): para Angel / chat de envíos."
+   "Número de llegada TMMP/Marfery (#80): para Angel / chat de envíos.",
+   "MRM CVC 456305/259359 por llegar (Paquetexpress MTY01WW8842766)."
   ]
  }
 }
