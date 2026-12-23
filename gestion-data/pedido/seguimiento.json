@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T13:25",
+ "actualizado": "2026-12-23T15:25",
  "reglas": "Ver SEGUIMIENTO.md",
  "pedidos": {
   "62": {
@@ -75669,7 +75669,7 @@
      "nota": "mandado 16-dic 08:01 por WhatsApp (grupo 120363430160694998@g.us); archivos: C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363430160694998@g.us\\2-REFACOM-F_62_CUERNAVACA_16-12-2026_3EB0139FF3801DA17CDC92.xlsx; C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363430160694998@g.us\\2-REFACOM-F_62_EDOMEX_GRANDE-XG_16-12-2026_3EB0C1EE9573F154F21B88.xlsx; C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363430160694998@g.us\\2-REFACOM-F_62_EDOMEX_PEQ-MED_16-12-2026_3EB0AF8D6FDD0C321DC372.xlsx · pedidos EM G-XG y P-M facturados por separado. | 16-dic 10:07 \"RECIBIDO\" (sin fecha de entrega)."
     },
     "SAYTO": {
-     "estado": "23-dic 13:25: Cuernavaca registró llegada SAYTO 12:09 (probable 309678, 12 bultos); EM 309635/309643 sin aviso de llegada. | 22-dic 09:17: en camino (3 de 3), Tresguerras salió 21-dic, entrega tentativa 22-dic: EM G-XG 309635 guía INH07610988 (1 bulto), EM P-M 309643 guía INH07611066 (8 bultos), CVC 309678 guía INH07611583 (12 bultos). | facturado 3 de 3 (21-dic): EM G-XG 309635 $30,970.64, EM P-M 309643 $22,602.22, CVC 309678 $64,553.00 (total $118,125.86); por llegar, sin guía. | facturado parcial (1 de 3): EM G-XG 309635 (21-dic, $30,970.64 = cotización 292037), por llegar; EM P-M 292039 y CVC 292042 sin factura. | cotizado (3 de 3, Gmail 16-dic 14:58-15:02): EM G-XG 292037 $30,970.65, EM P-M 292039 $24,113.42, CVC 292042 $65,131.24 (total $120,215.31); sin confirmar (alertas SAYTO abiertas; piezas de más en VFCN13, VFCN18, LQSA07, CICN36, LUCN84, MECN07). | 17-dic 19:22 nuestra cuenta le dijo a Gonzalo que los códigos de los back orders ya vienen en 292037 y 292042; no es confirmación escrita de las cotizaciones.",
+     "estado": "23-dic 15:25: EM 309635/309643 al parecer ya llegaron a Izcalli (Pablo 13:20 pide número de llegada; #82); CVC 309678 probable llegada 12:09. Las 3 siguen fuera de la página. Nota de crédito 62942 (pronto pago 3% del 61) recibida 14:24. | 23-dic 13:25: Cuernavaca registró llegada SAYTO 12:09 (probable 309678, 12 bultos); EM 309635/309643 sin aviso de llegada. | 22-dic 09:17: en camino (3 de 3), Tresguerras salió 21-dic, entrega tentativa 22-dic: EM G-XG 309635 guía INH07610988 (1 bulto), EM P-M 309643 guía INH07611066 (8 bultos), CVC 309678 guía INH07611583 (12 bultos). | facturado 3 de 3 (21-dic): EM G-XG 309635 $30,970.64, EM P-M 309643 $22,602.22, CVC 309678 $64,553.00 (total $118,125.86); por llegar, sin guía. | facturado parcial (1 de 3): EM G-XG 309635 (21-dic, $30,970.64 = cotización 292037), por llegar; EM P-M 292039 y CVC 292042 sin factura. | cotizado (3 de 3, Gmail 16-dic 14:58-15:02): EM G-XG 292037 $30,970.65, EM P-M 292039 $24,113.42, CVC 292042 $65,131.24 (total $120,215.31); sin confirmar (alertas SAYTO abiertas; piezas de más en VFCN13, VFCN18, LQSA07, CICN36, LUCN84, MECN07). | 17-dic 19:22 nuestra cuenta le dijo a Gonzalo que los códigos de los back orders ya vienen en 292037 y 292042; no es confirmación escrita de las cotizaciones.",
      "docs": [
       {
        "tipo": "cotización",
@@ -76719,7 +76719,7 @@
        "fecha": "2026-12-21",
        "subtotal": 26698.83,
        "total": 30970.64,
-       "estado": "en camino",
+       "estado": "probable llegada a Izcalli 23-dic (Pablo 13:20 en ENTRADA Y COTEJO pide su número de llegada; #82 de la sesión WhatsApp) | en camino",
        "fuente": "Gmail facturas@sayto.com.mx 21-dic 10:50 \"Factura Importadora Sayto\" (CFDI 309635, UUID 7D01FB1B-FB0A-5697-AE65-51DC5A287430, PEDIDO 292037, 12037 EDMX, entrega Revolución 85 Cuautitlán Izcalli, Tresguerras tarima, PPD 1 mes); original C:\\FXMOTO\\muestras\\facturas\\SAYTO\\FACTURA_SAYTO_309635_EDOMEX_GXG_p62.pdf/.xml | Datos de envío: Gmail envios@sayto.com.mx 21-dic 21:03 \"Datos de Envío [309635]\": Tresguerras guía INH07610988, 1 bulto(s), salió 21-dic, entrega tentativa 22-dic a Revolución 85",
        "en_pagina": false,
        "llego": false,
@@ -76820,7 +76820,7 @@
        "fecha": "2026-12-21",
        "subtotal": 19484.67,
        "total": 22602.22,
-       "estado": "en camino",
+       "estado": "probable llegada a Izcalli 23-dic (Pablo 13:20 en ENTRADA Y COTEJO pide su número de llegada; #82 de la sesión WhatsApp) | en camino",
        "estado_detalle": "sin guía ni fecha de entrega",
        "fuente": "Gmail facturas@sayto.com.mx 21-dic 11:18 \"Factura Importadora Sayto\" (CFDI 309643, UUID 8B6F59B9-2BE6-5604-B2F8-8908005DE5B2, PEDIDO 292039, 12038 EDMX, entrega Revolución 85 Cuautitlán Izcalli, Tresguerras tarima, PPD 1 mes); original C:\\FXMOTO\\muestras\\facturas\\SAYTO\\FACTURA_SAYTO_309643_EDOMEX_PM_p62.pdf/.xml | Datos de envío: Gmail envios@sayto.com.mx 21-dic 21:03 \"Datos de Envío [309643]\": Tresguerras guía INH07611066, 8 bulto(s), salió 21-dic, entrega tentativa 22-dic a Revolución 85",
        "en_pagina": false,
@@ -110556,7 +110556,7 @@
      ]
     },
     "MOTO AZCAPOTZALCO": {
-     "estado": "CVC facturado 16-dic (G-163941/G-163942 = C0543658, $23,258.25; no facturados 73-927 1 y 74-613 2), por llegar; EM llegó completo 15-dic salvo 74-317 8 pz. | CVC C0543658 confirmada 15-dic 20:52 y aclarada la bodega (Cuernavaca); Marco: \"ya está surtido, solo falta facturarlo\". EM llegó completo 15-dic salvo 74-317 8 pz. | EDOMEX llegó completo 15-dic salvo 74-317 8 pz no facturado (G-163894/895 = C0543659 G-XG 10 códigos/32 pz; G-163896 = C0543660 P-M 8 códigos/46 pz; en la página E-MAZ-0543659/0543660). CVC C0543658 sigue para Angel (BODEGA IZCALLI; Marco preguntó por ella 15-dic 18:14).",
+     "estado": "23-dic 15:25: CVC G-163941/G-163942 (C0543658, 128 pz, $23,258.25) llegó a Cuernavaca 15:10, registrada y autorizada; no está en la página (nota PARA CHAT ENVIOS de la sesión WhatsApp 15:10). Con esto llegó completo lo facturado del 61 (faltan 73-927 1, 74-613 2 no facturados y 74-317 8 EM). | CVC facturado 16-dic (G-163941/G-163942 = C0543658, $23,258.25; no facturados 73-927 1 y 74-613 2), por llegar; EM llegó completo 15-dic salvo 74-317 8 pz. | CVC C0543658 confirmada 15-dic 20:52 y aclarada la bodega (Cuernavaca); Marco: \"ya está surtido, solo falta facturarlo\". EM llegó completo 15-dic salvo 74-317 8 pz. | EDOMEX llegó completo 15-dic salvo 74-317 8 pz no facturado (G-163894/895 = C0543659 G-XG 10 códigos/32 pz; G-163896 = C0543660 P-M 8 códigos/46 pz; en la página E-MAZ-0543659/0543660). CVC C0543658 sigue para Angel (BODEGA IZCALLI; Marco preguntó por ella 15-dic 18:14).",
      "docs": [
       {
        "tipo": "presupuesto",
@@ -110565,7 +110565,7 @@
        "fecha": "2026-12-10",
        "total": 23999.53,
        "subtotal": 20689.25,
-       "estado": "confirmada por nuestra cuenta 15-dic 20:52 con los productos aumentados (67-561 queda en 10); bodega aclarada 20:53: se entrega en CUERNAVACA (Marco 20:54 \"Lo mando a Cuernavaca\"); surtida, falta facturar | 16-dic 17:36: facturada en G-163941 + G-163942 ($23,258.25), sin 73-927 1 y 74-613 2.",
+       "estado": "llegó 23-dic 15:10 a Cuernavaca como G-163941/G-163942 | confirmada por nuestra cuenta 15-dic 20:52 con los productos aumentados (67-561 queda en 10); bodega aclarada 20:53: se entrega en CUERNAVACA (Marco 20:54 \"Lo mando a Cuernavaca\"); surtida, falta facturar | 16-dic 17:36: facturada en G-163941 + G-163942 ($23,258.25), sin 73-927 1 y 74-613 2.",
        "fuente": "WhatsApp PEDIDOS Fxmoto Marfery (Marko 10-dic 17:06, \"le mando su cotización ya modificada\") · archivo C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-10\\120363431497362406@g.us\\C0543658_ANGEL_DANIEL_CUERNAVACA_3EB0EB7914E074B83195C8.pdf",
        "en_pagina": false,
        "llego": false,
@@ -110961,7 +110961,7 @@
        "fecha": "2026-12-16",
        "subtotal": 19574.26,
        "total": 22706.12,
-       "estado": "facturada (presupuesto C0543658, CVC); Marco 17:36: \"corresponde a la cotización C0543658 es de Cuernavaca\"; sin llegar",
+       "estado": "llegó 23-dic 15:10 a Cuernavaca (llegadas: 'Moto Azcapotzalco facturas G-163941 y G-163942 · presupuesto C0543658 · pedido 61 · 128 pz · $23,258.25', registrada y autorizada, grupo ENTRADA CUERNA); falta en la página | facturada (presupuesto C0543658, CVC); Marco 17:36: \"corresponde a la cotización C0543658 es de Cuernavaca\"; sin llegar",
        "fuente": "WhatsApp PEDIDOS Fxmoto Marfery (Marco 16-dic 17:36, PDF+XML); original C:\\FXMOTO\\muestras\\facturas\\MOTO AZCAPOTZALCO\\FACTURA_MAZ_G-163941_CUERNAVACA_p61.pdf/.xml",
        "en_pagina": false,
        "llego": false,
@@ -111107,7 +111107,7 @@
        "fecha": "2026-12-16",
        "subtotal": 475.97,
        "total": 552.13,
-       "estado": "facturada (presupuesto C0543658, CVC); Marco 17:36: \"corresponde a la cotización C0543658 es de Cuernavaca\"; sin llegar",
+       "estado": "llegó 23-dic 15:10 a Cuernavaca (llegadas: 'Moto Azcapotzalco facturas G-163941 y G-163942 · presupuesto C0543658 · pedido 61 · 128 pz · $23,258.25', registrada y autorizada, grupo ENTRADA CUERNA); falta en la página | facturada (presupuesto C0543658, CVC); Marco 17:36: \"corresponde a la cotización C0543658 es de Cuernavaca\"; sin llegar",
        "fuente": "WhatsApp PEDIDOS Fxmoto Marfery (Marco 16-dic 17:36, PDF+XML); original C:\\FXMOTO\\muestras\\facturas\\MOTO AZCAPOTZALCO\\FACTURA_MAZ_G-163942_CUERNAVACA_p61.pdf/.xml",
        "en_pagina": false,
        "llego": false,
@@ -122415,6 +122415,19 @@
         ]
        ],
        "guia": "Tresguerras INH07591048, 4 bulto(s), enviado 15-dic, entrega tentativa 16-dic, Revolución 85, Francisco Villa, Cuautitlán Izcalli"
+      },
+      {
+       "tipo": "nota de crédito",
+       "numero": "62942",
+       "archivo": "—",
+       "fecha": "2026-12-23",
+       "subtotal": 5642.27,
+       "total": 6545.03,
+       "estado": "recibida (finanzas; no va a la página)",
+       "fuente": "Gmail facturas@sayto.com.mx 23-dic 14:25 (CFDI egreso 62942, UUID 7709C289-E1B4-5B28-82E3-1BE4D7CE7A69, PUE, 'DESCTO 3% POR PPP', referencia F 308951-97-9008, relaciona 3 UUID); original C:\\FXMOTO\\muestras\\facturas\\SAYTO\\2026-12-23_NOTA_CREDITO_62942.pdf/.xml",
+       "en_pagina": false,
+       "llego": false,
+       "items": []
       }
      ],
      "lineas": [
@@ -301485,7 +301498,7 @@
    "marca": "SAYTO",
    "tipo": "documento no está en la página",
    "nivel": "alta",
-   "detalle": "22-dic 13:15: sin aviso de llegada de las 3 (Tresguerras, entrega tentativa hoy). Gonzalo 12:13 mandó estado de cuenta de 309635/309643/309678 ($118,125.87; pago es de Angel, #77). Siguen fuera de la página. | 22-dic 09:17: las 3 en camino por Tresguerras (guías INH07610988, INH07611066, INH07611583; entrega tentativa hoy 22-dic); siguen fuera de la página. Nota PARA CHAT ENVIOS 22-dic 09:17. | 21-dic 13:13: dos facturas más, sin llegar: 309643 EDOMEX PEQ-MED ($22,602.22, 21 códigos/164 pz; correo 11:18) y 309678 CUERNAVACA ($64,553.00, 123 códigos/784 pz; correo 12:20). Notas PARA CHAT ENVIOS 21-dic 13:18. | 21-dic 11:17: factura 309635 EDOMEX GRANDE-XG ($30,970.64, 21 códigos/153 pz; correo 21-dic 10:50), sin llegar. Nota PARA CHAT ENVIOS 21-dic 11:20."
+   "detalle": "23-dic 15:25: Pablo (13:20) pide número de llegada de 309635 y 309643: ya están en Izcalli; 309678 probable llegada a Cuernavaca 12:09. Las 3 siguen fuera de la página. | 22-dic 13:15: sin aviso de llegada de las 3 (Tresguerras, entrega tentativa hoy). Gonzalo 12:13 mandó estado de cuenta de 309635/309643/309678 ($118,125.87; pago es de Angel, #77). Siguen fuera de la página. | 22-dic 09:17: las 3 en camino por Tresguerras (guías INH07610988, INH07611066, INH07611583; entrega tentativa hoy 22-dic); siguen fuera de la página. Nota PARA CHAT ENVIOS 22-dic 09:17. | 21-dic 13:13: dos facturas más, sin llegar: 309643 EDOMEX PEQ-MED ($22,602.22, 21 códigos/164 pz; correo 11:18) y 309678 CUERNAVACA ($64,553.00, 123 códigos/784 pz; correo 12:20). Notas PARA CHAT ENVIOS 21-dic 13:18. | 21-dic 11:17: factura 309635 EDOMEX GRANDE-XG ($30,970.64, 21 códigos/153 pz; correo 21-dic 10:50), sin llegar. Nota PARA CHAT ENVIOS 21-dic 11:20."
   },
   {
    "pedido": "62",
@@ -301805,9 +301818,9 @@
   {
    "pedido": "61",
    "marca": "MOTO AZCAPOTZALCO",
-   "tipo": "facturado sin llegar 5 días hábiles; no está en la página",
+   "tipo": "llegó y no está en la página",
    "nivel": "alta",
-   "detalle": "23-dic 09:15: G-163941/G-163942 (C0543658 CVC) facturadas 16-dic, 5 días hábiles sin llegar a Cuernavaca; Marco dijo que sale junto con el CVC del 62 (C0543820). Fecha de entrega preguntada 17-dic sin respuesta. Para Angel (no se escribe al proveedor sobre entrega). | Facturas G-163941 ($22,706.12) y G-163942 ($552.13) del 16-dic = presupuesto C0543658 CUERNAVACA (Marco 17:36). 35 códigos/128 pz; no facturados 73-927 1 y 74-613 2 (del presupuesto). Sin llegar y no están en la página. Originales en C:\\FXMOTO\\muestras\\facturas\\MOTO AZCAPOTZALCO\\FACTURA_MAZ_G-16394x_CUERNAVACA_p61. Nota PARA CHAT ENVIOS 16-dic 19:20."
+   "detalle": "23-dic 15:25: G-163941/G-163942 (C0543658, CVC, 128 pz, $23,258.25) llegaron a Cuernavaca 15:10 y están registradas y autorizadas en llegadas; falta darlas de alta en la página (PDF/XML en C:\\FXMOTO\\muestras\\facturas\\MOTO AZCAPOTZALCO\\FACTURA_MAZ_G-16394[12]_CUERNAVACA_p61). Nota PARA CHAT ENVIOS de la sesión WhatsApp 15:10. | 23-dic 09:15: G-163941/G-163942 (C0543658 CVC) facturadas 16-dic, 5 días hábiles sin llegar a Cuernavaca; Marco dijo que sale junto con el CVC del 62 (C0543820). Fecha de entrega preguntada 17-dic sin respuesta. Para Angel (no se escribe al proveedor sobre entrega). | Facturas G-163941 ($22,706.12) y G-163942 ($552.13) del 16-dic = presupuesto C0543658 CUERNAVACA (Marco 17:36). 35 códigos/128 pz; no facturados 73-927 1 y 74-613 2 (del presupuesto). Sin llegar y no están en la página. Originales en C:\\FXMOTO\\muestras\\facturas\\MOTO AZCAPOTZALCO\\FACTURA_MAZ_G-16394x_CUERNAVACA_p61. Nota PARA CHAT ENVIOS 16-dic 19:20."
   },
   {
    "pedido": "61",
@@ -301906,26 +301919,33 @@
    "tipo": "llegó y no está en la página",
    "nivel": "alta",
    "detalle": "23-dic 13:25: llegaron a Izcalli las facturas G-163948 y G-163949 (= C0543818 G-XG por códigos; 74-685 10 pz no aparece) y G-163950 (= C0543819 P-M; foto cortada, 74-353 13 de 24 visibles). Recibo Edo. Méx. espera saber a qué pedido son (#81 de la sesión WhatsApp, para Angel). Se pidió a Marco PDF/XML y confirmación (13:20). Nota PARA CHAT ENVIOS 13:25."
+  },
+  {
+   "pedido": "61",
+   "marca": "SAYTO",
+   "tipo": "nota de crédito pronto pago",
+   "nivel": "media",
+   "detalle": "23-dic 14:25 (Gmail facturas@sayto.com.mx): nota de crédito 62942, descuento 3% por pronto pago, subtotal $5,642.27, total $6,545.03, PUE, referencia F 308951-97-9008 (facturas 308951, 308997 y 309008 del pedido 61). Para Angel/finanzas; no va a la página. Original en C:\\FXMOTO\\muestras\\facturas\\SAYTO\\2026-12-23_NOTA_CREDITO_62942.pdf/.xml."
   }
  ],
  "ultima_corrida": {
-  "fecha": "2026-12-23T13:25",
-  "resultado": "completa (documentos nuevos: 3 facturas Marfery por fotos de Izcalli, guía REFACOM CVC; nada confirmado; 1 mensaje a Marfery)",
+  "fecha": "2026-12-23T15:25",
+  "resultado": "completa (documentos nuevos: nota de crédito SAYTO 62942; llegada MAZ 61 CVC a Cuernavaca; nada confirmado; ningún mensaje a proveedores)",
   "revisado": [
-   "WhatsApp MCP desde 23-dic 11:25: Marfery sin mensajes del proveedor; ALESSIA 12:42 (305259 se entrega hoy en Edo. Méx., lista de empaque caja 257); ENTRADA Y COTEJO EM 11:41-11:58 (fotos G-163948/949/950; TMMP y REMO registrados); ENTRADA CUERNA 12:10 llegada SAYTO y 12:57 llegada TMMP; WINMEX 11:05 pagos (ya anotado). MRM, SAYTO, REFACOM, TMMP, KINGMOTO sin mensajes nuevos.",
-   "Gmail: GUIA de REFACOM 12:45 (GLZ03315139); ITALIKA folio 1272948 (devolución, finanzas). Sin facturas nuevas de proveedores.",
-   "Página (production): sin commits nuevos desde 4c4d4d5e; ninguno de los documentos de arriba está en el DATA.",
-   "Portal ALESSIA: no se revisó."
+   "WhatsApp MCP desde 23-dic 13:25: ENTRADA CUERNA 15:10 llegó Marfery G-163941/G-163942 (C0543658, pedido 61, 128 pz) registrada y autorizada; ENTRADA Y COTEJO EM 13:20 Pablo pide número de llegada de SAYTO 309635/309643 (#82). Grupos de proveedores (ALESSIA, Marfery, MRM, REFACOM, SAYTO, TMMP, KINGMOTO, WINMEX) sin mensajes nuevos de proveedor; Marco no ha contestado el mensaje de 13:20.",
+   "Gmail (conector): SAYTO nota de crédito 62942 14:25 (pronto pago del 61); REFACOM complementos de pago 612081 ($101,570.26) y 612082 ($211,522.11) 11:23 (finanzas). Sin facturas nuevas de proveedores.",
+   "Página (production): sin commits nuevos de envíos desde 4c4d4d5e; ninguno de los documentos pendientes está en el DATA.",
+   "Portal ALESSIA: no se revisó.",
+   "Bitácora: la sesión WhatsApp ya dejó PARA CHAT ENVIOS de la llegada MAZ 15:10 y de SAYTO EM 13:20; no se repitieron."
   ],
   "hecho": [
-   "Mensaje a Marco (Marfery) 13:20: pedir PDF/XML de G-163948/949/950 y confirmar presupuestos.",
-   "Notas PARA CHAT ENVIOS 13:25 en la bitácora: cruce Marfery por código y guía REFACOM.",
-   "Fotos de las facturas Marfery copiadas a C:\\FXMOTO\\muestras\\facturas\\MOTO AZCAPOTZALCO\\."
+   "Nota de crédito SAYTO 62942 (PDF/XML) copiada a C:\\FXMOTO\\muestras\\facturas\\SAYTO\\.",
+   "Alerta MAZ 61 pasa de 'facturado sin llegar' a 'llegó y no está en la página'."
   ],
   "no_hecho": [
    "TMMP 62 sin confirmar: para Angel (#47).",
-   "KINGMOTO 62 sin cotizar; #75 para Angel.",
-   "#81 (a qué pedido son las facturas Marfery) lo contesta Angel o la sesión WhatsApp; aquí solo el cruce por código.",
+   "KINGMOTO 62 sin cotizar; #75 para Angel (ya se pidió 3 veces, no se repite).",
+   "#81 Marfery (a qué pedido son G-163948/949/950) y #82 SAYTO número de llegada: sesión WhatsApp/Angel.",
    "WINMEX y SAYTO piden pagos: para Angel."
   ]
  }
