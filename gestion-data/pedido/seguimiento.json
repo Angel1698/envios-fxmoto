@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T15:25",
+ "actualizado": "2026-12-23T17:25",
  "reglas": "Ver SEGUIMIENTO.md",
  "pedidos": {
   "62": {
@@ -7,7 +7,7 @@
    "nota": "Pedido 62 mandado 16-dic 08:00-08:01 por WhatsApp (ALESSIA 6 archivos: 3 diciembre + 3 ANTICIPADO-2027; REFACOM, SAYTO, MRM, KINGMOTO, Moto Azcapotzalco 3 c/u; WINMEX y TMMP 2 c/u; 25 archivos). Líneas de gestion-data/pedido/pedido.json (calculado 16-dic 02:21); el seguimiento 16-dic 09:25 cotejó los 25 archivos mandados (media de WhatsApp) contra pedido.json: códigos y piezas iguales (Moto Azcapotzalco con sufijo -EST en el archivo). ITALIKA (CVC 265 pz, EM 46 pz) por subir a carga masiva. Detalle de decisiones: claude/PEDIDO_62_ALESSIA_REVISION_16DIC.md. Piezas: ALESSIA 103034, ITALIKA 311, KINGMOTO 756, MOTO AZCAPOTZALCO 299, MRM 688, REFACOM 4141, SAYTO 1304, TMMP 318, WINMEX 374.",
    "proveedores": {
     "ALESSIA": {
-     "estado": "23-dic 13:25: 305259 (= 272897, EM G-XG, $656,841.60) se entrega hoy en Izcalli (Eliezer 12:42; lista de empaque caja 257). | llegó parcial (22-dic 17:15): 305134 (= 272596, EM P-M) llegó a Izcalli 22-dic 13:35; faltan las otras 5 de diciembre y las 6 del anticipado. | facturado completo: 12 de 12 proformas (17 y 18-dic), iguales código por código. Diciembre 6 ($8,492,498.46): 304948 (272695) y 305146 (272746) CVC; 304936 (272591) y 305134 (272596) EM P-M; 304937 (272872) y 305259 (272897) EM G-XG. Anticipado 6 ($16,294,534.57, entrega a finales de enero): 305257 (272935) y 305241 (272955) CVC; 305059 (272762) y 305258 (272773) EM P-M; 305056 (272918) y 305260 (272933) EM G-XG. Nada ha llegado; sin fecha de entrega de las de diciembre. Fuera del pedido Full: 304938 y 305131 = refaccionaria (Jiutepec); 304934 y 305132 = promo \"pedido 20 años\" con nota de crédito por el 100%.",
+     "estado": "23-dic 17:25: 305134 (EM P-M) ya en la página. 305259 (EM G-XG) NO se entregó hoy; Eliezer 16:10 pregunta si entregan mañana 24-dic (#83, para Angel) | 23-dic 13:25: 305259 (= 272897, EM G-XG, $656,841.60) se entrega hoy en Izcalli (Eliezer 12:42; lista de empaque caja 257). | llegó parcial (22-dic 17:15): 305134 (= 272596, EM P-M) llegó a Izcalli 22-dic 13:35; faltan las otras 5 de diciembre y las 6 del anticipado. | facturado completo: 12 de 12 proformas (17 y 18-dic), iguales código por código. Diciembre 6 ($8,492,498.46): 304948 (272695) y 305146 (272746) CVC; 304936 (272591) y 305134 (272596) EM P-M; 304937 (272872) y 305259 (272897) EM G-XG. Anticipado 6 ($16,294,534.57, entrega a finales de enero): 305257 (272935) y 305241 (272955) CVC; 305059 (272762) y 305258 (272773) EM P-M; 305056 (272918) y 305260 (272933) EM G-XG. Nada ha llegado; sin fecha de entrega de las de diciembre. Fuera del pedido Full: 304938 y 305131 = refaccionaria (Jiutepec); 304934 y 305132 = promo \"pedido 20 años\" con nota de crédito por el 100%.",
      "docs": [
       {
        "tipo": "proforma",
@@ -7216,9 +7216,9 @@
        "fecha": "2026-12-16",
        "subtotal": 223306.68,
        "total": 259035.75,
-       "estado": "llegó 22-dic 13:35 a Izcalli (69 cajas, recibió Jesica, autorizada en llegadas 15:19, sin lista de empaque; fuente: captura de Pablo en ENTRADA Y COTEJO EM 16:13 y bitácora de la sesión WhatsApp); no está en la página · facturada (305134, 17-dic 18:28); confirmada por Angel en el grupo 17-dic 08:00 (facturar cada una por separado; se preguntó fecha de entrega de las de diciembre)",
+       "estado": "llegó 2026-12-22 13:39 (69 bultos) (Jesica · Autorizada); 23-dic 17:25: en la página (commit a4444cf6, reparto del 23-dic autorizado por Angel) | llegó 22-dic 13:35 a Izcalli (69 cajas, recibió Jesica, autorizada en llegadas 15:19, sin lista de empaque; fuente: captura de Pablo en ENTRADA Y COTEJO EM 16:13 y bitácora de la sesión WhatsApp); no está en la página · facturada (305134, 17-dic 18:28); confirmada por Angel en el grupo 17-dic 08:00 (facturar cada una por separado; se preguntó fecha de entrega de las de diciembre)",
        "fuente": "WhatsApp PEDIDOS Fxmoto Alessia (Eliezer) 16-dic 22:30; NORMAL_BOD_304_$259,035.75_PED-272596_1-ALESSIA-F_62_EDOMEX_PEQ-MED_16-12-2026_3EB0C35A753A016C468F07.pdf",
-       "en_pagina": false,
+       "en_pagina": true,
        "en_llegadas": "17-dic 05:30 como documento por llegar",
        "llego": true,
        "items": [
@@ -23576,9 +23576,9 @@
        "subtotal": 223306.68,
        "total": 259035.79,
        "proforma": "272596",
-       "estado": "llegó 22-dic 13:35 a Izcalli (69 cajas, recibió Jesica, autorizada en llegadas 15:19, sin lista de empaque; fuente: captura de Pablo en ENTRADA Y COTEJO EM 16:13 y bitácora de la sesión WhatsApp); no está en la página · facturada",
+       "estado": "llegó 2026-12-22 13:39 (69 bultos) (Jesica · Autorizada); 23-dic 17:25: en la página (commit a4444cf6, reparto del 23-dic autorizado por Angel) | llegó 22-dic 13:35 a Izcalli (69 cajas, recibió Jesica, autorizada en llegadas 15:19, sin lista de empaque; fuente: captura de Pablo en ENTRADA Y COTEJO EM 16:13 y bitácora de la sesión WhatsApp); no está en la página · facturada",
        "fuente": "Gmail facturacion@alessia.com.mx 17-dic (CFDI 305134 18:28, Pedido SAP 272596, \"ENVIO 4\", UUID 841299df-0543-4a12-a931-825a9d5ba1e9)",
-       "en_pagina": false,
+       "en_pagina": true,
        "llego": true,
        "original": "C:\\FXMOTO\\muestras\\facturas\\ALESSIA\\FACTURA_ALESSIA_305134_EDOMEX_PM_p62.pdf y .xml",
        "cotejo": "= proforma 272596 código por código (72 códigos/932 pz, subtotal igual)",
@@ -62812,7 +62812,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -62828,7 +62828,7 @@
        6.0,
        6,
        6,
-       null
+       6.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -62836,7 +62836,7 @@
        3.0,
        3,
        3,
-       null
+       3.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -62868,7 +62868,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -62948,7 +62948,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63060,7 +63060,7 @@
        19.0,
        16,
        16,
-       null
+       16.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63068,7 +63068,7 @@
        56.0,
        48,
        48,
-       null
+       48.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63172,7 +63172,7 @@
        62.0,
        60,
        60,
-       null
+       20.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63244,7 +63244,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63292,7 +63292,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63300,7 +63300,7 @@
        9.0,
        10,
        10,
-       null
+       7.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63308,7 +63308,7 @@
        36.0,
        50,
        50,
-       null
+       43.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63316,7 +63316,7 @@
        69.0,
        69,
        69,
-       null
+       39.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63324,7 +63324,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63348,7 +63348,7 @@
        2.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63396,7 +63396,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63404,7 +63404,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63420,7 +63420,7 @@
        25.0,
        9,
        9,
-       null
+       9.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63460,7 +63460,7 @@
        8.0,
        10,
        10,
-       null
+       10.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63540,7 +63540,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63572,7 +63572,7 @@
        22.0,
        20,
        20,
-       null
+       4.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63612,7 +63612,7 @@
        10.0,
        10,
        10,
-       null
+       10.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63636,7 +63636,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63660,7 +63660,7 @@
        12.0,
        8,
        8,
-       null
+       8.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63676,7 +63676,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63692,7 +63692,7 @@
        3.0,
        3,
        3,
-       null
+       2.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63700,7 +63700,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63748,7 +63748,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63772,7 +63772,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63780,7 +63780,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63804,7 +63804,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63812,7 +63812,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63860,7 +63860,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63884,7 +63884,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63940,7 +63940,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63964,7 +63964,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63972,7 +63972,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64004,7 +64004,7 @@
        3.0,
        3,
        3,
-       null
+       3.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64036,7 +64036,7 @@
        46.0,
        48,
        48,
-       null
+       48.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64060,7 +64060,7 @@
        8.0,
        5,
        5,
-       null
+       5.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64100,7 +64100,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64124,7 +64124,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64236,7 +64236,7 @@
        138.0,
        140,
        140,
-       null
+       10.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64292,7 +64292,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64300,7 +64300,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64308,7 +64308,7 @@
        7.0,
        7,
        7,
-       null
+       7.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64316,7 +64316,7 @@
        34.0,
        19,
        19,
-       null
+       6.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64332,7 +64332,7 @@
        7.0,
        7,
        7,
-       null
+       7.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64348,7 +64348,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64388,7 +64388,7 @@
        36.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64460,7 +64460,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64468,7 +64468,7 @@
        3.0,
        3,
        3,
-       null
+       3.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64500,7 +64500,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64524,7 +64524,7 @@
        178.0,
        180,
        180,
-       null
+       180.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64556,7 +64556,7 @@
        160.0,
        100,
        100,
-       null
+       100.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64572,7 +64572,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64580,7 +64580,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64596,7 +64596,7 @@
        174.0,
        170,
        170,
-       null
+       80.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64628,7 +64628,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64652,7 +64652,7 @@
        3.0,
        3,
        3,
-       null
+       3.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64708,7 +64708,7 @@
        5.0,
        5,
        5,
-       null
+       5.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64716,7 +64716,7 @@
        81.0,
        22,
        22,
-       null
+       22.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64764,7 +64764,7 @@
        22.0,
        20,
        20,
-       null
+       15.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64804,7 +64804,7 @@
        29.0,
        25,
        25,
-       null
+       25.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64820,7 +64820,7 @@
        19.0,
        20,
        20,
-       null
+       20.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64844,7 +64844,7 @@
        35.0,
        25,
        25,
-       null
+       25.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64860,7 +64860,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64876,7 +64876,7 @@
        13.0,
        13,
        13,
-       null
+       13.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64884,7 +64884,7 @@
        13.0,
        13,
        13,
-       null
+       13.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64916,7 +64916,7 @@
        41.0,
        40,
        40,
-       null
+       40.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64956,7 +64956,7 @@
        33.0,
        30,
        30,
-       null
+       10.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64972,7 +64972,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -67167,7 +67167,7 @@
      ]
     },
     "MOTO AZCAPOTZALCO": {
-     "estado": "23-dic 13:25: llegó a Izcalli lo de EDOMEX: G-163948/G-163949 (= C0543818 G-XG) y G-163950 (= C0543819 P-M), facturas del 17-dic; ninguna en la página; se pidió PDF/XML y confirmación a Marco 13:20. CVC C0543820 sin factura. | 23-dic 09:15: sin factura de C0543818/19/20. Recibo Edo. Méx. (22-dic 16:37 y 19:58) pide el número de llegada de \"Marfery\": probable que llegó a Izcalli algo de C0543818/C0543819, sin documento ni foto de qué llegó; no se marca llegada. | proforma confirmada (3 de 3, nuestra cuenta 17-dic 11:22): C0543818 EM G-XG $13,775.93, C0543819 EM P-M $6,453.90, C0543820 CVC $4,864.38. CVC sale junto con G-163941/942 del 61. Se preguntó fecha de entrega, sin respuesta a las 13:13.",
+     "estado": "23-dic 17:25: Pablo registró en Izcalli 16:16-16:18 las 2 cajas de Marfery del pedido 62 como \"Otro\" (sin ligar a G-163948/949/950); siguen fuera de la página; sin PDF/XML de Marco | 23-dic 13:25: llegó a Izcalli lo de EDOMEX: G-163948/G-163949 (= C0543818 G-XG) y G-163950 (= C0543819 P-M), facturas del 17-dic; ninguna en la página; se pidió PDF/XML y confirmación a Marco 13:20. CVC C0543820 sin factura. | 23-dic 09:15: sin factura de C0543818/19/20. Recibo Edo. Méx. (22-dic 16:37 y 19:58) pide el número de llegada de \"Marfery\": probable que llegó a Izcalli algo de C0543818/C0543819, sin documento ni foto de qué llegó; no se marca llegada. | proforma confirmada (3 de 3, nuestra cuenta 17-dic 11:22): C0543818 EM G-XG $13,775.93, C0543819 EM P-M $6,453.90, C0543820 CVC $4,864.38. CVC sale junto con G-163941/942 del 61. Se preguntó fecha de entrega, sin respuesta a las 13:13.",
      "docs": [
       {
        "tipo": "presupuesto",
@@ -68105,7 +68105,7 @@
      "nota": "mandado 16-dic 08:01 por WhatsApp (grupo 120363431497362406@g.us); archivos: C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363431497362406@g.us\\8-MOTOAZCAPO-F_62_CUERNAVACA_16-12-2026_3EB049F084CAF99989D558.xlsx; C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363431497362406@g.us\\8-MOTOAZCAPO-F_62_EDOMEX_GRANDE-XG_16-12-2026_3EB058B6F95A558A77EA58.xlsx; C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363431497362406@g.us\\8-MOTOAZCAPO-F_62_EDOMEX_PEQ-MED_16-12-2026_3EB0A2C75E0C91965CCE7A.xlsx · se preguntó si el de Cuernavaca alcanza el mínimo de envío."
     },
     "MRM": {
-     "estado": "23-dic 09:20: acuse de las facturas 259359, 259354 y 259363 mandado en el grupo. | facturado completo (22-dic 19:15): FACT259359 CVC (OV 456305, Paquetexpress MTY01WW8842766, en camino), FACT259354 EM P-M (llegó 22-dic) y FACT259363 EM G-XG (llegó 21-dic, en la página). Falta que llegue CVC. | llegó parcial (22-dic 17:15): EDOMEX completo (456409 21-dic, 456408 22-dic); falta CVC 456305 sin fecha. Facturas de 456409/456408 pedidas en el grupo 22-dic 17:15. | llegó parcial: EM G-XG 456409 (21-dic) en la página; faltan CVC 456305 y EM P-M 456408, sin fecha de entrega. | proforma confirmada y pagada (17-dic 10:18-10:19): CVC 456305 $52,635.34, EM G-XG 456409 $53,150.16, EM P-M 456408 $13,028.08 (corregidas a Izcalli y contado); 456321/456326 canceladas. Se preguntó fecha de entrega.",
+     "estado": "23-dic 17:25: 456408/FACT259354 (EM P-M) ya en la página; EDOMEX completo y en la página. Falta que llegue CVC 456305/FACT259359 (Paquetexpress MTY01WW8842766) | 23-dic 09:20: acuse de las facturas 259359, 259354 y 259363 mandado en el grupo. | facturado completo (22-dic 19:15): FACT259359 CVC (OV 456305, Paquetexpress MTY01WW8842766, en camino), FACT259354 EM P-M (llegó 22-dic) y FACT259363 EM G-XG (llegó 21-dic, en la página). Falta que llegue CVC. | llegó parcial (22-dic 17:15): EDOMEX completo (456409 21-dic, 456408 22-dic); falta CVC 456305 sin fecha. Facturas de 456409/456408 pedidas en el grupo 22-dic 17:15. | llegó parcial: EM G-XG 456409 (21-dic) en la página; faltan CVC 456305 y EM P-M 456408, sin fecha de entrega. | proforma confirmada y pagada (17-dic 10:18-10:19): CVC 456305 $52,635.34, EM G-XG 456409 $53,150.16, EM P-M 456408 $13,028.08 (corregidas a Izcalli y contado); 456321/456326 canceladas. Se preguntó fecha de entrega.",
      "docs": [
       {
        "tipo": "OV",
@@ -68700,9 +68700,9 @@
        "fecha": "2026-12-16",
        "subtotal": 11231.1,
        "total": 13028.08,
-       "estado": "llegó 22-dic 16:39 a Izcalli (4 cajas, autorizada 16:44, sin factura; captura de Pablo 16:45); no está en la página · confirmada",
+       "estado": "llegó 2026-12-22 16:43 (4 bultos) (Pablo · Autorizada); 23-dic 17:25: en la página (commit a4444cf6, reparto del 23-dic autorizado por Angel) | llegó 22-dic 16:39 a Izcalli (4 cajas, autorizada 16:44, sin factura; captura de Pablo 16:45); no está en la página · confirmada",
        "fuente": "WhatsApp PEDIDOS Fxmoto MRM RODA (Moto Repuestos 16-dic 19:05); original C:\\FXMOTO\\muestras\\facturas\\MRM\\OV_MRM_456408_EDOMEX_PEQ-MED_p62.pdf | corregida: C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-17\\120363411910418010@g.us\\OV_000456408_MRM013759_-_ANGEL_DANIEL_REYES_RUIZ_3EB09F5DBBECD44FF17DB1.pdf",
-       "en_pagina": false,
+       "en_pagina": true,
        "llego": true,
        "items": [
         [
@@ -69112,9 +69112,9 @@
        "archivo": "EDOMEX PEQ-MED",
        "fecha": "2026-12-18",
        "total": 13028.08,
-       "estado": "llegó",
+       "estado": "llegó 2026-12-22 16:43 (4 bultos) (Pablo · Autorizada); 23-dic 17:25: en la página (commit a4444cf6, reparto del 23-dic autorizado por Angel) | llegó",
        "fuente": "WhatsApp PEDIDOS Fxmoto MRM RODA (Moto Repuestos 22-dic 18:07, respuesta a lo pedido 17:19), PDF FACT259354 de OV 456408, Paquetexpress MTY01WW8842659; original C:\\FXMOTO\\muestras\\facturas\\MRM\\FACT_MRM_259354_EDOMEX_PEQ-MED_OV456408_p62.pdf (WhatsApp: C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-23\\120363411910418010@g.us\\angel_3EB060C7CA0A3F68751733.pdf (repetida en angel_3EB0CADC182CB273585717.pdf))",
-       "en_pagina": false,
+       "en_pagina": true,
        "llego": true,
        "items": [
         [
@@ -70168,7 +70168,7 @@
        5.0,
        5.0,
        5.0,
-       null
+       5.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -70176,7 +70176,7 @@
        10.0,
        10.0,
        10.0,
-       null
+       10.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -70184,7 +70184,7 @@
        5.0,
        5.0,
        5.0,
-       null
+       5.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -70192,7 +70192,7 @@
        6.0,
        6.0,
        6.0,
-       null
+       6.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -70200,7 +70200,7 @@
        8.0,
        8.0,
        8.0,
-       null
+       8.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -70208,7 +70208,7 @@
        16.0,
        16.0,
        16.0,
-       null
+       16.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -70216,7 +70216,7 @@
        7.0,
        7.0,
        7.0,
-       null
+       7.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -70224,7 +70224,7 @@
        4.0,
        4.0,
        4.0,
-       null
+       4.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -70232,7 +70232,7 @@
        3.0,
        3.0,
        3.0,
-       null
+       3.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -70240,7 +70240,7 @@
        4.0,
        4.0,
        4.0,
-       null
+       4.0
       ]
      ],
      "nota": "mandado 16-dic 08:01 por WhatsApp (grupo 120363411910418010@g.us); archivos: C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363411910418010@g.us\\4-MRM-F_62_CUERNAVACA_16-12-2026_3EB09FFDA93C443EE5BF58.xlsx; C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363411910418010@g.us\\4-MRM-F_62_EDOMEX_GRANDE-XG_16-12-2026_3EB0771A9FB4964BDA7342.xlsx; C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363411910418010@g.us\\4-MRM-F_62_EDOMEX_PEQ-MED_16-12-2026_3EB090D4BA87206060DCDE.xlsx | 16-dic 14:01-14:11 OV 456305 (CVC), 456326 (EM G-XG), 456321 (EM P-M). 14:24 nuestra cuenta (chat de pedidos): CVC correcta, 456326 al doble, pidió corregir. 14:30-14:32 Julio Corzo/Moto Repuestos: se duplicaron las 2 de EM; las cancela y rehace. Seguimiento 15:15: 456321 sí cuadra con el archivo P-M (68 pz). EM G-XG: columna cotizado queda vacía hasta la OV corregida."
@@ -75669,7 +75669,7 @@
      "nota": "mandado 16-dic 08:01 por WhatsApp (grupo 120363430160694998@g.us); archivos: C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363430160694998@g.us\\2-REFACOM-F_62_CUERNAVACA_16-12-2026_3EB0139FF3801DA17CDC92.xlsx; C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363430160694998@g.us\\2-REFACOM-F_62_EDOMEX_GRANDE-XG_16-12-2026_3EB0C1EE9573F154F21B88.xlsx; C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363430160694998@g.us\\2-REFACOM-F_62_EDOMEX_PEQ-MED_16-12-2026_3EB0AF8D6FDD0C321DC372.xlsx · pedidos EM G-XG y P-M facturados por separado. | 16-dic 10:07 \"RECIBIDO\" (sin fecha de entrega)."
     },
     "SAYTO": {
-     "estado": "23-dic 15:25: EM 309635/309643 al parecer ya llegaron a Izcalli (Pablo 13:20 pide número de llegada; #82); CVC 309678 probable llegada 12:09. Las 3 siguen fuera de la página. Nota de crédito 62942 (pronto pago 3% del 61) recibida 14:24. | 23-dic 13:25: Cuernavaca registró llegada SAYTO 12:09 (probable 309678, 12 bultos); EM 309635/309643 sin aviso de llegada. | 22-dic 09:17: en camino (3 de 3), Tresguerras salió 21-dic, entrega tentativa 22-dic: EM G-XG 309635 guía INH07610988 (1 bulto), EM P-M 309643 guía INH07611066 (8 bultos), CVC 309678 guía INH07611583 (12 bultos). | facturado 3 de 3 (21-dic): EM G-XG 309635 $30,970.64, EM P-M 309643 $22,602.22, CVC 309678 $64,553.00 (total $118,125.86); por llegar, sin guía. | facturado parcial (1 de 3): EM G-XG 309635 (21-dic, $30,970.64 = cotización 292037), por llegar; EM P-M 292039 y CVC 292042 sin factura. | cotizado (3 de 3, Gmail 16-dic 14:58-15:02): EM G-XG 292037 $30,970.65, EM P-M 292039 $24,113.42, CVC 292042 $65,131.24 (total $120,215.31); sin confirmar (alertas SAYTO abiertas; piezas de más en VFCN13, VFCN18, LQSA07, CICN36, LUCN84, MECN07). | 17-dic 19:22 nuestra cuenta le dijo a Gonzalo que los códigos de los back orders ya vienen en 292037 y 292042; no es confirmación escrita de las cotizaciones.",
+     "estado": "23-dic 17:25: llegó completo lo facturado y las 3 facturas ya están en la página (309678 CVC llegó 12:09; 309635/309643 Izcalli, registradas por Pablo 16:16-16:18); llegó por código lleno desde la página | 23-dic 15:25: EM 309635/309643 al parecer ya llegaron a Izcalli (Pablo 13:20 pide número de llegada; #82); CVC 309678 probable llegada 12:09. Las 3 siguen fuera de la página. Nota de crédito 62942 (pronto pago 3% del 61) recibida 14:24. | 23-dic 13:25: Cuernavaca registró llegada SAYTO 12:09 (probable 309678, 12 bultos); EM 309635/309643 sin aviso de llegada. | 22-dic 09:17: en camino (3 de 3), Tresguerras salió 21-dic, entrega tentativa 22-dic: EM G-XG 309635 guía INH07610988 (1 bulto), EM P-M 309643 guía INH07611066 (8 bultos), CVC 309678 guía INH07611583 (12 bultos). | facturado 3 de 3 (21-dic): EM G-XG 309635 $30,970.64, EM P-M 309643 $22,602.22, CVC 309678 $64,553.00 (total $118,125.86); por llegar, sin guía. | facturado parcial (1 de 3): EM G-XG 309635 (21-dic, $30,970.64 = cotización 292037), por llegar; EM P-M 292039 y CVC 292042 sin factura. | cotizado (3 de 3, Gmail 16-dic 14:58-15:02): EM G-XG 292037 $30,970.65, EM P-M 292039 $24,113.42, CVC 292042 $65,131.24 (total $120,215.31); sin confirmar (alertas SAYTO abiertas; piezas de más en VFCN13, VFCN18, LQSA07, CICN36, LUCN84, MECN07). | 17-dic 19:22 nuestra cuenta le dijo a Gonzalo que los códigos de los back orders ya vienen en 292037 y 292042; no es confirmación escrita de las cotizaciones.",
      "docs": [
       {
        "tipo": "cotización",
@@ -75678,10 +75678,10 @@
        "fecha": "2026-12-16",
        "subtotal": 31410.39,
        "total": 30970.65,
-       "estado": "facturada (309635, 21-dic 10:50); no se confirmó por escrito | recibida (sin confirmar: SAYTO tiene alertas abiertas — 61 sin estar en la página y duplicada del 59; además trae piezas de más); SAYTO suele facturar sin confirmación escrita",
+       "estado": "llegó 2026-12-23 (aviso de la bodega) (Bodega Edo. Méx. · sin registro); 23-dic 17:25: en la página (commit a4444cf6, reparto del 23-dic autorizado por Angel) | facturada (309635, 21-dic 10:50); no se confirmó por escrito | recibida (sin confirmar: SAYTO tiene alertas abiertas — 61 sin estar en la página y duplicada del 59; además trae piezas de más); SAYTO suele facturar sin confirmación escrita",
        "fuente": "Gmail pedidos@sayto.com.mx 16-dic 14:58 \"Pedido 292037\" (cliente 334873); original C:\\FXMOTO\\muestras\\facturas\\SAYTO\\PEDIDO_SAYTO_292037_EDOMEX_GXG_p62.pdf",
-       "en_pagina": false,
-       "llego": false,
+       "en_pagina": true,
+       "llego": true,
        "items": [
         [
          "ASCN45",
@@ -75857,10 +75857,10 @@
        "fecha": "2026-12-16",
        "subtotal": 24455.8,
        "total": 24113.42,
-       "estado": "facturada (309643, 21-dic 11:18); no se confirmó por escrito | recibida (sin confirmar: SAYTO tiene alertas abiertas — 61 sin estar en la página y duplicada del 59; además trae piezas de más); SAYTO suele facturar sin confirmación escrita",
+       "estado": "llegó 2026-12-23 (aviso de la bodega) (Bodega Edo. Méx. · sin registro); 23-dic 17:25: en la página (commit a4444cf6, reparto del 23-dic autorizado por Angel) | facturada (309643, 21-dic 11:18); no se confirmó por escrito | recibida (sin confirmar: SAYTO tiene alertas abiertas — 61 sin estar en la página y duplicada del 59; además trae piezas de más); SAYTO suele facturar sin confirmación escrita",
        "fuente": "Gmail pedidos@sayto.com.mx 16-dic 14:59 \"Pedido 292039\" (cliente 334873); original C:\\FXMOTO\\muestras\\facturas\\SAYTO\\PEDIDO_SAYTO_292039_EDOMEX_PM_p62.pdf",
-       "en_pagina": false,
-       "llego": false,
+       "en_pagina": true,
+       "llego": true,
        "items": [
         [
          "AMCN83",
@@ -76029,10 +76029,10 @@
        "fecha": "2026-12-16",
        "subtotal": 66056.02,
        "total": 65131.24,
-       "estado": "facturada (309678, 21-dic 12:20); no se confirmó por escrito | recibida (sin confirmar: SAYTO tiene alertas abiertas — 61 sin estar en la página y duplicada del 59; además trae piezas de más); SAYTO suele facturar sin confirmación escrita",
+       "estado": "llegó 2026-12-23 12:09 (12 bultos) (Yuridia · Autorizada); 23-dic 17:25: en la página (commit a4444cf6, reparto del 23-dic autorizado por Angel) | facturada (309678, 21-dic 12:20); no se confirmó por escrito | recibida (sin confirmar: SAYTO tiene alertas abiertas — 61 sin estar en la página y duplicada del 59; además trae piezas de más); SAYTO suele facturar sin confirmación escrita",
        "fuente": "Gmail pedidos@sayto.com.mx 16-dic 15:02 \"Pedido 292042\" (cliente 334873); original C:\\FXMOTO\\muestras\\facturas\\SAYTO\\PEDIDO_SAYTO_292042_CUERNAVACA_p62.pdf",
-       "en_pagina": false,
-       "llego": false,
+       "en_pagina": true,
+       "llego": true,
        "items": [
         [
          "ANCN104",
@@ -76719,10 +76719,10 @@
        "fecha": "2026-12-21",
        "subtotal": 26698.83,
        "total": 30970.64,
-       "estado": "probable llegada a Izcalli 23-dic (Pablo 13:20 en ENTRADA Y COTEJO pide su número de llegada; #82 de la sesión WhatsApp) | en camino",
+       "estado": "llegó 2026-12-23 (aviso de la bodega) (Bodega Edo. Méx. · sin registro); 23-dic 17:25: en la página (commit a4444cf6, reparto del 23-dic autorizado por Angel) | probable llegada a Izcalli 23-dic (Pablo 13:20 en ENTRADA Y COTEJO pide su número de llegada; #82 de la sesión WhatsApp) | en camino",
        "fuente": "Gmail facturas@sayto.com.mx 21-dic 10:50 \"Factura Importadora Sayto\" (CFDI 309635, UUID 7D01FB1B-FB0A-5697-AE65-51DC5A287430, PEDIDO 292037, 12037 EDMX, entrega Revolución 85 Cuautitlán Izcalli, Tresguerras tarima, PPD 1 mes); original C:\\FXMOTO\\muestras\\facturas\\SAYTO\\FACTURA_SAYTO_309635_EDOMEX_GXG_p62.pdf/.xml | Datos de envío: Gmail envios@sayto.com.mx 21-dic 21:03 \"Datos de Envío [309635]\": Tresguerras guía INH07610988, 1 bulto(s), salió 21-dic, entrega tentativa 22-dic a Revolución 85",
-       "en_pagina": false,
-       "llego": false,
+       "en_pagina": true,
+       "llego": true,
        "items": [
         [
          "ASCN45",
@@ -76820,11 +76820,11 @@
        "fecha": "2026-12-21",
        "subtotal": 19484.67,
        "total": 22602.22,
-       "estado": "probable llegada a Izcalli 23-dic (Pablo 13:20 en ENTRADA Y COTEJO pide su número de llegada; #82 de la sesión WhatsApp) | en camino",
+       "estado": "llegó 2026-12-23 (aviso de la bodega) (Bodega Edo. Méx. · sin registro); 23-dic 17:25: en la página (commit a4444cf6, reparto del 23-dic autorizado por Angel) | probable llegada a Izcalli 23-dic (Pablo 13:20 en ENTRADA Y COTEJO pide su número de llegada; #82 de la sesión WhatsApp) | en camino",
        "estado_detalle": "sin guía ni fecha de entrega",
        "fuente": "Gmail facturas@sayto.com.mx 21-dic 11:18 \"Factura Importadora Sayto\" (CFDI 309643, UUID 8B6F59B9-2BE6-5604-B2F8-8908005DE5B2, PEDIDO 292039, 12038 EDMX, entrega Revolución 85 Cuautitlán Izcalli, Tresguerras tarima, PPD 1 mes); original C:\\FXMOTO\\muestras\\facturas\\SAYTO\\FACTURA_SAYTO_309643_EDOMEX_PM_p62.pdf/.xml | Datos de envío: Gmail envios@sayto.com.mx 21-dic 21:03 \"Datos de Envío [309643]\": Tresguerras guía INH07611066, 8 bulto(s), salió 21-dic, entrega tentativa 22-dic a Revolución 85",
-       "en_pagina": false,
-       "llego": false,
+       "en_pagina": true,
+       "llego": true,
        "items": [
         [
          "AMCN83",
@@ -76921,11 +76921,11 @@
        "fecha": "2026-12-21",
        "subtotal": 55649.14,
        "total": 64553.0,
-       "estado": "probable llegada a Cuernavaca 23-dic ~12:09 (llegadas 'SAYTO · Otro', autorizada por Yuri; no dice número de factura) | en camino",
+       "estado": "llegó 2026-12-23 12:09 (12 bultos) (Yuridia · Autorizada); 23-dic 17:25: en la página (commit a4444cf6, reparto del 23-dic autorizado por Angel) | probable llegada a Cuernavaca 23-dic ~12:09 (llegadas 'SAYTO · Otro', autorizada por Yuri; no dice número de factura) | en camino",
        "estado_detalle": "sin guía ni fecha de entrega",
        "fuente": "Gmail facturas@sayto.com.mx 21-dic 12:20 \"Factura Importadora Sayto\" (CFDI 309678, UUID DD3F8C5E-66B9-5CCC-80DA-322D7061D6A2, PEDIDO 292042, 12039 CVC, entrega Eugenio J. Cañas 4, La Pradera, Tresguerras tarima, PPD 1 mes); original C:\\FXMOTO\\muestras\\facturas\\SAYTO\\FACTURA_SAYTO_309678_CUERNAVACA_p62.pdf/.xml | Datos de envío: Gmail envios@sayto.com.mx 21-dic 21:03 \"Datos de Envío [309678]\": Tresguerras guía INH07611583, 12 bulto(s), salió 21-dic, entrega tentativa 22-dic a Eugenio J. Cañas 4",
-       "en_pagina": false,
-       "llego": false,
+       "en_pagina": true,
+       "llego": true,
        "items": [
         [
          "ANCN104",
@@ -77431,7 +77431,7 @@
        3.0,
        3.0,
        3.0,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -77439,7 +77439,7 @@
        4.0,
        4.0,
        4.0,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -77447,7 +77447,7 @@
        4.0,
        4.0,
        4.0,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -77455,7 +77455,7 @@
        1.0,
        1.0,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -77463,7 +77463,7 @@
        3.0,
        3.0,
        3.0,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -77487,7 +77487,7 @@
        1.0,
        1.0,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -77495,7 +77495,7 @@
        2.0,
        2.0,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -77511,7 +77511,7 @@
        4.0,
        4.0,
        4.0,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -77519,7 +77519,7 @@
        2.0,
        2.0,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -77527,7 +77527,7 @@
        4.0,
        4.0,
        4.0,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -77535,7 +77535,7 @@
        5.0,
        5.0,
        5.0,
-       null
+       5.0
       ],
       [
        "CUERNAVACA",
@@ -77543,7 +77543,7 @@
        2.0,
        2.0,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -77551,7 +77551,7 @@
        6.0,
        6.0,
        6.0,
-       null
+       6.0
       ],
       [
        "CUERNAVACA",
@@ -77559,7 +77559,7 @@
        2.0,
        2.0,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -77575,7 +77575,7 @@
        3.0,
        3.0,
        3.0,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -77583,7 +77583,7 @@
        3.0,
        3.0,
        3.0,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -77591,7 +77591,7 @@
        1.0,
        1.0,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -77599,7 +77599,7 @@
        1.0,
        1.0,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -77607,7 +77607,7 @@
        6.0,
        6.0,
        6.0,
-       null
+       6.0
       ],
       [
        "CUERNAVACA",
@@ -77639,7 +77639,7 @@
        1.0,
        1.0,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -77655,7 +77655,7 @@
        1.0,
        1.0,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -77663,7 +77663,7 @@
        3.0,
        3.0,
        3.0,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -77679,7 +77679,7 @@
        7.0,
        7.0,
        7.0,
-       null
+       7.0
       ],
       [
        "CUERNAVACA",
@@ -77687,7 +77687,7 @@
        12.0,
        12.0,
        12.0,
-       null
+       12.0
       ],
       [
        "CUERNAVACA",
@@ -77695,7 +77695,7 @@
        6.0,
        6.0,
        6.0,
-       null
+       6.0
       ],
       [
        "CUERNAVACA",
@@ -77703,7 +77703,7 @@
        42.0,
        44.0,
        44.0,
-       null
+       44.0
       ],
       [
        "CUERNAVACA",
@@ -77711,7 +77711,7 @@
        2.0,
        2.0,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -77727,7 +77727,7 @@
        2.0,
        2.0,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -77767,7 +77767,7 @@
        5.0,
        5.0,
        5.0,
-       null
+       5.0
       ],
       [
        "CUERNAVACA",
@@ -77775,7 +77775,7 @@
        1.0,
        1.0,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -77783,7 +77783,7 @@
        1.0,
        1.0,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -77791,7 +77791,7 @@
        4.0,
        4.0,
        4.0,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -77799,7 +77799,7 @@
        5.0,
        5.0,
        5.0,
-       null
+       5.0
       ],
       [
        "CUERNAVACA",
@@ -77807,7 +77807,7 @@
        3.0,
        3.0,
        3.0,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -77815,7 +77815,7 @@
        1.0,
        1.0,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -77831,7 +77831,7 @@
        2.0,
        2.0,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -77839,7 +77839,7 @@
        2.0,
        2.0,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -77847,7 +77847,7 @@
        4.0,
        4.0,
        4.0,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -77855,7 +77855,7 @@
        4.0,
        4.0,
        4.0,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -77863,7 +77863,7 @@
        11.0,
        11.0,
        11.0,
-       null
+       11.0
       ],
       [
        "CUERNAVACA",
@@ -77879,7 +77879,7 @@
        10.0,
        10.0,
        10.0,
-       null
+       10.0
       ],
       [
        "CUERNAVACA",
@@ -77895,7 +77895,7 @@
        3.0,
        3.0,
        3.0,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -77903,7 +77903,7 @@
        7.0,
        7.0,
        7.0,
-       null
+       7.0
       ],
       [
        "CUERNAVACA",
@@ -77911,7 +77911,7 @@
        6.0,
        6.0,
        6.0,
-       null
+       6.0
       ],
       [
        "CUERNAVACA",
@@ -77927,7 +77927,7 @@
        10.0,
        10.0,
        10.0,
-       null
+       10.0
       ],
       [
        "CUERNAVACA",
@@ -77935,7 +77935,7 @@
        6.0,
        6.0,
        6.0,
-       null
+       6.0
       ],
       [
        "CUERNAVACA",
@@ -77943,7 +77943,7 @@
        1.0,
        1.0,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -77959,7 +77959,7 @@
        18.0,
        18.0,
        18.0,
-       null
+       18.0
       ],
       [
        "CUERNAVACA",
@@ -77967,7 +77967,7 @@
        5.0,
        5.0,
        5.0,
-       null
+       5.0
       ],
       [
        "CUERNAVACA",
@@ -77975,7 +77975,7 @@
        10.0,
        10.0,
        10.0,
-       null
+       10.0
       ],
       [
        "CUERNAVACA",
@@ -77983,7 +77983,7 @@
        12.0,
        12.0,
        12.0,
-       null
+       12.0
       ],
       [
        "CUERNAVACA",
@@ -77991,7 +77991,7 @@
        6.0,
        6.0,
        6.0,
-       null
+       6.0
       ],
       [
        "CUERNAVACA",
@@ -77999,7 +77999,7 @@
        1.0,
        1.0,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -78007,7 +78007,7 @@
        7.0,
        7.0,
        7.0,
-       null
+       7.0
       ],
       [
        "CUERNAVACA",
@@ -78023,7 +78023,7 @@
        4.0,
        4.0,
        4.0,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -78031,7 +78031,7 @@
        4.0,
        4.0,
        4.0,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -78039,7 +78039,7 @@
        15.0,
        15.0,
        15.0,
-       null
+       15.0
       ],
       [
        "CUERNAVACA",
@@ -78047,7 +78047,7 @@
        22.0,
        22.0,
        22.0,
-       null
+       22.0
       ],
       [
        "CUERNAVACA",
@@ -78055,7 +78055,7 @@
        1.0,
        1.0,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -78063,7 +78063,7 @@
        2.0,
        2.0,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -78079,7 +78079,7 @@
        10.0,
        10.0,
        10.0,
-       null
+       10.0
       ],
       [
        "CUERNAVACA",
@@ -78087,7 +78087,7 @@
        6.0,
        6.0,
        6.0,
-       null
+       6.0
       ],
       [
        "CUERNAVACA",
@@ -78095,7 +78095,7 @@
        9.0,
        9.0,
        9.0,
-       null
+       9.0
       ],
       [
        "CUERNAVACA",
@@ -78103,7 +78103,7 @@
        22.0,
        22.0,
        22.0,
-       null
+       22.0
       ],
       [
        "CUERNAVACA",
@@ -78127,7 +78127,7 @@
        2.0,
        2.0,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -78135,7 +78135,7 @@
        1.0,
        1.0,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -78143,7 +78143,7 @@
        3.0,
        3.0,
        3.0,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -78167,7 +78167,7 @@
        6.0,
        6.0,
        6.0,
-       null
+       6.0
       ],
       [
        "CUERNAVACA",
@@ -78175,7 +78175,7 @@
        1.0,
        1.0,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -78183,7 +78183,7 @@
        18.0,
        18.0,
        18.0,
-       null
+       18.0
       ],
       [
        "CUERNAVACA",
@@ -78191,7 +78191,7 @@
        50.0,
        50.0,
        50.0,
-       null
+       50.0
       ],
       [
        "CUERNAVACA",
@@ -78199,7 +78199,7 @@
        2.0,
        2.0,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -78207,7 +78207,7 @@
        44.0,
        44.0,
        44.0,
-       null
+       44.0
       ],
       [
        "CUERNAVACA",
@@ -78223,7 +78223,7 @@
        7.0,
        8.0,
        8.0,
-       null
+       8.0
       ],
       [
        "CUERNAVACA",
@@ -78231,7 +78231,7 @@
        4.0,
        4.0,
        4.0,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -78239,7 +78239,7 @@
        11.0,
        11.0,
        11.0,
-       null
+       11.0
       ],
       [
        "CUERNAVACA",
@@ -78247,7 +78247,7 @@
        6.0,
        6.0,
        6.0,
-       null
+       6.0
       ],
       [
        "CUERNAVACA",
@@ -78255,7 +78255,7 @@
        5.0,
        5.0,
        5.0,
-       null
+       5.0
       ],
       [
        "CUERNAVACA",
@@ -78263,7 +78263,7 @@
        3.0,
        5.0,
        5.0,
-       null
+       5.0
       ],
       [
        "CUERNAVACA",
@@ -78271,7 +78271,7 @@
        6.0,
        6.0,
        6.0,
-       null
+       6.0
       ],
       [
        "CUERNAVACA",
@@ -78279,7 +78279,7 @@
        1.0,
        1.0,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -78287,7 +78287,7 @@
        9.0,
        9.0,
        9.0,
-       null
+       9.0
       ],
       [
        "CUERNAVACA",
@@ -78311,7 +78311,7 @@
        16.0,
        16.0,
        16.0,
-       null
+       16.0
       ],
       [
        "CUERNAVACA",
@@ -78319,7 +78319,7 @@
        6.0,
        6.0,
        6.0,
-       null
+       6.0
       ],
       [
        "CUERNAVACA",
@@ -78327,7 +78327,7 @@
        6.0,
        6.0,
        6.0,
-       null
+       6.0
       ],
       [
        "CUERNAVACA",
@@ -78335,7 +78335,7 @@
        2.0,
        2.0,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -78359,7 +78359,7 @@
        1.0,
        1.0,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -78367,7 +78367,7 @@
        4.0,
        4.0,
        4.0,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -78391,7 +78391,7 @@
        6.0,
        6.0,
        6.0,
-       null
+       6.0
       ],
       [
        "CUERNAVACA",
@@ -78399,7 +78399,7 @@
        1.0,
        1.0,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -78407,7 +78407,7 @@
        8.0,
        8.0,
        8.0,
-       null
+       8.0
       ],
       [
        "CUERNAVACA",
@@ -78415,7 +78415,7 @@
        14.0,
        14.0,
        14.0,
-       null
+       14.0
       ],
       [
        "CUERNAVACA",
@@ -78423,7 +78423,7 @@
        1.0,
        1.0,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -78439,7 +78439,7 @@
        4.0,
        4.0,
        4.0,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -78447,7 +78447,7 @@
        2.0,
        2.0,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -78455,7 +78455,7 @@
        15.0,
        15.0,
        15.0,
-       null
+       15.0
       ],
       [
        "CUERNAVACA",
@@ -78463,7 +78463,7 @@
        2.0,
        2.0,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -78471,7 +78471,7 @@
        1.0,
        1.0,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -78487,7 +78487,7 @@
        14.0,
        14.0,
        14.0,
-       null
+       14.0
       ],
       [
        "CUERNAVACA",
@@ -78495,7 +78495,7 @@
        3.0,
        3.0,
        3.0,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -78503,7 +78503,7 @@
        2.0,
        2.0,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -78511,7 +78511,7 @@
        4.0,
        4.0,
        4.0,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -78519,7 +78519,7 @@
        3.0,
        3.0,
        3.0,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -78527,7 +78527,7 @@
        31.0,
        31.0,
        31.0,
-       null
+       31.0
       ],
       [
        "CUERNAVACA",
@@ -78559,7 +78559,7 @@
        3.0,
        3.0,
        3.0,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -78583,7 +78583,7 @@
        1.0,
        1.0,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -78599,7 +78599,7 @@
        2.0,
        2.0,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -78607,7 +78607,7 @@
        18.0,
        18.0,
        18.0,
-       null
+       18.0
       ],
       [
        "CUERNAVACA",
@@ -78623,7 +78623,7 @@
        5.0,
        5.0,
        5.0,
-       null
+       5.0
       ],
       [
        "CUERNAVACA",
@@ -78631,7 +78631,7 @@
        3.0,
        3.0,
        3.0,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -78639,7 +78639,7 @@
        2.0,
        2.0,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -78647,7 +78647,7 @@
        3.0,
        3.0,
        3.0,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -78655,7 +78655,7 @@
        4.0,
        4.0,
        4.0,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -78663,7 +78663,7 @@
        1.0,
        1.0,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -78671,7 +78671,7 @@
        1.0,
        1.0,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -78679,7 +78679,7 @@
        4.0,
        4.0,
        4.0,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -78687,7 +78687,7 @@
        4.0,
        4.0,
        4.0,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -78695,7 +78695,7 @@
        4.0,
        4.0,
        4.0,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -78703,7 +78703,7 @@
        2.0,
        2.0,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -78711,7 +78711,7 @@
        2.0,
        2.0,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -78719,7 +78719,7 @@
        6.0,
        6.0,
        6.0,
-       null
+       6.0
       ],
       [
        "CUERNAVACA",
@@ -78727,7 +78727,7 @@
        11.0,
        11.0,
        11.0,
-       null
+       11.0
       ],
       [
        "CUERNAVACA",
@@ -78743,7 +78743,7 @@
        5.0,
        5.0,
        5.0,
-       null
+       5.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -78751,7 +78751,7 @@
        1.0,
        1.0,
        1.0,
-       null
+       1.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -78759,7 +78759,7 @@
        6.0,
        6.0,
        6.0,
-       null
+       6.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -78767,7 +78767,7 @@
        5.0,
        5.0,
        5.0,
-       null
+       5.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -78783,7 +78783,7 @@
        1.0,
        1.0,
        1.0,
-       null
+       1.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -78815,7 +78815,7 @@
        1.0,
        1.0,
        1.0,
-       null
+       1.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -78823,7 +78823,7 @@
        3.0,
        3.0,
        3.0,
-       null
+       3.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -78831,7 +78831,7 @@
        1.0,
        1.0,
        1.0,
-       null
+       1.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -78839,7 +78839,7 @@
        1.0,
        1.0,
        1.0,
-       null
+       1.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -78855,7 +78855,7 @@
        1.0,
        1.0,
        1.0,
-       null
+       1.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -78871,7 +78871,7 @@
        57.0,
        57.0,
        57.0,
-       null
+       57.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -78903,7 +78903,7 @@
        2.0,
        2.0,
        2.0,
-       null
+       2.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -78911,7 +78911,7 @@
        9.0,
        9.0,
        9.0,
-       null
+       9.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -78919,7 +78919,7 @@
        2.0,
        2.0,
        2.0,
-       null
+       2.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -78959,7 +78959,7 @@
        7.0,
        7.0,
        7.0,
-       null
+       7.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -78967,7 +78967,7 @@
        7.0,
        7.0,
        7.0,
-       null
+       7.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -78983,7 +78983,7 @@
        4.0,
        4.0,
        4.0,
-       null
+       4.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -79015,7 +79015,7 @@
        6.0,
        6.0,
        6.0,
-       null
+       6.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -79023,7 +79023,7 @@
        2.0,
        2.0,
        2.0,
-       null
+       2.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -79039,7 +79039,7 @@
        7.0,
        7.0,
        7.0,
-       null
+       7.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -79055,7 +79055,7 @@
        14.0,
        20.0,
        20.0,
-       null
+       20.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -79063,7 +79063,7 @@
        5.0,
        10.0,
        10.0,
-       null
+       10.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -79071,7 +79071,7 @@
        4.0,
        4.0,
        4.0,
-       null
+       4.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -79079,7 +79079,7 @@
        6.0,
        6.0,
        6.0,
-       null
+       6.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -79095,7 +79095,7 @@
        1.0,
        12.0,
        12.0,
-       null
+       12.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -79111,7 +79111,7 @@
        1.0,
        1.0,
        1.0,
-       null
+       1.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -79127,7 +79127,7 @@
        6.0,
        6.0,
        6.0,
-       null
+       6.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -79135,7 +79135,7 @@
        3.0,
        3.0,
        3.0,
-       null
+       3.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -79143,7 +79143,7 @@
        2.0,
        2.0,
        2.0,
-       null
+       2.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -79167,7 +79167,7 @@
        23.0,
        23.0,
        23.0,
-       null
+       23.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -79175,7 +79175,7 @@
        18.0,
        18.0,
        18.0,
-       null
+       18.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -79191,7 +79191,7 @@
        7.0,
        7.0,
        7.0,
-       null
+       7.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -79207,7 +79207,7 @@
        27.0,
        27.0,
        27.0,
-       null
+       27.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -79223,7 +79223,7 @@
        12.0,
        12.0,
        12.0,
-       null
+       12.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -79239,7 +79239,7 @@
        2.0,
        2.0,
        2.0,
-       null
+       2.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -79255,7 +79255,7 @@
        2.0,
        2.0,
        2.0,
-       null
+       2.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -79271,7 +79271,7 @@
        4.0,
        4.0,
        4.0,
-       null
+       4.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -79303,7 +79303,7 @@
        8.0,
        8.0,
        8.0,
-       null
+       8.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -79311,7 +79311,7 @@
        12.0,
        12.0,
        12.0,
-       null
+       12.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -79319,7 +79319,7 @@
        2.0,
        2.0,
        2.0,
-       null
+       2.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -79327,7 +79327,7 @@
        5.0,
        5.0,
        5.0,
-       null
+       5.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -79335,7 +79335,7 @@
        3.0,
        3.0,
        3.0,
-       null
+       3.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -79359,7 +79359,7 @@
        5.0,
        5.0,
        5.0,
-       null
+       5.0
       ]
      ],
      "nota": "mandado 16-dic 08:01 por WhatsApp (grupo 120363430084730056@g.us); archivos: C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363430084730056@g.us\\3-SAYTO-F_62_CUERNAVACA_16-12-2026_3EB0F8D0DE7CEEFEC1BBE4.xlsx; C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363430084730056@g.us\\3-SAYTO-F_62_EDOMEX_GRANDE-XG_16-12-2026_3EB0CFA09F99A921FBC5E4.xlsx; C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363430084730056@g.us\\3-SAYTO-F_62_EDOMEX_PEQ-MED_16-12-2026_3EB0F07B0CDAC1279AAC52.xlsx · pedidos EM G-XG y P-M facturados por separado. | 16-dic 09:57 Gonzalo: \"muchas gracias por sus pedidos, los trabajo\" (sin fecha de entrega). | 16-dic 14:58-15:02 (Gmail pedidos@sayto.com.mx): pedidos 292037 (EM G-XG), 292039 (EM P-M), 292042 (CVC) leídos código por código."
@@ -110556,7 +110556,7 @@
      ]
     },
     "MOTO AZCAPOTZALCO": {
-     "estado": "23-dic 15:25: CVC G-163941/G-163942 (C0543658, 128 pz, $23,258.25) llegó a Cuernavaca 15:10, registrada y autorizada; no está en la página (nota PARA CHAT ENVIOS de la sesión WhatsApp 15:10). Con esto llegó completo lo facturado del 61 (faltan 73-927 1, 74-613 2 no facturados y 74-317 8 EM). | CVC facturado 16-dic (G-163941/G-163942 = C0543658, $23,258.25; no facturados 73-927 1 y 74-613 2), por llegar; EM llegó completo 15-dic salvo 74-317 8 pz. | CVC C0543658 confirmada 15-dic 20:52 y aclarada la bodega (Cuernavaca); Marco: \"ya está surtido, solo falta facturarlo\". EM llegó completo 15-dic salvo 74-317 8 pz. | EDOMEX llegó completo 15-dic salvo 74-317 8 pz no facturado (G-163894/895 = C0543659 G-XG 10 códigos/32 pz; G-163896 = C0543660 P-M 8 códigos/46 pz; en la página E-MAZ-0543659/0543660). CVC C0543658 sigue para Angel (BODEGA IZCALLI; Marco preguntó por ella 15-dic 18:14).",
+     "estado": "llegó completo lo facturado (23-dic 17:25): C0543658 = G-163941/942 en la página (C-MAZ-0543658, 35 códigos/128 pz); 74-461-EST 4 pz de la página no está en las líneas del archivo CVC | 23-dic 15:25: CVC G-163941/G-163942 (C0543658, 128 pz, $23,258.25) llegó a Cuernavaca 15:10, registrada y autorizada; no está en la página (nota PARA CHAT ENVIOS de la sesión WhatsApp 15:10). Con esto llegó completo lo facturado del 61 (faltan 73-927 1, 74-613 2 no facturados y 74-317 8 EM). | CVC facturado 16-dic (G-163941/G-163942 = C0543658, $23,258.25; no facturados 73-927 1 y 74-613 2), por llegar; EM llegó completo 15-dic salvo 74-317 8 pz. | CVC C0543658 confirmada 15-dic 20:52 y aclarada la bodega (Cuernavaca); Marco: \"ya está surtido, solo falta facturarlo\". EM llegó completo 15-dic salvo 74-317 8 pz. | EDOMEX llegó completo 15-dic salvo 74-317 8 pz no facturado (G-163894/895 = C0543659 G-XG 10 códigos/32 pz; G-163896 = C0543660 P-M 8 códigos/46 pz; en la página E-MAZ-0543659/0543660). CVC C0543658 sigue para Angel (BODEGA IZCALLI; Marco preguntó por ella 15-dic 18:14).",
      "docs": [
       {
        "tipo": "presupuesto",
@@ -110565,10 +110565,10 @@
        "fecha": "2026-12-10",
        "total": 23999.53,
        "subtotal": 20689.25,
-       "estado": "llegó 23-dic 15:10 a Cuernavaca como G-163941/G-163942 | confirmada por nuestra cuenta 15-dic 20:52 con los productos aumentados (67-561 queda en 10); bodega aclarada 20:53: se entrega en CUERNAVACA (Marco 20:54 \"Lo mando a Cuernavaca\"); surtida, falta facturar | 16-dic 17:36: facturada en G-163941 + G-163942 ($23,258.25), sin 73-927 1 y 74-613 2.",
+       "estado": "llegó 2026-12-23 15:09 (6 bultos) (Yuridia · Autorizada); 23-dic 17:25: en la página (commit a4444cf6, reparto del 23-dic autorizado por Angel) | llegó 23-dic 15:10 a Cuernavaca como G-163941/G-163942 | confirmada por nuestra cuenta 15-dic 20:52 con los productos aumentados (67-561 queda en 10); bodega aclarada 20:53: se entrega en CUERNAVACA (Marco 20:54 \"Lo mando a Cuernavaca\"); surtida, falta facturar | 16-dic 17:36: facturada en G-163941 + G-163942 ($23,258.25), sin 73-927 1 y 74-613 2.",
        "fuente": "WhatsApp PEDIDOS Fxmoto Marfery (Marko 10-dic 17:06, \"le mando su cotización ya modificada\") · archivo C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-10\\120363431497362406@g.us\\C0543658_ANGEL_DANIEL_CUERNAVACA_3EB0EB7914E074B83195C8.pdf",
-       "en_pagina": false,
-       "llego": false,
+       "en_pagina": true,
+       "llego": true,
        "items": [
         [
          "74-834",
@@ -110961,10 +110961,10 @@
        "fecha": "2026-12-16",
        "subtotal": 19574.26,
        "total": 22706.12,
-       "estado": "llegó 23-dic 15:10 a Cuernavaca (llegadas: 'Moto Azcapotzalco facturas G-163941 y G-163942 · presupuesto C0543658 · pedido 61 · 128 pz · $23,258.25', registrada y autorizada, grupo ENTRADA CUERNA); falta en la página | facturada (presupuesto C0543658, CVC); Marco 17:36: \"corresponde a la cotización C0543658 es de Cuernavaca\"; sin llegar",
+       "estado": "llegó 2026-12-23 15:09 (6 bultos) (Yuridia · Autorizada); 23-dic 17:25: en la página (commit a4444cf6, reparto del 23-dic autorizado por Angel) | llegó 23-dic 15:10 a Cuernavaca (llegadas: 'Moto Azcapotzalco facturas G-163941 y G-163942 · presupuesto C0543658 · pedido 61 · 128 pz · $23,258.25', registrada y autorizada, grupo ENTRADA CUERNA); falta en la página | facturada (presupuesto C0543658, CVC); Marco 17:36: \"corresponde a la cotización C0543658 es de Cuernavaca\"; sin llegar",
        "fuente": "WhatsApp PEDIDOS Fxmoto Marfery (Marco 16-dic 17:36, PDF+XML); original C:\\FXMOTO\\muestras\\facturas\\MOTO AZCAPOTZALCO\\FACTURA_MAZ_G-163941_CUERNAVACA_p61.pdf/.xml",
-       "en_pagina": false,
-       "llego": false,
+       "en_pagina": true,
+       "llego": true,
        "items": [
         [
          "74-834",
@@ -111107,10 +111107,10 @@
        "fecha": "2026-12-16",
        "subtotal": 475.97,
        "total": 552.13,
-       "estado": "llegó 23-dic 15:10 a Cuernavaca (llegadas: 'Moto Azcapotzalco facturas G-163941 y G-163942 · presupuesto C0543658 · pedido 61 · 128 pz · $23,258.25', registrada y autorizada, grupo ENTRADA CUERNA); falta en la página | facturada (presupuesto C0543658, CVC); Marco 17:36: \"corresponde a la cotización C0543658 es de Cuernavaca\"; sin llegar",
+       "estado": "llegó 2026-12-23 15:09 (6 bultos) (Yuridia · Autorizada); 23-dic 17:25: en la página (commit a4444cf6, reparto del 23-dic autorizado por Angel) | llegó 23-dic 15:10 a Cuernavaca (llegadas: 'Moto Azcapotzalco facturas G-163941 y G-163942 · presupuesto C0543658 · pedido 61 · 128 pz · $23,258.25', registrada y autorizada, grupo ENTRADA CUERNA); falta en la página | facturada (presupuesto C0543658, CVC); Marco 17:36: \"corresponde a la cotización C0543658 es de Cuernavaca\"; sin llegar",
        "fuente": "WhatsApp PEDIDOS Fxmoto Marfery (Marco 16-dic 17:36, PDF+XML); original C:\\FXMOTO\\muestras\\facturas\\MOTO AZCAPOTZALCO\\FACTURA_MAZ_G-163942_CUERNAVACA_p61.pdf/.xml",
-       "en_pagina": false,
-       "llego": false,
+       "en_pagina": true,
+       "llego": true,
        "items": [
         [
          "68-705",
@@ -111130,7 +111130,7 @@
        1.0,
        1.0,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -111154,7 +111154,7 @@
        1.0,
        1.0,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -111162,7 +111162,7 @@
        7.0,
        7.0,
        7.0,
-       null
+       7.0
       ],
       [
        "CUERNAVACA",
@@ -111170,7 +111170,7 @@
        10.0,
        10.0,
        10.0,
-       null
+       10.0
       ],
       [
        "CUERNAVACA",
@@ -111186,7 +111186,7 @@
        1.0,
        1.0,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -111250,7 +111250,7 @@
        18.0,
        18.0,
        18.0,
-       null
+       18.0
       ],
       [
        "CUERNAVACA",
@@ -111298,7 +111298,7 @@
        4.0,
        4.0,
        4.0,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -111306,7 +111306,7 @@
        9.0,
        9.0,
        9.0,
-       null
+       9.0
       ],
       [
        "CUERNAVACA",
@@ -111314,7 +111314,7 @@
        1.0,
        1.0,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -111322,7 +111322,7 @@
        14.0,
        14.0,
        14.0,
-       null
+       14.0
       ],
       [
        "CUERNAVACA",
@@ -111330,7 +111330,7 @@
        1.0,
        1.0,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -111346,7 +111346,7 @@
        1.0,
        1.0,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -111354,7 +111354,7 @@
        1.0,
        1.0,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -111362,7 +111362,7 @@
        1.0,
        1.0,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -111434,7 +111434,7 @@
        3.0,
        3.0,
        3.0,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -111442,7 +111442,7 @@
        1.0,
        1.0,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -111450,7 +111450,7 @@
        6.0,
        6.0,
        6.0,
-       null
+       6.0
       ],
       [
        "CUERNAVACA",
@@ -111458,7 +111458,7 @@
        1.0,
        1.0,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -111474,7 +111474,7 @@
        12.0,
        12.0,
        12.0,
-       null
+       12.0
       ],
       [
        "CUERNAVACA",
@@ -111482,7 +111482,7 @@
        1.0,
        1.0,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -111490,7 +111490,7 @@
        1.0,
        1.0,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -111498,7 +111498,7 @@
        1.0,
        1.0,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -111506,7 +111506,7 @@
        2.0,
        2.0,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -111530,7 +111530,7 @@
        1.0,
        1.0,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -111578,7 +111578,7 @@
        1.0,
        1.0,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -111594,7 +111594,7 @@
        3.0,
        3.0,
        3.0,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -111610,7 +111610,7 @@
        9.0,
        9.0,
        9.0,
-       null
+       9.0
       ],
       [
        "CUERNAVACA",
@@ -111634,7 +111634,7 @@
        2.0,
        2.0,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -111642,7 +111642,7 @@
        1.0,
        1.0,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -111650,7 +111650,7 @@
        1.0,
        1.0,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -111658,7 +111658,7 @@
        1.0,
        1.0,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -111666,7 +111666,7 @@
        5.0,
        5.0,
        5.0,
-       null
+       5.0
       ],
       [
        "CUERNAVACA",
@@ -111690,7 +111690,7 @@
        1.0,
        1.0,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -111698,7 +111698,7 @@
        1.0,
        1.0,
        1.0,
-       null
+       1.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -112027,7 +112027,7 @@
      ]
     },
     "MRM": {
-     "estado": "proforma confirmada; EDOMEX llegó completo (PEQ-MED 455397 15-dic FACT258662; GRANDE-XG 455395 16-dic, en la página E-MRM-455395). CVC 455392 por llegar.",
+     "estado": "23-dic 17:25: CVC FACT258704 (OV 455392, 143 códigos/618 pz, Paquetexpress MTY01WW8829819) llegó a Cuernavaca 16:34, registrada por Carlos Romeo, falta que la autorice el encargado; con esto llegó completo el 61 de MRM. Llegó por código pendiente hasta que la página la marque llegada | proforma confirmada; EDOMEX llegó completo (PEQ-MED 455397 15-dic FACT258662; GRANDE-XG 455395 16-dic, en la página E-MRM-455395). CVC 455392 por llegar.",
      "docs": [
       {
        "tipo": "OV",
@@ -112036,11 +112036,11 @@
        "fecha": "2026-12-10",
        "subtotal": 62835.48,
        "total": 72889.14,
-       "estado": "confirmada · 15-dic 04:21 dada de alta en llegadas como documento por llegar (commit 59233ca0, FACT258704/258747/258662); llegó por código pendiente hasta que llegue",
+       "estado": "llegó 23-dic 16:34 a Cuernavaca (llegadas: \"MRM factura FACT258704 · OV 455392 · pedido 61 · 143 códigos, 618 pz · Paquetexpress MTY01WW8829819\", falta autorizar; foto de Carlos Romeo en ENTRADA CUERNA) | confirmada · 15-dic 04:21 dada de alta en llegadas como documento por llegar (commit 59233ca0, FACT258704/258747/258662); llegó por código pendiente hasta que llegue",
        "confirmada": "10-dic 10:06 Angel en el grupo (\"Sí autorizo las OV 455392, 455395 y 455397. Las pagamos de contado\"); 11:19 pagó $170,587.02 (según bitácora de la sesión WhatsApp)",
        "fuente": "WhatsApp PEDIDOS Fxmoto MRM RODA (Moto Repuestos 10-dic 09:53); original C:\\FXMOTO\\muestras\\facturas\\MRM\\OV_MRM_455392_CUERNAVACA_p61.pdf",
        "en_pagina": true,
-       "llego": false,
+       "llego": true,
        "items": [
         [
          "71-4021-012",
@@ -125278,7 +125278,7 @@
      ]
     },
     "TMMP": {
-     "estado": "23-dic 13:25: EM 3699991/3700026 registradas en llegadas de Izcalli 11:49; Cuernavaca registró llegada TMMP 12:57 (probable 3699851). Ninguna en la página. | proforma confirmada: 3699851 (CVC), 3699991 y 3700026 (Izcalli) autorizadas 16-dic 08:00 en el grupo; esperando fecha de entrega. Ninguna en la página. | cotizado",
+     "estado": "llegó completo (23-dic 17:25): 3699991/3700026 (Izcalli 11:46-11:48) y 3699851 (Cuernavaca 12:56, 48 códigos/241 pz) en la página (commit a4444cf6); llegó por código lleno desde la página. Sin factura | 23-dic 13:25: EM 3699991/3700026 registradas en llegadas de Izcalli 11:49; Cuernavaca registró llegada TMMP 12:57 (probable 3699851). Ninguna en la página. | proforma confirmada: 3699851 (CVC), 3699991 y 3700026 (Izcalli) autorizadas 16-dic 08:00 en el grupo; esperando fecha de entrega. Ninguna en la página. | cotizado",
      "docs": [
       {
        "tipo": "cotización",
@@ -125286,10 +125286,10 @@
        "archivo": "CUERNAVACA",
        "fecha": "2026-12-15",
        "total": 13643.65,
-       "estado": "probable llegada a Cuernavaca 23-dic ~12:57 (llegadas 'TMMP · Otro', autorizada por Yuri; sin número de documento; podría ser la 3731350 del 62, que no se ha confirmado) | confirmada (autorizada por nuestra cuenta en el grupo 16-dic 08:00, mismo mensaje del pedido 62; se pidió fecha de entrega)",
+       "estado": "llegó 2026-12-23 12:56 (9 bultos) (Yuridia · Autorizada); 23-dic 17:25: en la página (commit a4444cf6, reparto del 23-dic autorizado por Angel) | probable llegada a Cuernavaca 23-dic ~12:57 (llegadas 'TMMP · Otro', autorizada por Yuri; sin número de documento; podría ser la 3731350 del 62, que no se ha confirmado) | confirmada (autorizada por nuestra cuenta en el grupo 16-dic 08:00, mismo mensaje del pedido 62; se pidió fecha de entrega)",
        "fuente": "WhatsApp PEDIDOS TMMP 15-dic 14:01-14:02 (Víctor); C:\\FXMOTO\\muestras\\facturas\\TMMP\\COTIZACION_TMMP_3699851_CUERNAVACA_p61.pdf",
-       "en_pagina": false,
-       "llego": false,
+       "en_pagina": true,
+       "llego": true,
        "items": [
         [
          "REM2095",
@@ -125492,9 +125492,9 @@
        "archivo": "EDOMEX",
        "fecha": "2026-12-15",
        "total": 9335.96,
-       "estado": "llegó a Izcalli; registrada en llegadas 23-dic 11:49 ('TMMP · Otro'); no está en la página | confirmada (autorizada por nuestra cuenta en el grupo 16-dic 08:00, mismo mensaje del pedido 62; se pidió fecha de entrega) | 22-dic 16:37: Recibo Edo. Méx. pide 'el número de la llegada' de 3699991 y 3700026 (probable que ya llegó; no hay captura de llegada). Sesión WhatsApp abrió #80 para Angel. | 23-dic 10:20: nuestra cuenta (sesión WhatsApp) contestó a Recibo Edo. Méx. que lo de REMO son 3699991 y 3700026 (pedido 61) y Pablo 10:21 'se sube a plataforma': llegada a Izcalli muy probable, sin captura ni cotejo por código todavía; no se marca llegó.",
+       "estado": "llegó 2026-12-23 11:46 (9 bultos) (Pablo · Autorizada); 23-dic 17:25: en la página (commit a4444cf6, reparto del 23-dic autorizado por Angel) | llegó a Izcalli; registrada en llegadas 23-dic 11:49 ('TMMP · Otro'); no está en la página | confirmada (autorizada por nuestra cuenta en el grupo 16-dic 08:00, mismo mensaje del pedido 62; se pidió fecha de entrega) | 22-dic 16:37: Recibo Edo. Méx. pide 'el número de la llegada' de 3699991 y 3700026 (probable que ya llegó; no hay captura de llegada). Sesión WhatsApp abrió #80 para Angel. | 23-dic 10:20: nuestra cuenta (sesión WhatsApp) contestó a Recibo Edo. Méx. que lo de REMO son 3699991 y 3700026 (pedido 61) y Pablo 10:21 'se sube a plataforma': llegada a Izcalli muy probable, sin captura ni cotejo por código todavía; no se marca llegó.",
        "fuente": "WhatsApp PEDIDOS TMMP 15-dic 14:01-14:02 (Víctor); C:\\FXMOTO\\muestras\\facturas\\TMMP\\COTIZACION_TMMP_3699991_EDOMEX_p61.pdf",
-       "en_pagina": false,
+       "en_pagina": true,
        "llego": true,
        "items": [
         [
@@ -125542,9 +125542,9 @@
        "archivo": "EDOMEX",
        "fecha": "2026-12-15",
        "total": 451.14,
-       "estado": "llegó a Izcalli; registrada en llegadas 23-dic 11:49 ('TMMP · Otro'); no está en la página | confirmada (autorizada por nuestra cuenta en el grupo 16-dic 08:00, mismo mensaje del pedido 62; se pidió fecha de entrega) | 22-dic 16:37: Recibo Edo. Méx. pide 'el número de la llegada' de 3699991 y 3700026 (probable que ya llegó; no hay captura de llegada). Sesión WhatsApp abrió #80 para Angel. | 23-dic 10:20: nuestra cuenta (sesión WhatsApp) contestó a Recibo Edo. Méx. que lo de REMO son 3699991 y 3700026 (pedido 61) y Pablo 10:21 'se sube a plataforma': llegada a Izcalli muy probable, sin captura ni cotejo por código todavía; no se marca llegó.",
+       "estado": "llegó 2026-12-23 11:48 (1 bultos) (Pablo · Autorizada); 23-dic 17:25: en la página (commit a4444cf6, reparto del 23-dic autorizado por Angel) | llegó a Izcalli; registrada en llegadas 23-dic 11:49 ('TMMP · Otro'); no está en la página | confirmada (autorizada por nuestra cuenta en el grupo 16-dic 08:00, mismo mensaje del pedido 62; se pidió fecha de entrega) | 22-dic 16:37: Recibo Edo. Méx. pide 'el número de la llegada' de 3699991 y 3700026 (probable que ya llegó; no hay captura de llegada). Sesión WhatsApp abrió #80 para Angel. | 23-dic 10:20: nuestra cuenta (sesión WhatsApp) contestó a Recibo Edo. Méx. que lo de REMO son 3699991 y 3700026 (pedido 61) y Pablo 10:21 'se sube a plataforma': llegada a Izcalli muy probable, sin captura ni cotejo por código todavía; no se marca llegó.",
        "fuente": "WhatsApp PEDIDOS TMMP 15-dic 14:01-14:02 (Víctor); C:\\FXMOTO\\muestras\\facturas\\TMMP\\COTIZACION_TMMP_3700026_EDOMEX_p61.pdf",
-       "en_pagina": false,
+       "en_pagina": true,
        "llego": true,
        "items": [
         [
@@ -125562,7 +125562,7 @@
        1.0,
        1.0,
        null,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -125570,7 +125570,7 @@
        3.0,
        3.0,
        null,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -125578,7 +125578,7 @@
        5.0,
        5.0,
        null,
-       null
+       5.0
       ],
       [
        "CUERNAVACA",
@@ -125586,7 +125586,7 @@
        5.0,
        5.0,
        null,
-       null
+       5.0
       ],
       [
        "CUERNAVACA",
@@ -125594,7 +125594,7 @@
        12.0,
        12.0,
        null,
-       null
+       12.0
       ],
       [
        "CUERNAVACA",
@@ -125602,7 +125602,7 @@
        8.0,
        8.0,
        null,
-       null
+       8.0
       ],
       [
        "CUERNAVACA",
@@ -125618,7 +125618,7 @@
        2.0,
        2.0,
        null,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -125626,7 +125626,7 @@
        1.0,
        1.0,
        null,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -125634,7 +125634,7 @@
        2.0,
        2.0,
        null,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -125642,7 +125642,7 @@
        2.0,
        2.0,
        null,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -125650,7 +125650,7 @@
        6.0,
        6.0,
        null,
-       null
+       6.0
       ],
       [
        "CUERNAVACA",
@@ -125658,7 +125658,7 @@
        10.0,
        10.0,
        null,
-       null
+       10.0
       ],
       [
        "CUERNAVACA",
@@ -125666,7 +125666,7 @@
        2.0,
        2.0,
        null,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -125674,7 +125674,7 @@
        1.0,
        1.0,
        null,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -125682,7 +125682,7 @@
        2.0,
        2.0,
        null,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -125690,7 +125690,7 @@
        12.0,
        12.0,
        null,
-       null
+       12.0
       ],
       [
        "CUERNAVACA",
@@ -125698,7 +125698,7 @@
        15.0,
        15.0,
        null,
-       null
+       15.0
       ],
       [
        "CUERNAVACA",
@@ -125706,7 +125706,7 @@
        3.0,
        3.0,
        null,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -125714,7 +125714,7 @@
        1.0,
        1.0,
        null,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -125722,7 +125722,7 @@
        7.0,
        7.0,
        null,
-       null
+       7.0
       ],
       [
        "CUERNAVACA",
@@ -125730,7 +125730,7 @@
        9.0,
        9.0,
        null,
-       null
+       9.0
       ],
       [
        "CUERNAVACA",
@@ -125738,7 +125738,7 @@
        3.0,
        3.0,
        null,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -125746,7 +125746,7 @@
        3.0,
        3.0,
        null,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -125754,7 +125754,7 @@
        8.0,
        8.0,
        null,
-       null
+       8.0
       ],
       [
        "CUERNAVACA",
@@ -125762,7 +125762,7 @@
        3.0,
        3.0,
        null,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -125770,7 +125770,7 @@
        2.0,
        2.0,
        null,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -125778,7 +125778,7 @@
        5.0,
        5.0,
        null,
-       null
+       5.0
       ],
       [
        "CUERNAVACA",
@@ -125786,7 +125786,7 @@
        11.0,
        11.0,
        null,
-       null
+       11.0
       ],
       [
        "CUERNAVACA",
@@ -125794,7 +125794,7 @@
        4.0,
        4.0,
        null,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -125802,7 +125802,7 @@
        2.0,
        2.0,
        null,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -125810,7 +125810,7 @@
        22.0,
        22.0,
        null,
-       null
+       22.0
       ],
       [
        "CUERNAVACA",
@@ -125818,7 +125818,7 @@
        5.0,
        5.0,
        null,
-       null
+       5.0
       ],
       [
        "CUERNAVACA",
@@ -125826,7 +125826,7 @@
        6.0,
        6.0,
        null,
-       null
+       6.0
       ],
       [
        "CUERNAVACA",
@@ -125834,7 +125834,7 @@
        6.0,
        6.0,
        null,
-       null
+       6.0
       ],
       [
        "CUERNAVACA",
@@ -125842,7 +125842,7 @@
        5.0,
        5.0,
        null,
-       null
+       5.0
       ],
       [
        "CUERNAVACA",
@@ -125850,7 +125850,7 @@
        3.0,
        3.0,
        null,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -125858,7 +125858,7 @@
        6.0,
        6.0,
        null,
-       null
+       6.0
       ],
       [
        "CUERNAVACA",
@@ -125866,7 +125866,7 @@
        3.0,
        3.0,
        null,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -125874,7 +125874,7 @@
        8.0,
        8.0,
        null,
-       null
+       8.0
       ],
       [
        "CUERNAVACA",
@@ -125882,7 +125882,7 @@
        3.0,
        3.0,
        null,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -125890,7 +125890,7 @@
        1.0,
        1.0,
        null,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -125898,7 +125898,7 @@
        2.0,
        2.0,
        null,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -125906,7 +125906,7 @@
        4.0,
        4.0,
        null,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -125914,7 +125914,7 @@
        2.0,
        2.0,
        null,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -125922,7 +125922,7 @@
        2.0,
        2.0,
        null,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -125930,7 +125930,7 @@
        1.0,
        1.0,
        null,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -125938,7 +125938,7 @@
        6.0,
        6.0,
        null,
-       null
+       6.0
       ],
       [
        "CUERNAVACA",
@@ -125946,7 +125946,7 @@
        6.0,
        6.0,
        null,
-       null
+       6.0
       ],
       [
        "EDOMEX",
@@ -125954,7 +125954,7 @@
        1.0,
        1.0,
        null,
-       null
+       1.0
       ],
       [
        "EDOMEX",
@@ -125962,7 +125962,7 @@
        9.0,
        9.0,
        null,
-       null
+       9.0
       ],
       [
        "EDOMEX",
@@ -125970,7 +125970,7 @@
        6.0,
        6.0,
        null,
-       null
+       6.0
       ],
       [
        "EDOMEX",
@@ -125978,7 +125978,7 @@
        2.0,
        2.0,
        null,
-       null
+       2.0
       ],
       [
        "EDOMEX",
@@ -125986,7 +125986,7 @@
        19.0,
        19.0,
        null,
-       null
+       19.0
       ],
       [
        "EDOMEX",
@@ -125994,7 +125994,7 @@
        4.0,
        4.0,
        null,
-       null
+       4.0
       ],
       [
        "EDOMEX",
@@ -126002,7 +126002,7 @@
        1.0,
        1.0,
        null,
-       null
+       1.0
       ],
       [
        "EDOMEX",
@@ -126010,7 +126010,7 @@
        1.0,
        1.0,
        null,
-       null
+       1.0
       ],
       [
        "EDOMEX",
@@ -126018,7 +126018,7 @@
        12.0,
        12.0,
        null,
-       null
+       12.0
       ],
       [
        "EDOMEX",
@@ -126026,7 +126026,7 @@
        10.0,
        10.0,
        null,
-       null
+       10.0
       ]
      ],
      "nota": "9-dic 16:25: archivos y mensaje mandados por WhatsApp (grupo PEDIDOS del proveedor), autorizado por Angel 16:23. | 9-dic 17:53 Víctor pide la constancia de situación fiscal de Angel para darlo de alta; 10-dic 09:41 Angel: \"la estamos generando\". Sin cotizaciones todavía. | 11-dic 17:15: sin cotización a los 2 días hábiles. No se le escribió: Víctor espera nuestra constancia de situación fiscal (9-dic 17:53) para dar de alta a Angel y emitir a su nombre; en el grupo no consta que se haya mandado (para Angel). | 15-dic 09:21 se le pidió la cotización; 14:01-14:02 Víctor mandó 3699851 (CVC), 3699991 y 3700026 (EDOMEX, \"IZCALLI\"), a nombre de Angel Daniel. Cotejo: todo igual al pedido salvo REM1853 1 pz (CVC) sin cotizar; precios abajo de lista. No confirmadas: la sesión WhatsApp ya se las preguntó a Angel (#47).",
@@ -301474,31 +301474,10 @@
  "alertas": [
   {
    "pedido": "62",
-   "marca": "ALESSIA",
-   "tipo": "llegó y no está en la página",
-   "nivel": "alta",
-   "detalle": "22-dic 19:15: Eliezer 17:20: la lista de empaque de 270687 (302041) va en la caja 67 del almacén 100 (antes dijo 66); nota PARA CHAT ENVIOS de la sesión WhatsApp 17:20. | 22-dic 19:15: Eliezer 17:21 va a verificar dónde pusieron el picking del 272596; sin respuesta todavía. | 22-dic 17:15: factura 305134 (proforma 272596, EM P-M, 72 códigos/932 pz, $259,035.79) llegó a Izcalli 22-dic 13:35, 69 cajas, sin lista de empaque. Nota PARA CHAT ENVIOS ya escrita por la sesión WhatsApp (16:13). Lista de empaque pedida a Eliezer 17:15 (junto con la de 270687/302041, pedida desde 21-dic)."
-  },
-  {
-   "pedido": "62",
-   "marca": "MRM",
-   "tipo": "llegó y no está en la página",
-   "nivel": "alta",
-   "detalle": "22-dic 19:15: MRM mandó 18:07 las facturas FACT259354 (= OV 456408, EM P-M, 10 códigos/68 pz, $13,028.08, iguales código por código; llegó 22-dic 16:39) y FACT259363 (= OV 456409, EM G-XG, ya en la página) y FACT259359 (= OV 456305 CVC, 84 códigos/424 pz, $52,635.34, Paquetexpress MTY01WW8842766, sin llegada en Cuernavaca). En la página faltan 456408/259354 y 456305/259359. Notas PARA CHAT ENVIOS ya escritas por la sesión WhatsApp 18:07; originales en C:\\FXMOTO\\muestras\\facturas\\MRM\\. | 22-dic 17:15: OV 456408 (EM P-M, 10 códigos/68 pz, $13,028.08) llegó a Izcalli 22-dic 16:39, 4 cajas, sin factura. Nota PARA CHAT ENVIOS ya escrita por la sesión WhatsApp (16:45). Facturas de 456409 y 456408 pedidas en el grupo 17:15."
-  },
-  {
-   "pedido": "62",
    "marca": "TMMP",
    "tipo": "cotizaciones por confirmar (para Angel)",
    "nivel": "alta",
    "detalle": "21-dic 15:14: igual, #47 sin respuesta de Angel. | 21-dic 13:13: igual, #47 sin respuesta de Angel. | 21-dic 11:17: igual, sin novedad. | 21-dic 09:16: 3731350 CVC $18,915.75 y 3731351 EDOMEX $7,746.04 (total $26,661.79) cuadran en códigos y piezas (falta REM1853 1 pz). No se confirmaron porque: Angel tiene abierta la pregunta #47 de aprobar/pagar, los precios quedan fuera del ±2% (más baratos que la lista 9-dic), el documento no trae domicilio de entrega y Víctor no ha contestado la fecha de entrega del 61 que se le preguntó 16-dic. Recomendación: aprobarlas. Se le mandó acuse a Víctor."
-  },
-  {
-   "pedido": "62",
-   "marca": "SAYTO",
-   "tipo": "documento no está en la página",
-   "nivel": "alta",
-   "detalle": "23-dic 15:25: Pablo (13:20) pide número de llegada de 309635 y 309643: ya están en Izcalli; 309678 probable llegada a Cuernavaca 12:09. Las 3 siguen fuera de la página. | 22-dic 13:15: sin aviso de llegada de las 3 (Tresguerras, entrega tentativa hoy). Gonzalo 12:13 mandó estado de cuenta de 309635/309643/309678 ($118,125.87; pago es de Angel, #77). Siguen fuera de la página. | 22-dic 09:17: las 3 en camino por Tresguerras (guías INH07610988, INH07611066, INH07611583; entrega tentativa hoy 22-dic); siguen fuera de la página. Nota PARA CHAT ENVIOS 22-dic 09:17. | 21-dic 13:13: dos facturas más, sin llegar: 309643 EDOMEX PEQ-MED ($22,602.22, 21 códigos/164 pz; correo 11:18) y 309678 CUERNAVACA ($64,553.00, 123 códigos/784 pz; correo 12:20). Notas PARA CHAT ENVIOS 21-dic 13:18. | 21-dic 11:17: factura 309635 EDOMEX GRANDE-XG ($30,970.64, 21 códigos/153 pz; correo 21-dic 10:50), sin llegar. Nota PARA CHAT ENVIOS 21-dic 11:20."
   },
   {
    "pedido": "62",
@@ -301789,13 +301768,6 @@
   },
   {
    "pedido": "61",
-   "marca": "TMMP",
-   "tipo": "cotizaciones confirmadas; no están en la página",
-   "nivel": "media",
-   "detalle": "23-dic 13:25: EM 3699991/3700026 registradas en llegadas de Izcalli (11:49); Cuernavaca registró llegada TMMP 12:57 sin número (probable 3699851; si fuera la 3731350 del 62, llegó sin confirmar). | 22-dic 17:15: Recibo Edo. Méx. (16:37) pide número de llegada de 3699991 y 3700026: probablemente ya llegaron y no están en la página (#80 para Angel; nota PARA CHAT ENVIOS de la sesión WhatsApp). | 3699851 (CVC, $13,643.65), 3699991 y 3700026 (EM, $9,335.96 + $451.14) autorizadas en el grupo 16-dic 08:00; sin fecha de entrega ni en la página. Nota PARA CHAT ENVIOS del 15-dic 15:20."
-  },
-  {
-   "pedido": "61",
    "marca": "WINMEX",
    "tipo": "documento no está en la página",
    "nivel": "alta",
@@ -301814,13 +301786,6 @@
    "tipo": "facturado sin confirmación; piezas de más",
    "nivel": "media",
    "detalle": "21-dic 13:13: SAYTO ya facturó las 3 sin confirmación escrita ($118,125.86 en total). Piezas de más facturadas: VFCN13 +6, VFCN18 +5 (G-XG), LQSA07 +11 (P-M, caja de 12), CICN36 +2, LUCN84 +1, MECN07 +2 (CVC). Para Angel. | 21-dic 11:17: SAYTO facturó la 292037 (309635) sin confirmación escrita, con VFCN13 20 vs 14 y VFCN18 10 vs 5. Siguen sin factura ni confirmación 292039 y 292042. | Pedidos SAYTO 292037 (EM G-XG $30,970.65), 292039 (EM P-M $24,113.42), 292042 (CVC $65,131.24), Gmail 16-dic 14:58-15:02. Todos los códigos en su archivo, precios = lista nov. Piezas de más (disponible+backorder vs pedido; sin dato de empaque): VFCN13 20 vs 14, VFCN18 10 vs 5 (G-XG); LQSA07 12 vs 1 (P-M); CICN36 44 vs 42, LUCN84 8 vs 7, MECN07 5 vs 3, LUCN61 4 vs 1 en backorder (CVC). Backorder: G-XG 19 códigos/38 pz, P-M 13/37, CVC 37/138. No se confirmaron (alertas SAYTO abiertas); para Angel."
-  },
-  {
-   "pedido": "61",
-   "marca": "MOTO AZCAPOTZALCO",
-   "tipo": "llegó y no está en la página",
-   "nivel": "alta",
-   "detalle": "23-dic 15:25: G-163941/G-163942 (C0543658, CVC, 128 pz, $23,258.25) llegaron a Cuernavaca 15:10 y están registradas y autorizadas en llegadas; falta darlas de alta en la página (PDF/XML en C:\\FXMOTO\\muestras\\facturas\\MOTO AZCAPOTZALCO\\FACTURA_MAZ_G-16394[12]_CUERNAVACA_p61). Nota PARA CHAT ENVIOS de la sesión WhatsApp 15:10. | 23-dic 09:15: G-163941/G-163942 (C0543658 CVC) facturadas 16-dic, 5 días hábiles sin llegar a Cuernavaca; Marco dijo que sale junto con el CVC del 62 (C0543820). Fecha de entrega preguntada 17-dic sin respuesta. Para Angel (no se escribe al proveedor sobre entrega). | Facturas G-163941 ($22,706.12) y G-163942 ($552.13) del 16-dic = presupuesto C0543658 CUERNAVACA (Marco 17:36). 35 códigos/128 pz; no facturados 73-927 1 y 74-613 2 (del presupuesto). Sin llegar y no están en la página. Originales en C:\\FXMOTO\\muestras\\facturas\\MOTO AZCAPOTZALCO\\FACTURA_MAZ_G-16394x_CUERNAVACA_p61. Nota PARA CHAT ENVIOS 16-dic 19:20."
   },
   {
    "pedido": "61",
@@ -301855,7 +301820,7 @@
    "marca": "ALESSIA",
    "tipo": "documento no está en la página",
    "nivel": "alta",
-   "detalle": "18-dic 09:15: cinco facturas más por Gmail (07:40-08:11), iguales código por código a su proforma, ninguna en la página ni llegada: 305259 (= 272897, EM G-XG diciembre, $656,841.70, 91 códigos/924 pz) y del ANTICIPADO-2027: 305241 (= 272955, CVC, $2,294,192.25, 319/8206), 305257 (= 272935, CVC, $5,513,052.86, 754/23222), 305258 (= 272773, EM P-M, $699,491.70, 72/2194), 305260 (= 272933, EM G-XG, $1,424,244.20, 87/2826). Ya están facturadas las 12. Nota PARA CHAT ENVIOS 18-dic. | 17-dic 19:13: cuatro facturas más por Gmail, iguales código por código a su proforma, ninguna en la página ni llegada: 305146 (= 272746, CVC, $779,998.05, 421 códigos/2928 pz), 305134 (= 272596, EM P-M, $259,035.79, 72/932); y del ANTICIPADO-2027 (entrega a finales de enero, no cuentan para diciembre): 305056 (= 272918, EM G-XG, $4,731,524.64, 196/7243) y 305059 (= 272762, EM P-M, $1,632,028.92, 128/4548). Faltan por facturar 5 de 12: 272897 (diciembre) y 272933, 272773, 272935, 272955 (anticipado). Nota PARA CHAT ENVIOS 17-dic 19:13. | Facturas CFDI 17-dic por Gmail, ninguna en la página ni llegada: 304936 (= 272591, EM P-M, $1,034,285.44, 184 códigos/3064 pz), 304937 (= 272872, EM G-XG, $3,020,174.13, 309/4879), 304948 (= 272695, CVC, $2,742,163.35, 1181/12985). Cuadran código por código con sus proformas. Faltan por facturar 9 proformas (272746, 272596, 272897, 272918, 272933, 272762, 272773, 272935, 272955). Nota PARA CHAT ENVIOS 17-dic 17:13."
+   "detalle": "23-dic 17:25: 305134 ya en la página (commit a4444cf6). Eliezer 16:10: no pudieron entregar hoy 305259 (PED-272897, EM G-XG) y pregunta si entregan mañana 24-dic o no laboramos (#83 de la sesión WhatsApp, para Angel). | 18-dic 09:15: cinco facturas más por Gmail (07:40-08:11), iguales código por código a su proforma, ninguna en la página ni llegada: 305259 (= 272897, EM G-XG diciembre, $656,841.70, 91 códigos/924 pz) y del ANTICIPADO-2027: 305241 (= 272955, CVC, $2,294,192.25, 319/8206), 305257 (= 272935, CVC, $5,513,052.86, 754/23222), 305258 (= 272773, EM P-M, $699,491.70, 72/2194), 305260 (= 272933, EM G-XG, $1,424,244.20, 87/2826). Ya están facturadas las 12. Nota PARA CHAT ENVIOS 18-dic. | 17-dic 19:13: cuatro facturas más por Gmail, iguales código por código a su proforma, ninguna en la página ni llegada: 305146 (= 272746, CVC, $779,998.05, 421 códigos/2928 pz), 305134 (= 272596, EM P-M, $259,035.79, 72/932); y del ANTICIPADO-2027 (entrega a finales de enero, no cuentan para diciembre): 305056 (= 272918, EM G-XG, $4,731,524.64, 196/7243) y 305059 (= 272762, EM P-M, $1,632,028.92, 128/4548). Faltan por facturar 5 de 12: 272897 (diciembre) y 272933, 272773, 272935, 272955 (anticipado). Nota PARA CHAT ENVIOS 17-dic 19:13. | Facturas CFDI 17-dic por Gmail, ninguna en la página ni llegada: 304936 (= 272591, EM P-M, $1,034,285.44, 184 códigos/3064 pz), 304937 (= 272872, EM G-XG, $3,020,174.13, 309/4879), 304948 (= 272695, CVC, $2,742,163.35, 1181/12985). Cuadran código por código con sus proformas. Faltan por facturar 9 proformas (272746, 272596, 272897, 272918, 272933, 272762, 272773, 272935, 272955). Nota PARA CHAT ENVIOS 17-dic 17:13."
   },
   {
    "pedido": "—",
@@ -301918,7 +301883,7 @@
    "marca": "MOTO AZCAPOTZALCO",
    "tipo": "llegó y no está en la página",
    "nivel": "alta",
-   "detalle": "23-dic 13:25: llegaron a Izcalli las facturas G-163948 y G-163949 (= C0543818 G-XG por códigos; 74-685 10 pz no aparece) y G-163950 (= C0543819 P-M; foto cortada, 74-353 13 de 24 visibles). Recibo Edo. Méx. espera saber a qué pedido son (#81 de la sesión WhatsApp, para Angel). Se pidió a Marco PDF/XML y confirmación (13:20). Nota PARA CHAT ENVIOS 13:25."
+   "detalle": "23-dic 17:25: nuestra cuenta (otro chat, 15:53) le dijo a Recibo Edo. Méx. que G-163948/949 = C0543818 y G-163950 = C0543819 del pedido 62; Pablo las registró y autorizó 16:16-16:18 como 'Moto Azcapotzalco · Otro' (1 caja 16:11 y 1 caja 16:15), sin ligar a las facturas. Siguen fuera de la página; PDF/XML pedidos a Marco 13:20 sin respuesta. | 23-dic 13:25: llegaron a Izcalli las facturas G-163948 y G-163949 (= C0543818 G-XG por códigos; 74-685 10 pz no aparece) y G-163950 (= C0543819 P-M; foto cortada, 74-353 13 de 24 visibles). Recibo Edo. Méx. espera saber a qué pedido son (#81 de la sesión WhatsApp, para Angel). Se pidió a Marco PDF/XML y confirmación (13:20). Nota PARA CHAT ENVIOS 13:25."
   },
   {
    "pedido": "61",
@@ -301929,24 +301894,26 @@
   }
  ],
  "ultima_corrida": {
-  "fecha": "2026-12-23T15:25",
-  "resultado": "completa (documentos nuevos: nota de crédito SAYTO 62942; llegada MAZ 61 CVC a Cuernavaca; nada confirmado; ningún mensaje a proveedores)",
+  "fecha": "2026-12-23T17:25",
+  "resultado": "completa (sin documentos nuevos de proveedor; 9 documentos de los pedidos 61/62 ya en la página por el reparto de las 16:16; llegó MRM 61 CVC FACT258704; nada confirmado; ningún mensaje a proveedores)",
   "revisado": [
-   "WhatsApp MCP desde 23-dic 13:25: ENTRADA CUERNA 15:10 llegó Marfery G-163941/G-163942 (C0543658, pedido 61, 128 pz) registrada y autorizada; ENTRADA Y COTEJO EM 13:20 Pablo pide número de llegada de SAYTO 309635/309643 (#82). Grupos de proveedores (ALESSIA, Marfery, MRM, REFACOM, SAYTO, TMMP, KINGMOTO, WINMEX) sin mensajes nuevos de proveedor; Marco no ha contestado el mensaje de 13:20.",
-   "Gmail (conector): SAYTO nota de crédito 62942 14:25 (pronto pago del 61); REFACOM complementos de pago 612081 ($101,570.26) y 612082 ($211,522.11) 11:23 (finanzas). Sin facturas nuevas de proveedores.",
-   "Página (production): sin commits nuevos de envíos desde 4c4d4d5e; ninguno de los documentos pendientes está en el DATA.",
+   "WhatsApp MCP desde 23-dic 15:25: ENTRADA CUERNA 16:34 llegada MRM FACT258704/OV 455392 (pedido 61 CVC) registrada, falta autorizar; ENTRADA Y COTEJO EM 16:20 Pablo registró SAYTO (62) y Marfery (62) como \"Otro\"; ALESSIA 16:10 Eliezer: 305259 no se entregó hoy, pregunta por mañana 24-dic (#83). Grupos MRM, Marfery, REFACOM, SAYTO, TMMP, KINGMOTO, WINMEX sin mensajes nuevos de proveedor (Marco no ha contestado el de 13:20).",
+   "Gmail (conector) desde 15:25: sin correos nuevos de proveedores (lo de SAYTO 14:25 y REFACOM 11:23/12:45 ya estaba anotado).",
+   "Página (production): commit a4444cf6 (16:16, reparto autorizado por Angel) subió ALESSIA 305134, MRM 456408, TMMP 3699991/3700026/3699851, SAYTO 309635/309643/309678 y MAZ C0543658 (G-163941/942): en_pagina y llegó por código actualizados. Siguen fuera MAZ G-163948/949/950 (62 EM), ALESSIA 305259 y anticipado, REFACOM 62, ITALIKA 2601466, WINMEX facturas, TMMP 62.",
    "Portal ALESSIA: no se revisó.",
-   "Bitácora: la sesión WhatsApp ya dejó PARA CHAT ENVIOS de la llegada MAZ 15:10 y de SAYTO EM 13:20; no se repitieron."
+   "Bitácora: la sesión WhatsApp ya dejó PARA CHAT ENVIOS de la llegada MRM 16:36 y de los registros de Pablo 16:20; no se repitieron."
   ],
   "hecho": [
-   "Nota de crédito SAYTO 62942 (PDF/XML) copiada a C:\\FXMOTO\\muestras\\facturas\\SAYTO\\.",
-   "Alerta MAZ 61 pasa de 'facturado sin llegar' a 'llegó y no está en la página'."
+   "en_pagina/llego y columna llegó de lineas para 9 documentos (SAYTO 62 x3, MRM 456408, ALESSIA 305134, TMMP 61 x3, MAZ C0543658).",
+   "Alertas resueltas: ALESSIA 62, MRM 62, SAYTO 62 y MAZ 61 \"no está en la página\"; TMMP 61 confirmadas fuera de la página.",
+   "MRM 455392 (61 CVC) marcada llegada."
   ],
   "no_hecho": [
    "TMMP 62 sin confirmar: para Angel (#47).",
    "KINGMOTO 62 sin cotizar; #75 para Angel (ya se pidió 3 veces, no se repite).",
-   "#81 Marfery (a qué pedido son G-163948/949/950) y #82 SAYTO número de llegada: sesión WhatsApp/Angel.",
-   "WINMEX y SAYTO piden pagos: para Angel."
+   "ALESSIA #83 (entrega de 305259 el 24-dic): para Angel.",
+   "WINMEX y SAYTO piden pagos: para Angel.",
+   "MAZ 62 EM: falta PDF/XML (pedido a Marco 13:20, no se repite hoy)."
   ]
  }
 }
