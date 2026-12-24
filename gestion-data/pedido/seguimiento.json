@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T11:25",
+ "actualizado": "2026-12-24T13:15",
  "reglas": "Ver SEGUIMIENTO.md",
  "pedidos": {
   "62": {
@@ -7,7 +7,7 @@
    "nota": "Pedido 62 mandado 16-dic 08:00-08:01 por WhatsApp (ALESSIA 6 archivos: 3 diciembre + 3 ANTICIPADO-2027; REFACOM, SAYTO, MRM, KINGMOTO, Moto Azcapotzalco 3 c/u; WINMEX y TMMP 2 c/u; 25 archivos). Líneas de gestion-data/pedido/pedido.json (calculado 16-dic 02:21); el seguimiento 16-dic 09:25 cotejó los 25 archivos mandados (media de WhatsApp) contra pedido.json: códigos y piezas iguales (Moto Azcapotzalco con sufijo -EST en el archivo). ITALIKA (CVC 265 pz, EM 46 pz) por subir a carga masiva. Detalle de decisiones: claude/PEDIDO_62_ALESSIA_REVISION_16DIC.md. Piezas: ALESSIA 103034, ITALIKA 311, KINGMOTO 756, MOTO AZCAPOTZALCO 299, MRM 688, REFACOM 4141, SAYTO 1304, TMMP 318, WINMEX 374.",
    "proveedores": {
     "ALESSIA": {
-     "estado": "24-dic 11:25: 305259 (EM G-XG) llegó a Izcalli 10:26 (Recibo EM: se registra en plataforma y se sube); falta en la página. Con esto llegó todo lo de diciembre de EDOMEX menos 304937 (EM G-XG) y 304936 (EM P-M); CVC diciembre y anticipado sin llegar. | 23-dic 17:25: 305134 (EM P-M) ya en la página. 305259 (EM G-XG) NO se entregó hoy; Eliezer 16:10 pregunta si entregan mañana 24-dic (#83, para Angel) | 23-dic 13:25: 305259 (= 272897, EM G-XG, $656,841.60) se entrega hoy en Izcalli (Eliezer 12:42; lista de empaque caja 257). | llegó parcial (22-dic 17:15): 305134 (= 272596, EM P-M) llegó a Izcalli 22-dic 13:35; faltan las otras 5 de diciembre y las 6 del anticipado. | facturado completo: 12 de 12 proformas (17 y 18-dic), iguales código por código. Diciembre 6 ($8,492,498.46): 304948 (272695) y 305146 (272746) CVC; 304936 (272591) y 305134 (272596) EM P-M; 304937 (272872) y 305259 (272897) EM G-XG. Anticipado 6 ($16,294,534.57, entrega a finales de enero): 305257 (272935) y 305241 (272955) CVC; 305059 (272762) y 305258 (272773) EM P-M; 305056 (272918) y 305260 (272933) EM G-XG. Nada ha llegado; sin fecha de entrega de las de diciembre. Fuera del pedido Full: 304938 y 305131 = refaccionaria (Jiutepec); 304934 y 305132 = promo \"pedido 20 años\" con nota de crédito por el 100%.",
+     "estado": "24-dic 13:15: 305146 (= 272746, CVC diciembre, $779,997.60, 421 códigos/2,928 pz, 132 cajas) llegó a Cuernavaca (registrada 12:29, por autorizar); 305259 (EM G-XG) autorizada en Izcalli 12:33. Ninguna de las dos en la página. Faltan de diciembre 304948 (CVC), 304937 (EM G-XG) y 304936 (EM P-M); anticipado a finales de enero. Listas de empaque: 272746 caja 45, 272596 caja 4 alm. 600 (Eliezer 11:23-11:24). | 24-dic 11:25: 305259 (EM G-XG) llegó a Izcalli 10:26 (Recibo EM: se registra en plataforma y se sube); falta en la página. Con esto llegó todo lo de diciembre de EDOMEX menos 304937 (EM G-XG) y 304936 (EM P-M); CVC diciembre y anticipado sin llegar. | 23-dic 17:25: 305134 (EM P-M) ya en la página. 305259 (EM G-XG) NO se entregó hoy; Eliezer 16:10 pregunta si entregan mañana 24-dic (#83, para Angel) | 23-dic 13:25: 305259 (= 272897, EM G-XG, $656,841.60) se entrega hoy en Izcalli (Eliezer 12:42; lista de empaque caja 257). | llegó parcial (22-dic 17:15): 305134 (= 272596, EM P-M) llegó a Izcalli 22-dic 13:35; faltan las otras 5 de diciembre y las 6 del anticipado. | facturado completo: 12 de 12 proformas (17 y 18-dic), iguales código por código. Diciembre 6 ($8,492,498.46): 304948 (272695) y 305146 (272746) CVC; 304936 (272591) y 305134 (272596) EM P-M; 304937 (272872) y 305259 (272897) EM G-XG. Anticipado 6 ($16,294,534.57, entrega a finales de enero): 305257 (272935) y 305241 (272955) CVC; 305059 (272762) y 305258 (272773) EM P-M; 305056 (272918) y 305260 (272933) EM G-XG. Nada ha llegado; sin fecha de entrega de las de diciembre. Fuera del pedido Full: 304938 y 305131 = refaccionaria (Jiutepec); 304934 y 305132 = promo \"pedido 20 años\" con nota de crédito por el 100%.",
      "docs": [
       {
        "tipo": "proforma",
@@ -4760,11 +4760,11 @@
        "fecha": "2026-12-16",
        "subtotal": 672411.72,
        "total": 779997.6,
-       "estado": "facturada (305146, 17-dic 18:34); confirmada por Angel en el grupo 17-dic 08:00 (facturar cada una por separado; se preguntó fecha de entrega de las de diciembre)",
+       "estado": "llegó 24-dic a Cuernavaca: Yuri la registró 12:29 en llegadas (132 de 132 cajas, almacenes 100/200/300/500; falta que el encargado la autorice; fuente: captura en MERCANCÍA ENTRADA PROVEEDOR CUERNA 12:29); lista de empaque en la caja 45 (Eliezer 11:23); no está en la página | facturada (305146, 17-dic 18:34); confirmada por Angel en el grupo 17-dic 08:00 (facturar cada una por separado; se preguntó fecha de entrega de las de diciembre)",
        "fuente": "WhatsApp PEDIDOS Fxmoto Alessia (Eliezer) 16-dic 22:30; NORMAL_BOD_304_$779,997.60_PED-272746_1-ALESSIA-F_62_CUERNAVACA_16-12-2026_3EB0066B7E968FC8087410.pdf",
        "en_pagina": false,
        "en_llegadas": "17-dic 05:30 como documento por llegar",
-       "llego": false,
+       "llego": true,
        "items": [
         [
          "AMO-102",
@@ -7216,7 +7216,7 @@
        "fecha": "2026-12-16",
        "subtotal": 223306.68,
        "total": 259035.75,
-       "estado": "llegó 2026-12-22 13:39 (69 bultos) (Jesica · Autorizada); 23-dic 17:25: en la página (commit a4444cf6, reparto del 23-dic autorizado por Angel) | llegó 22-dic 13:35 a Izcalli (69 cajas, recibió Jesica, autorizada en llegadas 15:19, sin lista de empaque; fuente: captura de Pablo en ENTRADA Y COTEJO EM 16:13 y bitácora de la sesión WhatsApp); no está en la página · facturada (305134, 17-dic 18:28); confirmada por Angel en el grupo 17-dic 08:00 (facturar cada una por separado; se preguntó fecha de entrega de las de diciembre)",
+       "estado": "Eliezer 24-dic 11:24: la lista de empaque va en la caja 4 del almacén 600 | llegó 2026-12-22 13:39 (69 bultos) (Jesica · Autorizada); 23-dic 17:25: en la página (commit a4444cf6, reparto del 23-dic autorizado por Angel) | llegó 22-dic 13:35 a Izcalli (69 cajas, recibió Jesica, autorizada en llegadas 15:19, sin lista de empaque; fuente: captura de Pablo en ENTRADA Y COTEJO EM 16:13 y bitácora de la sesión WhatsApp); no está en la página · facturada (305134, 17-dic 18:28); confirmada por Angel en el grupo 17-dic 08:00 (facturar cada una por separado; se preguntó fecha de entrega de las de diciembre)",
        "fuente": "WhatsApp PEDIDOS Fxmoto Alessia (Eliezer) 16-dic 22:30; NORMAL_BOD_304_$259,035.75_PED-272596_1-ALESSIA-F_62_EDOMEX_PEQ-MED_16-12-2026_3EB0C35A753A016C468F07.pdf",
        "en_pagina": true,
        "en_llegadas": "17-dic 05:30 como documento por llegar",
@@ -8776,7 +8776,7 @@
        "fecha": "2026-12-16",
        "subtotal": 566242.76,
        "total": 656841.6,
-       "estado": "llegó 24-dic 10:26 a Izcalli (Recibo EM, por registrar en plataforma); no está en la página | Eliezer 23-dic 12:42: se entrega hoy en Edo. Méx.; lista de empaque en la caja 257 | facturada (305259, 18-dic 08:09); confirmada por Angel en el grupo 17-dic 08:00 (facturar cada una por separado; se preguntó fecha de entrega de las de diciembre)",
+       "estado": "autorizada en llegadas por Pablo 24-dic 12:33 (llegó 09:01, 257 cajas; marca \"No vino lista de empaque\", Eliezer dijo 23-dic que va en la caja 257; captura ENTRADA Y COTEJO EM 12:36 \"Queda registrado en plataforma alessia\"); no está en la página | llegó 24-dic 10:26 a Izcalli (Recibo EM, por registrar en plataforma); no está en la página | Eliezer 23-dic 12:42: se entrega hoy en Edo. Méx.; lista de empaque en la caja 257 | facturada (305259, 18-dic 08:09); confirmada por Angel en el grupo 17-dic 08:00 (facturar cada una por separado; se preguntó fecha de entrega de las de diciembre)",
        "fuente": "WhatsApp PEDIDOS Fxmoto Alessia (Eliezer) 16-dic 22:30; NORMAL_BOD_304_$656,841.60_PED-272897_1-ALESSIA-F_62_EDOMEX_GRANDE-XG_16-12-2026_3EB0B202B01C43A33FF542.pdf",
        "en_pagina": false,
        "en_llegadas": "17-dic 05:30 como documento por llegar",
@@ -23576,7 +23576,7 @@
        "subtotal": 223306.68,
        "total": 259035.79,
        "proforma": "272596",
-       "estado": "llegó 2026-12-22 13:39 (69 bultos) (Jesica · Autorizada); 23-dic 17:25: en la página (commit a4444cf6, reparto del 23-dic autorizado por Angel) | llegó 22-dic 13:35 a Izcalli (69 cajas, recibió Jesica, autorizada en llegadas 15:19, sin lista de empaque; fuente: captura de Pablo en ENTRADA Y COTEJO EM 16:13 y bitácora de la sesión WhatsApp); no está en la página · facturada",
+       "estado": "Eliezer 24-dic 11:24: la lista de empaque va en la caja 4 del almacén 600 | llegó 2026-12-22 13:39 (69 bultos) (Jesica · Autorizada); 23-dic 17:25: en la página (commit a4444cf6, reparto del 23-dic autorizado por Angel) | llegó 22-dic 13:35 a Izcalli (69 cajas, recibió Jesica, autorizada en llegadas 15:19, sin lista de empaque; fuente: captura de Pablo en ENTRADA Y COTEJO EM 16:13 y bitácora de la sesión WhatsApp); no está en la página · facturada",
        "fuente": "Gmail facturacion@alessia.com.mx 17-dic (CFDI 305134 18:28, Pedido SAP 272596, \"ENVIO 4\", UUID 841299df-0543-4a12-a931-825a9d5ba1e9)",
        "en_pagina": true,
        "llego": true,
@@ -23883,10 +23883,10 @@
        "subtotal": 672411.72,
        "total": 779998.05,
        "proforma": "272746",
-       "estado": "facturada",
+       "estado": "llegó 24-dic a Cuernavaca: Yuri la registró 12:29 en llegadas (132 de 132 cajas, almacenes 100/200/300/500; falta que el encargado la autorice; fuente: captura en MERCANCÍA ENTRADA PROVEEDOR CUERNA 12:29); lista de empaque en la caja 45 (Eliezer 11:23); no está en la página | facturada",
        "fuente": "Gmail facturacion@alessia.com.mx 17-dic (CFDI 305146 18:34, Pedido SAP 272746, \"ENVIO 1 CUERNAVACA\", UUID 7073da76-70e5-44ff-af3f-4e920a39178b)",
        "en_pagina": false,
-       "llego": false,
+       "llego": true,
        "original": "C:\\FXMOTO\\muestras\\facturas\\ALESSIA\\FACTURA_ALESSIA_305146_CUERNAVACA_p62.pdf y .xml",
        "cotejo": "= proforma 272746 código por código (421 códigos/2928 pz, subtotal igual)",
        "items": [
@@ -30223,7 +30223,7 @@
        "subtotal": 566242.76,
        "total": 656841.7,
        "proforma": "272897",
-       "estado": "llegó 24-dic 10:26 a Izcalli (Recibo EM, por registrar en plataforma); no está en la página | Eliezer 23-dic 12:42: se entrega hoy en Edo. Méx.; lista de empaque en la caja 257 | facturada",
+       "estado": "autorizada en llegadas por Pablo 24-dic 12:33 (llegó 09:01, 257 cajas; marca \"No vino lista de empaque\", Eliezer dijo 23-dic que va en la caja 257; captura ENTRADA Y COTEJO EM 12:36 \"Queda registrado en plataforma alessia\"); no está en la página | llegó 24-dic 10:26 a Izcalli (Recibo EM, por registrar en plataforma); no está en la página | Eliezer 23-dic 12:42: se entrega hoy en Edo. Méx.; lista de empaque en la caja 257 | facturada",
        "fuente": "Gmail facturacion@alessia.com.mx 18-dic (CFDI 305259 08:09, Pedido SAP 272897, embarque ENVIO 4 Revolución 85, Izcalli, PPD 30 días, UUID 74719da2-77c3-4009-b9f7-3292eb4f6c96)",
        "en_pagina": false,
        "llego": true,
@@ -70246,7 +70246,7 @@
      "nota": "mandado 16-dic 08:01 por WhatsApp (grupo 120363411910418010@g.us); archivos: C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363411910418010@g.us\\4-MRM-F_62_CUERNAVACA_16-12-2026_3EB09FFDA93C443EE5BF58.xlsx; C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363411910418010@g.us\\4-MRM-F_62_EDOMEX_GRANDE-XG_16-12-2026_3EB0771A9FB4964BDA7342.xlsx; C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363411910418010@g.us\\4-MRM-F_62_EDOMEX_PEQ-MED_16-12-2026_3EB090D4BA87206060DCDE.xlsx | 16-dic 14:01-14:11 OV 456305 (CVC), 456326 (EM G-XG), 456321 (EM P-M). 14:24 nuestra cuenta (chat de pedidos): CVC correcta, 456326 al doble, pidió corregir. 14:30-14:32 Julio Corzo/Moto Repuestos: se duplicaron las 2 de EM; las cancela y rehace. Seguimiento 15:15: 456321 sí cuadra con el archivo P-M (68 pz). EM G-XG: columna cotizado queda vacía hasta la OV corregida."
     },
     "REFACOM": {
-     "estado": "24-dic 11:25: probable llegada del CVC a Cuernavaca 11:07 (Carlos Romeo registró 'REFACOM pedido 61 · 14 facturas 166772-166957 · $230,534.37', que es el 61 ya llegado y autorizado 21-dic; lo que llegó debe ser el 62, guía GLZ03315139). Las 15 facturas CVC del 62 siguen fuera de la página; no se marca llegó por código hasta que se ligue. | 23-dic 13:25: CVC (cliente 8544) enviado 22-dic por 3 Guerras guía GLZ03315139, 2 tarimas (23 + 27 cajas), domicilio Cuernavaca (correo facturas@refacomocotlan.com.mx 23-dic 12:45). | 21-dic 19:13: enviado EM (cliente #11174): guía 3 Guerras GLZ03314817 es de Estado de México según nuestro mensaje en el grupo 17:56; CVC (cliente #8544) sin guía, se le pidió a Lupita 17:56 (sin respuesta a las 19:13). | enviado: guía 3 Guerras GLZ03314817 (correo 21-dic 14:38, salió 19-dic; atados de 3 y 2 cajas, 11 cajas y 4 paquetes); el correo no dice bodega ni pedido, probable parte del 62 por la fecha de pago, sin confirmar. | facturado completo y pagado 18-dic: Lupita 17:26 dice pedidos listos con facturas cliente 8544 (CVC) $215,437.29 y cliente 11174 (EM) $45,171.48; las 17 facturas recibidas suman $215,437.09 y $45,171.48, ya no se esperan más. Pagado por Angel 17:26-17:27: CVC $201,471.69 y EM $48,736.25 (comprobantes en el grupo; REFACOM \"RECIBIDO\" 17:33). Falta guía y llegada. | facturado 17 facturas (17 y 18-dic): CVC 15 facturas $215,437.09, 367 de 393 códigos/4,047 pz; EM G-XG 170671 $23,801.39, 19 de 22 códigos/89 pz; EM P-M 170788 $21,370.09, 23 de 25 códigos/241 pz (faltan ASI-4401-0334 1, F13011729 1). Nada ha llegado; sin fecha de entrega.",
+     "estado": "24-dic 13:15: CVC llegó completo lo facturado (15 facturas 170240-170680, 367 códigos/4,047 pz) y ya está en la página (llegó 24-dic 10:44, reparto 274/275, commit 5f8e568d; la bodega lo había registrado como pedido 61 y Angel confirmó que es el 62). Falta EM: 170671 (G-XG) y 170788 (P-M), guía GLZ03314817 enviada 19-dic, sin llegada registrada. | 24-dic 11:25: probable llegada del CVC a Cuernavaca 11:07 (Carlos Romeo registró 'REFACOM pedido 61 · 14 facturas 166772-166957 · $230,534.37', que es el 61 ya llegado y autorizado 21-dic; lo que llegó debe ser el 62, guía GLZ03315139). Las 15 facturas CVC del 62 siguen fuera de la página; no se marca llegó por código hasta que se ligue. | 23-dic 13:25: CVC (cliente 8544) enviado 22-dic por 3 Guerras guía GLZ03315139, 2 tarimas (23 + 27 cajas), domicilio Cuernavaca (correo facturas@refacomocotlan.com.mx 23-dic 12:45). | 21-dic 19:13: enviado EM (cliente #11174): guía 3 Guerras GLZ03314817 es de Estado de México según nuestro mensaje en el grupo 17:56; CVC (cliente #8544) sin guía, se le pidió a Lupita 17:56 (sin respuesta a las 19:13). | enviado: guía 3 Guerras GLZ03314817 (correo 21-dic 14:38, salió 19-dic; atados de 3 y 2 cajas, 11 cajas y 4 paquetes); el correo no dice bodega ni pedido, probable parte del 62 por la fecha de pago, sin confirmar. | facturado completo y pagado 18-dic: Lupita 17:26 dice pedidos listos con facturas cliente 8544 (CVC) $215,437.29 y cliente 11174 (EM) $45,171.48; las 17 facturas recibidas suman $215,437.09 y $45,171.48, ya no se esperan más. Pagado por Angel 17:26-17:27: CVC $201,471.69 y EM $48,736.25 (comprobantes en el grupo; REFACOM \"RECIBIDO\" 17:33). Falta guía y llegada. | facturado 17 facturas (17 y 18-dic): CVC 15 facturas $215,437.09, 367 de 393 códigos/4,047 pz; EM G-XG 170671 $23,801.39, 19 de 22 códigos/89 pz; EM P-M 170788 $21,370.09, 23 de 25 códigos/241 pz (faltan ASI-4401-0334 1, F13011729 1). Nada ha llegado; sin fecha de entrega.",
      "docs": [
       {
        "tipo": "factura",
@@ -70255,10 +70255,10 @@
        "fecha": "2026-12-17",
        "subtotal": 58.0,
        "total": 67.28,
-       "estado": "facturada",
+       "estado": "llegó 24-dic 10:44 a Cuernavaca (guía GLZ03315139, 2 tarimas; en la página, reparto 274/275 commit 5f8e568d); facturada",
        "fuente": "Gmail REFACOM (cfdi@mail.facturadigital.com.mx) 17-dic 12:49, XML CFDI 12:32:10 UUID cee14159-94f5-4884-b03e-1014c2c2cc6e, PPD, CondicionesDePago 008544-01 (cliente 8544 = Cuernavaca). 2 códigos/2 pz: F04030275 1 ($32.16), F14020451 1 ($25.84). Los 2 están en el archivo CUERNAVACA del 62 (1 pz c/u) y también se pidieron en el 61 sin facturar; se liga al 62 porque REFACOM cerró la facturación del 61 (Lupita 14-dic).",
-       "en_pagina": false,
-       "llego": false,
+       "en_pagina": true,
+       "llego": true,
        "original": "C:\\FXMOTO\\muestras\\facturas\\REFACOM\\170240_CUERNAVACA_p62.pdf y .xml",
        "items": [
         [
@@ -70278,10 +70278,10 @@
        "fecha": "2026-12-17",
        "subtotal": 21771.23,
        "total": 25254.63,
-       "estado": "facturada",
+       "estado": "llegó 24-dic 10:44 a Cuernavaca (guía GLZ03315139, 2 tarimas; en la página, reparto 274/275 commit 5f8e568d); facturada",
        "fuente": "Gmail REFACOM (cfdi@mail.facturadigital.com.mx) 17-dic 16:06, XML CFDI 16:02 UUID c68e0331-6853-400b-bb53-227f3d503cf8, PPD. 33 códigos/348 pz; todos en el archivo CUERNAVACA del 62 y ninguno con piezas de más.",
-       "en_pagina": false,
-       "llego": false,
+       "en_pagina": true,
+       "llego": true,
        "original": "C:\\FXMOTO\\muestras\\facturas\\REFACOM\\FACTURA_REFACOM_170355_CUERNAVACA_p62.pdf y .xml",
        "items": [
         [
@@ -70425,10 +70425,10 @@
        "fecha": "2026-12-17",
        "subtotal": 22455.31,
        "total": 26048.16,
-       "estado": "facturada",
+       "estado": "llegó 24-dic 10:44 a Cuernavaca (guía GLZ03315139, 2 tarimas; en la página, reparto 274/275 commit 5f8e568d); facturada",
        "fuente": "Gmail REFACOM (cfdi@mail.facturadigital.com.mx) 17-dic 16:52, XML CFDI 16:04 UUID f5a80330-7867-462a-8189-cee5f0d08e63, PPD. 34 códigos/322 pz; todos en el archivo CUERNAVACA del 62 y ninguno con piezas de más.",
-       "en_pagina": false,
-       "llego": false,
+       "en_pagina": true,
+       "llego": true,
        "original": "C:\\FXMOTO\\muestras\\facturas\\REFACOM\\FACTURA_REFACOM_170356_CUERNAVACA_p62.pdf y .xml",
        "items": [
         [
@@ -70576,10 +70576,10 @@
        "fecha": "2026-12-17",
        "subtotal": 28476.85,
        "total": 33033.14,
-       "estado": "facturada",
+       "estado": "llegó 24-dic 10:44 a Cuernavaca (guía GLZ03315139, 2 tarimas; en la página, reparto 274/275 commit 5f8e568d); facturada",
        "fuente": "Gmail REFACOM (cfdi@mail.facturadigital.com.mx) 17-dic, XML CFDI 18:37 UUID 7944311c-9117-4f8e-b516-6664baca6119, PPD, CondicionesDePago 008544-01 (cliente 8544 = Cuernavaca). 33 códigos/247 pz; todos en el archivo CUERNAVACA del 62.",
-       "en_pagina": false,
-       "llego": false,
+       "en_pagina": true,
+       "llego": true,
        "original": "C:\\FXMOTO\\muestras\\facturas\\REFACOM\\FACTURA_REFACOM_170570_CUERNAVACA_p62.pdf y .xml",
        "items": [
         [
@@ -70723,10 +70723,10 @@
        "fecha": "2026-12-17",
        "subtotal": 10592.0,
        "total": 12286.69,
-       "estado": "facturada",
+       "estado": "llegó 24-dic 10:44 a Cuernavaca (guía GLZ03315139, 2 tarimas; en la página, reparto 274/275 commit 5f8e568d); facturada",
        "fuente": "Gmail REFACOM (cfdi@mail.facturadigital.com.mx) 17-dic, XML CFDI 18:40 UUID 548b90da-6d85-49d6-9dbe-fed69baf5b0c, PPD, CondicionesDePago 008544-01 (cliente 8544 = Cuernavaca). 34 códigos/1140 pz; todos en el archivo CUERNAVACA del 62.",
-       "en_pagina": false,
-       "llego": false,
+       "en_pagina": true,
+       "llego": true,
        "original": "C:\\FXMOTO\\muestras\\facturas\\REFACOM\\FACTURA_REFACOM_170574_CUERNAVACA_p62.pdf y .xml",
        "items": [
         [
@@ -70874,10 +70874,10 @@
        "fecha": "2026-12-17",
        "subtotal": 11410.28,
        "total": 13235.91,
-       "estado": "facturada",
+       "estado": "llegó 24-dic 10:44 a Cuernavaca (guía GLZ03315139, 2 tarimas; en la página, reparto 274/275 commit 5f8e568d); facturada",
        "fuente": "Gmail REFACOM (cfdi@mail.facturadigital.com.mx) 17-dic, XML CFDI 18:40 UUID 5f2cd2b4-bf19-4755-8c5e-795c47022185, PPD, CondicionesDePago 008544-01 (cliente 8544 = Cuernavaca). 31 códigos/218 pz; todos en el archivo CUERNAVACA del 62.",
-       "en_pagina": false,
-       "llego": false,
+       "en_pagina": true,
+       "llego": true,
        "original": "C:\\FXMOTO\\muestras\\facturas\\REFACOM\\FACTURA_REFACOM_170579_CUERNAVACA_p62.pdf y .xml",
        "items": [
         [
@@ -71013,10 +71013,10 @@
        "fecha": "2026-12-17",
        "subtotal": 9977.32,
        "total": 11573.69,
-       "estado": "facturada",
+       "estado": "llegó 24-dic 10:44 a Cuernavaca (guía GLZ03315139, 2 tarimas; en la página, reparto 274/275 commit 5f8e568d); facturada",
        "fuente": "Gmail REFACOM (cfdi@mail.facturadigital.com.mx) 17-dic, XML CFDI 18:40 UUID f1e4a1aa-f7a6-45e4-8bd5-16f62ad74826, PPD, CondicionesDePago 008544-01 (cliente 8544 = Cuernavaca). 32 códigos/244 pz; todos en el archivo CUERNAVACA del 62.",
-       "en_pagina": false,
-       "llego": false,
+       "en_pagina": true,
+       "llego": true,
        "original": "C:\\FXMOTO\\muestras\\facturas\\REFACOM\\FACTURA_REFACOM_170586_CUERNAVACA_p62.pdf y .xml",
        "items": [
         [
@@ -71156,10 +71156,10 @@
        "fecha": "2026-12-17",
        "subtotal": 154.33,
        "total": 179.02,
-       "estado": "facturada",
+       "estado": "llegó 24-dic 10:44 a Cuernavaca (guía GLZ03315139, 2 tarimas; en la página, reparto 274/275 commit 5f8e568d); facturada",
        "fuente": "Gmail REFACOM (cfdi@mail.facturadigital.com.mx) 17-dic, XML CFDI 18:40 UUID abc51a05-58e9-495c-88c3-88c2fda3aeb6, PPD, CondicionesDePago 008544-01 (cliente 8544 = Cuernavaca). 1 códigos/1 pz; todos en el archivo CUERNAVACA del 62.",
-       "en_pagina": false,
-       "llego": false,
+       "en_pagina": true,
+       "llego": true,
        "original": "C:\\FXMOTO\\muestras\\facturas\\REFACOM\\FACTURA_REFACOM_170587_CUERNAVACA_p62.pdf y .xml",
        "items": [
         [
@@ -71175,10 +71175,10 @@
        "fecha": "2026-12-17",
        "subtotal": 17509.61,
        "total": 20311.12,
-       "estado": "facturada",
+       "estado": "llegó 24-dic 10:44 a Cuernavaca (guía GLZ03315139, 2 tarimas; en la página, reparto 274/275 commit 5f8e568d); facturada",
        "fuente": "Gmail REFACOM (cfdi@mail.facturadigital.com.mx) 17-dic, XML CFDI 18:40 UUID b2041041-305b-4665-afea-eb15e5161f41, PPD, CondicionesDePago 008544-01 (cliente 8544 = Cuernavaca). 31 códigos/214 pz; todos en el archivo CUERNAVACA del 62.",
-       "en_pagina": false,
-       "llego": false,
+       "en_pagina": true,
+       "llego": true,
        "original": "C:\\FXMOTO\\muestras\\facturas\\REFACOM\\FACTURA_REFACOM_170588_CUERNAVACA_p62.pdf y .xml",
        "items": [
         [
@@ -71314,10 +71314,10 @@
        "fecha": "2026-12-17",
        "subtotal": 315.7,
        "total": 366.21,
-       "estado": "facturada",
+       "estado": "llegó 24-dic 10:44 a Cuernavaca (guía GLZ03315139, 2 tarimas; en la página, reparto 274/275 commit 5f8e568d); facturada",
        "fuente": "Gmail REFACOM (cfdi@mail.facturadigital.com.mx) 17-dic, XML CFDI 18:52 UUID c14d73b3-7163-42d8-bee4-ff4717b24aa9, PPD, CondicionesDePago 008544-01 (cliente 8544 = Cuernavaca). 1 códigos/1 pz; todos en el archivo CUERNAVACA del 62.",
-       "en_pagina": false,
-       "llego": false,
+       "en_pagina": true,
+       "llego": true,
        "original": "C:\\FXMOTO\\muestras\\facturas\\REFACOM\\FACTURA_REFACOM_170631_CUERNAVACA_p62.pdf y .xml",
        "items": [
         [
@@ -71333,10 +71333,10 @@
        "fecha": "2026-12-17",
        "subtotal": 1096.04,
        "total": 1271.4,
-       "estado": "facturada",
+       "estado": "llegó 24-dic 10:44 a Cuernavaca (guía GLZ03315139, 2 tarimas; en la página, reparto 274/275 commit 5f8e568d); facturada",
        "fuente": "Gmail REFACOM (cfdi@mail.facturadigital.com.mx) 17-dic, XML CFDI 18:55 UUID e28bceaf-a302-4286-9cde-c4f96b6e8647, PPD, CondicionesDePago 008544-01 (cliente 8544 = Cuernavaca). 8 códigos/60 pz; todos en el archivo CUERNAVACA del 62.",
-       "en_pagina": false,
-       "llego": false,
+       "en_pagina": true,
+       "llego": true,
        "original": "C:\\FXMOTO\\muestras\\facturas\\REFACOM\\FACTURA_REFACOM_170633_CUERNAVACA_p62.pdf y .xml",
        "items": [
         [
@@ -71380,10 +71380,10 @@
        "fecha": "2026-12-17",
        "subtotal": 4725.19,
        "total": 5481.21,
-       "estado": "facturada",
+       "estado": "llegó 24-dic 10:44 a Cuernavaca (guía GLZ03315139, 2 tarimas; en la página, reparto 274/275 commit 5f8e568d); facturada",
        "fuente": "Gmail REFACOM (cfdi@mail.facturadigital.com.mx) 17-dic, XML CFDI 18:55 UUID 9ca7e084-a5d4-4644-b62e-3f904d05de40, PPD, CondicionesDePago 008544-01 (cliente 8544 = Cuernavaca). 31 códigos/144 pz; todos en el archivo CUERNAVACA del 62.",
-       "en_pagina": false,
-       "llego": false,
+       "en_pagina": true,
+       "llego": true,
        "original": "C:\\FXMOTO\\muestras\\facturas\\REFACOM\\FACTURA_REFACOM_170640_CUERNAVACA_p62.pdf y .xml",
        "items": [
         [
@@ -71519,10 +71519,10 @@
        "fecha": "2026-12-17",
        "subtotal": 9517.47,
        "total": 11040.24,
-       "estado": "facturada",
+       "estado": "llegó 24-dic 10:44 a Cuernavaca (guía GLZ03315139, 2 tarimas; en la página, reparto 274/275 commit 5f8e568d); facturada",
        "fuente": "Gmail REFACOM (cfdi@mail.facturadigital.com.mx) 17-dic, XML CFDI 18:55 UUID 4a5a3162-9832-4d5c-9083-db5c7cb5624b, PPD, CondicionesDePago 008544-01 (cliente 8544 = Cuernavaca). 33 códigos/458 pz; todos en el archivo CUERNAVACA del 62.",
-       "en_pagina": false,
-       "llego": false,
+       "en_pagina": true,
+       "llego": true,
        "original": "C:\\FXMOTO\\muestras\\facturas\\REFACOM\\FACTURA_REFACOM_170642_CUERNAVACA_p62.pdf y .xml",
        "items": [
         [
@@ -71666,10 +71666,10 @@
        "fecha": "2026-12-17",
        "subtotal": 13496.48,
        "total": 15655.87,
-       "estado": "facturada",
+       "estado": "llegó 24-dic 10:44 a Cuernavaca (guía GLZ03315139, 2 tarimas; en la página, reparto 274/275 commit 5f8e568d); facturada",
        "fuente": "Gmail REFACOM (cfdi@mail.facturadigital.com.mx) 17-dic, XML CFDI 18:58 UUID 4265dd4e-2276-402b-9250-0f9b708b4083, PPD, CondicionesDePago 008544-01 (cliente 8544 = Cuernavaca). 32 códigos/214 pz; todos en el archivo CUERNAVACA del 62.",
-       "en_pagina": false,
-       "llego": false,
+       "en_pagina": true,
+       "llego": true,
        "original": "C:\\FXMOTO\\muestras\\facturas\\REFACOM\\FACTURA_REFACOM_170644_CUERNAVACA_p62.pdf y .xml",
        "items": [
         [
@@ -71900,10 +71900,10 @@
        "fecha": "2026-12-17",
        "subtotal": 34165.98,
        "total": 39632.52,
-       "estado": "facturada",
+       "estado": "llegó 24-dic 10:44 a Cuernavaca (guía GLZ03315139, 2 tarimas; en la página, reparto 274/275 commit 5f8e568d); facturada",
        "fuente": "Gmail REFACOM (cfdi@mail.facturadigital.com.mx) 17-dic 19:27, XML CFDI 19:07 UUID 6b0be3fe-ad4f-4d42-a16f-c155e2cfd33c, PPD, CondicionesDePago 008544-01 (cliente 8544 = Cuernavaca). 32 códigos/434 pz; todos en el archivo CUERNAVACA del 62.",
-       "en_pagina": false,
-       "llego": false,
+       "en_pagina": true,
+       "llego": true,
        "original": "C:\\FXMOTO\\muestras\\facturas\\REFACOM\\FACTURA_REFACOM_170680_CUERNAVACA_p62.pdf y .xml",
        "items": [
         [
@@ -72151,7 +72151,7 @@
        9.0,
        null,
        9.0,
-       null
+       9.0
       ],
       [
        "CUERNAVACA",
@@ -72159,7 +72159,7 @@
        2.0,
        null,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -72167,7 +72167,7 @@
        3.0,
        null,
        3.0,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -72175,7 +72175,7 @@
        2.0,
        null,
        null,
-       null
+       0.0
       ],
       [
        "CUERNAVACA",
@@ -72183,7 +72183,7 @@
        4.0,
        null,
        4.0,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -72191,7 +72191,7 @@
        1.0,
        null,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -72199,7 +72199,7 @@
        19.0,
        null,
        20.0,
-       null
+       20.0
       ],
       [
        "CUERNAVACA",
@@ -72207,7 +72207,7 @@
        1.0,
        null,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -72215,7 +72215,7 @@
        3.0,
        null,
        3.0,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -72223,7 +72223,7 @@
        8.0,
        null,
        null,
-       null
+       0.0
       ],
       [
        "CUERNAVACA",
@@ -72231,7 +72231,7 @@
        1.0,
        null,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -72239,7 +72239,7 @@
        5.0,
        null,
        5.0,
-       null
+       5.0
       ],
       [
        "CUERNAVACA",
@@ -72247,7 +72247,7 @@
        2.0,
        null,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -72255,7 +72255,7 @@
        1.0,
        null,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -72263,7 +72263,7 @@
        1.0,
        null,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -72271,7 +72271,7 @@
        3.0,
        null,
        3.0,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -72279,7 +72279,7 @@
        1.0,
        null,
        null,
-       null
+       0.0
       ],
       [
        "CUERNAVACA",
@@ -72287,7 +72287,7 @@
        1.0,
        null,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -72295,7 +72295,7 @@
        2.0,
        null,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -72303,7 +72303,7 @@
        2.0,
        null,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -72311,7 +72311,7 @@
        12.0,
        null,
        12.0,
-       null
+       12.0
       ],
       [
        "CUERNAVACA",
@@ -72319,7 +72319,7 @@
        20.0,
        null,
        20.0,
-       null
+       20.0
       ],
       [
        "CUERNAVACA",
@@ -72327,7 +72327,7 @@
        14.0,
        null,
        14.0,
-       null
+       14.0
       ],
       [
        "CUERNAVACA",
@@ -72335,7 +72335,7 @@
        6.0,
        null,
        6.0,
-       null
+       6.0
       ],
       [
        "CUERNAVACA",
@@ -72343,7 +72343,7 @@
        6.0,
        null,
        6.0,
-       null
+       6.0
       ],
       [
        "CUERNAVACA",
@@ -72351,7 +72351,7 @@
        5.0,
        null,
        5.0,
-       null
+       5.0
       ],
       [
        "CUERNAVACA",
@@ -72359,7 +72359,7 @@
        2.0,
        null,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -72367,7 +72367,7 @@
        6.0,
        null,
        6.0,
-       null
+       6.0
       ],
       [
        "CUERNAVACA",
@@ -72375,7 +72375,7 @@
        2.0,
        null,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -72383,7 +72383,7 @@
        2.0,
        null,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -72391,7 +72391,7 @@
        3.0,
        null,
        3.0,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -72399,7 +72399,7 @@
        3.0,
        null,
        3.0,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -72407,7 +72407,7 @@
        9.0,
        null,
        10.0,
-       null
+       10.0
       ],
       [
        "CUERNAVACA",
@@ -72415,7 +72415,7 @@
        3.0,
        null,
        3.0,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -72423,7 +72423,7 @@
        1.0,
        null,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -72431,7 +72431,7 @@
        3.0,
        null,
        3.0,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -72439,7 +72439,7 @@
        2.0,
        null,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -72447,7 +72447,7 @@
        9.0,
        null,
        9.0,
-       null
+       9.0
       ],
       [
        "CUERNAVACA",
@@ -72455,7 +72455,7 @@
        2.0,
        null,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -72463,7 +72463,7 @@
        2.0,
        null,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -72471,7 +72471,7 @@
        5.0,
        null,
        5.0,
-       null
+       5.0
       ],
       [
        "CUERNAVACA",
@@ -72479,7 +72479,7 @@
        5.0,
        null,
        5.0,
-       null
+       5.0
       ],
       [
        "CUERNAVACA",
@@ -72487,7 +72487,7 @@
        5.0,
        null,
        5.0,
-       null
+       5.0
       ],
       [
        "CUERNAVACA",
@@ -72495,7 +72495,7 @@
        1.0,
        null,
        null,
-       null
+       0.0
       ],
       [
        "CUERNAVACA",
@@ -72503,7 +72503,7 @@
        2.0,
        null,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -72511,7 +72511,7 @@
        4.0,
        null,
        4.0,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -72519,7 +72519,7 @@
        1.0,
        null,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -72527,7 +72527,7 @@
        2.0,
        null,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -72535,7 +72535,7 @@
        7.0,
        null,
        7.0,
-       null
+       7.0
       ],
       [
        "CUERNAVACA",
@@ -72543,7 +72543,7 @@
        14.0,
        null,
        14,
-       null
+       14.0
       ],
       [
        "CUERNAVACA",
@@ -72551,7 +72551,7 @@
        2.0,
        null,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -72559,7 +72559,7 @@
        3.0,
        null,
        3.0,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -72567,7 +72567,7 @@
        11.0,
        null,
        11.0,
-       null
+       11.0
       ],
       [
        "CUERNAVACA",
@@ -72575,7 +72575,7 @@
        12.0,
        null,
        12.0,
-       null
+       12.0
       ],
       [
        "CUERNAVACA",
@@ -72583,7 +72583,7 @@
        2.0,
        null,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -72591,7 +72591,7 @@
        4.0,
        null,
        4.0,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -72599,7 +72599,7 @@
        5.0,
        null,
        5.0,
-       null
+       5.0
       ],
       [
        "CUERNAVACA",
@@ -72607,7 +72607,7 @@
        1.0,
        null,
        null,
-       null
+       0.0
       ],
       [
        "CUERNAVACA",
@@ -72615,7 +72615,7 @@
        15.0,
        null,
        15.0,
-       null
+       15.0
       ],
       [
        "CUERNAVACA",
@@ -72623,7 +72623,7 @@
        11.0,
        null,
        11.0,
-       null
+       11.0
       ],
       [
        "CUERNAVACA",
@@ -72631,7 +72631,7 @@
        2.0,
        null,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -72639,7 +72639,7 @@
        59.0,
        null,
        59.0,
-       null
+       59.0
       ],
       [
        "CUERNAVACA",
@@ -72647,7 +72647,7 @@
        5.0,
        null,
        5.0,
-       null
+       5.0
       ],
       [
        "CUERNAVACA",
@@ -72655,7 +72655,7 @@
        10.0,
        null,
        10.0,
-       null
+       10.0
       ],
       [
        "CUERNAVACA",
@@ -72663,7 +72663,7 @@
        28.0,
        null,
        28.0,
-       null
+       28.0
       ],
       [
        "CUERNAVACA",
@@ -72671,7 +72671,7 @@
        12.0,
        null,
        12.0,
-       null
+       12.0
       ],
       [
        "CUERNAVACA",
@@ -72679,7 +72679,7 @@
        2.0,
        null,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -72687,7 +72687,7 @@
        6.0,
        null,
        6.0,
-       null
+       6.0
       ],
       [
        "CUERNAVACA",
@@ -72695,7 +72695,7 @@
        15.0,
        null,
        15.0,
-       null
+       15.0
       ],
       [
        "CUERNAVACA",
@@ -72703,7 +72703,7 @@
        9.0,
        null,
        9.0,
-       null
+       9.0
       ],
       [
        "CUERNAVACA",
@@ -72711,7 +72711,7 @@
        1.0,
        null,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -72719,7 +72719,7 @@
        12.0,
        null,
        12.0,
-       null
+       12.0
       ],
       [
        "CUERNAVACA",
@@ -72727,7 +72727,7 @@
        3.0,
        null,
        3.0,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -72735,7 +72735,7 @@
        8.0,
        null,
        8.0,
-       null
+       8.0
       ],
       [
        "CUERNAVACA",
@@ -72743,7 +72743,7 @@
        10.0,
        null,
        10.0,
-       null
+       10.0
       ],
       [
        "CUERNAVACA",
@@ -72751,7 +72751,7 @@
        2.0,
        null,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -72759,7 +72759,7 @@
        2.0,
        null,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -72767,7 +72767,7 @@
        1.0,
        null,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -72775,7 +72775,7 @@
        9.0,
        null,
        9.0,
-       null
+       9.0
       ],
       [
        "CUERNAVACA",
@@ -72783,7 +72783,7 @@
        14.0,
        null,
        20.0,
-       null
+       20.0
       ],
       [
        "CUERNAVACA",
@@ -72791,7 +72791,7 @@
        9.0,
        null,
        9.0,
-       null
+       9.0
       ],
       [
        "CUERNAVACA",
@@ -72799,7 +72799,7 @@
        8.0,
        null,
        8.0,
-       null
+       8.0
       ],
       [
        "CUERNAVACA",
@@ -72807,7 +72807,7 @@
        17.0,
        null,
        17.0,
-       null
+       17.0
       ],
       [
        "CUERNAVACA",
@@ -72815,7 +72815,7 @@
        3.0,
        null,
        3.0,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -72823,7 +72823,7 @@
        43.0,
        null,
        43.0,
-       null
+       43.0
       ],
       [
        "CUERNAVACA",
@@ -72831,7 +72831,7 @@
        2.0,
        null,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -72839,7 +72839,7 @@
        6.0,
        null,
        6.0,
-       null
+       6.0
       ],
       [
        "CUERNAVACA",
@@ -72847,7 +72847,7 @@
        3.0,
        null,
        3.0,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -72855,7 +72855,7 @@
        5.0,
        null,
        5.0,
-       null
+       5.0
       ],
       [
        "CUERNAVACA",
@@ -72863,7 +72863,7 @@
        7.0,
        null,
        10,
-       null
+       10.0
       ],
       [
        "CUERNAVACA",
@@ -72871,7 +72871,7 @@
        12.0,
        null,
        12.0,
-       null
+       12.0
       ],
       [
        "CUERNAVACA",
@@ -72879,7 +72879,7 @@
        1.0,
        null,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -72887,7 +72887,7 @@
        5.0,
        null,
        5.0,
-       null
+       5.0
       ],
       [
        "CUERNAVACA",
@@ -72895,7 +72895,7 @@
        1.0,
        null,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -72903,7 +72903,7 @@
        2.0,
        null,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -72911,7 +72911,7 @@
        5.0,
        null,
        5.0,
-       null
+       5.0
       ],
       [
        "CUERNAVACA",
@@ -72919,7 +72919,7 @@
        8.0,
        null,
        8.0,
-       null
+       8.0
       ],
       [
        "CUERNAVACA",
@@ -72927,7 +72927,7 @@
        4.0,
        null,
        4.0,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -72935,7 +72935,7 @@
        4.0,
        null,
        4.0,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -72943,7 +72943,7 @@
        2.0,
        null,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -72951,7 +72951,7 @@
        3.0,
        null,
        3.0,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -72959,7 +72959,7 @@
        3.0,
        null,
        3.0,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -72967,7 +72967,7 @@
        3.0,
        null,
        3.0,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -72975,7 +72975,7 @@
        4.0,
        null,
        4.0,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -72983,7 +72983,7 @@
        1.0,
        null,
        null,
-       null
+       0.0
       ],
       [
        "CUERNAVACA",
@@ -72991,7 +72991,7 @@
        9.0,
        null,
        9.0,
-       null
+       9.0
       ],
       [
        "CUERNAVACA",
@@ -72999,7 +72999,7 @@
        2.0,
        null,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -73007,7 +73007,7 @@
        2.0,
        null,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -73015,7 +73015,7 @@
        8.0,
        null,
        8.0,
-       null
+       8.0
       ],
       [
        "CUERNAVACA",
@@ -73023,7 +73023,7 @@
        1.0,
        null,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -73031,7 +73031,7 @@
        7.0,
        null,
        7.0,
-       null
+       7.0
       ],
       [
        "CUERNAVACA",
@@ -73039,7 +73039,7 @@
        6.0,
        null,
        6.0,
-       null
+       6.0
       ],
       [
        "CUERNAVACA",
@@ -73047,7 +73047,7 @@
        2.0,
        null,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -73055,7 +73055,7 @@
        2.0,
        null,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -73063,7 +73063,7 @@
        4.0,
        null,
        4.0,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -73071,7 +73071,7 @@
        1.0,
        null,
        10.0,
-       null
+       10.0
       ],
       [
        "CUERNAVACA",
@@ -73079,7 +73079,7 @@
        2.0,
        null,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -73087,7 +73087,7 @@
        5.0,
        null,
        5.0,
-       null
+       5.0
       ],
       [
        "CUERNAVACA",
@@ -73095,7 +73095,7 @@
        3.0,
        null,
        3.0,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -73103,7 +73103,7 @@
        4.0,
        null,
        4.0,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -73111,7 +73111,7 @@
        3.0,
        null,
        3.0,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -73119,7 +73119,7 @@
        1.0,
        null,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -73127,7 +73127,7 @@
        7.0,
        null,
        7.0,
-       null
+       7.0
       ],
       [
        "CUERNAVACA",
@@ -73135,7 +73135,7 @@
        3.0,
        null,
        null,
-       null
+       0.0
       ],
       [
        "CUERNAVACA",
@@ -73143,7 +73143,7 @@
        4.0,
        null,
        4.0,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -73151,7 +73151,7 @@
        8.0,
        null,
        8.0,
-       null
+       8.0
       ],
       [
        "CUERNAVACA",
@@ -73159,7 +73159,7 @@
        1.0,
        null,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -73167,7 +73167,7 @@
        7.0,
        null,
        7.0,
-       null
+       7.0
       ],
       [
        "CUERNAVACA",
@@ -73175,7 +73175,7 @@
        10.0,
        null,
        10.0,
-       null
+       10.0
       ],
       [
        "CUERNAVACA",
@@ -73183,7 +73183,7 @@
        73.0,
        null,
        73.0,
-       null
+       73.0
       ],
       [
        "CUERNAVACA",
@@ -73191,7 +73191,7 @@
        2.0,
        null,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -73199,7 +73199,7 @@
        6.0,
        null,
        6.0,
-       null
+       6.0
       ],
       [
        "CUERNAVACA",
@@ -73207,7 +73207,7 @@
        12.0,
        null,
        12.0,
-       null
+       12.0
       ],
       [
        "CUERNAVACA",
@@ -73215,7 +73215,7 @@
        11.0,
        null,
        11.0,
-       null
+       11.0
       ],
       [
        "CUERNAVACA",
@@ -73223,7 +73223,7 @@
        3.0,
        null,
        3.0,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -73231,7 +73231,7 @@
        1.0,
        null,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -73239,7 +73239,7 @@
        2.0,
        null,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -73247,7 +73247,7 @@
        3.0,
        null,
        null,
-       null
+       0.0
       ],
       [
        "CUERNAVACA",
@@ -73255,7 +73255,7 @@
        2.0,
        null,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -73263,7 +73263,7 @@
        10.0,
        null,
        null,
-       null
+       0.0
       ],
       [
        "CUERNAVACA",
@@ -73271,7 +73271,7 @@
        1.0,
        null,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -73279,7 +73279,7 @@
        24.0,
        null,
        24.0,
-       null
+       24.0
       ],
       [
        "CUERNAVACA",
@@ -73287,7 +73287,7 @@
        1.0,
        null,
        null,
-       null
+       0.0
       ],
       [
        "CUERNAVACA",
@@ -73295,7 +73295,7 @@
        6.0,
        null,
        6.0,
-       null
+       6.0
       ],
       [
        "CUERNAVACA",
@@ -73303,7 +73303,7 @@
        2.0,
        null,
        null,
-       null
+       0.0
       ],
       [
        "CUERNAVACA",
@@ -73311,7 +73311,7 @@
        2.0,
        null,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -73319,7 +73319,7 @@
        10.0,
        null,
        10.0,
-       null
+       10.0
       ],
       [
        "CUERNAVACA",
@@ -73327,7 +73327,7 @@
        1.0,
        null,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -73335,7 +73335,7 @@
        6.0,
        null,
        6.0,
-       null
+       6.0
       ],
       [
        "CUERNAVACA",
@@ -73343,7 +73343,7 @@
        3.0,
        null,
        3.0,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -73351,7 +73351,7 @@
        2.0,
        null,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -73359,7 +73359,7 @@
        3.0,
        null,
        3.0,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -73367,7 +73367,7 @@
        5.0,
        null,
        5.0,
-       null
+       5.0
       ],
       [
        "CUERNAVACA",
@@ -73375,7 +73375,7 @@
        90.0,
        null,
        90.0,
-       null
+       90.0
       ],
       [
        "CUERNAVACA",
@@ -73383,7 +73383,7 @@
        13.0,
        null,
        null,
-       null
+       0.0
       ],
       [
        "CUERNAVACA",
@@ -73391,7 +73391,7 @@
        2.0,
        null,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -73399,7 +73399,7 @@
        1.0,
        null,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -73407,7 +73407,7 @@
        3.0,
        null,
        3.0,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -73415,7 +73415,7 @@
        7.0,
        null,
        7.0,
-       null
+       7.0
       ],
       [
        "CUERNAVACA",
@@ -73423,7 +73423,7 @@
        2.0,
        null,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -73431,7 +73431,7 @@
        4.0,
        null,
        4.0,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -73439,7 +73439,7 @@
        1.0,
        null,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -73447,7 +73447,7 @@
        13.0,
        null,
        13.0,
-       null
+       13.0
       ],
       [
        "CUERNAVACA",
@@ -73455,7 +73455,7 @@
        5.0,
        null,
        5.0,
-       null
+       5.0
       ],
       [
        "CUERNAVACA",
@@ -73463,7 +73463,7 @@
        4.0,
        null,
        4.0,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -73471,7 +73471,7 @@
        3.0,
        null,
        3.0,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -73479,7 +73479,7 @@
        7.0,
        null,
        7.0,
-       null
+       7.0
       ],
       [
        "CUERNAVACA",
@@ -73487,7 +73487,7 @@
        5.0,
        null,
        5.0,
-       null
+       5.0
       ],
       [
        "CUERNAVACA",
@@ -73495,7 +73495,7 @@
        9.0,
        null,
        9.0,
-       null
+       9.0
       ],
       [
        "CUERNAVACA",
@@ -73503,7 +73503,7 @@
        2.0,
        null,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -73511,7 +73511,7 @@
        13.0,
        null,
        13.0,
-       null
+       13.0
       ],
       [
        "CUERNAVACA",
@@ -73519,7 +73519,7 @@
        6.0,
        null,
        6.0,
-       null
+       6.0
       ],
       [
        "CUERNAVACA",
@@ -73527,7 +73527,7 @@
        2.0,
        null,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -73535,7 +73535,7 @@
        6.0,
        null,
        6.0,
-       null
+       6.0
       ],
       [
        "CUERNAVACA",
@@ -73543,7 +73543,7 @@
        18.0,
        null,
        18.0,
-       null
+       18.0
       ],
       [
        "CUERNAVACA",
@@ -73551,7 +73551,7 @@
        3.0,
        null,
        3.0,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -73559,7 +73559,7 @@
        7.0,
        null,
        7.0,
-       null
+       7.0
       ],
       [
        "CUERNAVACA",
@@ -73567,7 +73567,7 @@
        54.0,
        null,
        54.0,
-       null
+       54.0
       ],
       [
        "CUERNAVACA",
@@ -73575,7 +73575,7 @@
        2.0,
        null,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -73583,7 +73583,7 @@
        9.0,
        null,
        9.0,
-       null
+       9.0
       ],
       [
        "CUERNAVACA",
@@ -73591,7 +73591,7 @@
        1.0,
        null,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -73599,7 +73599,7 @@
        12.0,
        null,
        12.0,
-       null
+       12.0
       ],
       [
        "CUERNAVACA",
@@ -73607,7 +73607,7 @@
        3.0,
        null,
        3.0,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -73615,7 +73615,7 @@
        1.0,
        null,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -73623,7 +73623,7 @@
        3.0,
        null,
        3.0,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -73631,7 +73631,7 @@
        2.0,
        null,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -73639,7 +73639,7 @@
        6.0,
        null,
        6.0,
-       null
+       6.0
       ],
       [
        "CUERNAVACA",
@@ -73647,7 +73647,7 @@
        22.0,
        null,
        22.0,
-       null
+       22.0
       ],
       [
        "CUERNAVACA",
@@ -73655,7 +73655,7 @@
        4.0,
        null,
        4.0,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -73663,7 +73663,7 @@
        1.0,
        null,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -73671,7 +73671,7 @@
        6.0,
        null,
        6.0,
-       null
+       6.0
       ],
       [
        "CUERNAVACA",
@@ -73679,7 +73679,7 @@
        14.0,
        null,
        14.0,
-       null
+       14.0
       ],
       [
        "CUERNAVACA",
@@ -73687,7 +73687,7 @@
        9.0,
        null,
        9.0,
-       null
+       9.0
       ],
       [
        "CUERNAVACA",
@@ -73695,7 +73695,7 @@
        20.0,
        null,
        20.0,
-       null
+       20.0
       ],
       [
        "CUERNAVACA",
@@ -73703,7 +73703,7 @@
        2.0,
        null,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -73711,7 +73711,7 @@
        9.0,
        null,
        9.0,
-       null
+       9.0
       ],
       [
        "CUERNAVACA",
@@ -73719,7 +73719,7 @@
        6.0,
        null,
        6.0,
-       null
+       6.0
       ],
       [
        "CUERNAVACA",
@@ -73727,7 +73727,7 @@
        14.0,
        null,
        14.0,
-       null
+       14.0
       ],
       [
        "CUERNAVACA",
@@ -73735,7 +73735,7 @@
        7.0,
        null,
        7.0,
-       null
+       7.0
       ],
       [
        "CUERNAVACA",
@@ -73743,7 +73743,7 @@
        1.0,
        null,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -73751,7 +73751,7 @@
        8.0,
        null,
        8.0,
-       null
+       8.0
       ],
       [
        "CUERNAVACA",
@@ -73759,7 +73759,7 @@
        46.0,
        null,
        46.0,
-       null
+       46.0
       ],
       [
        "CUERNAVACA",
@@ -73767,7 +73767,7 @@
        33.0,
        null,
        33.0,
-       null
+       33.0
       ],
       [
        "CUERNAVACA",
@@ -73775,7 +73775,7 @@
        33.0,
        null,
        33.0,
-       null
+       33.0
       ],
       [
        "CUERNAVACA",
@@ -73783,7 +73783,7 @@
        2.0,
        null,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -73791,7 +73791,7 @@
        9.0,
        null,
        9.0,
-       null
+       9.0
       ],
       [
        "CUERNAVACA",
@@ -73799,7 +73799,7 @@
        3.0,
        null,
        3.0,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -73807,7 +73807,7 @@
        4.0,
        null,
        4.0,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -73815,7 +73815,7 @@
        23.0,
        null,
        23.0,
-       null
+       23.0
       ],
       [
        "CUERNAVACA",
@@ -73823,7 +73823,7 @@
        5.0,
        null,
        5.0,
-       null
+       5.0
       ],
       [
        "CUERNAVACA",
@@ -73831,7 +73831,7 @@
        4.0,
        null,
        4.0,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -73839,7 +73839,7 @@
        2.0,
        null,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -73847,7 +73847,7 @@
        10.0,
        null,
        10.0,
-       null
+       10.0
       ],
       [
        "CUERNAVACA",
@@ -73855,7 +73855,7 @@
        14.0,
        null,
        14.0,
-       null
+       14.0
       ],
       [
        "CUERNAVACA",
@@ -73863,7 +73863,7 @@
        3.0,
        null,
        3.0,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -73871,7 +73871,7 @@
        11.0,
        null,
        11.0,
-       null
+       11.0
       ],
       [
        "CUERNAVACA",
@@ -73879,7 +73879,7 @@
        3.0,
        null,
        3.0,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -73887,7 +73887,7 @@
        1.0,
        null,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -73895,7 +73895,7 @@
        4.0,
        null,
        4.0,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -73903,7 +73903,7 @@
        26.0,
        null,
        26.0,
-       null
+       26.0
       ],
       [
        "CUERNAVACA",
@@ -73911,7 +73911,7 @@
        43.0,
        null,
        43.0,
-       null
+       43.0
       ],
       [
        "CUERNAVACA",
@@ -73919,7 +73919,7 @@
        31.0,
        null,
        31.0,
-       null
+       31.0
       ],
       [
        "CUERNAVACA",
@@ -73927,7 +73927,7 @@
        15.0,
        null,
        15.0,
-       null
+       15.0
       ],
       [
        "CUERNAVACA",
@@ -73935,7 +73935,7 @@
        5.0,
        null,
        5.0,
-       null
+       5.0
       ],
       [
        "CUERNAVACA",
@@ -73943,7 +73943,7 @@
        2.0,
        null,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -73951,7 +73951,7 @@
        4.0,
        null,
        4.0,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -73959,7 +73959,7 @@
        10.0,
        null,
        10.0,
-       null
+       10.0
       ],
       [
        "CUERNAVACA",
@@ -73967,7 +73967,7 @@
        10.0,
        null,
        10.0,
-       null
+       10.0
       ],
       [
        "CUERNAVACA",
@@ -73975,7 +73975,7 @@
        2.0,
        null,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -73983,7 +73983,7 @@
        19.0,
        null,
        19.0,
-       null
+       19.0
       ],
       [
        "CUERNAVACA",
@@ -73991,7 +73991,7 @@
        1.0,
        null,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -73999,7 +73999,7 @@
        11.0,
        null,
        11.0,
-       null
+       11.0
       ],
       [
        "CUERNAVACA",
@@ -74007,7 +74007,7 @@
        15.0,
        null,
        15.0,
-       null
+       15.0
       ],
       [
        "CUERNAVACA",
@@ -74015,7 +74015,7 @@
        4.0,
        null,
        4.0,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -74023,7 +74023,7 @@
        5.0,
        null,
        5.0,
-       null
+       5.0
       ],
       [
        "CUERNAVACA",
@@ -74031,7 +74031,7 @@
        1.0,
        null,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -74039,7 +74039,7 @@
        4.0,
        null,
        4.0,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -74047,7 +74047,7 @@
        30.0,
        null,
        30.0,
-       null
+       30.0
       ],
       [
        "CUERNAVACA",
@@ -74055,7 +74055,7 @@
        1.0,
        null,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -74063,7 +74063,7 @@
        1.0,
        null,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -74071,7 +74071,7 @@
        2.0,
        null,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -74079,7 +74079,7 @@
        6.0,
        null,
        6.0,
-       null
+       6.0
       ],
       [
        "CUERNAVACA",
@@ -74087,7 +74087,7 @@
        6.0,
        null,
        6.0,
-       null
+       6.0
       ],
       [
        "CUERNAVACA",
@@ -74095,7 +74095,7 @@
        5.0,
        null,
        5.0,
-       null
+       5.0
       ],
       [
        "CUERNAVACA",
@@ -74103,7 +74103,7 @@
        7.0,
        null,
        7.0,
-       null
+       7.0
       ],
       [
        "CUERNAVACA",
@@ -74111,7 +74111,7 @@
        2.0,
        null,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -74119,7 +74119,7 @@
        8.0,
        null,
        8.0,
-       null
+       8.0
       ],
       [
        "CUERNAVACA",
@@ -74127,7 +74127,7 @@
        1.0,
        null,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -74135,7 +74135,7 @@
        9.0,
        null,
        9.0,
-       null
+       9.0
       ],
       [
        "CUERNAVACA",
@@ -74143,7 +74143,7 @@
        2.0,
        null,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -74151,7 +74151,7 @@
        2.0,
        null,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -74159,7 +74159,7 @@
        9.0,
        null,
        9.0,
-       null
+       9.0
       ],
       [
        "CUERNAVACA",
@@ -74167,7 +74167,7 @@
        6.0,
        null,
        6.0,
-       null
+       6.0
       ],
       [
        "CUERNAVACA",
@@ -74175,7 +74175,7 @@
        3.0,
        null,
        3.0,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -74183,7 +74183,7 @@
        4.0,
        null,
        4.0,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -74191,7 +74191,7 @@
        5.0,
        null,
        5.0,
-       null
+       5.0
       ],
       [
        "CUERNAVACA",
@@ -74199,7 +74199,7 @@
        27.0,
        null,
        27.0,
-       null
+       27.0
       ],
       [
        "CUERNAVACA",
@@ -74207,7 +74207,7 @@
        8.0,
        null,
        8.0,
-       null
+       8.0
       ],
       [
        "CUERNAVACA",
@@ -74215,7 +74215,7 @@
        3.0,
        null,
        3.0,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -74223,7 +74223,7 @@
        1.0,
        null,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -74231,7 +74231,7 @@
        5.0,
        null,
        5.0,
-       null
+       5.0
       ],
       [
        "CUERNAVACA",
@@ -74239,7 +74239,7 @@
        12.0,
        null,
        12.0,
-       null
+       12.0
       ],
       [
        "CUERNAVACA",
@@ -74247,7 +74247,7 @@
        4.0,
        null,
        4.0,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -74255,7 +74255,7 @@
        6.0,
        null,
        6.0,
-       null
+       6.0
       ],
       [
        "CUERNAVACA",
@@ -74263,7 +74263,7 @@
        1.0,
        null,
        null,
-       null
+       0.0
       ],
       [
        "CUERNAVACA",
@@ -74271,7 +74271,7 @@
        4.0,
        null,
        4.0,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -74279,7 +74279,7 @@
        3.0,
        null,
        3.0,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -74287,7 +74287,7 @@
        4.0,
        null,
        4.0,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -74295,7 +74295,7 @@
        2.0,
        null,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -74303,7 +74303,7 @@
        4.0,
        null,
        4.0,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -74311,7 +74311,7 @@
        5.0,
        null,
        5.0,
-       null
+       5.0
       ],
       [
        "CUERNAVACA",
@@ -74319,7 +74319,7 @@
        1.0,
        null,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -74327,7 +74327,7 @@
        5.0,
        null,
        5.0,
-       null
+       5.0
       ],
       [
        "CUERNAVACA",
@@ -74335,7 +74335,7 @@
        1.0,
        null,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -74343,7 +74343,7 @@
        5.0,
        null,
        5.0,
-       null
+       5.0
       ],
       [
        "CUERNAVACA",
@@ -74351,7 +74351,7 @@
        2.0,
        null,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -74359,7 +74359,7 @@
        5.0,
        null,
        5.0,
-       null
+       5.0
       ],
       [
        "CUERNAVACA",
@@ -74367,7 +74367,7 @@
        3.0,
        null,
        3.0,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -74375,7 +74375,7 @@
        1.0,
        null,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -74383,7 +74383,7 @@
        9.0,
        null,
        9.0,
-       null
+       9.0
       ],
       [
        "CUERNAVACA",
@@ -74391,7 +74391,7 @@
        2.0,
        null,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -74399,7 +74399,7 @@
        20.0,
        null,
        20.0,
-       null
+       20.0
       ],
       [
        "CUERNAVACA",
@@ -74407,7 +74407,7 @@
        1.0,
        null,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -74415,7 +74415,7 @@
        61.0,
        null,
        61.0,
-       null
+       61.0
       ],
       [
        "CUERNAVACA",
@@ -74423,7 +74423,7 @@
        5.0,
        null,
        5.0,
-       null
+       5.0
       ],
       [
        "CUERNAVACA",
@@ -74431,7 +74431,7 @@
        39.0,
        null,
        50.0,
-       null
+       50.0
       ],
       [
        "CUERNAVACA",
@@ -74439,7 +74439,7 @@
        80.0,
        null,
        80.0,
-       null
+       80.0
       ],
       [
        "CUERNAVACA",
@@ -74447,7 +74447,7 @@
        19.0,
        null,
        20.0,
-       null
+       20.0
       ],
       [
        "CUERNAVACA",
@@ -74455,7 +74455,7 @@
        2.0,
        null,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -74463,7 +74463,7 @@
        13.0,
        null,
        13.0,
-       null
+       13.0
       ],
       [
        "CUERNAVACA",
@@ -74471,7 +74471,7 @@
        7.0,
        null,
        7.0,
-       null
+       7.0
       ],
       [
        "CUERNAVACA",
@@ -74479,7 +74479,7 @@
        5.0,
        null,
        5.0,
-       null
+       5.0
       ],
       [
        "CUERNAVACA",
@@ -74487,7 +74487,7 @@
        4.0,
        null,
        4.0,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -74495,7 +74495,7 @@
        6.0,
        null,
        6.0,
-       null
+       6.0
       ],
       [
        "CUERNAVACA",
@@ -74503,7 +74503,7 @@
        4.0,
        null,
        4.0,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -74511,7 +74511,7 @@
        12.0,
        null,
        12.0,
-       null
+       12.0
       ],
       [
        "CUERNAVACA",
@@ -74519,7 +74519,7 @@
        28.0,
        null,
        28.0,
-       null
+       28.0
       ],
       [
        "CUERNAVACA",
@@ -74527,7 +74527,7 @@
        10.0,
        null,
        10.0,
-       null
+       10.0
       ],
       [
        "CUERNAVACA",
@@ -74535,7 +74535,7 @@
        4.0,
        null,
        20.0,
-       null
+       20.0
       ],
       [
        "CUERNAVACA",
@@ -74543,7 +74543,7 @@
        8.0,
        null,
        8.0,
-       null
+       8.0
       ],
       [
        "CUERNAVACA",
@@ -74551,7 +74551,7 @@
        35.0,
        null,
        null,
-       null
+       0.0
       ],
       [
        "CUERNAVACA",
@@ -74559,7 +74559,7 @@
        19.0,
        null,
        19,
-       null
+       19.0
       ],
       [
        "CUERNAVACA",
@@ -74567,7 +74567,7 @@
        168.0,
        null,
        168,
-       null
+       168.0
       ],
       [
        "CUERNAVACA",
@@ -74575,7 +74575,7 @@
        6.0,
        null,
        6,
-       null
+       6.0
       ],
       [
        "CUERNAVACA",
@@ -74583,7 +74583,7 @@
        5.0,
        null,
        5,
-       null
+       5.0
       ],
       [
        "CUERNAVACA",
@@ -74591,7 +74591,7 @@
        9.0,
        null,
        9,
-       null
+       9.0
       ],
       [
        "CUERNAVACA",
@@ -74599,7 +74599,7 @@
        1.0,
        null,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -74607,7 +74607,7 @@
        5.0,
        null,
        5,
-       null
+       5.0
       ],
       [
        "CUERNAVACA",
@@ -74615,7 +74615,7 @@
        2.0,
        null,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -74623,7 +74623,7 @@
        2.0,
        null,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -74631,7 +74631,7 @@
        3.0,
        null,
        3,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -74639,7 +74639,7 @@
        1.0,
        null,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -74647,7 +74647,7 @@
        13.0,
        null,
        13.0,
-       null
+       13.0
       ],
       [
        "CUERNAVACA",
@@ -74655,7 +74655,7 @@
        6.0,
        null,
        6,
-       null
+       6.0
       ],
       [
        "CUERNAVACA",
@@ -74663,7 +74663,7 @@
        57.0,
        null,
        57,
-       null
+       57.0
       ],
       [
        "CUERNAVACA",
@@ -74671,7 +74671,7 @@
        3.0,
        null,
        3.0,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -74679,7 +74679,7 @@
        13.0,
        null,
        13,
-       null
+       13.0
       ],
       [
        "CUERNAVACA",
@@ -74687,7 +74687,7 @@
        36.0,
        null,
        36.0,
-       null
+       36.0
       ],
       [
        "CUERNAVACA",
@@ -74695,7 +74695,7 @@
        3.0,
        null,
        3.0,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -74703,7 +74703,7 @@
        15.0,
        null,
        15.0,
-       null
+       15.0
       ],
       [
        "CUERNAVACA",
@@ -74711,7 +74711,7 @@
        7.0,
        null,
        7,
-       null
+       7.0
       ],
       [
        "CUERNAVACA",
@@ -74719,7 +74719,7 @@
        5.0,
        null,
        5,
-       null
+       5.0
       ],
       [
        "CUERNAVACA",
@@ -74727,7 +74727,7 @@
        14.0,
        null,
        14.0,
-       null
+       14.0
       ],
       [
        "CUERNAVACA",
@@ -74735,7 +74735,7 @@
        14.0,
        null,
        14,
-       null
+       14.0
       ],
       [
        "CUERNAVACA",
@@ -74743,7 +74743,7 @@
        2.0,
        null,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -74751,7 +74751,7 @@
        7.0,
        null,
        7,
-       null
+       7.0
       ],
       [
        "CUERNAVACA",
@@ -74759,7 +74759,7 @@
        3.0,
        null,
        3,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -74767,7 +74767,7 @@
        18.0,
        null,
        18,
-       null
+       18.0
       ],
       [
        "CUERNAVACA",
@@ -74775,7 +74775,7 @@
        28.0,
        null,
        28,
-       null
+       28.0
       ],
       [
        "CUERNAVACA",
@@ -74783,7 +74783,7 @@
        3.0,
        null,
        3,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -74791,7 +74791,7 @@
        6.0,
        null,
        6,
-       null
+       6.0
       ],
       [
        "CUERNAVACA",
@@ -74799,7 +74799,7 @@
        1.0,
        null,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -74807,7 +74807,7 @@
        1.0,
        null,
        null,
-       null
+       0.0
       ],
       [
        "CUERNAVACA",
@@ -74815,7 +74815,7 @@
        3.0,
        null,
        null,
-       null
+       0.0
       ],
       [
        "CUERNAVACA",
@@ -74823,7 +74823,7 @@
        5.0,
        null,
        5,
-       null
+       5.0
       ],
       [
        "CUERNAVACA",
@@ -74831,7 +74831,7 @@
        2.0,
        null,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -74839,7 +74839,7 @@
        1.0,
        null,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -74847,7 +74847,7 @@
        2.0,
        null,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -74855,7 +74855,7 @@
        4.0,
        null,
        4.0,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -74863,7 +74863,7 @@
        4.0,
        null,
        4.0,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -74871,7 +74871,7 @@
        9.0,
        null,
        9.0,
-       null
+       9.0
       ],
       [
        "CUERNAVACA",
@@ -74879,7 +74879,7 @@
        5.0,
        null,
        5.0,
-       null
+       5.0
       ],
       [
        "CUERNAVACA",
@@ -74887,7 +74887,7 @@
        1.0,
        null,
        null,
-       null
+       0.0
       ],
       [
        "CUERNAVACA",
@@ -74895,7 +74895,7 @@
        9.0,
        null,
        9.0,
-       null
+       9.0
       ],
       [
        "CUERNAVACA",
@@ -74903,7 +74903,7 @@
        239.0,
        null,
        300.0,
-       null
+       300.0
       ],
       [
        "CUERNAVACA",
@@ -74911,7 +74911,7 @@
        5.0,
        null,
        100.0,
-       null
+       100.0
       ],
       [
        "CUERNAVACA",
@@ -74919,7 +74919,7 @@
        10.0,
        null,
        50.0,
-       null
+       50.0
       ],
       [
        "CUERNAVACA",
@@ -74927,7 +74927,7 @@
        10.0,
        null,
        50.0,
-       null
+       50.0
       ],
       [
        "CUERNAVACA",
@@ -74935,7 +74935,7 @@
        150.0,
        null,
        150.0,
-       null
+       150.0
       ],
       [
        "CUERNAVACA",
@@ -74943,7 +74943,7 @@
        110.0,
        null,
        150.0,
-       null
+       150.0
       ],
       [
        "CUERNAVACA",
@@ -74951,7 +74951,7 @@
        70.0,
        null,
        100.0,
-       null
+       100.0
       ],
       [
        "CUERNAVACA",
@@ -74959,7 +74959,7 @@
        1.0,
        null,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -74967,7 +74967,7 @@
        10.0,
        null,
        10.0,
-       null
+       10.0
       ],
       [
        "CUERNAVACA",
@@ -74975,7 +74975,7 @@
        7.0,
        null,
        7.0,
-       null
+       7.0
       ],
       [
        "CUERNAVACA",
@@ -74983,7 +74983,7 @@
        2.0,
        null,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -74991,7 +74991,7 @@
        9.0,
        null,
        9.0,
-       null
+       9.0
       ],
       [
        "CUERNAVACA",
@@ -74999,7 +74999,7 @@
        1.0,
        null,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -75007,7 +75007,7 @@
        2.0,
        null,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -75015,7 +75015,7 @@
        4.0,
        null,
        4.0,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -75023,7 +75023,7 @@
        70.0,
        null,
        70.0,
-       null
+       70.0
       ],
       [
        "CUERNAVACA",
@@ -75031,7 +75031,7 @@
        1.0,
        null,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -75039,7 +75039,7 @@
        1.0,
        null,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -75047,7 +75047,7 @@
        5.0,
        null,
        5.0,
-       null
+       5.0
       ],
       [
        "CUERNAVACA",
@@ -75055,7 +75055,7 @@
        1.0,
        null,
        null,
-       null
+       0.0
       ],
       [
        "CUERNAVACA",
@@ -75063,7 +75063,7 @@
        1.0,
        null,
        null,
-       null
+       0.0
       ],
       [
        "CUERNAVACA",
@@ -75071,7 +75071,7 @@
        1.0,
        null,
        null,
-       null
+       0.0
       ],
       [
        "CUERNAVACA",
@@ -75079,7 +75079,7 @@
        1.0,
        null,
        null,
-       null
+       0.0
       ],
       [
        "CUERNAVACA",
@@ -75087,7 +75087,7 @@
        1.0,
        null,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -75095,7 +75095,7 @@
        2.0,
        null,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -75103,7 +75103,7 @@
        2.0,
        null,
        null,
-       null
+       0.0
       ],
       [
        "CUERNAVACA",
@@ -75111,7 +75111,7 @@
        3.0,
        null,
        3.0,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -75119,7 +75119,7 @@
        1.0,
        null,
        1.0,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -75127,7 +75127,7 @@
        17.0,
        null,
        17.0,
-       null
+       17.0
       ],
       [
        "CUERNAVACA",
@@ -75135,7 +75135,7 @@
        2.0,
        null,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -75143,7 +75143,7 @@
        2.0,
        null,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -75151,7 +75151,7 @@
        1.0,
        null,
        null,
-       null
+       0.0
       ],
       [
        "CUERNAVACA",
@@ -75159,7 +75159,7 @@
        4.0,
        null,
        null,
-       null
+       0.0
       ],
       [
        "CUERNAVACA",
@@ -75167,7 +75167,7 @@
        2.0,
        null,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -75175,7 +75175,7 @@
        2.0,
        null,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -75183,7 +75183,7 @@
        5.0,
        null,
        5.0,
-       null
+       5.0
       ],
       [
        "CUERNAVACA",
@@ -75191,7 +75191,7 @@
        1.0,
        null,
        null,
-       null
+       0.0
       ],
       [
        "CUERNAVACA",
@@ -75199,7 +75199,7 @@
        2.0,
        null,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -75207,7 +75207,7 @@
        2.0,
        null,
        2.0,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -75215,7 +75215,7 @@
        7.0,
        null,
        7,
-       null
+       7.0
       ],
       [
        "CUERNAVACA",
@@ -75223,7 +75223,7 @@
        3.0,
        null,
        3,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -75231,7 +75231,7 @@
        4.0,
        null,
        4.0,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -75239,7 +75239,7 @@
        1.0,
        null,
        10.0,
-       null
+       10.0
       ],
       [
        "CUERNAVACA",
@@ -75247,7 +75247,7 @@
        1.0,
        null,
        5.0,
-       null
+       5.0
       ],
       [
        "CUERNAVACA",
@@ -75255,7 +75255,7 @@
        20.0,
        null,
        20.0,
-       null
+       20.0
       ],
       [
        "CUERNAVACA",
@@ -75263,7 +75263,7 @@
        18.0,
        null,
        18.0,
-       null
+       18.0
       ],
       [
        "CUERNAVACA",
@@ -75271,7 +75271,7 @@
        7.0,
        null,
        10.0,
-       null
+       10.0
       ],
       [
        "CUERNAVACA",
@@ -75279,7 +75279,7 @@
        2.0,
        null,
        null,
-       null
+       0.0
       ],
       [
        "CUERNAVACA",
@@ -75287,7 +75287,7 @@
        12.0,
        null,
        20.0,
-       null
+       20.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -301804,9 +301804,9 @@
   {
    "pedido": "62",
    "marca": "REFACOM",
-   "tipo": "documento no está en la página; llegada registrada contra el pedido 61",
+   "tipo": "documento no está en la página (EDOMEX)",
    "nivel": "alta",
-   "detalle": "24-dic 11:25: Carlos Romeo registró 11:07 en Cuernavaca 'REFACOM pedido 61 · 14 facturas (166772 a 166957) · $230,534.37 · falta que el encargado la autorice': es la misma llegada del 61 que ya se registró 21-dic 12:05 y está en la página (C-REFACOM-61). Lo que llegó hoy es casi seguro el 62 CVC (guía GLZ03315139, 15 facturas 170240-170680, $215,437.09), que no está en la página y por eso la app no lo ofrece. Riesgo: doble entrada del 61. Nota PARA CHAT ENVIOS 24-dic 11:25; aviso a Angel. | 23-dic 13:25: CVC con guía 3 Guerras GLZ03315139 (2 tarimas, 23+27 cajas), enviado 22-dic. | 22-dic 13:15: Lupita 12:22: el pedido del cliente 8544 (CVC) salió hoy, sin número de guía todavía (ya se pidió 21-dic 17:56; no se repite). | 21-dic 19:13: EM con guía GLZ03314817 (en camino); CVC sin guía, pedida en el grupo 17:56. | 18-dic 11:20: 170788 EM P-M ($21,370.09, 23 códigos/241 pz; correo 18-dic 10:43). Nota PARA CHAT ENVIOS 18-dic. | 18-dic 09:15: 170680 CVC ($39,632.52, 32 códigos/434 pz; correo 17-dic 19:27). Nota PARA CHAT ENVIOS 18-dic. | 17-dic 19:13: 12 facturas más por Gmail (18:37-19:04), ninguna en la página ni llegada. CVC (11, $124,434.50; cliente 8544): 170570 $33,033.14, 170574 $12,286.69, 170579 $13,235.91, 170586 $11,573.69, 170587 $179.02, 170588 $20,311.12, 170631 $366.21, 170633 $1,271.40, 170640 $5,481.21, 170642 $11,040.24, 170644 $15,655.87; EM G-XG (cliente 11174): 170671 $23,801.39. Nota PARA CHAT ENVIOS 17-dic 19:13. | 17-dic 17:13: llegaron por Gmail 170355 ($25,254.63, 33 códigos/348 pz) y 170356 ($26,048.16, 34 códigos/322 pz), las dos CVC; nota PARA CHAT ENVIOS 17-dic 17:13. | Factura 170240 (CVC, 17-dic 12:32, $67.28; F04030275 1, F14020451 1) por Gmail; no está en la página. Primera factura del 62. Nota PARA CHAT ENVIOS 17-dic 13:15."
+   "detalle": "24-dic 13:15: CVC resuelto: las 15 facturas ya están en la página como pedido 62 (llegó 10:44, commit 5f8e568d), sin doble entrada del 61. Sigue fuera EM: 170671 (G-XG, $23,801.39, 19 códigos/89 pz) y 170788 (P-M, $21,370.09), guía 3 Guerras GLZ03314817 enviada 19-dic, sin llegada registrada a Izcalli. | 24-dic 11:25: Carlos Romeo registró 11:07 en Cuernavaca 'REFACOM pedido 61 · 14 facturas (166772 a 166957) · $230,534.37 · falta que el encargado la autorice': es la misma llegada del 61 que ya se registró 21-dic 12:05 y está en la página (C-REFACOM-61). Lo que llegó hoy es casi seguro el 62 CVC (guía GLZ03315139, 15 facturas 170240-170680, $215,437.09), que no está en la página y por eso la app no lo ofrece. Riesgo: doble entrada del 61. Nota PARA CHAT ENVIOS 24-dic 11:25; aviso a Angel. | 23-dic 13:25: CVC con guía 3 Guerras GLZ03315139 (2 tarimas, 23+27 cajas), enviado 22-dic. | 22-dic 13:15: Lupita 12:22: el pedido del cliente 8544 (CVC) salió hoy, sin número de guía todavía (ya se pidió 21-dic 17:56; no se repite). | 21-dic 19:13: EM con guía GLZ03314817 (en camino); CVC sin guía, pedida en el grupo 17:56. | 18-dic 11:20: 170788 EM P-M ($21,370.09, 23 códigos/241 pz; correo 18-dic 10:43). Nota PARA CHAT ENVIOS 18-dic. | 18-dic 09:15: 170680 CVC ($39,632.52, 32 códigos/434 pz; correo 17-dic 19:27). Nota PARA CHAT ENVIOS 18-dic. | 17-dic 19:13: 12 facturas más por Gmail (18:37-19:04), ninguna en la página ni llegada. CVC (11, $124,434.50; cliente 8544): 170570 $33,033.14, 170574 $12,286.69, 170579 $13,235.91, 170586 $11,573.69, 170587 $179.02, 170588 $20,311.12, 170631 $366.21, 170633 $1,271.40, 170640 $5,481.21, 170642 $11,040.24, 170644 $15,655.87; EM G-XG (cliente 11174): 170671 $23,801.39. Nota PARA CHAT ENVIOS 17-dic 19:13. | 17-dic 17:13: llegaron por Gmail 170355 ($25,254.63, 33 códigos/348 pz) y 170356 ($26,048.16, 34 códigos/322 pz), las dos CVC; nota PARA CHAT ENVIOS 17-dic 17:13. | Factura 170240 (CVC, 17-dic 12:32, $67.28; F04030275 1, F14020451 1) por Gmail; no está en la página. Primera factura del 62. Nota PARA CHAT ENVIOS 17-dic 13:15."
   },
   {
    "pedido": "62",
@@ -301820,7 +301820,7 @@
    "marca": "ALESSIA",
    "tipo": "documento no está en la página",
    "nivel": "alta",
-   "detalle": "24-dic 11:25: 305259 llegó a Izcalli 10:26; Recibo EM la registra y la sube. Nota PARA CHAT ENVIOS 24-dic 11:25. | 23-dic 19:15: Sofía (oficina) contestó 17:23 a Eliezer que está bien la entrega de 305259 mañana 24-dic (#83 resuelto en el grupo). Sigue fuera de la página hasta que llegue. | 23-dic 17:25: 305134 ya en la página (commit a4444cf6). Eliezer 16:10: no pudieron entregar hoy 305259 (PED-272897, EM G-XG) y pregunta si entregan mañana 24-dic o no laboramos (#83 de la sesión WhatsApp, para Angel). | 18-dic 09:15: cinco facturas más por Gmail (07:40-08:11), iguales código por código a su proforma, ninguna en la página ni llegada: 305259 (= 272897, EM G-XG diciembre, $656,841.70, 91 códigos/924 pz) y del ANTICIPADO-2027: 305241 (= 272955, CVC, $2,294,192.25, 319/8206), 305257 (= 272935, CVC, $5,513,052.86, 754/23222), 305258 (= 272773, EM P-M, $699,491.70, 72/2194), 305260 (= 272933, EM G-XG, $1,424,244.20, 87/2826). Ya están facturadas las 12. Nota PARA CHAT ENVIOS 18-dic. | 17-dic 19:13: cuatro facturas más por Gmail, iguales código por código a su proforma, ninguna en la página ni llegada: 305146 (= 272746, CVC, $779,998.05, 421 códigos/2928 pz), 305134 (= 272596, EM P-M, $259,035.79, 72/932); y del ANTICIPADO-2027 (entrega a finales de enero, no cuentan para diciembre): 305056 (= 272918, EM G-XG, $4,731,524.64, 196/7243) y 305059 (= 272762, EM P-M, $1,632,028.92, 128/4548). Faltan por facturar 5 de 12: 272897 (diciembre) y 272933, 272773, 272935, 272955 (anticipado). Nota PARA CHAT ENVIOS 17-dic 19:13. | Facturas CFDI 17-dic por Gmail, ninguna en la página ni llegada: 304936 (= 272591, EM P-M, $1,034,285.44, 184 códigos/3064 pz), 304937 (= 272872, EM G-XG, $3,020,174.13, 309/4879), 304948 (= 272695, CVC, $2,742,163.35, 1181/12985). Cuadran código por código con sus proformas. Faltan por facturar 9 proformas (272746, 272596, 272897, 272918, 272933, 272762, 272773, 272935, 272955). Nota PARA CHAT ENVIOS 17-dic 17:13."
+   "detalle": "24-dic 13:15: llegó también 305146 (= 272746, CVC, 132 cajas) a Cuernavaca, registrada 12:29 por Yuri, por autorizar; 305259 autorizada en Izcalli 12:33. Ninguna en la página. Nota PARA CHAT ENVIOS 24-dic 13:15. | 24-dic 11:25: 305259 llegó a Izcalli 10:26; Recibo EM la registra y la sube. Nota PARA CHAT ENVIOS 24-dic 11:25. | 23-dic 19:15: Sofía (oficina) contestó 17:23 a Eliezer que está bien la entrega de 305259 mañana 24-dic (#83 resuelto en el grupo). Sigue fuera de la página hasta que llegue. | 23-dic 17:25: 305134 ya en la página (commit a4444cf6). Eliezer 16:10: no pudieron entregar hoy 305259 (PED-272897, EM G-XG) y pregunta si entregan mañana 24-dic o no laboramos (#83 de la sesión WhatsApp, para Angel). | 18-dic 09:15: cinco facturas más por Gmail (07:40-08:11), iguales código por código a su proforma, ninguna en la página ni llegada: 305259 (= 272897, EM G-XG diciembre, $656,841.70, 91 códigos/924 pz) y del ANTICIPADO-2027: 305241 (= 272955, CVC, $2,294,192.25, 319/8206), 305257 (= 272935, CVC, $5,513,052.86, 754/23222), 305258 (= 272773, EM P-M, $699,491.70, 72/2194), 305260 (= 272933, EM G-XG, $1,424,244.20, 87/2826). Ya están facturadas las 12. Nota PARA CHAT ENVIOS 18-dic. | 17-dic 19:13: cuatro facturas más por Gmail, iguales código por código a su proforma, ninguna en la página ni llegada: 305146 (= 272746, CVC, $779,998.05, 421 códigos/2928 pz), 305134 (= 272596, EM P-M, $259,035.79, 72/932); y del ANTICIPADO-2027 (entrega a finales de enero, no cuentan para diciembre): 305056 (= 272918, EM G-XG, $4,731,524.64, 196/7243) y 305059 (= 272762, EM P-M, $1,632,028.92, 128/4548). Faltan por facturar 5 de 12: 272897 (diciembre) y 272933, 272773, 272935, 272955 (anticipado). Nota PARA CHAT ENVIOS 17-dic 19:13. | Facturas CFDI 17-dic por Gmail, ninguna en la página ni llegada: 304936 (= 272591, EM P-M, $1,034,285.44, 184 códigos/3064 pz), 304937 (= 272872, EM G-XG, $3,020,174.13, 309/4879), 304948 (= 272695, CVC, $2,742,163.35, 1181/12985). Cuadran código por código con sus proformas. Faltan por facturar 9 proformas (272746, 272596, 272897, 272918, 272933, 272762, 272773, 272935, 272955). Nota PARA CHAT ENVIOS 17-dic 17:13."
   },
   {
    "pedido": "—",
@@ -301901,22 +301901,23 @@
   }
  ],
  "ultima_corrida": {
-  "fecha": "2026-12-24T11:25",
-  "resultado": "completa (sin documentos nuevos de proveedor; 2 llegadas: ALESSIA 305259 a Izcalli y REFACOM CVC a Cuernavaca registrada como pedido 61; nada confirmado; ningún mensaje a proveedores)",
+  "fecha": "2026-12-24T13:15",
+  "resultado": "completa (sin documentos nuevos de proveedor; llegó ALESSIA 305146/272746 a Cuernavaca; REFACOM 62 CVC ya en la página; nada confirmado; ningún mensaje a proveedores)",
   "revisado": [
-   "WhatsApp MCP desde 24-dic 09:20: grupos PEDIDOS de ALESSIA, REFACOM, SAYTO, MRM, KINGMOTO, Marfery, WINMEX y TMMP sin mensajes nuevos. ENTRADA Y COTEJO EM 10:26: 'Llegó alessia' (305259). ENTRADA CUERNA 10:16 Yuri registró 'Moto Azcapotzalco · Otro' (la sesión WhatsApp la toma como G-163941/942 del 61); 11:07 Carlos Romeo registró REFACOM 'pedido 61' (14 facturas 166772-166957).",
-   "Gmail (conector) desde 24-dic 09:20: ningún correo de proveedor (solo notificaciones de GitHub, alarmas y promociones).",
-   "Página (production 052e1fa0): sin commits nuevos desde la corrida anterior; siguen fuera ALESSIA 305259, REFACOM 62 (17 facturas), MAZ G-163948/949/950, WINMEX facturas 39931/40041/40191/40192 y remisiones 65875/65876/66528/66529, ITALIKA 2601466, TMMP 3731350/51.",
+   "WhatsApp MCP desde 24-dic 11:19: grupos PEDIDOS de REFACOM, SAYTO, MRM, KINGMOTO (y Facturación KingMoto), Marfery, WINMEX y TMMP sin mensajes nuevos. ALESSIA: Eliezer 11:23-11:24 listas de empaque (272746 caja 45; 272596 caja 4 alm. 600). ENTRADA CUERNA 12:29: Yuri registró ALESSIA proforma 272746 (CVC, 132/132 cajas, por autorizar). ENTRADA Y COTEJO EM 12:36: ALESSIA 272897/305259 registrada y autorizada (Pablo 12:33).",
+   "Gmail (conector) desde 24-dic: solo REFACOM nota de cargo 118020 (ya registrada en la corrida anterior); lo demás bancos, alarmas y promociones.",
+   "Página (production 7c8ddb81): REFACOM 62 CVC (15 facturas) dada de alta y repartida (commit 5f8e568d 12:33). Siguen fuera: ALESSIA 305146 y 305259, REFACOM 170671/170788 (EM), MAZ G-163948/949/950, WINMEX facturas 39931/40041/40191/40192 y remisiones 65875/65876/66528/66529, ITALIKA 2601466, TMMP 3731350/51.",
    "Portal ALESSIA: no se revisó (sin documentos esperados por ese medio)."
   ],
   "hecho": [
-   "Bitácora PC: notas PARA CHAT ENVIOS de REFACOM 62 CVC registrada como 61 y de ALESSIA 305259 llegada a Izcalli.",
-   "Alerta REFACOM 62 subida a 'llegada registrada contra el pedido 61' (alta); aviso a Angel."
+   "REFACOM 62 CVC: en_pagina y llegó por código (367 códigos/4,047 pz = facturado, sin diferencias).",
+   "ALESSIA 305146/272746 marcada llegó (Cuernavaca, por autorizar); 305259 autorizada en Izcalli.",
+   "Bitácora PC: nota PARA CHAT ENVIOS de ALESSIA 305146 (CVC)."
   ],
   "no_hecho": [
    "TMMP 62 sin confirmar: para Angel (#47).",
    "KINGMOTO 62 sin cotizar (cierran 24 al 27-dic); #75 para Angel.",
-   "MAZ 62 EM: falta PDF/XML de G-163948/949/950 (pedido a Marco 23-dic 13:18, sin respuesta; no se repite). C0543820 (CVC) sin factura ni llegada confirmada.",
+   "MAZ 62 EM: falta PDF/XML de G-163948/949/950 (pedido a Marco 23-dic 13:18, sin respuesta; no se repite).",
    "SAYTO envío 335 líquido de frenos distinto y TLCN05 (309678) solo llegó 1: para Angel.",
    "REFACOM 62 EM (guía GLZ03314817, enviada 19-dic) sin llegada registrada a Izcalli."
   ]
