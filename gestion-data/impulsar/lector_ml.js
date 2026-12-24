@@ -17,14 +17,14 @@
       const titulo = L[ii - 1] || '';
       let k = ii + 1, full = null;
       const fi = L.findIndex((s, j) => j > ii && s === 'Full:'); if (fi > 0) { full = L[fi + 1]; k = fi + 2; }
-      const pi = L.findIndex((s, j) => j >= k && /^\$\s?[\d,.]+$/.test(s)); if (pi < 0) return;
+      const pi = L.findIndex((s, j) => j >= k && /^\$\s?[\d,.]+( a \$\s?[\d,.]+)?$/.test(s)); if (pi < 0) return;   // 24-dic: precio por variante sale como rango "$ 331 a $ 442.30": se toma el menor
       let precio = num(L[pi]), lista = null, promo = false, j = pi + 1;
       if (/^en promoci/i.test(L[j] || '')) { lista = precio; precio = num(L[j]); promo = true; j++; }
       while (j < L.length && !/^(Clásica|Premium|Gratuita)/.test(L[j])) j++;
       const tipo = L[j] || ''; j++;
       const pagas = []; let envio_txt = '';
       while (j < L.length && pagas.length < 2) {
-        if (/^Pagas \$/.test(L[j])) pagas.push(num(L[j]));
+        if (/^Pagas (hasta )?\$/.test(L[j])) pagas.push(num(L[j].replace(/^Pagas (hasta )?/, '')));
         else if (/env[ií]o/i.test(L[j])) envio_txt = L[j];
         j++;
       }
@@ -73,6 +73,8 @@
           for (let t = 0; t < 14 && !/Comparado con el periodo/.test(row.innerText); t++) await espera(300);
         }
       r = filas(d);
+      // 24-dic: publicaciones agrupadas por variante muestran otro número (#3797...): si se buscó una sola y hay una sola fila, es esa
+      const ks = Object.keys(r); if (ids.length === 1 && ks.length === 1 && ks[0] !== ids[0]) { r = { [ids[0]]: r[ks[0]] }; }
     } catch (e) {}
     f.remove();
     return r;
@@ -105,7 +107,9 @@
     for (let a = 0; a < ids.length; a += T) {
       const g = ids.slice(a, a + T); let r = await lote(g);
       const falt = g.filter(x => !r[x]);
-      if (falt.length > 3 && falt.length < g.length) Object.assign(r, await lote(falt));   // 1-3 faltantes suelen ser de otra cuenta: no se reintenta
+      if (falt.length > 3 && falt.length < g.length) Object.assign(r, await lote(falt));
+      // 24-dic: las que siguen faltando se buscan una por una (18 activas agrupadas por variante no se leían: muestran otro número y precio en rango)
+      for (const x of g.filter(x => !r[x]).slice(0, 8)) Object.assign(r, await lote([x]));
       Object.assign(P, r); window.__LEC.hechos = Math.min(a + T, ids.length);
       window.__LEC.faltan = ids.slice(0, a + T).filter(x => !P[x]);
       if ((a / T) % 10 === 9) await guardar(P, fecha, opts);   // guarda el avance cada 10 lotes: si se corta, no se pierde
