@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T13:15",
+ "actualizado": "2026-12-24T15:15",
  "reglas": "Ver SEGUIMIENTO.md",
  "pedidos": {
   "62": {
@@ -112082,7 +112082,7 @@
      ]
     },
     "MRM": {
-     "estado": "23-dic 17:25: CVC FACT258704 (OV 455392, 143 códigos/618 pz, Paquetexpress MTY01WW8829819) llegó a Cuernavaca 16:34, registrada por Carlos Romeo, falta que la autorice el encargado; con esto llegó completo el 61 de MRM. Llegó por código pendiente hasta que la página la marque llegada | proforma confirmada; EDOMEX llegó completo (PEQ-MED 455397 15-dic FACT258662; GRANDE-XG 455395 16-dic, en la página E-MRM-455395). CVC 455392 por llegar.",
+     "estado": "24-dic 15:15: FACT258704 (CVC, OV 455392) ya en la página (C-MRM-258704, alta 13:22 y repartida 13:50, commit f0c8e50; 141 códigos/615 pz); facturado y llegó por código llenos desde la página, iguales a la OV. Llegó completo el 61 de MRM. | 23-dic 17:25: CVC FACT258704 (OV 455392, 143 códigos/618 pz, Paquetexpress MTY01WW8829819) llegó a Cuernavaca 16:34, registrada por Carlos Romeo, falta que la autorice el encargado; con esto llegó completo el 61 de MRM. Llegó por código pendiente hasta que la página la marque llegada | proforma confirmada; EDOMEX llegó completo (PEQ-MED 455397 15-dic FACT258662; GRANDE-XG 455395 16-dic, en la página E-MRM-455395). CVC 455392 por llegar.",
      "docs": [
       {
        "tipo": "OV",
@@ -112091,7 +112091,7 @@
        "fecha": "2026-12-10",
        "subtotal": 62835.48,
        "total": 72889.14,
-       "estado": "llegó 23-dic 16:34 a Cuernavaca (llegadas: \"MRM factura FACT258704 · OV 455392 · pedido 61 · 143 códigos, 618 pz · Paquetexpress MTY01WW8829819\", falta autorizar; foto de Carlos Romeo en ENTRADA CUERNA) | confirmada · 15-dic 04:21 dada de alta en llegadas como documento por llegar (commit 59233ca0, FACT258704/258747/258662); llegó por código pendiente hasta que llegue",
+       "estado": "llegó y en la página (C-MRM-258704, 24-dic 13:22) | llegó 23-dic 16:34 a Cuernavaca (llegadas: \"MRM factura FACT258704 · OV 455392 · pedido 61 · 143 códigos, 618 pz · Paquetexpress MTY01WW8829819\", falta autorizar; foto de Carlos Romeo en ENTRADA CUERNA) | confirmada · 15-dic 04:21 dada de alta en llegadas como documento por llegar (commit 59233ca0, FACT258704/258747/258662); llegó por código pendiente hasta que llegue",
        "confirmada": "10-dic 10:06 Angel en el grupo (\"Sí autorizo las OV 455392, 455395 y 455397. Las pagamos de contado\"); 11:19 pagó $170,587.02 (según bitácora de la sesión WhatsApp)",
        "fuente": "WhatsApp PEDIDOS Fxmoto MRM RODA (Moto Repuestos 10-dic 09:53); original C:\\FXMOTO\\muestras\\facturas\\MRM\\OV_MRM_455392_CUERNAVACA_p61.pdf",
        "en_pagina": true,
@@ -112823,1184 +112823,1184 @@
        "07-1065-010",
        1.0,
        1.0,
-       null,
-       null
+       1.0,
+       1.0
       ],
       [
        "CUERNAVACA",
        "07-2005-001",
        2.0,
        2.0,
-       null,
-       null
+       2.0,
+       2.0
       ],
       [
        "CUERNAVACA",
        "07-2051-001",
        1.0,
        1.0,
-       null,
-       null
+       1.0,
+       1.0
       ],
       [
        "CUERNAVACA",
        "07-2751-001",
        2.0,
        2.0,
-       null,
-       null
+       2.0,
+       2.0
       ],
       [
        "CUERNAVACA",
        "07-4000-001",
        2.0,
        2.0,
-       null,
-       null
+       2.0,
+       2.0
       ],
       [
        "CUERNAVACA",
        "07-5003-001",
        2.0,
        2.0,
-       null,
-       null
+       2.0,
+       2.0
       ],
       [
        "CUERNAVACA",
        "07-5034-001",
        1.0,
        1.0,
-       null,
-       null
+       1.0,
+       1.0
       ],
       [
        "CUERNAVACA",
        "07-7003-001",
        2.0,
        2.0,
-       null,
-       null
+       2.0,
+       2.0
       ],
       [
        "CUERNAVACA",
        "07-7009-001",
        2.0,
        2.0,
-       null,
-       null
+       2.0,
+       2.0
       ],
       [
        "CUERNAVACA",
        "10-7003-001",
        1.0,
        1.0,
-       null,
-       null
+       1.0,
+       1.0
       ],
       [
        "CUERNAVACA",
        "10-7301-001",
        3.0,
        0.0,
-       null,
-       null
+       0.0,
+       0.0
       ],
       [
        "CUERNAVACA",
        "15-7000-001",
        1.0,
        1.0,
-       null,
-       null
+       1.0,
+       1.0
       ],
       [
        "CUERNAVACA",
        "16-2056-001",
        11.0,
        11.0,
-       null,
-       null
+       11.0,
+       11.0
       ],
       [
        "CUERNAVACA",
        "16-3001-001",
        1.0,
        1.0,
-       null,
-       null
+       1.0,
+       1.0
       ],
       [
        "CUERNAVACA",
        "16-5283-001",
        1.0,
        1.0,
-       null,
-       null
+       1.0,
+       1.0
       ],
       [
        "CUERNAVACA",
        "16-5307-001",
        1.0,
        1.0,
-       null,
-       null
+       1.0,
+       1.0
       ],
       [
        "CUERNAVACA",
        "19-2027-001",
        11.0,
        11.0,
-       null,
-       null
+       11.0,
+       11.0
       ],
       [
        "CUERNAVACA",
        "20-2010-001",
        5.0,
        5.0,
-       null,
-       null
+       5.0,
+       5.0
       ],
       [
        "CUERNAVACA",
        "20-2142-001",
        3.0,
        3.0,
-       null,
-       null
+       3.0,
+       3.0
       ],
       [
        "CUERNAVACA",
        "20-2264-001",
        2.0,
        2.0,
-       null,
-       null
+       2.0,
+       2.0
       ],
       [
        "CUERNAVACA",
        "20-2510-001",
        4.0,
        4.0,
-       null,
-       null
+       4.0,
+       4.0
       ],
       [
        "CUERNAVACA",
        "20-3122-001",
        1.0,
        1.0,
-       null,
-       null
+       1.0,
+       1.0
       ],
       [
        "CUERNAVACA",
        "20-4300-001",
        2.0,
        2.0,
-       null,
-       null
+       2.0,
+       2.0
       ],
       [
        "CUERNAVACA",
        "20-5682-001",
        2.0,
        2.0,
-       null,
-       null
+       2.0,
+       2.0
       ],
       [
        "CUERNAVACA",
        "20-5834-001",
        2.0,
        2.0,
-       null,
-       null
+       2.0,
+       2.0
       ],
       [
        "CUERNAVACA",
        "20-5884-001",
        4.0,
        4.0,
-       null,
-       null
+       4.0,
+       4.0
       ],
       [
        "CUERNAVACA",
        "20-5889-001",
        5.0,
        5.0,
-       null,
-       null
+       5.0,
+       5.0
       ],
       [
        "CUERNAVACA",
        "20-5911-001",
        13.0,
        13.0,
-       null,
-       null
+       13.0,
+       13.0
       ],
       [
        "CUERNAVACA",
        "20-5923-001",
        2.0,
        2.0,
-       null,
-       null
+       2.0,
+       2.0
       ],
       [
        "CUERNAVACA",
        "20-7205-001",
        6.0,
        6.0,
-       null,
-       null
+       6.0,
+       6.0
       ],
       [
        "CUERNAVACA",
        "20-7206-001",
        3.0,
        3.0,
-       null,
-       null
+       3.0,
+       3.0
       ],
       [
        "CUERNAVACA",
        "20-7207-001",
        2.0,
        2.0,
-       null,
-       null
+       2.0,
+       2.0
       ],
       [
        "CUERNAVACA",
        "20-7214-001",
        20.0,
        20.0,
-       null,
-       null
+       20.0,
+       20.0
       ],
       [
        "CUERNAVACA",
        "20-7315-001",
        3.0,
        3.0,
-       null,
-       null
+       3.0,
+       3.0
       ],
       [
        "CUERNAVACA",
        "21-1024-001",
        4.0,
        4.0,
-       null,
-       null
+       4.0,
+       4.0
       ],
       [
        "CUERNAVACA",
        "21-1055-001",
        5.0,
        5.0,
-       null,
-       null
+       5.0,
+       5.0
       ],
       [
        "CUERNAVACA",
        "21-2163-001",
        7.0,
        7.0,
-       null,
-       null
+       7.0,
+       7.0
       ],
       [
        "CUERNAVACA",
        "21-2164-001",
        8.0,
        8.0,
-       null,
-       null
+       8.0,
+       8.0
       ],
       [
        "CUERNAVACA",
        "21-2260-001",
        6.0,
        6.0,
-       null,
-       null
+       6.0,
+       6.0
       ],
       [
        "CUERNAVACA",
        "21-2801-001",
        2.0,
        2.0,
-       null,
-       null
+       2.0,
+       2.0
       ],
       [
        "CUERNAVACA",
        "21-4021-001",
        15.0,
        15.0,
-       null,
-       null
+       15.0,
+       15.0
       ],
       [
        "CUERNAVACA",
        "21-7200-001",
        3.0,
        3.0,
-       null,
-       null
+       3.0,
+       3.0
       ],
       [
        "CUERNAVACA",
        "21-7300-001",
        3.0,
        3.0,
-       null,
-       null
+       3.0,
+       3.0
       ],
       [
        "CUERNAVACA",
        "21-7400-001",
        15.0,
        15.0,
-       null,
-       null
+       15.0,
+       15.0
       ],
       [
        "CUERNAVACA",
        "23-5031-010",
        2.0,
        2.0,
-       null,
-       null
+       2.0,
+       2.0
       ],
       [
        "CUERNAVACA",
        "23-5089-010",
        2.0,
        2.0,
-       null,
-       null
+       2.0,
+       2.0
       ],
       [
        "CUERNAVACA",
        "23-7000-010",
        1.0,
        1.0,
-       null,
-       null
+       1.0,
+       1.0
       ],
       [
        "CUERNAVACA",
        "24-3007-001",
        1.0,
        1.0,
-       null,
-       null
+       1.0,
+       1.0
       ],
       [
        "CUERNAVACA",
        "24-3108-001",
        2.0,
        2.0,
-       null,
-       null
+       2.0,
+       2.0
       ],
       [
        "CUERNAVACA",
        "24-7100-001",
        3.0,
        3.0,
-       null,
-       null
+       3.0,
+       3.0
       ],
       [
        "CUERNAVACA",
        "25-3017-001",
        1.0,
        1.0,
-       null,
-       null
+       1.0,
+       1.0
       ],
       [
        "CUERNAVACA",
        "25-5427-001",
        1.0,
        1.0,
-       null,
-       null
+       1.0,
+       1.0
       ],
       [
        "CUERNAVACA",
        "26-6091-001",
        2.0,
        2.0,
-       null,
-       null
+       2.0,
+       2.0
       ],
       [
        "CUERNAVACA",
        "27-5000-010",
        1.0,
        1.0,
-       null,
-       null
+       1.0,
+       1.0
       ],
       [
        "CUERNAVACA",
        "27-5863-001",
        2.0,
        0.0,
-       null,
-       null
+       0.0,
+       0.0
       ],
       [
        "CUERNAVACA",
        "27-7000-001",
        1.0,
        1.0,
-       null,
-       null
+       1.0,
+       1.0
       ],
       [
        "CUERNAVACA",
        "27-8057-001",
        1.0,
        1.0,
-       null,
-       null
+       1.0,
+       1.0
       ],
       [
        "CUERNAVACA",
        "28-2105-001",
        7.0,
        0.0,
-       null,
-       null
+       0.0,
+       0.0
       ],
       [
        "CUERNAVACA",
        "29-1213-001",
        2.0,
        2.0,
-       null,
-       null
+       2.0,
+       2.0
       ],
       [
        "CUERNAVACA",
        "29-2101-001",
        2.0,
        2.0,
-       null,
-       null
+       2.0,
+       2.0
       ],
       [
        "CUERNAVACA",
        "29-5109-001",
        1.0,
        1.0,
-       null,
-       null
+       1.0,
+       1.0
       ],
       [
        "CUERNAVACA",
        "29-5120-001",
        3.0,
        3.0,
-       null,
-       null
+       3.0,
+       3.0
       ],
       [
        "CUERNAVACA",
        "29-5361-001",
        2.0,
        2.0,
-       null,
-       null
+       2.0,
+       2.0
       ],
       [
        "CUERNAVACA",
        "29-5396-001",
        2.0,
        2.0,
-       null,
-       null
+       2.0,
+       2.0
       ],
       [
        "CUERNAVACA",
        "29-5400-001",
        10.0,
        0.0,
-       null,
-       null
+       0.0,
+       0.0
       ],
       [
        "CUERNAVACA",
        "29-5468-001",
        7.0,
        7.0,
-       null,
-       null
+       7.0,
+       7.0
       ],
       [
        "CUERNAVACA",
        "29-5719-001",
        2.0,
        2.0,
-       null,
-       null
+       2.0,
+       2.0
       ],
       [
        "CUERNAVACA",
        "29-7001-001",
        1.0,
        1.0,
-       null,
-       null
+       1.0,
+       1.0
       ],
       [
        "CUERNAVACA",
        "29-7101-001",
        2.0,
        2.0,
-       null,
-       null
+       2.0,
+       2.0
       ],
       [
        "CUERNAVACA",
        "31-2029-001",
        2.0,
        2.0,
-       null,
-       null
+       2.0,
+       2.0
       ],
       [
        "CUERNAVACA",
        "31-5400-001",
        1.0,
        0.0,
-       null,
-       null
+       0.0,
+       0.0
       ],
       [
        "CUERNAVACA",
        "32-3013-001",
        1.0,
        1.0,
-       null,
-       null
+       1.0,
+       1.0
       ],
       [
        "CUERNAVACA",
        "32-5008-001",
        1.0,
        1.0,
-       null,
-       null
+       1.0,
+       1.0
       ],
       [
        "CUERNAVACA",
        "32-5011-001",
        2.0,
        2.0,
-       null,
-       null
+       2.0,
+       2.0
       ],
       [
        "CUERNAVACA",
        "32-5016-001",
        2.0,
        2.0,
-       null,
-       null
+       2.0,
+       2.0
       ],
       [
        "CUERNAVACA",
        "32-5073-001",
        2.0,
        2.0,
-       null,
-       null
+       2.0,
+       2.0
       ],
       [
        "CUERNAVACA",
        "32-5202-001",
        4.0,
        4.0,
-       null,
-       null
+       4.0,
+       4.0
       ],
       [
        "CUERNAVACA",
        "34-7023-001",
        5.0,
        5.0,
-       null,
-       null
+       5.0,
+       5.0
       ],
       [
        "CUERNAVACA",
        "35-2126-001",
        3.0,
        3.0,
-       null,
-       null
+       3.0,
+       3.0
       ],
       [
        "CUERNAVACA",
        "35-2129-001",
        2.0,
        2.0,
-       null,
-       null
+       2.0,
+       2.0
       ],
       [
        "CUERNAVACA",
        "35-2132-001",
        2.0,
        2.0,
-       null,
-       null
+       2.0,
+       2.0
       ],
       [
        "CUERNAVACA",
        "35-5212-001",
        2.0,
        2.0,
-       null,
-       null
+       2.0,
+       2.0
       ],
       [
        "CUERNAVACA",
        "35-5215-001",
        3.0,
        3.0,
-       null,
-       null
+       3.0,
+       3.0
       ],
       [
        "CUERNAVACA",
        "35-5318-001",
        1.0,
        1.0,
-       null,
-       null
+       1.0,
+       1.0
       ],
       [
        "CUERNAVACA",
        "35-5405-001",
        8.0,
        8.0,
-       null,
-       null
+       8.0,
+       8.0
       ],
       [
        "CUERNAVACA",
        "35-5412-001",
        8.0,
        8.0,
-       null,
-       null
+       8.0,
+       8.0
       ],
       [
        "CUERNAVACA",
        "36-1022-001",
        3.0,
        3.0,
-       null,
-       null
+       3.0,
+       3.0
       ],
       [
        "CUERNAVACA",
        "36-1118-001",
        23.0,
        23.0,
-       null,
-       null
+       23.0,
+       23.0
       ],
       [
        "CUERNAVACA",
        "36-5226-001",
        4.0,
        4.0,
-       null,
-       null
+       4.0,
+       4.0
       ],
       [
        "CUERNAVACA",
        "37-4204-001",
        2.0,
        2.0,
-       null,
-       null
+       2.0,
+       2.0
       ],
       [
        "CUERNAVACA",
        "38-1038-001",
        3.0,
        3.0,
-       null,
-       null
+       3.0,
+       3.0
       ],
       [
        "CUERNAVACA",
        "38-2034-001",
        1.0,
        1.0,
-       null,
-       null
+       1.0,
+       1.0
       ],
       [
        "CUERNAVACA",
        "38-4203-001",
        11.0,
        11.0,
-       null,
-       null
+       11.0,
+       11.0
       ],
       [
        "CUERNAVACA",
        "38-5332-001",
        3.0,
        3.0,
-       null,
-       null
+       3.0,
+       3.0
       ],
       [
        "CUERNAVACA",
        "38-7000-001",
        2.0,
        2.0,
-       null,
-       null
+       2.0,
+       2.0
       ],
       [
        "CUERNAVACA",
        "38-7007-001",
        2.0,
        2.0,
-       null,
-       null
+       2.0,
+       2.0
       ],
       [
        "CUERNAVACA",
        "41-1024-001",
        4.0,
        4.0,
-       null,
-       null
+       4.0,
+       4.0
       ],
       [
        "CUERNAVACA",
        "41-7101-001",
        3.0,
        3.0,
-       null,
-       null
+       3.0,
+       3.0
       ],
       [
        "CUERNAVACA",
        "42-2049-001",
        7.0,
        7.0,
-       null,
-       null
+       7.0,
+       7.0
       ],
       [
        "CUERNAVACA",
        "42-2060-001",
        3.0,
        0.0,
-       null,
-       null
+       0.0,
+       0.0
       ],
       [
        "CUERNAVACA",
        "42-2205-001",
        1.0,
        1.0,
-       null,
-       null
+       1.0,
+       1.0
       ],
       [
        "CUERNAVACA",
        "42-3014-001",
        1.0,
        1.0,
-       null,
-       null
+       1.0,
+       1.0
       ],
       [
        "CUERNAVACA",
        "42-3017-001",
        2.0,
        2.0,
-       null,
-       null
+       2.0,
+       2.0
       ],
       [
        "CUERNAVACA",
        "42-3109-001",
        3.0,
        3.0,
-       null,
-       null
+       3.0,
+       3.0
       ],
       [
        "CUERNAVACA",
        "42-4128-001",
        7.0,
        7.0,
-       null,
-       null
+       7.0,
+       7.0
       ],
       [
        "CUERNAVACA",
        "42-5400-001",
        4.0,
        0.0,
-       null,
-       null
+       0.0,
+       0.0
       ],
       [
        "CUERNAVACA",
        "42-5544-001",
        2.0,
        2.0,
-       null,
-       null
+       2.0,
+       2.0
       ],
       [
        "CUERNAVACA",
        "42-5547-001",
        3.0,
        3.0,
-       null,
-       null
+       3.0,
+       3.0
       ],
       [
        "CUERNAVACA",
        "42-5598-001",
        6.0,
        6.0,
-       null,
-       null
+       6.0,
+       6.0
       ],
       [
        "CUERNAVACA",
        "42-5686-001",
        3.0,
        3.0,
-       null,
-       null
+       3.0,
+       3.0
       ],
       [
        "CUERNAVACA",
        "42-5707-001",
        1.0,
        1.0,
-       null,
-       null
+       1.0,
+       1.0
       ],
       [
        "CUERNAVACA",
        "42-7001-001",
        3.0,
        3.0,
-       null,
-       null
+       3.0,
+       3.0
       ],
       [
        "CUERNAVACA",
        "42-8000-001",
        4.0,
        4.0,
-       null,
-       null
+       4.0,
+       4.0
       ],
       [
        "CUERNAVACA",
        "43-2063-001",
        1.0,
        1.0,
-       null,
-       null
+       1.0,
+       1.0
       ],
       [
        "CUERNAVACA",
        "43-5070-010",
        2.0,
        2.0,
-       null,
-       null
+       2.0,
+       2.0
       ],
       [
        "CUERNAVACA",
        "43-5661-001",
        2.0,
        2.0,
-       null,
-       null
+       2.0,
+       2.0
       ],
       [
        "CUERNAVACA",
        "43-7103-001",
        2.0,
        2.0,
-       null,
-       null
+       2.0,
+       2.0
       ],
       [
        "CUERNAVACA",
        "43-7803-001",
        2.0,
        2.0,
-       null,
-       null
+       2.0,
+       2.0
       ],
       [
        "CUERNAVACA",
        "44-1010-001",
        23.0,
        23.0,
-       null,
-       null
+       23.0,
+       23.0
       ],
       [
        "CUERNAVACA",
        "45-5400-001",
        1.0,
        1.0,
-       null,
-       null
+       1.0,
+       1.0
       ],
       [
        "CUERNAVACA",
        "46-2040-001",
        1.0,
        1.0,
-       null,
-       null
+       1.0,
+       1.0
       ],
       [
        "CUERNAVACA",
        "46-5240-001",
        7.0,
        7.0,
-       null,
-       null
+       7.0,
+       7.0
       ],
       [
        "CUERNAVACA",
        "47-2075-001",
        3.0,
        3.0,
-       null,
-       null
+       3.0,
+       3.0
       ],
       [
        "CUERNAVACA",
        "47-5027-001",
        1.0,
        1.0,
-       null,
-       null
+       1.0,
+       1.0
       ],
       [
        "CUERNAVACA",
        "48-4210-001",
        2.0,
        2.0,
-       null,
-       null
+       2.0,
+       2.0
       ],
       [
        "CUERNAVACA",
        "48-5527-001",
        2.0,
        2.0,
-       null,
-       null
+       2.0,
+       2.0
       ],
       [
        "CUERNAVACA",
        "48-5734-001",
        2.0,
        2.0,
-       null,
-       null
+       2.0,
+       2.0
       ],
       [
        "CUERNAVACA",
        "48-5741-001",
        2.0,
        2.0,
-       null,
-       null
+       2.0,
+       2.0
       ],
       [
        "CUERNAVACA",
        "48-7151-001",
        1.0,
        1.0,
-       null,
-       null
+       1.0,
+       1.0
       ],
       [
        "CUERNAVACA",
        "50-2128-001",
        1.0,
        1.0,
-       null,
-       null
+       1.0,
+       1.0
       ],
       [
        "CUERNAVACA",
        "50-2132-001",
        1.0,
        1.0,
-       null,
-       null
+       1.0,
+       1.0
       ],
       [
        "CUERNAVACA",
        "50-2143-001",
        1.0,
        1.0,
-       null,
-       null
+       1.0,
+       1.0
       ],
       [
        "CUERNAVACA",
        "50-3133-001",
        2.0,
        2.0,
-       null,
-       null
+       2.0,
+       2.0
       ],
       [
        "CUERNAVACA",
        "50-5285-001",
        4.0,
        4.0,
-       null,
-       null
+       4.0,
+       4.0
       ],
       [
        "CUERNAVACA",
        "50-5296-001",
        2.0,
        2.0,
-       null,
-       null
+       2.0,
+       2.0
       ],
       [
        "CUERNAVACA",
        "50-7100-001",
        4.0,
        4.0,
-       null,
-       null
+       4.0,
+       4.0
       ],
       [
        "CUERNAVACA",
        "52-4010-001",
        5.0,
        5.0,
-       null,
-       null
+       5.0,
+       5.0
       ],
       [
        "CUERNAVACA",
        "52-5071-001",
        2.0,
        2.0,
-       null,
-       null
+       2.0,
+       2.0
       ],
       [
        "CUERNAVACA",
        "53-5060-001",
        2.0,
        2.0,
-       null,
-       null
+       2.0,
+       2.0
       ],
       [
        "CUERNAVACA",
        "53-5071-001",
        1.0,
        1.0,
-       null,
-       null
+       1.0,
+       1.0
       ],
       [
        "CUERNAVACA",
        "53-7102-001",
        1.0,
        1.0,
-       null,
-       null
+       1.0,
+       1.0
       ],
       [
        "CUERNAVACA",
        "56-2066-010",
        1.0,
        1.0,
-       null,
-       null
+       1.0,
+       1.0
       ],
       [
        "CUERNAVACA",
        "58-5041-010",
        1.0,
        1.0,
-       null,
-       null
+       1.0,
+       1.0
       ],
       [
        "CUERNAVACA",
        "71-4021-012",
        1.0,
        1.0,
-       null,
-       null
+       1.0,
+       1.0
       ],
       [
        "CUERNAVACA",
        "99-5173-001",
        7.0,
        7.0,
-       null,
-       null
+       7.0,
+       7.0
       ],
       [
        "CUERNAVACA",
        "99-5174-001",
        28.0,
        28.0,
-       null,
-       null
+       28.0,
+       28.0
       ],
       [
        "CUERNAVACA",
        "99-5178-001",
        103.0,
        103.0,
-       null,
-       null
+       103.0,
+       103.0
       ],
       [
        "CUERNAVACA",
        "99-5179-001",
        11.0,
        11.0,
-       null,
-       null
+       11.0,
+       11.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -301956,25 +301956,22 @@
   }
  ],
  "ultima_corrida": {
-  "fecha": "2026-12-24T13:15",
-  "resultado": "completa (sin documentos nuevos de proveedor por WhatsApp/correo; REFACOM 62 CVC, ALESSIA 305146/305259 y MAZ G-163947/948/949/950 ya en la página; nada confirmado; ningún mensaje a proveedores)",
+  "fecha": "2026-12-24T15:15",
+  "resultado": "completa (sin documentos nuevos de proveedor; nada confirmado; ningún mensaje a proveedores)",
   "revisado": [
-   "WhatsApp MCP desde 24-dic 11:19: grupos PEDIDOS de REFACOM, SAYTO, MRM, KINGMOTO (y Facturación KingMoto), Marfery, WINMEX y TMMP sin mensajes nuevos. ALESSIA: Eliezer 11:23-11:24 listas de empaque (272746 caja 45; 272596 caja 4 alm. 600). ENTRADA CUERNA 12:29: Yuri registró ALESSIA proforma 272746 (CVC, 132/132 cajas, por autorizar). ENTRADA Y COTEJO EM 12:36: ALESSIA 272897/305259 registrada y autorizada (Pablo 12:33).",
-   "Gmail (conector) desde 24-dic: solo REFACOM nota de cargo 118020 (ya registrada en la corrida anterior); lo demás bancos, alarmas y promociones.",
-   "Página (production 7c3d2dcf): REFACOM 62 CVC (15 facturas) repartida (5f8e568d); ALESSIA 305146 y 305259 y MAZ G-163947/948/949/950 dadas de alta sin repartir (7c3d2dcf). Siguen fuera: REFACOM 170671/170788 (EM), WINMEX facturas 39931/40041/40191/40192 y remisiones 65875/65876/66528/66529, ITALIKA 2601466, TMMP 3731350/51.",
+   "WhatsApp MCP desde 24-dic 13:15: grupos PEDIDOS de ALESSIA, REFACOM, SAYTO, MRM, KINGMOTO, Marfery, WINMEX y TMMP sin mensajes nuevos (último de proveedor: ALESSIA 11:24). ENTRADA CUERNA y ENTRADA Y COTEJO EM: solo felicitación navideña; ninguna llegada nueva (REFACOM EM 170671/170788 sigue sin llegar).",
+   "Gmail (conector) desde 24-dic: solo REFACOM nota de cargo 118020 (ya registrada), GitHub, bancos y alarmas.",
+   "Página (production c75496b): MRM FACT258704 (pedido 61 CVC) dada de alta 13:22 y repartida 13:50. Siguen fuera: REFACOM 170671/170788 (EM), MRM 62 CVC 456305/FACT259359, ALESSIA 304948/304937/304936, WINMEX facturas, ITALIKA 2601466 y S-5151088, TMMP 3731350/51.",
    "Portal ALESSIA: no se revisó (sin documentos esperados por ese medio)."
   ],
   "hecho": [
-   "REFACOM 62 CVC: en_pagina y llegó por código (367 códigos/4,047 pz = facturado, sin diferencias).",
-   "ALESSIA 305146 (CVC) y 305259 (EM G-XG): llegaron y ya en la página; llegó por código.",
-   "MAZ 62: G-163947 (CVC, = C0543820) agregada; G-163948/949/950 en la página; facturado y llegó por código; alerta de no surtidos (media); se cierra la de \"llegó y no está en la página\".",
-   "Bitácora PC: nota PARA CHAT ENVIOS de ALESSIA 305146/305259 y corrección (ya en la página)."
+   "MRM 61 CVC: llegó y facturado por código desde la página (141 códigos/615 pz = OV); 61 MRM cerrado."
   ],
   "no_hecho": [
    "TMMP 62 sin confirmar: para Angel (#47).",
    "KINGMOTO 62 sin cotizar (cierran 24 al 27-dic); #75 para Angel.",
-   "SAYTO envío 335 líquido de frenos distinto y TLCN05 (309678) solo llegó 1: para Angel.",
-   "REFACOM 62 EM (guía GLZ03314817, enviada 19-dic) sin llegada registrada a Izcalli."
+   "REFACOM 62 EM (guía GLZ03314817, enviada 19-dic) sin llegada registrada a Izcalli.",
+   "MRM 62 CVC FACT259359 (Paquetexpress MTY01WW8842766) sin llegar."
   ]
  }
 }
