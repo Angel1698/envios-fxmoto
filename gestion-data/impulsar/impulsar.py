@@ -83,6 +83,15 @@ def piezas():
         print('AVISO: no se pudo leer la hoja compartida de piezas:', e)
     return PZ
 
+_LPH = None
+def LPH():
+    """Último costo conocido por código (LP.xlsm de Angel, columna COSTO FINAL): {codigo: [marca, costo, fecha]}."""
+    global _LPH
+    if _LPH is None:
+        p = os.path.join(HERE, 'lp_historico.json')
+        _LPH = L(p)['c'] if os.path.exists(p) else {}
+    return _LPH
+
 def costo(cml, PZ, LP, REN):
     """Costo de una unidad de la publicación. Devuelve (costo|None, detalle, faltantes)."""
     v = PZ.get(cml)
@@ -97,7 +106,13 @@ def costo(cml, PZ, LP, REN):
             for mm, d in LP.items():
                 if cc in d: m, pr = mm, d[cc]; break
         fm = factor_marca(m)
-        if pr is None or fm is None: falt.append(f'{c} ({m}) sin precio en lista'); continue
+        if pr is None or fm is None:
+            # 24-dic (Angel): si la lista vigente ya no trae el código, usar el último costo conocido del LP.xlsm
+            h = LPH().get(cc) or LPH().get(c)
+            if h:
+                u = h[1] * f
+                tot += u; det.append([c, h[0] or m, f, None, round(u, 2), 'LP ' + h[2]]); continue
+            falt.append(f'{c} ({m}) sin precio en lista'); continue
         u = pr * fm * f
         tot += u; det.append([c, m, f, round(pr, 2), round(u, 2)])
     if falt: return None, det, falt
