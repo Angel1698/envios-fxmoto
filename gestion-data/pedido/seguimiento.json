@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T15:15",
+ "actualizado": "2026-12-24T17:15",
  "reglas": "Ver SEGUIMIENTO.md",
  "pedidos": {
   "62": {
@@ -301956,17 +301956,15 @@
   }
  ],
  "ultima_corrida": {
-  "fecha": "2026-12-24T15:15",
+  "fecha": "2026-12-24T17:15",
   "resultado": "completa (sin documentos nuevos de proveedor; nada confirmado; ningún mensaje a proveedores)",
   "revisado": [
-   "WhatsApp MCP desde 24-dic 13:15: grupos PEDIDOS de ALESSIA, REFACOM, SAYTO, MRM, KINGMOTO, Marfery, WINMEX y TMMP sin mensajes nuevos (último de proveedor: ALESSIA 11:24). ENTRADA CUERNA y ENTRADA Y COTEJO EM: solo felicitación navideña; ninguna llegada nueva (REFACOM EM 170671/170788 sigue sin llegar).",
-   "Gmail (conector) desde 24-dic: solo REFACOM nota de cargo 118020 (ya registrada), GitHub, bancos y alarmas.",
-   "Página (production c75496b): MRM FACT258704 (pedido 61 CVC) dada de alta 13:22 y repartida 13:50. Siguen fuera: REFACOM 170671/170788 (EM), MRM 62 CVC 456305/FACT259359, ALESSIA 304948/304937/304936, WINMEX facturas, ITALIKA 2601466 y S-5151088, TMMP 3731350/51.",
+   "WhatsApp MCP desde 24-dic 15:15: grupos PEDIDOS de ALESSIA, REFACOM, SAYTO, MRM, KINGMOTO, Marfery, WINMEX y TMMP sin mensajes nuevos (último de proveedor: ALESSIA 11:24). ENTRADA CUERNA y ENTRADA Y COTEJO EM sin mensajes después de 14:03 (stickers navideños).",
+   "Gmail (conector) desde 15:15: sin correos de proveedores (solo Montaxable, bancos, alarmas y promociones).",
+   "Página (production f0a4d179): solo commits de la vista por hoja de REFACOM 62 CVC (ya en la página); sin documentos nuevos dados de alta. Siguen fuera: REFACOM 170671/170788 (EM), MRM 62 CVC 456305/FACT259359, ALESSIA 304948/304937/304936, WINMEX facturas, ITALIKA 2601466 y S-5151088, TMMP 3731350/51.",
    "Portal ALESSIA: no se revisó (sin documentos esperados por ese medio)."
   ],
-  "hecho": [
-   "MRM 61 CVC: llegó y facturado por código desde la página (141 códigos/615 pz = OV); 61 MRM cerrado."
-  ],
+  "hecho": [],
   "no_hecho": [
    "TMMP 62 sin confirmar: para Angel (#47).",
    "KINGMOTO 62 sin cotizar (cierran 24 al 27-dic); #75 para Angel.",
