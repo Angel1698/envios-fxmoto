@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T19:15",
+ "actualizado": "2026-12-24T09:20",
  "reglas": "Ver SEGUIMIENTO.md",
  "pedidos": {
   "62": {
@@ -301855,7 +301855,7 @@
    "marca": "REFACOM",
    "tipo": "notas de cargo de flete",
    "nivel": "media",
-   "detalle": "22-dic 11:15: nota de cargo nueva 117990 (Gmail cfdi@mail.facturadigital.com.mx 22-dic 09:23; CFDI 08:34, UUID 74d986ce-bd59-4ad9-983e-e9ea9a35789e, PPD), mismo concepto \"COORDINACION DE ENTREGA DE MERCANCIA\", subtotal $3,068.88, total $3,559.90. No dice pedido, cliente ni guía (la dirección del receptor es la fiscal de Revolución 85); probable flete del pedido 62 (guía GLZ03314817 EM o la de CVC pendiente), sin confirmar. No es mercancía: no va a la página. Originales: C:\\FXMOTO\\muestras\\facturas\\REFACOM\\NC_CARGO_117990_REFACOM_22dic.pdf y .xml. Notas de cargo acumuladas 61/62: $19,709.12 (117972 + 117973 + 117990). Solo para contabilidad. | 19-dic 09:18 (Gmail cfdi@mail.facturadigital.com.mx): notas de cargo 117972 ($7,982.51, UUID cfe9dddf-fa4b-42fc-a254-f9bb40ea087e) y 117973 ($8,166.71, UUID 83ea5ad3-f15c-4419-997b-2a0a51d859ac), concepto \"COORDINACION DE ENTREGA DE MERCANCIA\", total $16,149.22. Son los mismos importes que Lupita sumó como \"envío anterior\" el 18-dic 17:26: $7,982.51 al cliente 8544 (Cuernavaca) y $8,166.71 al cliente 11174 (Edo. Méx.), dentro de los depósitos que Angel hizo ese día ($201,471.69 y $48,736.25). Los CFDI no dicen pedido ni guía (probable flete de las guías GLZ03308186 y GLZ03311942, sin confirmar). No es mercancía: no va a la página. XML en C:\\FXMOTO\\muestras\\facturas\\REFACOM\\. Solo para contabilidad."
+   "detalle": "24-dic 09:15: nota de cargo nueva 118020 (Gmail cfdi@mail.facturadigital.com.mx 24-dic 09:11; CFDI 08:05, UUID 87942862-4033-47be-9352-5c3fd8eacf9d, PPD), mismo concepto \"COORDINACION DE ENTREGA DE MERCANCIA\", subtotal $6,522.12, total $7,565.66. No dice pedido, cliente ni guía; probable flete del pedido 62 CVC (guía GLZ03315139, 2 tarimas), sin confirmar. No es mercancía: no va a la página. Originales: C:\\FXMOTO\\muestras\\facturas\\REFACOM\\NC_CARGO_118020_REFACOM_24dic.pdf y .xml. Notas de cargo acumuladas 61/62 con esta: $27,274.78. Para Angel/finanzas. | 22-dic 11:15: nota de cargo nueva 117990 (Gmail cfdi@mail.facturadigital.com.mx 22-dic 09:23; CFDI 08:34, UUID 74d986ce-bd59-4ad9-983e-e9ea9a35789e, PPD), mismo concepto \"COORDINACION DE ENTREGA DE MERCANCIA\", subtotal $3,068.88, total $3,559.90. No dice pedido, cliente ni guía (la dirección del receptor es la fiscal de Revolución 85); probable flete del pedido 62 (guía GLZ03314817 EM o la de CVC pendiente), sin confirmar. No es mercancía: no va a la página. Originales: C:\\FXMOTO\\muestras\\facturas\\REFACOM\\NC_CARGO_117990_REFACOM_22dic.pdf y .xml. Notas de cargo acumuladas 61/62: $19,709.12 (117972 + 117973 + 117990). Solo para contabilidad. | 19-dic 09:18 (Gmail cfdi@mail.facturadigital.com.mx): notas de cargo 117972 ($7,982.51, UUID cfe9dddf-fa4b-42fc-a254-f9bb40ea087e) y 117973 ($8,166.71, UUID 83ea5ad3-f15c-4419-997b-2a0a51d859ac), concepto \"COORDINACION DE ENTREGA DE MERCANCIA\", total $16,149.22. Son los mismos importes que Lupita sumó como \"envío anterior\" el 18-dic 17:26: $7,982.51 al cliente 8544 (Cuernavaca) y $8,166.71 al cliente 11174 (Edo. Méx.), dentro de los depósitos que Angel hizo ese día ($201,471.69 y $48,736.25). Los CFDI no dicen pedido ni guía (probable flete de las guías GLZ03308186 y GLZ03311942, sin confirmar). No es mercancía: no va a la página. XML en C:\\FXMOTO\\muestras\\facturas\\REFACOM\\. Solo para contabilidad."
   },
   {
    "pedido": "62",
@@ -301901,24 +301901,24 @@
   }
  ],
  "ultima_corrida": {
-  "fecha": "2026-12-23T19:15",
-  "resultado": "completa (sin documentos nuevos de proveedor; nada confirmado; ningún mensaje a proveedores: corrida después de las 19:00)",
+  "fecha": "2026-12-24T09:20",
+  "resultado": "completa (1 documento nuevo: nota de cargo de flete REFACOM 118020; nada confirmado; ningún mensaje a proveedores)",
   "revisado": [
-   "WhatsApp MCP desde 23-dic 17:25: ALESSIA 17:23 Sofía acepta entrega de 305259 mañana 24-dic; ENTRADA Y COTEJO EM 18:10-19:13 envío 335 líquido de frenos SAYTO distinto y 2 faltantes de bodega (335/336). Grupos MRM, Marfery, REFACOM, SAYTO, TMMP, KINGMOTO, WINMEX sin mensajes nuevos de proveedor.",
-   "Gmail (conector) desde 17:25: sin correos nuevos de proveedores.",
-   "Página (production): sin cambios en envíos desde a4444cf6 (solo commit de impulsar 18:21).",
+   "WhatsApp MCP desde 23-dic 19:15: WINMEX 19:48 Angel mandó comprobante de pago $49,517.10 (66760 y 66813); ARCHIVOS FULL CUERNA 08:13-08:18 Yuri ligó en la página SAYTO 309678 (p62 CVC), TMMP 3699851/R51042 (p61 CVC) y MAZ G-163941/942 (C0543658, p61 CVC). Grupos ALESSIA, Marfery, MRM, REFACOM, SAYTO, TMMP, KINGMOTO sin mensajes nuevos de proveedor.",
+   "Gmail (conector) desde 23-dic 17:25: REFACOM nota de cargo 118020 (24-dic 09:11). El correo SAYTO de 14:25 es la NC 62942 ya anotada.",
+   "Página (production): sin documentos nuevos de proveedor desde la corrida anterior (commits 9cf57260 envíos 273/274 e impulsar). Siguen fuera: ALESSIA 305259, MAZ G-163948/949/950, WINMEX facturas 39931/40041/40191/40192 y remisiones 65875/65876/66528/66529, ITALIKA 2601466, TMMP 3731350/51.",
    "Portal ALESSIA: no se revisó.",
-   "Bitácora: sin documentos nuevos, no se agregaron notas PARA CHAT ENVIOS."
+   "Bitácora: nota informativa de REFACOM 118020 (flete, no se sube)."
   ],
   "hecho": [
-   "Alerta ALESSIA 62: #83 resuelto (entrega 24-dic).",
-   "Alerta nueva media SAYTO 62: diferencia de líquido de frenos en envío 335."
+   "REFACOM 118020 guardada en C:\\FXMOTO\\muestras\\facturas\\REFACOM\\ y sumada a la alerta de notas de cargo 61/62.",
+   "WINMEX: Angel pagó $49,517.10 el 23-dic 19:47 (66760 y 66813); ya no piden pago."
   ],
   "no_hecho": [
    "TMMP 62 sin confirmar: para Angel (#47).",
-   "KINGMOTO 62 sin cotizar; #75 para Angel.",
-   "WINMEX y SAYTO piden pagos: para Angel.",
-   "MAZ 62 EM: falta PDF/XML de G-163948/949/950 (pedido a Marco 13:18, sin respuesta).",
+   "KINGMOTO 62 sin cotizar; pregunta del Uber #75 para Angel (no se pidió cotización para no contradecir).",
+   "ALESSIA 305259 (EM G-XG) se entrega hoy 24-dic: falta que llegue y se suba.",
+   "MAZ 62 EM: falta PDF/XML de G-163948/949/950 (pedido a Marco 23-dic 13:18, sin respuesta; no se repite).",
    "SAYTO envío 335 líquido de frenos distinto: para Angel."
   ]
  }
