@@ -320,7 +320,7 @@ def cmd_armar():
             dias_vender = round((b['u_imp'] or b['aptas'] or 0) / (b['v30'] / 30))
         for mlm in b['pubs'] or ['']:
             p = PR['p'].get(mlm)
-            if p and (not p.get('precio') or p.get('comision') is None or p.get('envio') is None):
+            if p and (not p.get('precio') or p.get('comision') is None or p.get('envio') is None or p.get('recibes') is None):   # 25-dic: a veces ML no muestra 'recibes'
                 p = dict(p, incompleto=True)
             r = {'cml': cml, 'mlm': mlm, 'cats': b['cats'], 'titulo': (p or {}).get('titulo') or b['titulo'], 'sku': b['sku'], 'img': b['img'],
                  'bodega': b['bodega'], 'tam': b['tam'], 'aptas': b['aptas'], 'v30': b['v30'], 'u6m': b['u6m'], 'u_imp': b['u_imp'],
