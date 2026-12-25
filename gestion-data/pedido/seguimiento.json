@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T15:15",
+ "actualizado": "2026-12-25T17:15",
  "reglas": "Ver SEGUIMIENTO.md",
  "pedidos": {
   "62": {
@@ -301956,12 +301956,12 @@
   }
  ],
  "ultima_corrida": {
-  "fecha": "2026-12-25T15:15",
+  "fecha": "2026-12-25T17:15",
   "resultado": "completa (sin documentos nuevos de proveedor; nada confirmado; ningún mensaje a proveedores)",
   "revisado": [
-   "WhatsApp MCP desde 13:15: grupos PEDIDOS sin mensajes nuevos (último sigue ALESSIA 24-dic 11:24; Marfery sin respuesta a la solicitud del 23-dic de PDF/XML de G-163948/49/50, no se repite). Solo recordatorio 15:00 a Angel en su chat.",
-   "Gmail (conector) desde 13:15: sin correos de proveedores (GitHub, Sam's Club, Temu).",
-   "Página (production 9df332f3): sin commits de recepción desde la corrida anterior (panel sin cambios desde 24-dic 15:00); siguen fuera los mismos documentos.",
+   "WhatsApp MCP desde 15:15: grupos PEDIDOS sin mensajes nuevos (último sigue ALESSIA 24-dic 11:24; Marfery sin respuesta a la solicitud del 23-dic). Solo recordatorio 17:00 a Angel en su chat.",
+   "Gmail (conector) desde 15:15: sin correos de proveedores (GitHub, AliExpress, Banco Azteca).",
+   "Página (production): panel sin cambios desde 24-dic 15:00; siguen fuera los mismos documentos.",
    "Sin pedido 63."
   ],
   "hecho": [],
