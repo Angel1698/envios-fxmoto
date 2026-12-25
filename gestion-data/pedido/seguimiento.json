@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T13:15",
+ "actualizado": "2026-12-25T15:15",
  "reglas": "Ver SEGUIMIENTO.md",
  "pedidos": {
   "62": {
@@ -301956,13 +301956,13 @@
   }
  ],
  "ultima_corrida": {
-  "fecha": "2026-12-25T13:15",
+  "fecha": "2026-12-25T15:15",
   "resultado": "completa (sin documentos nuevos de proveedor; nada confirmado; ningún mensaje a proveedores)",
   "revisado": [
-   "WhatsApp MCP desde 11:15: grupos PEDIDOS sin mensajes nuevos (último sigue ALESSIA 24-dic 11:24; Marfery sin respuesta a la solicitud del 23-dic de PDF/XML de G-163948/49/50, no se repite). Solo recordatorio 13:00 a Angel en su chat.",
-   "Gmail (conector) desde 11:15: sin correos de proveedores (GitHub, Prime Video, Scotiabank, PowerManage).",
-   "Página (production e2c69c92): sin commits de recepción desde la corrida anterior; siguen fuera los mismos documentos.",
-   "Sin pedido 63 (C:\\FXMOTO\\muestras\\pd sin carpeta 63)."
+   "WhatsApp MCP desde 13:15: grupos PEDIDOS sin mensajes nuevos (último sigue ALESSIA 24-dic 11:24; Marfery sin respuesta a la solicitud del 23-dic de PDF/XML de G-163948/49/50, no se repite). Solo recordatorio 15:00 a Angel en su chat.",
+   "Gmail (conector) desde 13:15: sin correos de proveedores (GitHub, Sam's Club, Temu).",
+   "Página (production 9df332f3): sin commits de recepción desde la corrida anterior (panel sin cambios desde 24-dic 15:00); siguen fuera los mismos documentos.",
+   "Sin pedido 63."
   ],
   "hecho": [],
   "no_hecho": [
