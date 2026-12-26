@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T11:13",
+ "actualizado": "2026-12-26T13:15",
  "reglas": "Ver SEGUIMIENTO.md",
  "pedidos": {
   "62": {
@@ -301963,14 +301963,13 @@
   }
  ],
  "ultima_corrida": {
-  "fecha": "2026-12-26T11:13",
+  "fecha": "2026-12-26T13:15",
   "resultado": "completa (sin documentos nuevos de proveedor; nada confirmado; ningún mensaje a proveedores)",
   "revisado": [
-   "WhatsApp MCP desde 26-dic 09:13: grupos PEDIDOS (ALESSIA, Marfery, MRM, Refacom, Sayto, KingMoto, TMMP, Winmex) y Facturación KingMoto sin mensajes nuevos; grupos de llegadas (ENTRADA Y COTEJO MX, MERCANCÍA ENTRADA CUERNA) sin mensajes desde 24-dic.",
-   "MXCD05 ARCHIVOS FULL (Leonel 11:00): envío 334 con 23 pz faltantes; de proveedor: F14030300 2 pz (llegaron aros, no rines), F16010319 1 y F16010423 1 (ITALIKA), SAL-4102-5761 1 (REFACOM), 48-5504-001 8 (MRM/RODA). Anotado como alerta media.",
-   "Gmail (conector) desde 26-dic: sin correos de proveedores (GitHub, Scotiabank, Syscom, SAT, Samsung, promociones).",
-   "Página (production): commits 14adc6c1 y 73708008 (fotos/sustituto, Angel) sin documentos de proveedor; siguen fuera los mismos documentos.",
-   "Sin pedido 63 en el proyecto."
+   "WhatsApp MCP desde 26-dic 11:13: grupos PEDIDOS (ALESSIA, Marfery, MRM, Refacom, Sayto, KingMoto, TMMP, Winmex) y Facturación KingMoto sin mensajes nuevos; grupos de llegadas sin mensajes desde 24-dic; MXCD05 solo el aviso del envío 334 ya anotado.",
+   "Gmail (conector) desde 26-dic 11:13: sin correos de proveedores (GitHub, Scotiabank, Clip, Konfio).",
+   "Página (production): sin commits nuevos después de 716e006f.",
+   "Proyecto: BITACORA_PEDIDOS y APROBACION_PEDIDO sin cambios; sin pedido 63."
   ],
   "hecho": [],
   "no_hecho": [
