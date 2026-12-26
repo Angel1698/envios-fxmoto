@@ -246,9 +246,11 @@
  const pl=(n,a,b)=>(+n===1?a:b);
  /* Instrucción con cantidades: qué sacar de la factura, qué hacer y cuántas etiquetas. pz = piezas de ESTA factura para esa publicación, u = unidades ML. */
  function insTxt(x,pz,u){if(!x)return '';const n=+x.n||1,t=+x.t||1;pz=+pz||0;u=+u||0;
-  if(x.k==='S'){const sueltas=pz*n,usar=u*t,sobra=sueltas-usar;
-   return `Saca ${N(pz)} ${pl(pz,'paquete','paquetes')} de ${n} pz de esta factura. Ábrelo: son ${N(sueltas)} piezas sueltas. Pon 1 etiqueta por cada ${t===1?'pieza':t+' piezas'}: <b>${N(u)} ${pl(u,'etiqueta','etiquetas')}</b> (${N(usar)} pz).`+
-    (sobra>0?` Las ${N(sobra)} piezas que sobran se quedan en bodega.`:sobra<0?` <b>Faltan ${N(-sobra)} piezas</b>: avisa a oficina.`:'')}
+  /* 26-dic-2026 (Angel): QXIO33060 (envío 274) decía "paquete de 2 pz, son 2 piezas sueltas, 1 etiqueta por pieza" y la caja ENDIR-3213-0203 trae 4 direccionales (2 pares).
+     El "SE TOMA N PZ" del SKU no siempre cuenta piezas físicas, así que la instrucción ya no cuenta piezas: dice en cuántas partes iguales se divide cada paquete (factor SOBRE) y cuántas etiquetas van. */
+  if(x.k==='S'){const partes=pz*n,sobra=partes-u;
+   return `Saca ${N(pz)} ${pl(pz,'paquete','paquetes')} de esta factura. Ábre${pz===1?'lo':'los'} y divide lo que trae cada paquete en <b>${n} partes iguales</b> (${N(partes)} ${pl(partes,'parte','partes')} en total). Cada parte es 1 unidad de la publicación (como en la foto): pon 1 etiqueta por parte, <b>${N(u)} ${pl(u,'etiqueta','etiquetas')}</b>.`+
+    (sobra>0?` Las ${N(sobra)} partes que sobran se quedan en bodega.`:sobra<0?` <b>Faltan ${N(-sobra)} partes</b>: avisa a oficina.`:'')}
   if(x.k==='P'){const nec=u*n;
    return (x.say?`SAYTO: la caja puede traer varias direccionales, pero cada pieza de la factura es 1 direccional; cuenta piezas sueltas, no cajas. `:'')+`Saca ${N(pz)} pz de esta factura. Junta ${n} pz por etiqueta: <b>${N(u)} ${pl(u,'etiqueta','etiquetas')}</b> (${N(nec)} pz).`+(pz&&pz<nec?` Con lo de esta factura alcanza para ${N(Math.floor(pz/n))}; <b>faltan ${N(nec-pz)} pz</b>.`:'')}
   return es(x.txt)}
