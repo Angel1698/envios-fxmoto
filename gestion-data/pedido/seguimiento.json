@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T09:13",
+ "actualizado": "2026-12-26T11:13",
  "reglas": "Ver SEGUIMIENTO.md",
  "pedidos": {
   "62": {
@@ -301953,15 +301953,23 @@
    "tipo": "códigos no surtidos; pieza de más",
    "nivel": "media",
    "detalle": "24-dic 13:15: facturas contra presupuestos (página de envíos, XML del correo de compras): CVC G-163947 sin 74-026 (1) ni 67-558 (1) y 74-460 6 vs 5; EM G-XG sin 74-685 (10); EM P-M 74-353 13 de 24. Para Angel; no se escribió al proveedor."
+  },
+  {
+   "pedido": "62",
+   "marca": "ITALIKA/REFACOM/MRM",
+   "tipo": "faltantes de proveedor al surtir envío 334 (EDOMEX)",
+   "nivel": "media",
+   "detalle": "26-dic 11:00, Leonel en MXCD05 ARCHIVOS FULL: no llegaron en el pedido F16010319 1 pz y F16010423 1 pz (ITALIKA), SAL-4102-5761 1 pz (REFACOM), 48-5504-001 8 pz (RODA/MRM); F14030300 2 pz llegaron aros en lugar de rines. Sin documento de proveedor que lo explique; para Angel/recepción (posible reclamo, no se escribe al proveedor)."
   }
  ],
  "ultima_corrida": {
-  "fecha": "2026-12-26T09:13",
+  "fecha": "2026-12-26T11:13",
   "resultado": "completa (sin documentos nuevos de proveedor; nada confirmado; ningún mensaje a proveedores)",
   "revisado": [
-   "WhatsApp MCP desde 25-dic 19:13: grupos PEDIDOS (ALESSIA, Marfery, MRM, Refacom, Sayto, KingMoto, TMMP, Winmex) y Facturación KingMoto sin mensajes nuevos; grupos de llegadas (ENTRADA Y COTEJO MX, MERCANCÍA ENTRADA CUERNA) sin mensajes desde 24-dic.",
-   "Gmail (conector) desde 25-dic: sin correos de proveedores (GitHub, Syscom, SAT, Samsung, Banco Azteca, AliExpress).",
-   "Página (production): sin cambios desde la corrida anterior (último commit Impulsar 26-dic 07:32); siguen fuera los mismos documentos.",
+   "WhatsApp MCP desde 26-dic 09:13: grupos PEDIDOS (ALESSIA, Marfery, MRM, Refacom, Sayto, KingMoto, TMMP, Winmex) y Facturación KingMoto sin mensajes nuevos; grupos de llegadas (ENTRADA Y COTEJO MX, MERCANCÍA ENTRADA CUERNA) sin mensajes desde 24-dic.",
+   "MXCD05 ARCHIVOS FULL (Leonel 11:00): envío 334 con 23 pz faltantes; de proveedor: F14030300 2 pz (llegaron aros, no rines), F16010319 1 y F16010423 1 (ITALIKA), SAL-4102-5761 1 (REFACOM), 48-5504-001 8 (MRM/RODA). Anotado como alerta media.",
+   "Gmail (conector) desde 26-dic: sin correos de proveedores (GitHub, Scotiabank, Syscom, SAT, Samsung, promociones).",
+   "Página (production): commits 14adc6c1 y 73708008 (fotos/sustituto, Angel) sin documentos de proveedor; siguen fuera los mismos documentos.",
    "Sin pedido 63 en el proyecto."
   ],
   "hecho": [],
