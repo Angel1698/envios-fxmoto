@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T19:13",
+ "actualizado": "2026-12-26T09:13",
  "reglas": "Ver SEGUIMIENTO.md",
  "pedidos": {
   "62": {
@@ -301956,13 +301956,13 @@
   }
  ],
  "ultima_corrida": {
-  "fecha": "2026-12-25T19:13",
-  "resultado": "completa (sin documentos nuevos de proveedor; nada confirmado; ningún mensaje a proveedores: 19:13 fuera de horario y 25-dic feriado)",
+  "fecha": "2026-12-26T09:13",
+  "resultado": "completa (sin documentos nuevos de proveedor; nada confirmado; ningún mensaje a proveedores)",
   "revisado": [
-   "WhatsApp MCP desde 17:15: grupos PEDIDOS sin mensajes nuevos (último ALESSIA 24-dic 11:24; Marfery sin respuesta a la solicitud del 23-dic). Solo recordatorio 18:00 a Angel en su chat.",
-   "Gmail (conector) desde 17:15: sin correos de proveedores (Temu, Sam's, AliExpress, Banco Azteca, Facebook).",
-   "Página (production): sin cambios; siguen fuera los mismos documentos.",
-   "Sin pedido 63."
+   "WhatsApp MCP desde 25-dic 19:13: grupos PEDIDOS (ALESSIA, Marfery, MRM, Refacom, Sayto, KingMoto, TMMP, Winmex) y Facturación KingMoto sin mensajes nuevos; grupos de llegadas (ENTRADA Y COTEJO MX, MERCANCÍA ENTRADA CUERNA) sin mensajes desde 24-dic.",
+   "Gmail (conector) desde 25-dic: sin correos de proveedores (GitHub, Syscom, SAT, Samsung, Banco Azteca, AliExpress).",
+   "Página (production): sin cambios desde la corrida anterior (último commit Impulsar 26-dic 07:32); siguen fuera los mismos documentos.",
+   "Sin pedido 63 en el proyecto."
   ],
   "hecho": [],
   "no_hecho": [
@@ -301970,8 +301970,8 @@
    "KINGMOTO 62 sin cotizar (cierran 24 al 27-dic); #75 para Angel.",
    "REFACOM 62 EM (guía GLZ03314817, enviada 19-dic) sin llegada registrada a Izcalli.",
    "MRM 62 CVC FACT259359 (Paquetexpress MTY01WW8842766) sin llegar.",
-   "ALESSIA 62 diciembre: faltan 304948 (CVC), 304937 (EM G-XG), 304936 (EM P-M); anticipado a finales de enero.",
-   "25-dic feriado: no se pidió nada a proveedores."
+   "Moto Azcapotzalco: sin respuesta a la solicitud del 23-dic (PDF/XML G-163948, G-163949, G-163950); no se repitió hoy (día posterior a feriado).",
+   "ALESSIA 62 diciembre: faltan 304948 (CVC), 304937 (EM G-XG), 304936 (EM P-M); anticipado a finales de enero."
   ]
  }
 }
