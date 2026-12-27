@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T17:15",
+ "actualizado": "2026-12-26T19:13",
  "reglas": "Ver SEGUIMIENTO.md",
  "pedidos": {
   "62": {
@@ -301963,11 +301963,11 @@
   }
  ],
  "ultima_corrida": {
-  "fecha": "2026-12-26T17:15",
-  "resultado": "completa (sin documentos nuevos de proveedor; nada confirmado; ningún mensaje a proveedores)",
+  "fecha": "2026-12-26T19:13",
+  "resultado": "completa (sin documentos nuevos de proveedor; nada confirmado; ningún mensaje a proveedores; 19:13 fuera de horario de mensajes)",
   "revisado": [
-   "WhatsApp MCP desde 26-dic 15:15: grupos PEDIDOS (ALESSIA, Marfery, MRM, Refacom, Sayto, KingMoto, TMMP, Winmex) y Facturación KingMoto sin mensajes nuevos (último de proveedor: ALESSIA 24-dic 11:24).",
-   "Gmail (conector) desde 26-dic 15:15: sin correos de proveedores (solo notificaciones GitHub, promociones, nómina Montaxable y alertas bancarias).",
+   "WhatsApp MCP desde 26-dic 17:15: grupos PEDIDOS (ALESSIA, Marfery, MRM, Refacom, Sayto, KingMoto, TMMP, Winmex) sin mensajes nuevos (último de proveedor: ALESSIA 24-dic 11:24).",
+   "Gmail (conector) desde 26-dic 17:15: sin correos de proveedores (recordatorio Falabella, promociones, alarmas, SPEI Scotiabank). Recibo Clip 26-dic 12:51 'Alessia' $350,000.00 es pago, no documento del pedido.",
    "Página (production): sin commits nuevos después de 73708008 (11:11).",
    "Proyecto: sin pedido 63 en BITACORA_PEDIDOS/APROBACION_PEDIDO."
   ],
