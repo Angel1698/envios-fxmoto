@@ -1,3 +1,4 @@
+/* 28-dic-2026 (Angel): numeración separada por bodega; se muestra envmeta.num (Cuernavaca C276 -> 276). */
 /* Reparación 14-nov-2026: en celular el buscador quedaba aplastado junto al resumen del envío (no se veía lo que se escribe). El resumen va en su propio renglón y el buscador + Escanear abajo, a todo lo ancho. */
 (()=>{if(document.getElementById('fx-sbar-fix'))return;const s=document.createElement('style');s.id='fx-sbar-fix';s.textContent='.sbar{flex-wrap:wrap!important}.sbar>.stk{flex:1 1 100%!important;min-width:100%!important;margin-bottom:2px}.sbar>input.q{flex:1 1 140px!important;min-width:0!important;width:auto!important}.sbar>.fxscan{flex:0 0 auto}';(document.head||document.documentElement).appendChild(s);})();
 /* Reparación 18-nov-2026 (reporte de Paola y Yuri):
@@ -157,7 +158,7 @@
    const all=LN[n];const pz=all.reduce((s,l)=>s+(l.comps||[]).filter(c=>c.fk===key).reduce((a,c)=>a+(+c.pz||0),0),0);const ok=all.filter(l=>doneLine(n,l)).length;
    if(!L.length&&q)return;
    const em=m[n]||{};
-   h+=`<h2 class="eg">Envío ${es(n)}${em.dia?' · '+es(em.dia):''}</h2><div class="em">${all.length} publicaciones · ${nf(all.reduce((s,l)=>s+(+l.u||0),0))} u. ML · ${nf(pz)} pz de esta factura · <b>${ok} de ${all.length} surtidas</b>${em.dest?' · '+es(em.dest):''}</div>`;
+   h+=`<h2 class="eg">Envío ${es(em.num||n)}${em.dia?' · '+es(em.dia):''}</h2><div class="em">${all.length} publicaciones · ${nf(all.reduce((s,l)=>s+(+l.u||0),0))} u. ML · ${nf(pz)} pz de esta factura · <b>${ok} de ${all.length} surtidas</b>${em.dest?' · '+es(em.dest):''}</div>`;
    h+=L.slice().sort((a,b)=>(+a.no||0)-(+b.no||0)).map(l=>{const dn=doneLine(n,l);const cs=(l.comps||[]).slice().sort((a,b)=>(b.fk===key)-(a.fk===key));
     return `<div class="ln${dn?' ok':''}">${im(l.img,l.tit,l.big)}<div style="min-width:0"><div class="cm"><span class="no">#${es(l.no)}</span>${es(l.cml)} · ${nf(l.u)} u. ML</div><div class="ti">${l.tp&&l.tp!=='I'?`<span class="tg">${tpn(l.tp)}${l.tp==='C'?'':es(l.nf)}</span>`:''}${es(l.tit)}</div>`+
      cs.map(c=>`<div class="pc"><span>${c.fk===key?'':`<span class="o">De ${es(ftit(c.fk))} · </span>`}<b>${es(c.code)}</b>${c.fk===key&&cajaTxt(F,c.code,c)?' · '+es(cajaTxt(F,c.code,c)):''}</span><b>${nf(c.pz)} pz</b></div>`).join('')+
@@ -263,7 +264,7 @@
  function notas(i){
   if(!i||!i.code)return '';const code=String(i.code).toUpperCase();let h='';const vis={};
   (i.dest||[]).forEach(d=>{const k=d.env+'|'+d.cml;if(vis[k])return;
-   if(d.ins){vis[k]=1;h+=`<div class="fxnf ins"><b>Instrucción (envío ${es(d.env)} · ${es(d.cml)}):</b> ${insTxt(d.ins,d.pz,d.ins.u)}</div>`}
+   if(d.ins){vis[k]=1;h+=`<div class="fxnf ins"><b>Instrucción (envío ${es(((typeof EM!=='undefined'&&EM&&EM[d.env])||{}).num||d.env)} · ${es(d.cml)}):</b> ${insTxt(d.ins,d.pz,d.ins.u)}</div>`}
    else if(d.skuins){vis[k]=1;h+=skuNota(d.skuins,d.skuorig,i.code)}});
   const dc=(i.dest||[]).filter(d=>d.tp==='C');const fo=i.fotode;const cp=(i.comp||[]);
   const base=c=>String(c).toUpperCase().replace(/-\d{3}$/,'');const otros=cs=>[...new Set((cs||[]).filter(c=>String(c).toUpperCase()!==code&&!(/-\d{3}$/.test(code)&&base(c)===base(code))))];
