@@ -40,3 +40,5 @@ En camino, inventario en bodega y envíos salen del DATA de `panel-67be9943a637.
 
 ## Prueba de arranque (20-nov)
 Recálculo del pedido 59 con los datos de hoy: 4,250 publicaciones, 36,897 pz. Contra el cálculo del 19-nov, las diferencias por publicación salen solo de los envíos nuevos de la página (reparto del 20-nov).
+
+- **Activos que ya no se piden (Angel 28-dic):** `gestion-data/activos_no_pedir.json`. Siguen en Productos activos para que el reparto les mande lo que hay en bodega o lo que llegue en camino, pero `calc_pedido.py` ya no los pide (motivo "No se vuelve a pedir…"). Son productos que se dejaron al costo (sin utilidad). Cuando se acabe lo de bodega y lo en camino, pasan a `activos_bajas.json`.

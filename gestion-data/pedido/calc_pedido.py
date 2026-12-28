@@ -53,6 +53,9 @@ P_=REG['parametros']
 MIN0=P_.get('minimo_stock0',1)   # unidades ML mínimas para un Código ML con stock 0 en Full (aptas + pendientes + envíos) que no esté excluido
 _A=json.load(open(os.path.join(HERE,'..','activos.json'),encoding='utf-8')); _BAJ={b[0] for b in json.load(open(os.path.join(HERE,'..','activos_bajas.json'),encoding='utf-8'))['rows']}; _A['rows']=[r for r in _A['rows'] if r[_A['cols'].index('mlm')] not in _BAJ]   # 4-dic: las bajas se aplican aquí también (no depender de build_gestion)
 ACT={r[_A['cols'].index('codml')] for r in _A['rows'] if r[_A['cols'].index('codml')]}   # Productos activos (menos bajas): solo se pide lo que está aquí
+# 28-dic (Angel 02:12): siguen en Productos activos para que el reparto les mande lo de bodega o lo que llegue en camino, pero ya no se piden a proveedor
+_NPF=os.path.join(HERE,'..','activos_no_pedir.json')
+NOPED={r[0]:r[2] for r in json.load(open(_NPF,encoding='utf-8'))['rows']} if os.path.exists(_NPF) else {}
 Z,REV,SEGG,SEGA,PCT,MIN6,MIN24,UPR,TOPE,SINURG=(P_['Z'],P_['revision_dias'],P_['seguridad_dias'],P_['seguridad_top_dias'],P_['pct_top'],P_['min_meses_6'],P_['min_meses_24'],P_['unidades_rescate'],P_['tope_cobertura_dias'],P_['sin_urgencia_dias'])
 PROV=REG['proveedores']; SEMANA={m for m,v in PROV.items() if v.get('semana')}
 sys.path.insert(0,os.path.join(HERE,'..')); import retiros as _RTM
@@ -193,6 +196,7 @@ for x in rows:
     sug=('te sugerimos no reponer' in str(x['obs']).lower())
     if not re.fullmatch(r'[A-Z]{4}\d{5}',str(cml or '')): mot='Sin Código ML: no se pide hasta que la publicación tenga Código ML en Full'   # Angel 25-nov
     elif cml not in ACT: mot='No está en Productos activos'
+    elif cml in NOPED: mot='No se vuelve a pedir: solo se manda lo de bodega o en camino (activos_no_pedir.json)'
     elif not x['inpl']: mot='No está en planificación'
     elif bloquea(x['obs']) and not (sug and x['full']<=0): mot='Bloqueado por Mercado Libre'   # 'Te sugerimos no reponer' con stock 0 sí se repone (Angel 23-nov)
     elif (any(p[0]=='DESCONTINUADO' for p in x['piezas']) or str(x['marca']).upper()=='DESCONTINUADO') and x['full']>0: mot='Descontinuado'   # con stock 0 se pide y sale en 'no en lista' para buscar sustituto

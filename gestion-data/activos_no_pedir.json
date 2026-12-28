@@ -1,0 +1,47 @@
+{
+ "nota": "Publicaciones que siguen en Productos activos (el reparto les manda lo que hay en bodega o llega en camino) pero calc_pedido.py ya NO las pide a proveedor. Cuando se acabe lo de bodega y lo en camino, pasan a activos_bajas.json.",
+ "cols": [
+  "codml",
+  "titulo",
+  "motivo",
+  "fecha",
+  "autorizo"
+ ],
+ "rows": [
+  [
+   "UGAU62462",
+   "Aceite Castrol Actevo Motocicleta 4 Tiempos 20w 50",
+   "Al costo sin utilidad: 218 en bodega (204 EM, 14 CVC); solo se manda a Full lo de bodega",
+   "2026-12-28",
+   "Angel (chat 28-dic 02:12)"
+  ],
+  [
+   "NTHX22461",
+   "Rin Rueda Delantera Italika 250z Negra 250z Roja 14-18",
+   "Al costo sin utilidad: 26 en camino de ALESSIA (2 fact. 304937 y 24 del anticipado 305056); se manda a Full lo que llegue",
+   "2026-12-28",
+   "Angel (chat 28-dic 02:12)"
+  ],
+  [
+   "NSVT98225",
+   "Relevador Motor Arranque Rocketman 250 (20-21) Suzuki En125",
+   "Al costo sin utilidad: 2 en camino de MRM (pedido 62, fact. 259359); se manda a Full lo que llegue",
+   "2026-12-28",
+   "Angel (chat 28-dic 02:12)"
+  ],
+  [
+   "NIBM61152",
+   "Tapa Lateral Der/izq Honda Gl 150 Cargo (14-19) Negro",
+   "Al costo sin utilidad: 4 en Bodega Grande Edo. Méx. (reconteo 21-dic); solo se manda a Full lo de bodega",
+   "2026-12-28",
+   "Angel (chat 28-dic 02:12)"
+  ],
+  [
+   "LSTG16985",
+   "Amortiguador Trasero Monoshok Pulsar Ns200 Rs200 As200 Ns160",
+   "Al costo sin utilidad: 50 en bodega Cuernavaca (reconteo 21-dic); solo se manda a Full lo de bodega",
+   "2026-12-28",
+   "Angel (chat 28-dic 02:12)"
+  ]
+ ]
+}
