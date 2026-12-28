@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T19:13",
+ "actualizado": "2026-12-28T09:20",
  "reglas": "Ver SEGUIMIENTO.md",
  "pedidos": {
   "62": {
@@ -7,7 +7,7 @@
    "nota": "Pedido 62 mandado 16-dic 08:00-08:01 por WhatsApp (ALESSIA 6 archivos: 3 diciembre + 3 ANTICIPADO-2027; REFACOM, SAYTO, MRM, KINGMOTO, Moto Azcapotzalco 3 c/u; WINMEX y TMMP 2 c/u; 25 archivos). Líneas de gestion-data/pedido/pedido.json (calculado 16-dic 02:21); el seguimiento 16-dic 09:25 cotejó los 25 archivos mandados (media de WhatsApp) contra pedido.json: códigos y piezas iguales (Moto Azcapotzalco con sufijo -EST en el archivo). ITALIKA (CVC 265 pz, EM 46 pz) por subir a carga masiva. Detalle de decisiones: claude/PEDIDO_62_ALESSIA_REVISION_16DIC.md. Piezas: ALESSIA 103034, ITALIKA 311, KINGMOTO 756, MOTO AZCAPOTZALCO 299, MRM 688, REFACOM 4141, SAYTO 1304, TMMP 318, WINMEX 374.",
    "proveedores": {
     "ALESSIA": {
-     "estado": "24-dic 13:15: 305146 (= 272746, CVC diciembre, $779,997.60, 421 códigos/2,928 pz, 132 cajas) llegó a Cuernavaca (registrada 12:29, por autorizar); 305259 (EM G-XG) autorizada en Izcalli 12:33. Las dos ya en la página (commit 7c3d2dcf, sin repartir). Faltan de diciembre 304948 (CVC), 304937 (EM G-XG) y 304936 (EM P-M); anticipado a finales de enero. Listas de empaque: 272746 caja 45, 272596 caja 4 alm. 600 (Eliezer 11:23-11:24). | 24-dic 11:25: 305259 (EM G-XG) llegó a Izcalli 10:26 (Recibo EM: se registra en plataforma y se sube); falta en la página. Con esto llegó todo lo de diciembre de EDOMEX menos 304937 (EM G-XG) y 304936 (EM P-M); CVC diciembre y anticipado sin llegar. | 23-dic 17:25: 305134 (EM P-M) ya en la página. 305259 (EM G-XG) NO se entregó hoy; Eliezer 16:10 pregunta si entregan mañana 24-dic (#83, para Angel) | 23-dic 13:25: 305259 (= 272897, EM G-XG, $656,841.60) se entrega hoy en Izcalli (Eliezer 12:42; lista de empaque caja 257). | llegó parcial (22-dic 17:15): 305134 (= 272596, EM P-M) llegó a Izcalli 22-dic 13:35; faltan las otras 5 de diciembre y las 6 del anticipado. | facturado completo: 12 de 12 proformas (17 y 18-dic), iguales código por código. Diciembre 6 ($8,492,498.46): 304948 (272695) y 305146 (272746) CVC; 304936 (272591) y 305134 (272596) EM P-M; 304937 (272872) y 305259 (272897) EM G-XG. Anticipado 6 ($16,294,534.57, entrega a finales de enero): 305257 (272935) y 305241 (272955) CVC; 305059 (272762) y 305258 (272773) EM P-M; 305056 (272918) y 305260 (272933) EM G-XG. Nada ha llegado; sin fecha de entrega de las de diciembre. Fuera del pedido Full: 304938 y 305131 = refaccionaria (Jiutepec); 304934 y 305132 = promo \"pedido 20 años\" con nota de crédito por el 100%.",
+     "estado": "28-dic 09:15: nuestra cuenta pidió en el grupo 08:00 fecha de entrega de 304936, 304937 y 304948 (diciembre) y adelantar del anticipado 305059 y 305258 (EM P-M) y 305241 (CVC); 305056, 305260 y 305257 siguen en espera. Eliezer 08:10/08:50: a los de diciembre les están terminando y verifican transporte (el sábado se les complicaba conseguir fletera); los del anticipado se empiezan a trabajar a partir del 4-ene y la entrega será en enero. Sin fecha todavía. Sin documentos nuevos. | 24-dic 13:15: 305146 (= 272746, CVC diciembre, $779,997.60, 421 códigos/2,928 pz, 132 cajas) llegó a Cuernavaca (registrada 12:29, por autorizar); 305259 (EM G-XG) autorizada en Izcalli 12:33. Las dos ya en la página (commit 7c3d2dcf, sin repartir). Faltan de diciembre 304948 (CVC), 304937 (EM G-XG) y 304936 (EM P-M); anticipado a finales de enero. Listas de empaque: 272746 caja 45, 272596 caja 4 alm. 600 (Eliezer 11:23-11:24). | 24-dic 11:25: 305259 (EM G-XG) llegó a Izcalli 10:26 (Recibo EM: se registra en plataforma y se sube); falta en la página. Con esto llegó todo lo de diciembre de EDOMEX menos 304937 (EM G-XG) y 304936 (EM P-M); CVC diciembre y anticipado sin llegar. | 23-dic 17:25: 305134 (EM P-M) ya en la página. 305259 (EM G-XG) NO se entregó hoy; Eliezer 16:10 pregunta si entregan mañana 24-dic (#83, para Angel) | 23-dic 13:25: 305259 (= 272897, EM G-XG, $656,841.60) se entrega hoy en Izcalli (Eliezer 12:42; lista de empaque caja 257). | llegó parcial (22-dic 17:15): 305134 (= 272596, EM P-M) llegó a Izcalli 22-dic 13:35; faltan las otras 5 de diciembre y las 6 del anticipado. | facturado completo: 12 de 12 proformas (17 y 18-dic), iguales código por código. Diciembre 6 ($8,492,498.46): 304948 (272695) y 305146 (272746) CVC; 304936 (272591) y 305134 (272596) EM P-M; 304937 (272872) y 305259 (272897) EM G-XG. Anticipado 6 ($16,294,534.57, entrega a finales de enero): 305257 (272935) y 305241 (272955) CVC; 305059 (272762) y 305258 (272773) EM P-M; 305056 (272918) y 305260 (272933) EM G-XG. Nada ha llegado; sin fecha de entrega de las de diciembre. Fuera del pedido Full: 304938 y 305131 = refaccionaria (Jiutepec); 304934 y 305132 = promo \"pedido 20 años\" con nota de crédito por el 100%.",
      "docs": [
       {
        "tipo": "proforma",
@@ -18,7 +18,7 @@
        "fecha": "2026-12-16",
        "subtotal": 2363933.15,
        "total": 2742162.45,
-       "estado": "facturada (304948, 17-dic 15:50); confirmada por Angel en el grupo 17-dic 08:00 (facturar cada una por separado; se preguntó fecha de entrega de las de diciembre)",
+       "estado": "28-dic: Eliezer dice que la están terminando y verifican transporte; sin fecha | facturada (304948, 17-dic 15:50); confirmada por Angel en el grupo 17-dic 08:00 (facturar cada una por separado; se preguntó fecha de entrega de las de diciembre)",
        "fuente": "WhatsApp PEDIDOS Fxmoto Alessia (Eliezer) 16-dic 22:30; NORMAL_CEDIS_$2,742,162.45_PED-272695_1-ALESSIA-F_62_CUERNAVACA_16-12-2026_3EB0DDF6B19CB82736C777.pdf",
        "en_pagina": false,
        "en_llegadas": "17-dic 05:30 como documento por llegar",
@@ -6462,7 +6462,7 @@
        "fecha": "2026-12-16",
        "subtotal": 891625.36,
        "total": 1034285.42,
-       "estado": "facturada (304936, 17-dic 15:34); confirmada por Angel en el grupo 17-dic 08:00 (facturar cada una por separado; se preguntó fecha de entrega de las de diciembre)",
+       "estado": "28-dic: Eliezer dice que la están terminando y verifican transporte; sin fecha | facturada (304936, 17-dic 15:34); confirmada por Angel en el grupo 17-dic 08:00 (facturar cada una por separado; se preguntó fecha de entrega de las de diciembre)",
        "fuente": "WhatsApp PEDIDOS Fxmoto Alessia (Eliezer) 16-dic 22:30; NORMAL_CEDIS_$1,034.285.42_PED-272591_1-ALESSIA-F_62_EDOMEX_PEQ-MED_16-12-2026_3EB0E4A059AA4272AEDB1B.pdf",
        "en_pagina": false,
        "en_llegadas": "17-dic 05:30 como documento por llegar",
@@ -7522,7 +7522,7 @@
        "fecha": "2026-12-16",
        "subtotal": 2603598.21,
        "total": 3020173.92,
-       "estado": "facturada (304937, 17-dic 15:35); confirmada por Angel en el grupo 17-dic 08:00 (facturar cada una por separado; se preguntó fecha de entrega de las de diciembre)",
+       "estado": "28-dic: Eliezer dice que la están terminando y verifican transporte; sin fecha | facturada (304937, 17-dic 15:35); confirmada por Angel en el grupo 17-dic 08:00 (facturar cada una por separado; se preguntó fecha de entrega de las de diciembre)",
        "fuente": "WhatsApp PEDIDOS Fxmoto Alessia (Eliezer) 16-dic 22:30; NORMAL_CEDIS_$3,020.92_PED-272872_1-ALESSIA-F_62_EDOMEX_GRANDE-XG_16-12-2026_3EB08D2A71A290D2664356.pdf",
        "en_pagina": false,
        "en_llegadas": "17-dic 05:30 como documento por llegar",
@@ -9158,7 +9158,7 @@
        "fecha": "2026-12-16",
        "subtotal": 4078900.57,
        "total": 4731524.66,
-       "estado": "facturada (305056, 17-dic 17:45); confirmada por Angel en el grupo 17-dic 08:00 (facturar cada una por separado; se preguntó fecha de entrega de las de diciembre) · ANTICIPADO-2027: entrega a finales de enero",
+       "estado": "28-dic: sigue en espera por instrucción nuestra (08:00) | facturada (305056, 17-dic 17:45); confirmada por Angel en el grupo 17-dic 08:00 (facturar cada una por separado; se preguntó fecha de entrega de las de diciembre) · ANTICIPADO-2027: entrega a finales de enero",
        "fuente": "WhatsApp PEDIDOS Fxmoto Alessia (Eliezer) 16-dic 22:30; ANTICIPADO_VESTA_$4,731,524.66_PED-272918_1-ALESSIA-F_62_ANTICIPADO-2027_EDOMEX__3EB0406980AD27C3A3879B.pdf",
        "en_pagina": false,
        "en_llegadas": "17-dic 05:30 como documento por llegar",
@@ -9960,7 +9960,7 @@
        "fecha": "2026-12-16",
        "subtotal": 1227796.74,
        "total": 1424244.22,
-       "estado": "facturada (305260, 18-dic 08:11); confirmada por Angel en el grupo 17-dic 08:00 (facturar cada una por separado; se preguntó fecha de entrega de las de diciembre) · ANTICIPADO-2027: entrega a finales de enero",
+       "estado": "28-dic: sigue en espera por instrucción nuestra (08:00) | facturada (305260, 18-dic 08:11); confirmada por Angel en el grupo 17-dic 08:00 (facturar cada una por separado; se preguntó fecha de entrega de las de diciembre) · ANTICIPADO-2027: entrega a finales de enero",
        "fuente": "WhatsApp PEDIDOS Fxmoto Alessia (Eliezer) 16-dic 22:30; ANTICIPADO_BOD_304_$1,424,244.22_PED-272933_1-ALESSIA-F_62_ANTICIPADO-2027_EDOME_3EB02B137A4E14EDF2E5C0.pdf",
        "en_pagina": false,
        "en_llegadas": "17-dic 05:30 como documento por llegar",
@@ -10326,7 +10326,7 @@
        "fecha": "2026-12-16",
        "subtotal": 1406921.52,
        "total": 1632028.96,
-       "estado": "facturada (305059, 17-dic 17:48); confirmada por Angel en el grupo 17-dic 08:00 (facturar cada una por separado; se preguntó fecha de entrega de las de diciembre) · ANTICIPADO-2027: entrega a finales de enero",
+       "estado": "28-dic: pedida para entrega pronta (nuestra cuenta 08:00); ALESSIA la empieza a trabajar desde el 4-ene, entrega en enero | facturada (305059, 17-dic 17:48); confirmada por Angel en el grupo 17-dic 08:00 (facturar cada una por separado; se preguntó fecha de entrega de las de diciembre) · ANTICIPADO-2027: entrega a finales de enero",
        "fuente": "WhatsApp PEDIDOS Fxmoto Alessia (Eliezer) 16-dic 22:30; ANTICIPADO_CEDIS_$1,632,028.96_PED-272762_1-ALESSIA-F_62_ANTICIPADO-2027_EDOMEX__3EB01CDF21FF7407122C62.pdf",
        "en_pagina": false,
        "en_llegadas": "17-dic 05:30 como documento por llegar",
@@ -10856,7 +10856,7 @@
        "fecha": "2026-12-16",
        "subtotal": 603010.06,
        "total": 699491.67,
-       "estado": "facturada (305258, 18-dic 08:07); confirmada por Angel en el grupo 17-dic 08:00 (facturar cada una por separado; se preguntó fecha de entrega de las de diciembre) · ANTICIPADO-2027: entrega a finales de enero",
+       "estado": "28-dic: pedida para entrega pronta (nuestra cuenta 08:00); ALESSIA la empieza a trabajar desde el 4-ene, entrega en enero | facturada (305258, 18-dic 08:07); confirmada por Angel en el grupo 17-dic 08:00 (facturar cada una por separado; se preguntó fecha de entrega de las de diciembre) · ANTICIPADO-2027: entrega a finales de enero",
        "fuente": "WhatsApp PEDIDOS Fxmoto Alessia (Eliezer) 16-dic 22:30; ANTICIPADO_BOD_304_$699,491.67_PED-272773_1-ALESSIA-F_62_ANTICIPADO-2027_EDOMEX__3EB0636B519C70B4B53742.pdf",
        "en_pagina": false,
        "en_llegadas": "17-dic 05:30 como documento por llegar",
@@ -11162,7 +11162,7 @@
        "fecha": "2026-12-17",
        "subtotal": 4752631.78,
        "total": 5513052.86,
-       "estado": "facturada (305257, 18-dic 08:03); confirmada en el grupo 17-dic 09:47 por nuestra cuenta (\"confirmamos también las dos del anticipado de Cuernavaca, 272935 y 272955, para entrega a finales de enero\"), después de que Eliezer 08:02 pidió revisarlas · ANTICIPADO-2027: entrega a finales de enero",
+       "estado": "28-dic: sigue en espera por instrucción nuestra (08:00) | facturada (305257, 18-dic 08:03); confirmada en el grupo 17-dic 09:47 por nuestra cuenta (\"confirmamos también las dos del anticipado de Cuernavaca, 272935 y 272955, para entrega a finales de enero\"), después de que Eliezer 08:02 pidió revisarlas · ANTICIPADO-2027: entrega a finales de enero",
        "fuente": "WhatsApp PEDIDOS Fxmoto Alessia (Eliezer) 17-dic 07:49",
        "en_pagina": false,
        "en_llegadas": "17-dic 08:05 como documento por llegar",
@@ -14197,7 +14197,7 @@
        "fecha": "2026-12-17",
        "subtotal": 1977751.94,
        "total": 2294192.25,
-       "estado": "facturada (305241, 18-dic 07:40); confirmada en el grupo 17-dic 09:47 por nuestra cuenta (\"confirmamos también las dos del anticipado de Cuernavaca, 272935 y 272955, para entrega a finales de enero\"), después de que Eliezer 08:02 pidió revisarlas · ANTICIPADO-2027: entrega a finales de enero",
+       "estado": "28-dic: pedida para entrega pronta (nuestra cuenta 08:00); ALESSIA la empieza a trabajar desde el 4-ene, entrega en enero | facturada (305241, 18-dic 07:40); confirmada en el grupo 17-dic 09:47 por nuestra cuenta (\"confirmamos también las dos del anticipado de Cuernavaca, 272935 y 272955, para entrega a finales de enero\"), después de que Eliezer 08:02 pidió revisarlas · ANTICIPADO-2027: entrega a finales de enero",
        "fuente": "WhatsApp PEDIDOS Fxmoto Alessia (Eliezer) 17-dic 07:49",
        "en_pagina": false,
        "en_llegadas": "17-dic 08:05 como documento por llegar",
@@ -15491,7 +15491,7 @@
        "subtotal": 891625.36,
        "total": 1034285.44,
        "proforma": "272591",
-       "estado": "facturada",
+       "estado": "28-dic: Eliezer dice que la están terminando y verifican transporte; sin fecha | facturada",
        "fuente": "Gmail facturacion@alessia.com.mx 17-dic 21:35 UTC (CFDI 304936 15:34, Pedido SAP 272591, \"ENVIO 4\")",
        "en_pagina": false,
        "llego": false,
@@ -16245,7 +16245,7 @@
        "subtotal": 2603598.21,
        "total": 3020174.13,
        "proforma": "272872",
-       "estado": "facturada",
+       "estado": "28-dic: Eliezer dice que la están terminando y verifican transporte; sin fecha | facturada",
        "fuente": "Gmail facturacion@alessia.com.mx 17-dic 21:45 UTC (CFDI 304937 15:35, Pedido SAP 272872, \"ENVIO 4\")",
        "en_pagina": false,
        "llego": false,
@@ -17499,7 +17499,7 @@
        "subtotal": 2363933.15,
        "total": 2742163.35,
        "proforma": "272695",
-       "estado": "facturada",
+       "estado": "28-dic: Eliezer dice que la están terminando y verifican transporte; sin fecha | facturada",
        "fuente": "Gmail facturacion@alessia.com.mx 17-dic 21:56 UTC (CFDI 304948 15:50, Pedido SAP 272695, \"ENVIO 1 CUERNAVACA. CALLE EUGENIO J CAÑAS 4\")",
        "en_pagina": false,
        "llego": false,
@@ -22242,7 +22242,7 @@
        "subtotal": 4078900.57,
        "total": 4731524.64,
        "proforma": "272918",
-       "estado": "facturada",
+       "estado": "28-dic: sigue en espera por instrucción nuestra (08:00) | facturada",
        "fuente": "Gmail facturacion@alessia.com.mx 17-dic (CFDI 305056 17:45, Pedido SAP 272918, \"ENVIO 4\", UUID ebfdf480-294c-48a6-91be-06d1567e3af1)",
        "en_pagina": false,
        "llego": false,
@@ -23045,7 +23045,7 @@
        "subtotal": 1406921.52,
        "total": 1632028.92,
        "proforma": "272762",
-       "estado": "facturada",
+       "estado": "28-dic: pedida para entrega pronta (nuestra cuenta 08:00); ALESSIA la empieza a trabajar desde el 4-ene, entrega en enero | facturada",
        "fuente": "Gmail facturacion@alessia.com.mx 17-dic (CFDI 305059 17:48, Pedido SAP 272762, \"ENVIO 4\", UUID a430c31b-c111-4c81-b22b-58a371b2d441)",
        "en_pagina": false,
        "llego": false,
@@ -25586,7 +25586,7 @@
        "subtotal": 1977751.94,
        "total": 2294192.25,
        "proforma": "272955",
-       "estado": "facturada",
+       "estado": "28-dic: pedida para entrega pronta (nuestra cuenta 08:00); ALESSIA la empieza a trabajar desde el 4-ene, entrega en enero | facturada",
        "fuente": "Gmail facturacion@alessia.com.mx 18-dic (CFDI 305241 07:40, Pedido SAP 272955, embarque ENVIO CUERNAVACA, PPD 30 días, UUID 97a7f5d8-0d07-400d-95cc-9cf3cb571d6a)",
        "en_pagina": false,
        "llego": false,
@@ -26881,7 +26881,7 @@
        "subtotal": 4752631.78,
        "total": 5513052.86,
        "proforma": "272935",
-       "estado": "facturada",
+       "estado": "28-dic: sigue en espera por instrucción nuestra (08:00) | facturada",
        "fuente": "Gmail facturacion@alessia.com.mx 18-dic (CFDI 305257 08:03, Pedido SAP 272935, embarque ENVIO CUERNAVACA, PPD 30 días, UUID 4c4ff566-8ca1-4d0d-b27d-568b4c2af883)",
        "en_pagina": false,
        "llego": false,
@@ -29916,7 +29916,7 @@
        "subtotal": 603010.06,
        "total": 699491.7,
        "proforma": "272773",
-       "estado": "facturada",
+       "estado": "28-dic: pedida para entrega pronta (nuestra cuenta 08:00); ALESSIA la empieza a trabajar desde el 4-ene, entrega en enero | facturada",
        "fuente": "Gmail facturacion@alessia.com.mx 18-dic (CFDI 305258 08:07, Pedido SAP 272773, embarque ENVIO 4 Revolución 85, Izcalli, PPD 30 días, UUID 0b057263-c5a9-4466-aa9b-3981e1164e6a)",
        "en_pagina": false,
        "llego": false,
@@ -30606,7 +30606,7 @@
        "subtotal": 1227796.74,
        "total": 1424244.2,
        "proforma": "272933",
-       "estado": "facturada",
+       "estado": "28-dic: sigue en espera por instrucción nuestra (08:00) | facturada",
        "fuente": "Gmail facturacion@alessia.com.mx 18-dic (CFDI 305260 08:11, Pedido SAP 272933, embarque ENVIO 4 Revolución 85, Izcalli, PPD 30 días, UUID 6a5bcd7b-046e-478d-8249-0bd79db2fc71)",
        "en_pagina": false,
        "llego": false,
@@ -301875,7 +301875,7 @@
    "marca": "ALESSIA",
    "tipo": "documento no está en la página",
    "nivel": "media",
-   "detalle": "24-dic 13:15: llegó también 305146 (= 272746, CVC, 132 cajas) a Cuernavaca, registrada 12:29 por Yuri, por autorizar; 305259 autorizada en Izcalli 12:33. Las dos ya en la página (commit 7c3d2dcf). Siguen fuera, sin llegar: 304948 (CVC), 304937 (EM G-XG), 304936 (EM P-M) y las 6 del anticipado (finales de enero). | 24-dic 11:25: 305259 llegó a Izcalli 10:26; Recibo EM la registra y la sube. Nota PARA CHAT ENVIOS 24-dic 11:25. | 23-dic 19:15: Sofía (oficina) contestó 17:23 a Eliezer que está bien la entrega de 305259 mañana 24-dic (#83 resuelto en el grupo). Sigue fuera de la página hasta que llegue. | 23-dic 17:25: 305134 ya en la página (commit a4444cf6). Eliezer 16:10: no pudieron entregar hoy 305259 (PED-272897, EM G-XG) y pregunta si entregan mañana 24-dic o no laboramos (#83 de la sesión WhatsApp, para Angel). | 18-dic 09:15: cinco facturas más por Gmail (07:40-08:11), iguales código por código a su proforma, ninguna en la página ni llegada: 305259 (= 272897, EM G-XG diciembre, $656,841.70, 91 códigos/924 pz) y del ANTICIPADO-2027: 305241 (= 272955, CVC, $2,294,192.25, 319/8206), 305257 (= 272935, CVC, $5,513,052.86, 754/23222), 305258 (= 272773, EM P-M, $699,491.70, 72/2194), 305260 (= 272933, EM G-XG, $1,424,244.20, 87/2826). Ya están facturadas las 12. Nota PARA CHAT ENVIOS 18-dic. | 17-dic 19:13: cuatro facturas más por Gmail, iguales código por código a su proforma, ninguna en la página ni llegada: 305146 (= 272746, CVC, $779,998.05, 421 códigos/2928 pz), 305134 (= 272596, EM P-M, $259,035.79, 72/932); y del ANTICIPADO-2027 (entrega a finales de enero, no cuentan para diciembre): 305056 (= 272918, EM G-XG, $4,731,524.64, 196/7243) y 305059 (= 272762, EM P-M, $1,632,028.92, 128/4548). Faltan por facturar 5 de 12: 272897 (diciembre) y 272933, 272773, 272935, 272955 (anticipado). Nota PARA CHAT ENVIOS 17-dic 19:13. | Facturas CFDI 17-dic por Gmail, ninguna en la página ni llegada: 304936 (= 272591, EM P-M, $1,034,285.44, 184 códigos/3064 pz), 304937 (= 272872, EM G-XG, $3,020,174.13, 309/4879), 304948 (= 272695, CVC, $2,742,163.35, 1181/12985). Cuadran código por código con sus proformas. Faltan por facturar 9 proformas (272746, 272596, 272897, 272918, 272933, 272762, 272773, 272935, 272955). Nota PARA CHAT ENVIOS 17-dic 17:13."
+   "detalle": "28-dic 09:15: siguen sin llegar 304948 (CVC), 304937 (EM G-XG) y 304936 (EM P-M); Eliezer 08:50: las terminan y verifican transporte, sin fecha. Anticipado: 305059/305258/305241 pedidas pronto, ALESSIA empieza el 4-ene. | 24-dic 13:15: llegó también 305146 (= 272746, CVC, 132 cajas) a Cuernavaca, registrada 12:29 por Yuri, por autorizar; 305259 autorizada en Izcalli 12:33. Las dos ya en la página (commit 7c3d2dcf). Siguen fuera, sin llegar: 304948 (CVC), 304937 (EM G-XG), 304936 (EM P-M) y las 6 del anticipado (finales de enero). | 24-dic 11:25: 305259 llegó a Izcalli 10:26; Recibo EM la registra y la sube. Nota PARA CHAT ENVIOS 24-dic 11:25. | 23-dic 19:15: Sofía (oficina) contestó 17:23 a Eliezer que está bien la entrega de 305259 mañana 24-dic (#83 resuelto en el grupo). Sigue fuera de la página hasta que llegue. | 23-dic 17:25: 305134 ya en la página (commit a4444cf6). Eliezer 16:10: no pudieron entregar hoy 305259 (PED-272897, EM G-XG) y pregunta si entregan mañana 24-dic o no laboramos (#83 de la sesión WhatsApp, para Angel). | 18-dic 09:15: cinco facturas más por Gmail (07:40-08:11), iguales código por código a su proforma, ninguna en la página ni llegada: 305259 (= 272897, EM G-XG diciembre, $656,841.70, 91 códigos/924 pz) y del ANTICIPADO-2027: 305241 (= 272955, CVC, $2,294,192.25, 319/8206), 305257 (= 272935, CVC, $5,513,052.86, 754/23222), 305258 (= 272773, EM P-M, $699,491.70, 72/2194), 305260 (= 272933, EM G-XG, $1,424,244.20, 87/2826). Ya están facturadas las 12. Nota PARA CHAT ENVIOS 18-dic. | 17-dic 19:13: cuatro facturas más por Gmail, iguales código por código a su proforma, ninguna en la página ni llegada: 305146 (= 272746, CVC, $779,998.05, 421 códigos/2928 pz), 305134 (= 272596, EM P-M, $259,035.79, 72/932); y del ANTICIPADO-2027 (entrega a finales de enero, no cuentan para diciembre): 305056 (= 272918, EM G-XG, $4,731,524.64, 196/7243) y 305059 (= 272762, EM P-M, $1,632,028.92, 128/4548). Faltan por facturar 5 de 12: 272897 (diciembre) y 272933, 272773, 272935, 272955 (anticipado). Nota PARA CHAT ENVIOS 17-dic 19:13. | Facturas CFDI 17-dic por Gmail, ninguna en la página ni llegada: 304936 (= 272591, EM P-M, $1,034,285.44, 184 códigos/3064 pz), 304937 (= 272872, EM G-XG, $3,020,174.13, 309/4879), 304948 (= 272695, CVC, $2,742,163.35, 1181/12985). Cuadran código por código con sus proformas. Faltan por facturar 9 proformas (272746, 272596, 272897, 272918, 272933, 272762, 272773, 272935, 272955). Nota PARA CHAT ENVIOS 17-dic 17:13."
   },
   {
    "pedido": "—",
@@ -301963,22 +301963,25 @@
   }
  ],
  "ultima_corrida": {
-  "fecha": "2026-12-26T19:13",
-  "resultado": "completa (sin documentos nuevos de proveedor; nada confirmado; ningún mensaje a proveedores; 19:13 fuera de horario de mensajes)",
+  "fecha": "2026-12-28T09:20",
+  "resultado": "completa (sin documentos nuevos de proveedor; nada confirmado; ningún mensaje a proveedores)",
   "revisado": [
-   "WhatsApp MCP desde 26-dic 17:15: grupos PEDIDOS (ALESSIA, Marfery, MRM, Refacom, Sayto, KingMoto, TMMP, Winmex) sin mensajes nuevos (último de proveedor: ALESSIA 24-dic 11:24).",
-   "Gmail (conector) desde 26-dic 17:15: sin correos de proveedores (recordatorio Falabella, promociones, alarmas, SPEI Scotiabank). Recibo Clip 26-dic 12:51 'Alessia' $350,000.00 es pago, no documento del pedido.",
-   "Página (production): sin commits nuevos después de 73708008 (11:11).",
+   "WhatsApp MCP desde 26-dic 19:13: solo ALESSIA con mensajes (nuestra cuenta 08:00; Eliezer 08:10 y 08:50: diciembre terminándose y buscando transporte, anticipado desde el 4-ene). Marfery, MRM, Refacom, Sayto, KingMoto, TMMP y Winmex sin mensajes nuevos. Grupos de entrada CVC/EM sin mensajes desde 24-dic.",
+   "Gmail (conector) desde 26-dic 19:13: sin correos de proveedores (GitHub, Syscom, Scotiabank/Banco Azteca SPEI, OXXO, Alibaba).",
+   "Página (production): commits 27-28 dic solo de Impulsar, productos activos y reparto de bodega 28-dic; ningún documento de proveedor nuevo (170671, 170788, 259359, 2601466, 304936/37/48, 3731350/51 siguen fuera).",
    "Proyecto: sin pedido 63 en BITACORA_PEDIDOS/APROBACION_PEDIDO."
   ],
-  "hecho": [],
+  "hecho": [
+   "Estado de ALESSIA 62 actualizado con la respuesta de Eliezer."
+  ],
   "no_hecho": [
+   "ALESSIA: Angel ya lleva la conversación (escribió 08:00), no se escribió.",
    "TMMP 62 sin confirmar: para Angel (#47).",
-   "KINGMOTO 62 sin cotizar (cierran 24 al 27-dic); #75 para Angel.",
-   "REFACOM 62 EM (guía GLZ03314817, enviada 19-dic) sin llegada registrada a Izcalli.",
+   "KINGMOTO 62 sin cotizar; pregunta de Sofía Liu (19-dic, Uber) sin contestar, #75 para Angel; no se pidió cotización para no pasar por encima de esa pregunta.",
+   "REFACOM 62 EM 170671/170788 (guía GLZ03314817, enviada 19-dic) sin llegada registrada.",
    "MRM 62 CVC FACT259359 (Paquetexpress MTY01WW8842766) sin llegar.",
-   "Moto Azcapotzalco: sin respuesta a la solicitud del 23-dic (PDF/XML G-163948, G-163949, G-163950); no se repitió hoy (día posterior a feriado).",
-   "ALESSIA 62 diciembre: faltan 304948 (CVC), 304937 (EM G-XG), 304936 (EM P-M); anticipado a finales de enero."
+   "ITALIKA 61 CVC 2601466 sin llegar; 62 S-5151088 sin detalle.",
+   "Moto Azcapotzalco: PDF/XML G-163948/949/950 pedidos 23-dic sin respuesta; no se repitió (mismo mensaje ya mandado)."
   ]
  }
 }
