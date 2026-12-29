@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T19:15",
+ "actualizado": "2026-12-29T09:30",
  "reglas": "Ver SEGUIMIENTO.md",
  "pedidos": {
   "62": {
@@ -7,7 +7,7 @@
    "nota": "Pedido 62 mandado 16-dic 08:00-08:01 por WhatsApp (ALESSIA 6 archivos: 3 diciembre + 3 ANTICIPADO-2027; REFACOM, SAYTO, MRM, KINGMOTO, Moto Azcapotzalco 3 c/u; WINMEX y TMMP 2 c/u; 25 archivos). Líneas de gestion-data/pedido/pedido.json (calculado 16-dic 02:21); el seguimiento 16-dic 09:25 cotejó los 25 archivos mandados (media de WhatsApp) contra pedido.json: códigos y piezas iguales (Moto Azcapotzalco con sufijo -EST en el archivo). ITALIKA (CVC 265 pz, EM 46 pz) por subir a carga masiva. Detalle de decisiones: claude/PEDIDO_62_ALESSIA_REVISION_16DIC.md. Piezas: ALESSIA 103034, ITALIKA 311, KINGMOTO 756, MOTO AZCAPOTZALCO 299, MRM 688, REFACOM 4141, SAYTO 1304, TMMP 318, WINMEX 374.",
    "proveedores": {
     "ALESSIA": {
-     "estado": "28-dic 19:15: 304948 (CVC): llegó la primera de 2 unidades a Cuernavaca; Yuri 18:48 'ya estamos por terminar la descarga' (Eliezer 17:17 avisó que llegaba en 45 min); la segunda parte se entrega 29-dic; no está en la página (nota PARA CHAT ENVIOS en la bitácora). Yuri 18:49 reportó a Eliezer de 305146: HSO-021 llegaron 5 y PED-B040 oxidados (reclamo lo lleva Yuri; la página ya quitó 6 PED-B040 del envío 275, commit 1a59427c). 304937 sigue sin estar en la página. Sin documentos nuevos. | 28-dic 17:15: Cuautitlán (ENTRADA Y COTEJO FULL MX 15:51) reporta que llegó ALESSIA con 1043 cajas y 208 atados de llantas (1,251 bultos); por lo anunciado (3 tortons a Izcalli) debe ser 304937 (EM G-XG), el mensaje no trae número; falta registrarla y subirla a la página (lista de empaque en la caja 394). 304948 (CVC): primera unidad esperada 17:00-17:30, sin llegada registrada todavía (Angel 15:35 'los esperamos'). 304936 sin cambio. Sin documentos nuevos. | 28-dic 15:15: Eliezer 15:09 pide esperar la unidad de 304948 (CVC): llega a la bodega de Cuernavaca entre 17:00 y 17:30 (autopista cargada); segunda parte mañana 29-dic. 304937 (EM G-XG) en camino a Izcalli, sin llegada registrada todavía. 304936 sin cambio. Sin documentos nuevos. | 28-dic 13:15: Angel 12:18 preguntó en el grupo la fecha de 304948 (CVC). Eliezer 12:22-12:45: 304948 (= PED-272695, CVC diciembre) va saliendo a Cuernavaca la primera de 2 unidades hoy; la segunda parte se entrega mañana 29-dic (picking en caja 46 de 289, almacén 400). 304937 (EM G-XG): 3 tortons en camino a Izcalli. 304936 (EM P-M) sigue en empaque; buscan fletera (ODM sin sistema, esperan a Transportes Liliana). Sin documentos nuevos. | 28-dic 11:15: Eliezer 09:36: 304937 (= PED-272872, EM G-XG diciembre, $3,020,173) sale hoy a Izcalli en 3 camionetas que entregan al mismo tiempo; puede haber una segunda vuelta tarde (piden apoyo para recibir hasta tarde); lista de empaque en la caja 394. Yuri 10:29 confirmó que es para Edo. Méx. y Eliezer avisará de las demás (304948 CVC y 304936 EM P-M) cuando terminen. Sin documentos nuevos. | 28-dic 09:15: nuestra cuenta pidió en el grupo 08:00 fecha de entrega de 304936, 304937 y 304948 (diciembre) y adelantar del anticipado 305059 y 305258 (EM P-M) y 305241 (CVC); 305056, 305260 y 305257 siguen en espera. Eliezer 08:10/08:50: a los de diciembre les están terminando y verifican transporte (el sábado se les complicaba conseguir fletera); los del anticipado se empiezan a trabajar a partir del 4-ene y la entrega será en enero. Sin fecha todavía. Sin documentos nuevos. | 24-dic 13:15: 305146 (= 272746, CVC diciembre, $779,997.60, 421 códigos/2,928 pz, 132 cajas) llegó a Cuernavaca (registrada 12:29, por autorizar); 305259 (EM G-XG) autorizada en Izcalli 12:33. Las dos ya en la página (commit 7c3d2dcf, sin repartir). Faltan de diciembre 304948 (CVC), 304937 (EM G-XG) y 304936 (EM P-M); anticipado a finales de enero. Listas de empaque: 272746 caja 45, 272596 caja 4 alm. 600 (Eliezer 11:23-11:24). | 24-dic 11:25: 305259 (EM G-XG) llegó a Izcalli 10:26 (Recibo EM: se registra en plataforma y se sube); falta en la página. Con esto llegó todo lo de diciembre de EDOMEX menos 304937 (EM G-XG) y 304936 (EM P-M); CVC diciembre y anticipado sin llegar. | 23-dic 17:25: 305134 (EM P-M) ya en la página. 305259 (EM G-XG) NO se entregó hoy; Eliezer 16:10 pregunta si entregan mañana 24-dic (#83, para Angel) | 23-dic 13:25: 305259 (= 272897, EM G-XG, $656,841.60) se entrega hoy en Izcalli (Eliezer 12:42; lista de empaque caja 257). | llegó parcial (22-dic 17:15): 305134 (= 272596, EM P-M) llegó a Izcalli 22-dic 13:35; faltan las otras 5 de diciembre y las 6 del anticipado. | facturado completo: 12 de 12 proformas (17 y 18-dic), iguales código por código. Diciembre 6 ($8,492,498.46): 304948 (272695) y 305146 (272746) CVC; 304936 (272591) y 305134 (272596) EM P-M; 304937 (272872) y 305259 (272897) EM G-XG. Anticipado 6 ($16,294,534.57, entrega a finales de enero): 305257 (272935) y 305241 (272955) CVC; 305059 (272762) y 305258 (272773) EM P-M; 305056 (272918) y 305260 (272933) EM G-XG. Nada ha llegado; sin fecha de entrega de las de diciembre. Fuera del pedido Full: 304938 y 305131 = refaccionaria (Jiutepec); 304934 y 305132 = promo \"pedido 20 años\" con nota de crédito por el 100%.",
+     "estado": "29-dic 09:30: 304948 ya está en la página (C-ALESSIA-304948, factura por llegar, commit 0f515607); falta registrar la llegada (1 de 2 unidades llegó 28-dic; segunda esperada 29-dic). Eliezer 28-dic 21:15: HSO-021/PED-B040 de 305146 ya se reportaron (reclamo lo lleva Yuri). 304937 (EM G-XG, probable llegada a Izcalli 28-dic 15:51) y 304936 (EM P-M) siguen sin estar en la página. Sin documentos nuevos. | 28-dic 19:15: 304948 (CVC): llegó la primera de 2 unidades a Cuernavaca; Yuri 18:48 'ya estamos por terminar la descarga' (Eliezer 17:17 avisó que llegaba en 45 min); la segunda parte se entrega 29-dic; no está en la página (nota PARA CHAT ENVIOS en la bitácora). Yuri 18:49 reportó a Eliezer de 305146: HSO-021 llegaron 5 y PED-B040 oxidados (reclamo lo lleva Yuri; la página ya quitó 6 PED-B040 del envío 275, commit 1a59427c). 304937 sigue sin estar en la página. Sin documentos nuevos. | 28-dic 17:15: Cuautitlán (ENTRADA Y COTEJO FULL MX 15:51) reporta que llegó ALESSIA con 1043 cajas y 208 atados de llantas (1,251 bultos); por lo anunciado (3 tortons a Izcalli) debe ser 304937 (EM G-XG), el mensaje no trae número; falta registrarla y subirla a la página (lista de empaque en la caja 394). 304948 (CVC): primera unidad esperada 17:00-17:30, sin llegada registrada todavía (Angel 15:35 'los esperamos'). 304936 sin cambio. Sin documentos nuevos. | 28-dic 15:15: Eliezer 15:09 pide esperar la unidad de 304948 (CVC): llega a la bodega de Cuernavaca entre 17:00 y 17:30 (autopista cargada); segunda parte mañana 29-dic. 304937 (EM G-XG) en camino a Izcalli, sin llegada registrada todavía. 304936 sin cambio. Sin documentos nuevos. | 28-dic 13:15: Angel 12:18 preguntó en el grupo la fecha de 304948 (CVC). Eliezer 12:22-12:45: 304948 (= PED-272695, CVC diciembre) va saliendo a Cuernavaca la primera de 2 unidades hoy; la segunda parte se entrega mañana 29-dic (picking en caja 46 de 289, almacén 400). 304937 (EM G-XG): 3 tortons en camino a Izcalli. 304936 (EM P-M) sigue en empaque; buscan fletera (ODM sin sistema, esperan a Transportes Liliana). Sin documentos nuevos. | 28-dic 11:15: Eliezer 09:36: 304937 (= PED-272872, EM G-XG diciembre, $3,020,173) sale hoy a Izcalli en 3 camionetas que entregan al mismo tiempo; puede haber una segunda vuelta tarde (piden apoyo para recibir hasta tarde); lista de empaque en la caja 394. Yuri 10:29 confirmó que es para Edo. Méx. y Eliezer avisará de las demás (304948 CVC y 304936 EM P-M) cuando terminen. Sin documentos nuevos. | 28-dic 09:15: nuestra cuenta pidió en el grupo 08:00 fecha de entrega de 304936, 304937 y 304948 (diciembre) y adelantar del anticipado 305059 y 305258 (EM P-M) y 305241 (CVC); 305056, 305260 y 305257 siguen en espera. Eliezer 08:10/08:50: a los de diciembre les están terminando y verifican transporte (el sábado se les complicaba conseguir fletera); los del anticipado se empiezan a trabajar a partir del 4-ene y la entrega será en enero. Sin fecha todavía. Sin documentos nuevos. | 24-dic 13:15: 305146 (= 272746, CVC diciembre, $779,997.60, 421 códigos/2,928 pz, 132 cajas) llegó a Cuernavaca (registrada 12:29, por autorizar); 305259 (EM G-XG) autorizada en Izcalli 12:33. Las dos ya en la página (commit 7c3d2dcf, sin repartir). Faltan de diciembre 304948 (CVC), 304937 (EM G-XG) y 304936 (EM P-M); anticipado a finales de enero. Listas de empaque: 272746 caja 45, 272596 caja 4 alm. 600 (Eliezer 11:23-11:24). | 24-dic 11:25: 305259 (EM G-XG) llegó a Izcalli 10:26 (Recibo EM: se registra en plataforma y se sube); falta en la página. Con esto llegó todo lo de diciembre de EDOMEX menos 304937 (EM G-XG) y 304936 (EM P-M); CVC diciembre y anticipado sin llegar. | 23-dic 17:25: 305134 (EM P-M) ya en la página. 305259 (EM G-XG) NO se entregó hoy; Eliezer 16:10 pregunta si entregan mañana 24-dic (#83, para Angel) | 23-dic 13:25: 305259 (= 272897, EM G-XG, $656,841.60) se entrega hoy en Izcalli (Eliezer 12:42; lista de empaque caja 257). | llegó parcial (22-dic 17:15): 305134 (= 272596, EM P-M) llegó a Izcalli 22-dic 13:35; faltan las otras 5 de diciembre y las 6 del anticipado. | facturado completo: 12 de 12 proformas (17 y 18-dic), iguales código por código. Diciembre 6 ($8,492,498.46): 304948 (272695) y 305146 (272746) CVC; 304936 (272591) y 305134 (272596) EM P-M; 304937 (272872) y 305259 (272897) EM G-XG. Anticipado 6 ($16,294,534.57, entrega a finales de enero): 305257 (272935) y 305241 (272955) CVC; 305059 (272762) y 305258 (272773) EM P-M; 305056 (272918) y 305260 (272933) EM G-XG. Nada ha llegado; sin fecha de entrega de las de diciembre. Fuera del pedido Full: 304938 y 305131 = refaccionaria (Jiutepec); 304934 y 305132 = promo \"pedido 20 años\" con nota de crédito por el 100%.",
      "docs": [
       {
        "tipo": "proforma",
@@ -18,9 +18,9 @@
        "fecha": "2026-12-16",
        "subtotal": 2363933.15,
        "total": 2742162.45,
-       "estado": "28-dic 19:15: primera unidad llegó a Cuernavaca (factura 304948) | 28-dic 15:15: primera unidad llega a Cuernavaca 17:00-17:30 (Eliezer 15:09); segunda parte 29-dic | 28-dic: Eliezer dice que la están terminando y verifican transporte; sin fecha | facturada (304948, 17-dic 15:50); confirmada por Angel en el grupo 17-dic 08:00 (facturar cada una por separado; se preguntó fecha de entrega de las de diciembre)",
+       "estado": "29-dic: en la página como factura por llegar C-ALESSIA-304948 (commit 0f515607, 1,181 códigos/12,985 pz, sin llegada registrada; segunda unidad esperada 29-dic) | 28-dic 19:15: primera unidad llegó a Cuernavaca (factura 304948) | 28-dic 15:15: primera unidad llega a Cuernavaca 17:00-17:30 (Eliezer 15:09); segunda parte 29-dic | 28-dic: Eliezer dice que la están terminando y verifican transporte; sin fecha | facturada (304948, 17-dic 15:50); confirmada por Angel en el grupo 17-dic 08:00 (facturar cada una por separado; se preguntó fecha de entrega de las de diciembre)",
        "fuente": "WhatsApp PEDIDOS Fxmoto Alessia (Eliezer) 16-dic 22:30; NORMAL_CEDIS_$2,742,162.45_PED-272695_1-ALESSIA-F_62_CUERNAVACA_16-12-2026_3EB0DDF6B19CB82736C777.pdf",
-       "en_pagina": false,
+       "en_pagina": true,
        "en_llegadas": "17-dic 05:30 como documento por llegar",
        "llego": false,
        "items": [
@@ -17499,9 +17499,9 @@
        "subtotal": 2363933.15,
        "total": 2742163.35,
        "proforma": "272695",
-       "estado": "28-dic 19:15: llegó la primera de 2 unidades a Cuernavaca (descarga casi terminada 18:48, Yuri en el grupo); segunda parte 29-dic; sin registrar en la página | 28-dic 15:15: primera unidad llega a Cuernavaca 17:00-17:30 (Eliezer 15:09); segunda parte 29-dic | 28-dic 13:15: primera de 2 unidades sale hoy a Cuernavaca; segunda parte mañana 29-dic (Eliezer 12:29) | facturada",
+       "estado": "29-dic: en la página como factura por llegar C-ALESSIA-304948 (commit 0f515607, 1,181 códigos/12,985 pz, sin llegada registrada; segunda unidad esperada 29-dic) | 28-dic 19:15: llegó la primera de 2 unidades a Cuernavaca (descarga casi terminada 18:48, Yuri en el grupo); segunda parte 29-dic; sin registrar en la página | 28-dic 15:15: primera unidad llega a Cuernavaca 17:00-17:30 (Eliezer 15:09); segunda parte 29-dic | 28-dic 13:15: primera de 2 unidades sale hoy a Cuernavaca; segunda parte mañana 29-dic (Eliezer 12:29) | facturada",
        "fuente": "Gmail facturacion@alessia.com.mx 17-dic 21:56 UTC (CFDI 304948 15:50, Pedido SAP 272695, \"ENVIO 1 CUERNAVACA. CALLE EUGENIO J CAÑAS 4\")",
-       "en_pagina": false,
+       "en_pagina": true,
        "llego": false,
        "original": "C:\\FXMOTO\\muestras\\facturas\\ALESSIA\\FACTURA_ALESSIA_304948_CUERNAVACA_p62.pdf y .xml",
        "cotejo": "= proforma 272695 código por código (1181 códigos/12985 pz, subtotal igual)",
@@ -65002,20 +65002,422 @@
      "nota": "mandado 16-dic 08:00-08:01 por WhatsApp (grupo 120363429332657346@g.us); archivos: C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363429332657346@g.us\\1-ALESSIA-F_62_ANTICIPADO-2027_CUERNAVACA_16-12-2026_3EB07695AF2B32DEC2091F.xlsm; C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363429332657346@g.us\\1-ALESSIA-F_62_ANTICIPADO-2027_EDOMEX_GRANDE-XG_16-12-2026_3EB0D7E7ECE3F9C9A0EE24.xlsm; C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363429332657346@g.us\\1-ALESSIA-F_62_ANTICIPADO-2027_EDOMEX_PEQ-MED_16-12-2026_3EB0272050B91061CE47D7.xlsm; C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363429332657346@g.us\\1-ALESSIA-F_62_CUERNAVACA_16-12-2026_3EB00D489B9E75DC02D1AC.xlsm; C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363429332657346@g.us\\1-ALESSIA-F_62_EDOMEX_GRANDE-XG_16-12-2026_3EB03BA99E97E0A37C55DF.xlsm; C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363429332657346@g.us\\1-ALESSIA-F_62_EDOMEX_PEQ-MED_16-12-2026_3EB03EAD6FAFA163700B3F.xlsm · 3 archivos de diciembre y 3 ANTICIPADO-2027 (entrega a finales de enero, se pagan en diciembre; que no se mezclen). Eliezer 08:02: \"Confirmo de recibido, verifico el tema de las entregas y les informo\". | 17-dic 10:17: Angel mandó en el grupo un pedido aparte \"1-ALESSIA MOTOFIX pedido final 17-12-2026.xlsm\" (\"pedido de refaccionaria\", archivo de la tienda, fuera del pedido Full 62); no se cargaron sus líneas al seguimiento. 17-dic 07:50 Eliezer mandó PED ANGEL DANIEL DIC.xlsx (detalle de las 12 proformas por hoja). | 17-dic 17:13: ver alerta ALESSIA 304938/304934."
     },
     "ITALIKA": {
-     "estado": "solicitud S-5151088 ($32,617.96) pagada 18-dic 15:19; bodega y detalle sin identificar, en espera del correo con el número de pedido; falta la segunda solicitud (o es una sola).",
+     "estado": "29-dic 09:30: pedido 2605806 (CUERNAVACA por códigos, probable S-5151088) surtido completo 28-dic 20:37: 97 códigos/248 pz; en camino (máx. 9 días); no está en la página (nota PARA CHAT ENVIOS). EDOMEX 62 sin solicitud identificada. | solicitud S-5151088 ($32,617.96) pagada 18-dic 15:19; bodega y detalle sin identificar, en espera del correo con el número de pedido; falta la segunda solicitud (o es una sola).",
      "docs": [
       {
        "tipo": "solicitud",
        "numero": "S-5151088",
-       "archivo": null,
+       "archivo": "CUERNAVACA",
        "fecha": "2026-12-17",
        "total": 32617.96,
-       "estado": "pagada 18-dic 15:19 (sin detalle ni bodega; no se cuenta en camino hasta tener el detalle)",
+       "estado": "surtida como pedido 2605806 (probable: única solicitud ITALIKA abierta del 62; el correo del pedido no trae número de solicitud ni importe) | pagada 18-dic 15:19",
        "fuente": "Gmail info@italika.com.mx 17-dic 11:17 \"No.Solicitud: S-5151088\"; pago referenciado BAZ, cancelación automática a las 72 h (20-dic 11:17; el correo también dice límite 22-dic 23:59). Entrega 11 días naturales después del pago. El correo no trae detalle ni bodega. | Pago: Gmail notificaciones@bancoazteca.com.mx 18-dic 15:19, Pago Servicios ITALIKA $32,617.96, referencia 1005198515108848264256 (la misma del correo de la solicitud), folio 136604566.",
        "en_pagina": false,
        "llego": false,
        "items": [],
        "cotejo": "Bodega no identificada: a precio de lista ITALIKA (oct-2026) el archivo CVC suma $67,974.91 con IVA y el EDOMEX $16,085.02; ninguno da $32,617.96 (puede ser CVC con renglones quitados). No se adivina."
+      },
+      {
+       "tipo": "pedido ITALIKA",
+       "numero": "2605806",
+       "archivo": "CUERNAVACA",
+       "fecha": "2026-12-28",
+       "total": null,
+       "estado": "surtido completo (en camino; ITALIKA dice máximo 9 días desde la liberación)",
+       "fuente": "Gmail info@italika.com.mx 28-dic 20:37 'Información pedido 2605806': 97 items, 248 pz, backorder 0. Copia: C:\\FXMOTO\\muestras\\facturas\\ITALIKA\\ITALIKA_pedido_2605806_CUERNAVACA_p62.md",
+       "en_pagina": false,
+       "llego": false,
+       "items": [
+        [
+         "E01020015",
+         2
+        ],
+        [
+         "E02050003",
+         1
+        ],
+        [
+         "E03010060",
+         2
+        ],
+        [
+         "E04040060",
+         9
+        ],
+        [
+         "E05030030",
+         1
+        ],
+        [
+         "E06020125",
+         4
+        ],
+        [
+         "E06030121",
+         4
+        ],
+        [
+         "E07010092",
+         1
+        ],
+        [
+         "E07030001",
+         1
+        ],
+        [
+         "E09040009",
+         2
+        ],
+        [
+         "E10010151",
+         4
+        ],
+        [
+         "E10030036",
+         2
+        ],
+        [
+         "E11010267",
+         2
+        ],
+        [
+         "E12010048",
+         1
+        ],
+        [
+         "E13020153",
+         2
+        ],
+        [
+         "E13030092",
+         1
+        ],
+        [
+         "E14010069",
+         1
+        ],
+        [
+         "E16010033",
+         1
+        ],
+        [
+         "F0106KR06",
+         3
+        ],
+        [
+         "F0106KR07",
+         3
+        ],
+        [
+         "F0106KR11",
+         1
+        ],
+        [
+         "F02010021",
+         2
+        ],
+        [
+         "F02020110",
+         2
+        ],
+        [
+         "F02030094",
+         1
+        ],
+        [
+         "F03020286",
+         2
+        ],
+        [
+         "F04010174",
+         2
+        ],
+        [
+         "F04010285",
+         4
+        ],
+        [
+         "F04020181",
+         2
+        ],
+        [
+         "F04020230",
+         4
+        ],
+        [
+         "F04030006",
+         3
+        ],
+        [
+         "F04030167",
+         2
+        ],
+        [
+         "F04030207",
+         1
+        ],
+        [
+         "F04030224",
+         4
+        ],
+        [
+         "F04030231",
+         1
+        ],
+        [
+         "F04030248",
+         4
+        ],
+        [
+         "F04030254",
+         3
+        ],
+        [
+         "F04030290",
+         3
+        ],
+        [
+         "F04030291",
+         2
+        ],
+        [
+         "F04030340",
+         4
+        ],
+        [
+         "F04030350",
+         4
+        ],
+        [
+         "F04030386",
+         2
+        ],
+        [
+         "F04030435",
+         2
+        ],
+        [
+         "F04030457",
+         2
+        ],
+        [
+         "F04040156",
+         2
+        ],
+        [
+         "F04040220",
+         3
+        ],
+        [
+         "F06020011",
+         2
+        ],
+        [
+         "F06050205",
+         3
+        ],
+        [
+         "F08010155",
+         3
+        ],
+        [
+         "F08010178",
+         4
+        ],
+        [
+         "F08010210",
+         3
+        ],
+        [
+         "F08010232",
+         3
+        ],
+        [
+         "F09020285",
+         4
+        ],
+        [
+         "F09020286",
+         1
+        ],
+        [
+         "F09020293",
+         1
+        ],
+        [
+         "F09020366",
+         1
+        ],
+        [
+         "F09030090",
+         2
+        ],
+        [
+         "F10010245",
+         2
+        ],
+        [
+         "F10010251",
+         3
+        ],
+        [
+         "F10010276",
+         2
+        ],
+        [
+         "F10020050",
+         2
+        ],
+        [
+         "F10020087",
+         4
+        ],
+        [
+         "F10020088",
+         5
+        ],
+        [
+         "F10020141",
+         1
+        ],
+        [
+         "F10030073",
+         3
+        ],
+        [
+         "F10030114",
+         4
+        ],
+        [
+         "F10030119",
+         4
+        ],
+        [
+         "F10030138",
+         2
+        ],
+        [
+         "F10040132",
+         2
+        ],
+        [
+         "F10040166",
+         4
+        ],
+        [
+         "F10040169",
+         1
+        ],
+        [
+         "F11010353",
+         4
+        ],
+        [
+         "F11010386",
+         2
+        ],
+        [
+         "F11010425",
+         2
+        ],
+        [
+         "F11010429",
+         3
+        ],
+        [
+         "F11010455",
+         5
+        ],
+        [
+         "F11010510",
+         4
+        ],
+        [
+         "F11020271",
+         1
+        ],
+        [
+         "F11030052",
+         3
+        ],
+        [
+         "F11030138",
+         1
+        ],
+        [
+         "F11031053",
+         2
+        ],
+        [
+         "F11031120",
+         4
+        ],
+        [
+         "F12010486",
+         2
+        ],
+        [
+         "F13012089",
+         2
+        ],
+        [
+         "F13012944",
+         2
+        ],
+        [
+         "F14020144",
+         1
+        ],
+        [
+         "F14020278",
+         1
+        ],
+        [
+         "F14020514",
+         4
+        ],
+        [
+         "F14040018",
+         1
+        ],
+        [
+         "F14040184",
+         1
+        ],
+        [
+         "F15020047",
+         1
+        ],
+        [
+         "F15020390",
+         10
+        ],
+        [
+         "F16010426",
+         2
+        ],
+        [
+         "F16010433",
+         2
+        ],
+        [
+         "F16030069",
+         2
+        ],
+        [
+         "F17020033",
+         1
+        ],
+        [
+         "F17030060",
+         6
+        ],
+        [
+         "F17030080",
+         4
+        ]
+       ],
+       "cotejo": "Bodega por códigos: los 97 están en el archivo 62 CUERNAVACA (101 códigos/265 pz). Sin surtir del archivo CVC: E05010053 2, F02010136 5, F04040333 3, F09020327 2 (no entraron en la solicitud). Menos que el archivo: E02050003 1 de 2, F11030138 1 de 2, F14040018 1 de 4, F17020033 1 de 2. De más: F04030435 2 vs 1 (probable empaque). EDOMEX 62 (34 códigos/46 pz): sin solicitud ni pedido ITALIKA identificado."
       }
      ],
      "lineas": [
@@ -65023,808 +65425,808 @@
        "CUERNAVACA",
        "E01020015",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "E02050003",
        2.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "E03010060",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "E04040060",
        9.0,
-       null,
-       null,
+       9,
+       9,
        null
       ],
       [
        "CUERNAVACA",
        "E05010053",
        2.0,
-       null,
-       null,
+       0,
+       0,
        null
       ],
       [
        "CUERNAVACA",
        "E05030030",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "E06020125",
        4.0,
-       null,
-       null,
+       4,
+       4,
        null
       ],
       [
        "CUERNAVACA",
        "E06030121",
        4.0,
-       null,
-       null,
+       4,
+       4,
        null
       ],
       [
        "CUERNAVACA",
        "E07010092",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "E07030001",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "E09040009",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "E10010151",
        4.0,
-       null,
-       null,
+       4,
+       4,
        null
       ],
       [
        "CUERNAVACA",
        "E10030036",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "E11010267",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "E12010048",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "E13020153",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "E13030092",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "E14010069",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "E16010033",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F0106KR06",
        3.0,
-       null,
-       null,
+       3,
+       3,
        null
       ],
       [
        "CUERNAVACA",
        "F0106KR07",
        3.0,
-       null,
-       null,
+       3,
+       3,
        null
       ],
       [
        "CUERNAVACA",
        "F0106KR11",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F02010021",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F02010136",
        5.0,
-       null,
-       null,
+       0,
+       0,
        null
       ],
       [
        "CUERNAVACA",
        "F02020110",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F02030094",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F03020286",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F04010174",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F04010285",
        4.0,
-       null,
-       null,
+       4,
+       4,
        null
       ],
       [
        "CUERNAVACA",
        "F04020181",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F04020230",
        4.0,
-       null,
-       null,
+       4,
+       4,
        null
       ],
       [
        "CUERNAVACA",
        "F04030006",
        3.0,
-       null,
-       null,
+       3,
+       3,
        null
       ],
       [
        "CUERNAVACA",
        "F04030167",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F04030207",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F04030224",
        4.0,
-       null,
-       null,
+       4,
+       4,
        null
       ],
       [
        "CUERNAVACA",
        "F04030231",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F04030248",
        4.0,
-       null,
-       null,
+       4,
+       4,
        null
       ],
       [
        "CUERNAVACA",
        "F04030254",
        3.0,
-       null,
-       null,
+       3,
+       3,
        null
       ],
       [
        "CUERNAVACA",
        "F04030290",
        3.0,
-       null,
-       null,
+       3,
+       3,
        null
       ],
       [
        "CUERNAVACA",
        "F04030291",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F04030340",
        4.0,
-       null,
-       null,
+       4,
+       4,
        null
       ],
       [
        "CUERNAVACA",
        "F04030350",
        4.0,
-       null,
-       null,
+       4,
+       4,
        null
       ],
       [
        "CUERNAVACA",
        "F04030386",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F04030435",
        1.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F04030457",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F04040156",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F04040220",
        3.0,
-       null,
-       null,
+       3,
+       3,
        null
       ],
       [
        "CUERNAVACA",
        "F04040333",
        3.0,
-       null,
-       null,
+       0,
+       0,
        null
       ],
       [
        "CUERNAVACA",
        "F06020011",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F06050205",
        3.0,
-       null,
-       null,
+       3,
+       3,
        null
       ],
       [
        "CUERNAVACA",
        "F08010155",
        3.0,
-       null,
-       null,
+       3,
+       3,
        null
       ],
       [
        "CUERNAVACA",
        "F08010178",
        4.0,
-       null,
-       null,
+       4,
+       4,
        null
       ],
       [
        "CUERNAVACA",
        "F08010210",
        3.0,
-       null,
-       null,
+       3,
+       3,
        null
       ],
       [
        "CUERNAVACA",
        "F08010232",
        3.0,
-       null,
-       null,
+       3,
+       3,
        null
       ],
       [
        "CUERNAVACA",
        "F09020285",
        4.0,
-       null,
-       null,
+       4,
+       4,
        null
       ],
       [
        "CUERNAVACA",
        "F09020286",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F09020293",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F09020327",
        2.0,
-       null,
-       null,
+       0,
+       0,
        null
       ],
       [
        "CUERNAVACA",
        "F09020366",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F09030090",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F10010245",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F10010251",
        3.0,
-       null,
-       null,
+       3,
+       3,
        null
       ],
       [
        "CUERNAVACA",
        "F10010276",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F10020050",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F10020087",
        4.0,
-       null,
-       null,
+       4,
+       4,
        null
       ],
       [
        "CUERNAVACA",
        "F10020088",
        5.0,
-       null,
-       null,
+       5,
+       5,
        null
       ],
       [
        "CUERNAVACA",
        "F10020141",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F10030073",
        3.0,
-       null,
-       null,
+       3,
+       3,
        null
       ],
       [
        "CUERNAVACA",
        "F10030114",
        4.0,
-       null,
-       null,
+       4,
+       4,
        null
       ],
       [
        "CUERNAVACA",
        "F10030119",
        4.0,
-       null,
-       null,
+       4,
+       4,
        null
       ],
       [
        "CUERNAVACA",
        "F10030138",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F10040132",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F10040166",
        4.0,
-       null,
-       null,
+       4,
+       4,
        null
       ],
       [
        "CUERNAVACA",
        "F10040169",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F11010353",
        4.0,
-       null,
-       null,
+       4,
+       4,
        null
       ],
       [
        "CUERNAVACA",
        "F11010386",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F11010425",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F11010429",
        3.0,
-       null,
-       null,
+       3,
+       3,
        null
       ],
       [
        "CUERNAVACA",
        "F11010455",
        5.0,
-       null,
-       null,
+       5,
+       5,
        null
       ],
       [
        "CUERNAVACA",
        "F11010510",
        4.0,
-       null,
-       null,
+       4,
+       4,
        null
       ],
       [
        "CUERNAVACA",
        "F11020271",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F11030052",
        3.0,
-       null,
-       null,
+       3,
+       3,
        null
       ],
       [
        "CUERNAVACA",
        "F11030138",
        2.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F11031053",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F11031120",
        4.0,
-       null,
-       null,
+       4,
+       4,
        null
       ],
       [
        "CUERNAVACA",
        "F12010486",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F13012089",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F13012944",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F14020144",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F14020278",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F14020514",
        4.0,
-       null,
-       null,
+       4,
+       4,
        null
       ],
       [
        "CUERNAVACA",
        "F14040018",
        4.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F14040184",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F15020047",
        1.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F15020390",
        10.0,
-       null,
-       null,
+       10,
+       10,
        null
       ],
       [
        "CUERNAVACA",
        "F16010426",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F16010433",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F16030069",
        2.0,
-       null,
-       null,
+       2,
+       2,
        null
       ],
       [
        "CUERNAVACA",
        "F17020033",
        2.0,
-       null,
-       null,
+       1,
+       1,
        null
       ],
       [
        "CUERNAVACA",
        "F17030060",
        6.0,
-       null,
-       null,
+       6,
+       6,
        null
       ],
       [
        "CUERNAVACA",
        "F17030080",
        4.0,
-       null,
-       null,
+       4,
+       4,
        null
       ],
       [
@@ -104615,7 +105017,7 @@
        "archivo": "CUERNAVACA",
        "fecha": "2026-12-16",
        "total": null,
-       "estado": "28-dic 14:16: Carlos Romeo registró en llegadas de Cuernavaca \"ITALIKA · Otro\" (falta que el encargado la autorice; foto en MERCANCÍA ENTRADA PROVEEDOR CUERNA, C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-28\\120363319112201175@g.us\\image_201704_ACE9DFDF0C2A4901413B1C856C3EB351.jpg). No dice número: probable 2601466 (único ITALIKA en camino a Cuernavaca con detalle; también podría ser S-5151088 del 62). No se marca llegó hasta tener el documento o la página. | surtido (en camino; ITALIKA dice 2 a 7 días naturales)",
+       "estado": "29-dic: la llegada de 28-dic 14:16 no puede ser S-5151088 (su pedido 2605806 se surtió hasta 28-dic 20:37): se toma como 2601466, falta el documento o la página para marcar llegó. | 28-dic 14:16: Carlos Romeo registró en llegadas de Cuernavaca \"ITALIKA · Otro\" (falta que el encargado la autorice; foto en MERCANCÍA ENTRADA PROVEEDOR CUERNA, C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-28\\120363319112201175@g.us\\image_201704_ACE9DFDF0C2A4901413B1C856C3EB351.jpg). No dice número: probable 2601466 (único ITALIKA en camino a Cuernavaca con detalle; también podría ser S-5151088 del 62). No se marca llegó hasta tener el documento o la página. | surtido (en camino; ITALIKA dice 2 a 7 días naturales)",
        "fuente": "Gmail info@italika.com.mx 16-dic 19:24 'Información pedido 2601466' (solicitud S-5150557: 295 items, 814 pedidos, 813 surtidos; falta F02030409 1). Copia en C:\\FXMOTO\\muestras\\facturas\\ITALIKA\\ITALIKA_pedido_2601466_CUERNAVACA_p61.md",
        "solicitud": "S-5150557",
        "en_pagina": false,
@@ -301865,17 +302267,10 @@
   },
   {
    "pedido": "62",
-   "marca": "ITALIKA",
-   "tipo": "solicitud pagada; bodega y detalle sin identificar",
-   "nivel": "media",
-   "detalle": "S-5151088 ($32,617.96) pagada 18-dic 15:19 (Banco Azteca, folio 136604566; misma referencia de la solicitud): ya no se cancela. ITALIKA la libera el día hábil siguiente y entrega en 11 días naturales después del pago. El correo no dice bodega ni códigos y el total no cuadra con ningún archivo del 62 (CVC $67,974.91, EM $16,085.02 con IVA, a precio de lista): identificarla con el correo del número de pedido y ver si falta la otra solicitud. Mientras no tenga detalle, el cálculo del pedido no la cuenta en camino."
-  },
-  {
-   "pedido": "62",
    "marca": "ALESSIA",
    "tipo": "documento no está en la página",
    "nivel": "media",
-   "detalle": "28-dic 19:15: además 304948 (CVC, PED-272695) llegó parcial a Cuernavaca (1 de 2 unidades, descarga 18:48); segunda parte 29-dic; no está en la página; nota PARA CHAT ENVIOS escrita en la bitácora. | 28-dic 17:15: 304937 (EM G-XG) probablemente llegó a Izcalli 15:51 (1,251 bultos) y no está en la página: registrar llegada (lista de empaque caja 394); 304948 (CVC) primera unidad esperada 17:00-17:30; 304936 sin fecha. | 28-dic 15:15: 304948 (CVC) llega 17:00-17:30 hoy la primera unidad (Eliezer 15:09); 304937 en camino a Izcalli; 304936 sin fecha. | 28-dic 13:15: Angel 12:18 preguntó en el grupo la fecha de 304948 (CVC). Eliezer 12:22-12:45: 304948 (= PED-272695, CVC diciembre) va saliendo a Cuernavaca la primera de 2 unidades hoy; la segunda parte se entrega mañana 29-dic (picking en caja 46 de 289, almacén 400). 304937 (EM G-XG): 3 tortons en camino a Izcalli. 304936 (EM P-M) sigue en empaque; buscan fletera (ODM sin sistema, esperan a Transportes Liliana). Sin documentos nuevos. | 28-dic 11:15: Eliezer 09:36: 304937 (= PED-272872, EM G-XG diciembre, $3,020,173) sale hoy a Izcalli en 3 camionetas que entregan al mismo tiempo; puede haber una segunda vuelta tarde (piden apoyo para recibir hasta tarde); lista de empaque en la caja 394. Yuri 10:29 confirmó que es para Edo. Méx. y Eliezer avisará de las demás (304948 CVC y 304936 EM P-M) cuando terminen. Sin documentos nuevos. | 28-dic 09:15: siguen sin llegar 304948 (CVC), 304937 (EM G-XG) y 304936 (EM P-M); Eliezer 08:50: las terminan y verifican transporte, sin fecha. Anticipado: 305059/305258/305241 pedidas pronto, ALESSIA empieza el 4-ene. | 24-dic 13:15: llegó también 305146 (= 272746, CVC, 132 cajas) a Cuernavaca, registrada 12:29 por Yuri, por autorizar; 305259 autorizada en Izcalli 12:33. Las dos ya en la página (commit 7c3d2dcf). Siguen fuera, sin llegar: 304948 (CVC), 304937 (EM G-XG), 304936 (EM P-M) y las 6 del anticipado (finales de enero). | 24-dic 11:25: 305259 llegó a Izcalli 10:26; Recibo EM la registra y la sube. Nota PARA CHAT ENVIOS 24-dic 11:25. | 23-dic 19:15: Sofía (oficina) contestó 17:23 a Eliezer que está bien la entrega de 305259 mañana 24-dic (#83 resuelto en el grupo). Sigue fuera de la página hasta que llegue. | 23-dic 17:25: 305134 ya en la página (commit a4444cf6). Eliezer 16:10: no pudieron entregar hoy 305259 (PED-272897, EM G-XG) y pregunta si entregan mañana 24-dic o no laboramos (#83 de la sesión WhatsApp, para Angel). | 18-dic 09:15: cinco facturas más por Gmail (07:40-08:11), iguales código por código a su proforma, ninguna en la página ni llegada: 305259 (= 272897, EM G-XG diciembre, $656,841.70, 91 códigos/924 pz) y del ANTICIPADO-2027: 305241 (= 272955, CVC, $2,294,192.25, 319/8206), 305257 (= 272935, CVC, $5,513,052.86, 754/23222), 305258 (= 272773, EM P-M, $699,491.70, 72/2194), 305260 (= 272933, EM G-XG, $1,424,244.20, 87/2826). Ya están facturadas las 12. Nota PARA CHAT ENVIOS 18-dic. | 17-dic 19:13: cuatro facturas más por Gmail, iguales código por código a su proforma, ninguna en la página ni llegada: 305146 (= 272746, CVC, $779,998.05, 421 códigos/2928 pz), 305134 (= 272596, EM P-M, $259,035.79, 72/932); y del ANTICIPADO-2027 (entrega a finales de enero, no cuentan para diciembre): 305056 (= 272918, EM G-XG, $4,731,524.64, 196/7243) y 305059 (= 272762, EM P-M, $1,632,028.92, 128/4548). Faltan por facturar 5 de 12: 272897 (diciembre) y 272933, 272773, 272935, 272955 (anticipado). Nota PARA CHAT ENVIOS 17-dic 19:13. | Facturas CFDI 17-dic por Gmail, ninguna en la página ni llegada: 304936 (= 272591, EM P-M, $1,034,285.44, 184 códigos/3064 pz), 304937 (= 272872, EM G-XG, $3,020,174.13, 309/4879), 304948 (= 272695, CVC, $2,742,163.35, 1181/12985). Cuadran código por código con sus proformas. Faltan por facturar 9 proformas (272746, 272596, 272897, 272918, 272933, 272762, 272773, 272935, 272955). Nota PARA CHAT ENVIOS 17-dic 17:13."
+   "detalle": "29-dic 09:30: 304948 ya está en la página (C-ALESSIA-304948, por llegar); falta registrar la llegada (segunda unidad 29-dic). 304937 y 304936 siguen fuera de la página. | 28-dic 19:15: además 304948 (CVC, PED-272695) llegó parcial a Cuernavaca (1 de 2 unidades, descarga 18:48); segunda parte 29-dic; no está en la página; nota PARA CHAT ENVIOS escrita en la bitácora. | 28-dic 17:15: 304937 (EM G-XG) probablemente llegó a Izcalli 15:51 (1,251 bultos) y no está en la página: registrar llegada (lista de empaque caja 394); 304948 (CVC) primera unidad esperada 17:00-17:30; 304936 sin fecha. | 28-dic 15:15: 304948 (CVC) llega 17:00-17:30 hoy la primera unidad (Eliezer 15:09); 304937 en camino a Izcalli; 304936 sin fecha. | 28-dic 13:15: Angel 12:18 preguntó en el grupo la fecha de 304948 (CVC). Eliezer 12:22-12:45: 304948 (= PED-272695, CVC diciembre) va saliendo a Cuernavaca la primera de 2 unidades hoy; la segunda parte se entrega mañana 29-dic (picking en caja 46 de 289, almacén 400). 304937 (EM G-XG): 3 tortons en camino a Izcalli. 304936 (EM P-M) sigue en empaque; buscan fletera (ODM sin sistema, esperan a Transportes Liliana). Sin documentos nuevos. | 28-dic 11:15: Eliezer 09:36: 304937 (= PED-272872, EM G-XG diciembre, $3,020,173) sale hoy a Izcalli en 3 camionetas que entregan al mismo tiempo; puede haber una segunda vuelta tarde (piden apoyo para recibir hasta tarde); lista de empaque en la caja 394. Yuri 10:29 confirmó que es para Edo. Méx. y Eliezer avisará de las demás (304948 CVC y 304936 EM P-M) cuando terminen. Sin documentos nuevos. | 28-dic 09:15: siguen sin llegar 304948 (CVC), 304937 (EM G-XG) y 304936 (EM P-M); Eliezer 08:50: las terminan y verifican transporte, sin fecha. Anticipado: 305059/305258/305241 pedidas pronto, ALESSIA empieza el 4-ene. | 24-dic 13:15: llegó también 305146 (= 272746, CVC, 132 cajas) a Cuernavaca, registrada 12:29 por Yuri, por autorizar; 305259 autorizada en Izcalli 12:33. Las dos ya en la página (commit 7c3d2dcf). Siguen fuera, sin llegar: 304948 (CVC), 304937 (EM G-XG), 304936 (EM P-M) y las 6 del anticipado (finales de enero). | 24-dic 11:25: 305259 llegó a Izcalli 10:26; Recibo EM la registra y la sube. Nota PARA CHAT ENVIOS 24-dic 11:25. | 23-dic 19:15: Sofía (oficina) contestó 17:23 a Eliezer que está bien la entrega de 305259 mañana 24-dic (#83 resuelto en el grupo). Sigue fuera de la página hasta que llegue. | 23-dic 17:25: 305134 ya en la página (commit a4444cf6). Eliezer 16:10: no pudieron entregar hoy 305259 (PED-272897, EM G-XG) y pregunta si entregan mañana 24-dic o no laboramos (#83 de la sesión WhatsApp, para Angel). | 18-dic 09:15: cinco facturas más por Gmail (07:40-08:11), iguales código por código a su proforma, ninguna en la página ni llegada: 305259 (= 272897, EM G-XG diciembre, $656,841.70, 91 códigos/924 pz) y del ANTICIPADO-2027: 305241 (= 272955, CVC, $2,294,192.25, 319/8206), 305257 (= 272935, CVC, $5,513,052.86, 754/23222), 305258 (= 272773, EM P-M, $699,491.70, 72/2194), 305260 (= 272933, EM G-XG, $1,424,244.20, 87/2826). Ya están facturadas las 12. Nota PARA CHAT ENVIOS 18-dic. | 17-dic 19:13: cuatro facturas más por Gmail, iguales código por código a su proforma, ninguna en la página ni llegada: 305146 (= 272746, CVC, $779,998.05, 421 códigos/2928 pz), 305134 (= 272596, EM P-M, $259,035.79, 72/932); y del ANTICIPADO-2027 (entrega a finales de enero, no cuentan para diciembre): 305056 (= 272918, EM G-XG, $4,731,524.64, 196/7243) y 305059 (= 272762, EM P-M, $1,632,028.92, 128/4548). Faltan por facturar 5 de 12: 272897 (diciembre) y 272933, 272773, 272935, 272955 (anticipado). Nota PARA CHAT ENVIOS 17-dic 19:13. | Facturas CFDI 17-dic por Gmail, ninguna en la página ni llegada: 304936 (= 272591, EM P-M, $1,034,285.44, 184 códigos/3064 pz), 304937 (= 272872, EM G-XG, $3,020,174.13, 309/4879), 304948 (= 272695, CVC, $2,742,163.35, 1181/12985). Cuadran código por código con sus proformas. Faltan por facturar 9 proformas (272746, 272596, 272897, 272918, 272933, 272762, 272773, 272935, 272955). Nota PARA CHAT ENVIOS 17-dic 17:13."
   },
   {
    "pedido": "—",
@@ -301960,29 +302355,37 @@
    "tipo": "faltantes de proveedor al surtir envío 334 (EDOMEX)",
    "nivel": "media",
    "detalle": "26-dic 11:00, Leonel en MXCD05 ARCHIVOS FULL: no llegaron en el pedido F16010319 1 pz y F16010423 1 pz (ITALIKA), SAL-4102-5761 1 pz (REFACOM), 48-5504-001 8 pz (RODA/MRM); F14030300 2 pz llegaron aros en lugar de rines. Sin documento de proveedor que lo explique; para Angel/recepción (posible reclamo, no se escribe al proveedor)."
+  },
+  {
+   "pedido": "62",
+   "marca": "ITALIKA",
+   "tipo": "documento no está en la página",
+   "nivel": "alta",
+   "detalle": "29-dic 09:30: pedido ITALIKA 2605806 (CUERNAVACA por códigos; probable solicitud S-5151088 $32,617.96 pagada 18-dic), surtido completo 28-dic 20:37, 97 códigos/248 pz, llega en máximo 9 días. No está en la página. Nota PARA CHAT ENVIOS en la bitácora 29-dic 09:30; copia en C:\\FXMOTO\\muestras\\facturas\\ITALIKA\\ITALIKA_pedido_2605806_CUERNAVACA_p62.md. Sin surtir del archivo CVC: E05010053 2, F02010136 5, F04040333 3, F09020327 2; parciales E02050003 1/2, F11030138 1/2, F14040018 1/4, F17020033 1/2. EDOMEX 62 (34 códigos/46 pz) sin solicitud identificada."
   }
  ],
  "ultima_corrida": {
-  "fecha": "2026-12-28T19:15",
-  "resultado": "completa (sin documentos nuevos de proveedor; nada confirmado; ningún mensaje a proveedores: corrida a las 19:13, fuera del horario 9-19)",
+  "fecha": "2026-12-29T09:30",
+  "resultado": "completa (1 documento nuevo: ITALIKA pedido 2605806 CVC; nada confirmado; ningún mensaje a proveedores)",
   "revisado": [
-   "WhatsApp MCP desde 17:15: ALESSIA (Eliezer 17:17 unidad Cuernavaca a 45 min; Yuri 18:48 por terminar la descarga en Cuernavaca; Yuri 18:49 HSO-021/PED-B040 de 305146). Marfery, MRM, Refacom, Sayto, KingMoto, TMMP y Winmex sin mensajes nuevos.",
-   "Entradas: ENTRADA Y COTEJO FULL MX y MERCANCÍA ENTRADA CUERNA sin mensajes después de las 17:15.",
-   "Gmail (conector) desde 17:15: sin correos de proveedores.",
-   "Página (production): commits 602405f8, 5a25e12b, 1a59427c (envío 275); 304937, 304948 y 304936 siguen sin estar.",
-   "Proyecto: sin pedido 63."
+   "WhatsApp MCP desde 19:15 del 28-dic: ALESSIA (Eliezer 21:15: HSO-021/PED-B040 ya reportados). Marfery, MRM, Refacom, Sayto, KingMoto, TMMP y Winmex sin mensajes nuevos. Entradas CUERNA y EM sin mensajes nuevos.",
+   "Gmail (conector) desde 28-dic: ITALIKA 'Información pedido 2605806' 20:37; sin otros correos de proveedores.",
+   "Página (production 01e0670b): 304948 ya está (C-ALESSIA-304948, por llegar); 304937, 304936, 2601466, 2605806, REFACOM 170671/170788 y TMMP 3731350/51 no están.",
+   "Portal ALESSIA: no se abrió (sin documentos nuevos anunciados).",
+   "Proyecto: sin pedido 63 en BITACORA_PEDIDOS ni APROBACION_PEDIDO."
   ],
   "hecho": [
-   "ALESSIA 62: 304948 marcada como llegada parcial a Cuernavaca (1 de 2 unidades); nota PARA CHAT ENVIOS en la bitácora de la PC."
+   "ITALIKA 62: pedido 2605806 registrado con detalle por código (CUERNAVACA); lineas cotizado/facturado llenas; nota PARA CHAT ENVIOS en la bitácora; copia en muestras\\facturas\\ITALIKA.",
+   "ALESSIA 304948/272695: en_pagina true.",
+   "Alerta ITALIKA 62 'sin identificar' quitada; nueva alerta alta 'no está en la página'."
   ],
   "no_hecho": [
-   "Ningún mensaje a proveedores (fuera de horario).",
-   "ALESSIA: Angel/Yuri llevan la conversación y el reclamo de PED-B040.",
+   "Ningún mensaje a proveedores (nada que confirmar ni pedir).",
    "TMMP 62 sin confirmar: para Angel (#47).",
-   "KINGMOTO 62 sin cotizar; #75 para Angel.",
+   "KINGMOTO 62 sin cotizar; para Angel (#75).",
+   "ALESSIA 304937/304936 fuera de la página; 304948 falta registrar llegada.",
    "REFACOM 62 EM 170671/170788 sin llegada registrada.",
-   "ITALIKA 61 CVC 2601466 sin documento en la página; 62 S-5151088 sin detalle.",
-   "Moto Azcapotzalco: PDF/XML G-163948/949/950 sin respuesta; no se repitió."
+   "ITALIKA 61 2601466 sin documento en la página."
   ]
  }
 }
