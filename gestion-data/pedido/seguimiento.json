@@ -7,7 +7,7 @@
    "nota": "Pedido 62 mandado 16-dic 08:00-08:01 por WhatsApp (ALESSIA 6 archivos: 3 diciembre + 3 ANTICIPADO-2027; REFACOM, SAYTO, MRM, KINGMOTO, Moto Azcapotzalco 3 c/u; WINMEX y TMMP 2 c/u; 25 archivos). Líneas de gestion-data/pedido/pedido.json (calculado 16-dic 02:21); el seguimiento 16-dic 09:25 cotejó los 25 archivos mandados (media de WhatsApp) contra pedido.json: códigos y piezas iguales (Moto Azcapotzalco con sufijo -EST en el archivo). ITALIKA (CVC 265 pz, EM 46 pz) por subir a carga masiva. Detalle de decisiones: claude/PEDIDO_62_ALESSIA_REVISION_16DIC.md. Piezas: ALESSIA 103034, ITALIKA 311, KINGMOTO 756, MOTO AZCAPOTZALCO 299, MRM 688, REFACOM 4141, SAYTO 1304, TMMP 318, WINMEX 374.",
    "proveedores": {
     "ALESSIA": {
-     "estado": "29-dic 13:15: 304948 (CVC) llegó y está repartida en la página (posibles 114 cajas pendientes según el registro de Recibo CVC 11:53, por verificar). 304936 (EM P-M), 304937 (EM G-XG) y 304934 (promo 20 años) llegaron a Cuautitlán (nuestra cuenta 13:06) y faltan en la página; se pidió la caja de la lista de empaque de 304936 y 304934. Eliezer 13:10: personal de ALESSIA de descanso, confirmará cuando le respondan. Sin documentos nuevos. | 29-dic 09:30: 304948 ya está en la página (C-ALESSIA-304948, factura por llegar, commit 0f515607); falta registrar la llegada (1 de 2 unidades llegó 28-dic; segunda esperada 29-dic). Eliezer 28-dic 21:15: HSO-021/PED-B040 de 305146 ya se reportaron (reclamo lo lleva Yuri). 304937 (EM G-XG, probable llegada a Izcalli 28-dic 15:51) y 304936 (EM P-M) siguen sin estar en la página. Sin documentos nuevos. | 28-dic 19:15: 304948 (CVC): llegó la primera de 2 unidades a Cuernavaca; Yuri 18:48 'ya estamos por terminar la descarga' (Eliezer 17:17 avisó que llegaba en 45 min); la segunda parte se entrega 29-dic; no está en la página (nota PARA CHAT ENVIOS en la bitácora). Yuri 18:49 reportó a Eliezer de 305146: HSO-021 llegaron 5 y PED-B040 oxidados (reclamo lo lleva Yuri; la página ya quitó 6 PED-B040 del envío 275, commit 1a59427c). 304937 sigue sin estar en la página. Sin documentos nuevos. | 28-dic 17:15: Cuautitlán (ENTRADA Y COTEJO FULL MX 15:51) reporta que llegó ALESSIA con 1043 cajas y 208 atados de llantas (1,251 bultos); por lo anunciado (3 tortons a Izcalli) debe ser 304937 (EM G-XG), el mensaje no trae número; falta registrarla y subirla a la página (lista de empaque en la caja 394). 304948 (CVC): primera unidad esperada 17:00-17:30, sin llegada registrada todavía (Angel 15:35 'los esperamos'). 304936 sin cambio. Sin documentos nuevos. | 28-dic 15:15: Eliezer 15:09 pide esperar la unidad de 304948 (CVC): llega a la bodega de Cuernavaca entre 17:00 y 17:30 (autopista cargada); segunda parte mañana 29-dic. 304937 (EM G-XG) en camino a Izcalli, sin llegada registrada todavía. 304936 sin cambio. Sin documentos nuevos. | 28-dic 13:15: Angel 12:18 preguntó en el grupo la fecha de 304948 (CVC). Eliezer 12:22-12:45: 304948 (= PED-272695, CVC diciembre) va saliendo a Cuernavaca la primera de 2 unidades hoy; la segunda parte se entrega mañana 29-dic (picking en caja 46 de 289, almacén 400). 304937 (EM G-XG): 3 tortons en camino a Izcalli. 304936 (EM P-M) sigue en empaque; buscan fletera (ODM sin sistema, esperan a Transportes Liliana). Sin documentos nuevos. | 28-dic 11:15: Eliezer 09:36: 304937 (= PED-272872, EM G-XG diciembre, $3,020,173) sale hoy a Izcalli en 3 camionetas que entregan al mismo tiempo; puede haber una segunda vuelta tarde (piden apoyo para recibir hasta tarde); lista de empaque en la caja 394. Yuri 10:29 confirmó que es para Edo. Méx. y Eliezer avisará de las demás (304948 CVC y 304936 EM P-M) cuando terminen. Sin documentos nuevos. | 28-dic 09:15: nuestra cuenta pidió en el grupo 08:00 fecha de entrega de 304936, 304937 y 304948 (diciembre) y adelantar del anticipado 305059 y 305258 (EM P-M) y 305241 (CVC); 305056, 305260 y 305257 siguen en espera. Eliezer 08:10/08:50: a los de diciembre les están terminando y verifican transporte (el sábado se les complicaba conseguir fletera); los del anticipado se empiezan a trabajar a partir del 4-ene y la entrega será en enero. Sin fecha todavía. Sin documentos nuevos. | 24-dic 13:15: 305146 (= 272746, CVC diciembre, $779,997.60, 421 códigos/2,928 pz, 132 cajas) llegó a Cuernavaca (registrada 12:29, por autorizar); 305259 (EM G-XG) autorizada en Izcalli 12:33. Las dos ya en la página (commit 7c3d2dcf, sin repartir). Faltan de diciembre 304948 (CVC), 304937 (EM G-XG) y 304936 (EM P-M); anticipado a finales de enero. Listas de empaque: 272746 caja 45, 272596 caja 4 alm. 600 (Eliezer 11:23-11:24). | 24-dic 11:25: 305259 (EM G-XG) llegó a Izcalli 10:26 (Recibo EM: se registra en plataforma y se sube); falta en la página. Con esto llegó todo lo de diciembre de EDOMEX menos 304937 (EM G-XG) y 304936 (EM P-M); CVC diciembre y anticipado sin llegar. | 23-dic 17:25: 305134 (EM P-M) ya en la página. 305259 (EM G-XG) NO se entregó hoy; Eliezer 16:10 pregunta si entregan mañana 24-dic (#83, para Angel) | 23-dic 13:25: 305259 (= 272897, EM G-XG, $656,841.60) se entrega hoy en Izcalli (Eliezer 12:42; lista de empaque caja 257). | llegó parcial (22-dic 17:15): 305134 (= 272596, EM P-M) llegó a Izcalli 22-dic 13:35; faltan las otras 5 de diciembre y las 6 del anticipado. | facturado completo: 12 de 12 proformas (17 y 18-dic), iguales código por código. Diciembre 6 ($8,492,498.46): 304948 (272695) y 305146 (272746) CVC; 304936 (272591) y 305134 (272596) EM P-M; 304937 (272872) y 305259 (272897) EM G-XG. Anticipado 6 ($16,294,534.57, entrega a finales de enero): 305257 (272935) y 305241 (272955) CVC; 305059 (272762) y 305258 (272773) EM P-M; 305056 (272918) y 305260 (272933) EM G-XG. Nada ha llegado; sin fecha de entrega de las de diciembre. Fuera del pedido Full: 304938 y 305131 = refaccionaria (Jiutepec); 304934 y 305132 = promo \"pedido 20 años\" con nota de crédito por el 100%.",
+     "estado": "29-dic 13:15: diciembre completo: las 6 facturas (304948, 305146 CVC; 304936, 305134 EM P-M; 304937, 305259 EM G-XG) llegaron y están en la página (304936/304937/304934 commit dde249c3). Falta el anticipado (6 facturas, entrega a partir del 4-ene). Por verificar: Recibo CVC marcó 2a unidad de 304948 con 269 de 271 cajas y 114 cajas pendientes contra la lista de empaque; listas de empaque de 304936/304934 pedidas (Eliezer 13:10: personal de descanso). | 29-dic 13:15: 304948 (CVC) llegó y está repartida en la página (posibles 114 cajas pendientes según el registro de Recibo CVC 11:53, por verificar). 304936 (EM P-M), 304937 (EM G-XG) y 304934 (promo 20 años) llegaron a Cuautitlán (nuestra cuenta 13:06) y faltan en la página; se pidió la caja de la lista de empaque de 304936 y 304934. Eliezer 13:10: personal de ALESSIA de descanso, confirmará cuando le respondan. Sin documentos nuevos. | 29-dic 09:30: 304948 ya está en la página (C-ALESSIA-304948, factura por llegar, commit 0f515607); falta registrar la llegada (1 de 2 unidades llegó 28-dic; segunda esperada 29-dic). Eliezer 28-dic 21:15: HSO-021/PED-B040 de 305146 ya se reportaron (reclamo lo lleva Yuri). 304937 (EM G-XG, probable llegada a Izcalli 28-dic 15:51) y 304936 (EM P-M) siguen sin estar en la página. Sin documentos nuevos. | 28-dic 19:15: 304948 (CVC): llegó la primera de 2 unidades a Cuernavaca; Yuri 18:48 'ya estamos por terminar la descarga' (Eliezer 17:17 avisó que llegaba en 45 min); la segunda parte se entrega 29-dic; no está en la página (nota PARA CHAT ENVIOS en la bitácora). Yuri 18:49 reportó a Eliezer de 305146: HSO-021 llegaron 5 y PED-B040 oxidados (reclamo lo lleva Yuri; la página ya quitó 6 PED-B040 del envío 275, commit 1a59427c). 304937 sigue sin estar en la página. Sin documentos nuevos. | 28-dic 17:15: Cuautitlán (ENTRADA Y COTEJO FULL MX 15:51) reporta que llegó ALESSIA con 1043 cajas y 208 atados de llantas (1,251 bultos); por lo anunciado (3 tortons a Izcalli) debe ser 304937 (EM G-XG), el mensaje no trae número; falta registrarla y subirla a la página (lista de empaque en la caja 394). 304948 (CVC): primera unidad esperada 17:00-17:30, sin llegada registrada todavía (Angel 15:35 'los esperamos'). 304936 sin cambio. Sin documentos nuevos. | 28-dic 15:15: Eliezer 15:09 pide esperar la unidad de 304948 (CVC): llega a la bodega de Cuernavaca entre 17:00 y 17:30 (autopista cargada); segunda parte mañana 29-dic. 304937 (EM G-XG) en camino a Izcalli, sin llegada registrada todavía. 304936 sin cambio. Sin documentos nuevos. | 28-dic 13:15: Angel 12:18 preguntó en el grupo la fecha de 304948 (CVC). Eliezer 12:22-12:45: 304948 (= PED-272695, CVC diciembre) va saliendo a Cuernavaca la primera de 2 unidades hoy; la segunda parte se entrega mañana 29-dic (picking en caja 46 de 289, almacén 400). 304937 (EM G-XG): 3 tortons en camino a Izcalli. 304936 (EM P-M) sigue en empaque; buscan fletera (ODM sin sistema, esperan a Transportes Liliana). Sin documentos nuevos. | 28-dic 11:15: Eliezer 09:36: 304937 (= PED-272872, EM G-XG diciembre, $3,020,173) sale hoy a Izcalli en 3 camionetas que entregan al mismo tiempo; puede haber una segunda vuelta tarde (piden apoyo para recibir hasta tarde); lista de empaque en la caja 394. Yuri 10:29 confirmó que es para Edo. Méx. y Eliezer avisará de las demás (304948 CVC y 304936 EM P-M) cuando terminen. Sin documentos nuevos. | 28-dic 09:15: nuestra cuenta pidió en el grupo 08:00 fecha de entrega de 304936, 304937 y 304948 (diciembre) y adelantar del anticipado 305059 y 305258 (EM P-M) y 305241 (CVC); 305056, 305260 y 305257 siguen en espera. Eliezer 08:10/08:50: a los de diciembre les están terminando y verifican transporte (el sábado se les complicaba conseguir fletera); los del anticipado se empiezan a trabajar a partir del 4-ene y la entrega será en enero. Sin fecha todavía. Sin documentos nuevos. | 24-dic 13:15: 305146 (= 272746, CVC diciembre, $779,997.60, 421 códigos/2,928 pz, 132 cajas) llegó a Cuernavaca (registrada 12:29, por autorizar); 305259 (EM G-XG) autorizada en Izcalli 12:33. Las dos ya en la página (commit 7c3d2dcf, sin repartir). Faltan de diciembre 304948 (CVC), 304937 (EM G-XG) y 304936 (EM P-M); anticipado a finales de enero. Listas de empaque: 272746 caja 45, 272596 caja 4 alm. 600 (Eliezer 11:23-11:24). | 24-dic 11:25: 305259 (EM G-XG) llegó a Izcalli 10:26 (Recibo EM: se registra en plataforma y se sube); falta en la página. Con esto llegó todo lo de diciembre de EDOMEX menos 304937 (EM G-XG) y 304936 (EM P-M); CVC diciembre y anticipado sin llegar. | 23-dic 17:25: 305134 (EM P-M) ya en la página. 305259 (EM G-XG) NO se entregó hoy; Eliezer 16:10 pregunta si entregan mañana 24-dic (#83, para Angel) | 23-dic 13:25: 305259 (= 272897, EM G-XG, $656,841.60) se entrega hoy en Izcalli (Eliezer 12:42; lista de empaque caja 257). | llegó parcial (22-dic 17:15): 305134 (= 272596, EM P-M) llegó a Izcalli 22-dic 13:35; faltan las otras 5 de diciembre y las 6 del anticipado. | facturado completo: 12 de 12 proformas (17 y 18-dic), iguales código por código. Diciembre 6 ($8,492,498.46): 304948 (272695) y 305146 (272746) CVC; 304936 (272591) y 305134 (272596) EM P-M; 304937 (272872) y 305259 (272897) EM G-XG. Anticipado 6 ($16,294,534.57, entrega a finales de enero): 305257 (272935) y 305241 (272955) CVC; 305059 (272762) y 305258 (272773) EM P-M; 305056 (272918) y 305260 (272933) EM G-XG. Nada ha llegado; sin fecha de entrega de las de diciembre. Fuera del pedido Full: 304938 y 305131 = refaccionaria (Jiutepec); 304934 y 305132 = promo \"pedido 20 años\" con nota de crédito por el 100%.",
      "docs": [
       {
        "tipo": "proforma",
@@ -6462,11 +6462,11 @@
        "fecha": "2026-12-16",
        "subtotal": 891625.36,
        "total": 1034285.42,
-       "estado": "28-dic: Eliezer dice que la están terminando y verifican transporte; sin fecha | facturada (304936, 17-dic 15:34); confirmada por Angel en el grupo 17-dic 08:00 (facturar cada una por separado; se preguntó fecha de entrega de las de diciembre)",
+       "estado": "29-dic 13:15: llegó a Cuautitlán 28-dic 15:51 y ya está en la página (E-ALESSIA-304936, repartida a 340, 343-348, 350, 352; commit dde249c3); lista de empaque pendiente | 28-dic: Eliezer dice que la están terminando y verifican transporte; sin fecha | facturada (304936, 17-dic 15:34); confirmada por Angel en el grupo 17-dic 08:00 (facturar cada una por separado; se preguntó fecha de entrega de las de diciembre)",
        "fuente": "WhatsApp PEDIDOS Fxmoto Alessia (Eliezer) 16-dic 22:30; NORMAL_CEDIS_$1,034.285.42_PED-272591_1-ALESSIA-F_62_EDOMEX_PEQ-MED_16-12-2026_3EB0E4A059AA4272AEDB1B.pdf",
-       "en_pagina": false,
+       "en_pagina": true,
        "en_llegadas": "17-dic 05:30 como documento por llegar",
-       "llego": false,
+       "llego": true,
        "items": [
         [
          "AMO-013",
@@ -7522,11 +7522,11 @@
        "fecha": "2026-12-16",
        "subtotal": 2603598.21,
        "total": 3020173.92,
-       "estado": "28-dic: Eliezer dice que la están terminando y verifican transporte; sin fecha | facturada (304937, 17-dic 15:35); confirmada por Angel en el grupo 17-dic 08:00 (facturar cada una por separado; se preguntó fecha de entrega de las de diciembre)",
+       "estado": "29-dic 13:15: llegó a Cuautitlán 28-dic 15:51 y ya está en la página (E-ALESSIA-304937, repartida a 340, 343-348, 350, 352; commit dde249c3); lista de empaque pendiente | 28-dic: Eliezer dice que la están terminando y verifican transporte; sin fecha | facturada (304937, 17-dic 15:35); confirmada por Angel en el grupo 17-dic 08:00 (facturar cada una por separado; se preguntó fecha de entrega de las de diciembre)",
        "fuente": "WhatsApp PEDIDOS Fxmoto Alessia (Eliezer) 16-dic 22:30; NORMAL_CEDIS_$3,020.92_PED-272872_1-ALESSIA-F_62_EDOMEX_GRANDE-XG_16-12-2026_3EB08D2A71A290D2664356.pdf",
-       "en_pagina": false,
+       "en_pagina": true,
        "en_llegadas": "17-dic 05:30 como documento por llegar",
-       "llego": false,
+       "llego": true,
        "items": [
         [
          "ARO-019",
@@ -15491,10 +15491,10 @@
        "subtotal": 891625.36,
        "total": 1034285.44,
        "proforma": "272591",
-       "estado": "29-dic 13:15: llegó a Cuautitlán (nuestra cuenta en el grupo 13:06); falta registrarla y subirla a la página; pedimos en qué caja va la lista de empaque | 28-dic 13:15: sigue en empaque; buscan fletera (Eliezer 12:22); sin fecha | facturada",
+       "estado": "29-dic 13:15: llegó a Cuautitlán 28-dic 15:51 y ya está en la página (E-ALESSIA-304936, repartida a 340, 343-348, 350, 352; commit dde249c3); lista de empaque pendiente | 29-dic 13:15: llegó a Cuautitlán (nuestra cuenta en el grupo 13:06); falta registrarla y subirla a la página; pedimos en qué caja va la lista de empaque | 28-dic 13:15: sigue en empaque; buscan fletera (Eliezer 12:22); sin fecha | facturada",
        "fuente": "Gmail facturacion@alessia.com.mx 17-dic 21:35 UTC (CFDI 304936 15:34, Pedido SAP 272591, \"ENVIO 4\")",
-       "en_pagina": false,
-       "llego": false,
+       "en_pagina": true,
+       "llego": true,
        "original": "C:\\FXMOTO\\muestras\\facturas\\ALESSIA\\FACTURA_ALESSIA_304936_EDOMEX_PM_p62.pdf y .xml",
        "cotejo": "= proforma 272591 código por código (184 códigos/3064 pz, subtotal igual)",
        "items": [
@@ -16245,10 +16245,10 @@
        "subtotal": 2603598.21,
        "total": 3020174.13,
        "proforma": "272872",
-       "estado": "29-dic 13:15: llegó a Cuautitlán (nuestra cuenta en el grupo 13:06 lo confirma; lista de empaque caja 394); falta registrarla y subirla a la página | 28-dic 17:15: probable llegada a Izcalli 15:51 (1043 cajas + 208 atados de llantas; sin número en el mensaje); sin registrar en la página | 28-dic 13:15: 3 tortons en camino a Izcalli (Eliezer 12:45); lista de empaque caja 394 | facturada",
+       "estado": "29-dic 13:15: llegó a Cuautitlán 28-dic 15:51 y ya está en la página (E-ALESSIA-304937, repartida a 340, 343-348, 350, 352; commit dde249c3); lista de empaque pendiente | 29-dic 13:15: llegó a Cuautitlán (nuestra cuenta en el grupo 13:06 lo confirma; lista de empaque caja 394); falta registrarla y subirla a la página | 28-dic 17:15: probable llegada a Izcalli 15:51 (1043 cajas + 208 atados de llantas; sin número en el mensaje); sin registrar en la página | 28-dic 13:15: 3 tortons en camino a Izcalli (Eliezer 12:45); lista de empaque caja 394 | facturada",
        "fuente": "Gmail facturacion@alessia.com.mx 17-dic 21:45 UTC (CFDI 304937 15:35, Pedido SAP 272872, \"ENVIO 4\")",
-       "en_pagina": false,
-       "llego": false,
+       "en_pagina": true,
+       "llego": true,
        "original": "C:\\FXMOTO\\muestras\\facturas\\ALESSIA\\FACTURA_ALESSIA_304937_EDOMEX_GXG_p62.pdf y .xml",
        "cotejo": "= proforma 272872 código por código (309 códigos/4879 pz, subtotal igual)",
        "items": [
@@ -59012,7 +59012,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -59020,7 +59020,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -59044,7 +59044,7 @@
        3.0,
        3,
        3,
-       null
+       3.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -59052,7 +59052,7 @@
        71.0,
        72,
        72,
-       null
+       72.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -59060,7 +59060,7 @@
        5.0,
        6,
        6,
-       null
+       6.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -59068,7 +59068,7 @@
        35.0,
        30,
        30,
-       null
+       30.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -59076,7 +59076,7 @@
        23.0,
        24,
        24,
-       null
+       24.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -59092,7 +59092,7 @@
        12.0,
        8,
        8,
-       null
+       8.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -59108,7 +59108,7 @@
        7.0,
        6,
        6,
-       null
+       6.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -59116,7 +59116,7 @@
        5.0,
        6,
        6,
-       null
+       6.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -59132,7 +59132,7 @@
        643.0,
        640,
        640,
-       null
+       640.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -59148,7 +59148,7 @@
        8.0,
        6,
        6,
-       null
+       6.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -59156,7 +59156,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -59164,7 +59164,7 @@
        85.0,
        40,
        40,
-       null
+       40.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -59180,7 +59180,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -59204,7 +59204,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -59212,7 +59212,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -59220,7 +59220,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -59228,7 +59228,7 @@
        78.0,
        76,
        76,
-       null
+       76.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -59236,7 +59236,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -59244,7 +59244,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -59276,7 +59276,7 @@
        7.0,
        8,
        8,
-       null
+       8.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -59284,7 +59284,7 @@
        15.0,
        16,
        16,
-       null
+       16.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -59292,7 +59292,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -59300,7 +59300,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -59308,7 +59308,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -59316,7 +59316,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -59324,7 +59324,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -59340,7 +59340,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -59348,7 +59348,7 @@
        4.0,
        5,
        5,
-       null
+       5.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -59356,7 +59356,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -59364,7 +59364,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -59372,7 +59372,7 @@
        3.0,
        3,
        3,
-       null
+       3.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -59388,7 +59388,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -59396,7 +59396,7 @@
        8.0,
        8,
        8,
-       null
+       8.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -59412,7 +59412,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -59420,7 +59420,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -59428,7 +59428,7 @@
        4.0,
        5,
        5,
-       null
+       5.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -59444,7 +59444,7 @@
        10.0,
        8,
        8,
-       null
+       8.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -59468,7 +59468,7 @@
        17.0,
        16,
        16,
-       null
+       16.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -59484,7 +59484,7 @@
        63.0,
        60,
        60,
-       null
+       60.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -59492,7 +59492,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -59508,7 +59508,7 @@
        3.0,
        3,
        3,
-       null
+       3.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -59516,7 +59516,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -59524,7 +59524,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -59532,7 +59532,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -59540,7 +59540,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -59548,7 +59548,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -59572,7 +59572,7 @@
        10.0,
        12,
        12,
-       null
+       12.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -59588,7 +59588,7 @@
        14.0,
        15,
        15,
-       null
+       15.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -59604,7 +59604,7 @@
        3.0,
        3,
        3,
-       null
+       3.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -59636,7 +59636,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -59644,7 +59644,7 @@
        5.0,
        5,
        5,
-       null
+       5.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -59660,7 +59660,7 @@
        7.0,
        7,
        7,
-       null
+       7.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -59676,7 +59676,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -59684,7 +59684,7 @@
        31.0,
        20,
        20,
-       null
+       20.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -59692,7 +59692,7 @@
        6.0,
        6,
        6,
-       null
+       6.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -59700,7 +59700,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -59716,7 +59716,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -59740,7 +59740,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -59764,7 +59764,7 @@
        5.0,
        5,
        5,
-       null
+       5.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -59772,7 +59772,7 @@
        4.0,
        5,
        5,
-       null
+       5.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -59780,7 +59780,7 @@
        39.0,
        40,
        40,
-       null
+       40.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -59788,7 +59788,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -59812,7 +59812,7 @@
        42.0,
        40,
        40,
-       null
+       40.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -59820,7 +59820,7 @@
        5.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -59844,7 +59844,7 @@
        24.0,
        24,
        24,
-       null
+       24.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -59860,7 +59860,7 @@
        30.0,
        28,
        28,
-       null
+       28.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -59876,7 +59876,7 @@
        26.0,
        24,
        24,
-       null
+       24.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -59892,7 +59892,7 @@
        9.0,
        8,
        8,
-       null
+       8.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -59900,7 +59900,7 @@
        56.0,
        56,
        56,
-       null
+       56.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -59908,7 +59908,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -59916,7 +59916,7 @@
        5.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -59924,7 +59924,7 @@
        49.0,
        48,
        48,
-       null
+       48.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -59932,7 +59932,7 @@
        11.0,
        10,
        10,
-       null
+       10.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -59940,7 +59940,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -59956,7 +59956,7 @@
        8.0,
        8,
        8,
-       null
+       8.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -59980,7 +59980,7 @@
        5.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -60012,7 +60012,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -60020,7 +60020,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -60028,7 +60028,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -60036,7 +60036,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -60044,7 +60044,7 @@
        9.0,
        10,
        10,
-       null
+       10.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -60092,7 +60092,7 @@
        14.0,
        15,
        15,
-       null
+       15.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -60100,7 +60100,7 @@
        32.0,
        30,
        30,
-       null
+       30.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -60108,7 +60108,7 @@
        12.0,
        10,
        10,
-       null
+       10.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -60124,7 +60124,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -60132,7 +60132,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -60140,7 +60140,7 @@
        3.0,
        3,
        3,
-       null
+       3.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -60148,7 +60148,7 @@
        126.0,
        124,
        124,
-       null
+       124.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -60156,7 +60156,7 @@
        14.0,
        15,
        15,
-       null
+       15.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -60172,7 +60172,7 @@
        20.0,
        20,
        20,
-       null
+       20.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -60180,7 +60180,7 @@
        39.0,
        40,
        40,
-       null
+       40.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -60188,7 +60188,7 @@
        5.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -60196,7 +60196,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -60204,7 +60204,7 @@
        6.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -60212,7 +60212,7 @@
        5.0,
        5,
        5,
-       null
+       5.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -60220,7 +60220,7 @@
        7.0,
        5,
        5,
-       null
+       5.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -60228,7 +60228,7 @@
        6.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -60236,7 +60236,7 @@
        5.0,
        5,
        5,
-       null
+       5.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -60260,7 +60260,7 @@
        30.0,
        28,
        28,
-       null
+       28.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -60268,7 +60268,7 @@
        26.0,
        25,
        25,
-       null
+       25.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -60276,7 +60276,7 @@
        5.0,
        5,
        5,
-       null
+       5.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -60284,7 +60284,7 @@
        5.0,
        5,
        5,
-       null
+       5.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -60292,7 +60292,7 @@
        96.0,
        95,
        95,
-       null
+       95.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -60300,7 +60300,7 @@
        63.0,
        60,
        60,
-       null
+       60.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -60308,7 +60308,7 @@
        39.0,
        40,
        40,
-       null
+       40.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -60340,7 +60340,7 @@
        7.0,
        8,
        8,
-       null
+       8.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -60348,7 +60348,7 @@
        4.0,
        5,
        5,
-       null
+       5.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -60356,7 +60356,7 @@
        38.0,
        40,
        40,
-       null
+       40.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -60380,7 +60380,7 @@
        9.0,
        10,
        10,
-       null
+       10.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -60388,7 +60388,7 @@
        33.0,
        30,
        30,
-       null
+       30.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -60396,7 +60396,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -60412,7 +60412,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -60428,7 +60428,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -60444,7 +60444,7 @@
        104.0,
        105,
        105,
-       null
+       105.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -60452,7 +60452,7 @@
        13.0,
        10,
        10,
-       null
+       10.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -60460,7 +60460,7 @@
        6.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -60468,7 +60468,7 @@
        6.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -60476,7 +60476,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -60484,7 +60484,7 @@
        3.0,
        3,
        3,
-       null
+       3.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -60492,7 +60492,7 @@
        4.0,
        5,
        5,
-       null
+       5.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -60500,7 +60500,7 @@
        15.0,
        15,
        15,
-       null
+       15.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -60548,7 +60548,7 @@
        38.0,
        40,
        40,
-       null
+       40.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -60572,7 +60572,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -60588,7 +60588,7 @@
        4.0,
        5,
        5,
-       null
+       5.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -60596,7 +60596,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -60612,7 +60612,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -60620,7 +60620,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -60628,7 +60628,7 @@
        3.0,
        3,
        3,
-       null
+       3.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -60636,7 +60636,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -60644,7 +60644,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -60652,7 +60652,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -60660,7 +60660,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -60668,7 +60668,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -60684,7 +60684,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -60692,7 +60692,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -60700,7 +60700,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -60708,7 +60708,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -60716,7 +60716,7 @@
        18.0,
        18,
        18,
-       null
+       18.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -60724,7 +60724,7 @@
        13.0,
        13,
        13,
-       null
+       13.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -60740,7 +60740,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -60756,7 +60756,7 @@
        3.0,
        3,
        3,
-       null
+       3.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -60764,7 +60764,7 @@
        8.0,
        8,
        8,
-       null
+       8.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -60772,7 +60772,7 @@
        22.0,
        25,
        25,
-       null
+       25.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -60788,7 +60788,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -60844,7 +60844,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -60852,7 +60852,7 @@
        10.0,
        10,
        10,
-       null
+       10.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -60876,7 +60876,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -60884,7 +60884,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -60900,7 +60900,7 @@
        45.0,
        50,
        50,
-       null
+       50.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -60908,7 +60908,7 @@
        9.0,
        9,
        9,
-       null
+       9.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -60924,7 +60924,7 @@
        9.0,
        9,
        9,
-       null
+       9.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -60996,7 +60996,7 @@
        5.0,
        5,
        5,
-       null
+       5.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61004,7 +61004,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61012,7 +61012,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61028,7 +61028,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61036,7 +61036,7 @@
        3.0,
        3,
        3,
-       null
+       3.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61044,7 +61044,7 @@
        21.0,
        18,
        18,
-       null
+       18.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61052,7 +61052,7 @@
        25.0,
        20,
        20,
-       null
+       20.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61060,7 +61060,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61068,7 +61068,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61076,7 +61076,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61100,7 +61100,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61108,7 +61108,7 @@
        32.0,
        32,
        32,
-       null
+       32.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61124,7 +61124,7 @@
        3.0,
        3,
        3,
-       null
+       3.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61132,7 +61132,7 @@
        6.0,
        6,
        6,
-       null
+       6.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61140,7 +61140,7 @@
        11.0,
        9,
        9,
-       null
+       9.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61164,7 +61164,7 @@
        31.0,
        30,
        30,
-       null
+       30.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61172,7 +61172,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61180,7 +61180,7 @@
        3.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61188,7 +61188,7 @@
        6.0,
        6,
        6,
-       null
+       6.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61196,7 +61196,7 @@
        13.0,
        12,
        12,
-       null
+       12.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61204,7 +61204,7 @@
        13.0,
        12,
        12,
-       null
+       12.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61212,7 +61212,7 @@
        58.0,
        58,
        58,
-       null
+       58.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61220,7 +61220,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61228,7 +61228,7 @@
        19.0,
        20,
        20,
-       null
+       20.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61236,7 +61236,7 @@
        12.0,
        12,
        12,
-       null
+       12.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61252,7 +61252,7 @@
        10.0,
        9,
        9,
-       null
+       9.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61276,7 +61276,7 @@
        3.0,
        3,
        3,
-       null
+       3.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61284,7 +61284,7 @@
        29.0,
        30,
        30,
-       null
+       30.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61292,7 +61292,7 @@
        56.0,
        54,
        54,
-       null
+       54.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61300,7 +61300,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61308,7 +61308,7 @@
        19.0,
        18,
        18,
-       null
+       18.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61316,7 +61316,7 @@
        67.0,
        65,
        65,
-       null
+       65.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61324,7 +61324,7 @@
        70.0,
        68,
        68,
-       null
+       68.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61332,7 +61332,7 @@
        4.0,
        3,
        3,
-       null
+       3.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61348,7 +61348,7 @@
        3.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61356,7 +61356,7 @@
        32.0,
        32,
        32,
-       null
+       32.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61364,7 +61364,7 @@
        21.0,
        20,
        20,
-       null
+       20.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61388,7 +61388,7 @@
        9.0,
        8,
        8,
-       null
+       8.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61396,7 +61396,7 @@
        8.0,
        5,
        5,
-       null
+       5.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61420,7 +61420,7 @@
        12.0,
        12,
        12,
-       null
+       12.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61428,7 +61428,7 @@
        13.0,
        12,
        12,
-       null
+       12.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61436,7 +61436,7 @@
        18.0,
        16,
        16,
-       null
+       16.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61444,7 +61444,7 @@
        9.0,
        10,
        10,
-       null
+       10.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61452,7 +61452,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61460,7 +61460,7 @@
        9.0,
        8,
        8,
-       null
+       8.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61492,7 +61492,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61500,7 +61500,7 @@
        20.0,
        18,
        18,
-       null
+       18.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61508,7 +61508,7 @@
        22.0,
        21,
        21,
-       null
+       21.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61516,7 +61516,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61524,7 +61524,7 @@
        9.0,
        10,
        10,
-       null
+       10.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61532,7 +61532,7 @@
        73.0,
        72,
        72,
-       null
+       72.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61540,7 +61540,7 @@
        51.0,
        50,
        50,
-       null
+       50.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61556,7 +61556,7 @@
        28.0,
        25,
        25,
-       null
+       25.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61564,7 +61564,7 @@
        6.0,
        5,
        5,
-       null
+       5.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61572,7 +61572,7 @@
        18.0,
        15,
        15,
-       null
+       15.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61580,7 +61580,7 @@
        14.0,
        12,
        12,
-       null
+       12.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61612,7 +61612,7 @@
        8.0,
        5,
        5,
-       null
+       5.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61620,7 +61620,7 @@
        19.0,
        18,
        18,
-       null
+       18.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61628,7 +61628,7 @@
        3.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61636,7 +61636,7 @@
        24.0,
        24,
        24,
-       null
+       24.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61652,7 +61652,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61684,7 +61684,7 @@
        10.0,
        10,
        10,
-       null
+       10.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61692,7 +61692,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61700,7 +61700,7 @@
        11.0,
        10,
        10,
-       null
+       10.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61716,7 +61716,7 @@
        47.0,
        46,
        46,
-       null
+       46.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61724,7 +61724,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61740,7 +61740,7 @@
        9.0,
        8,
        8,
-       null
+       8.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61772,7 +61772,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61780,7 +61780,7 @@
        5.0,
        3,
        3,
-       null
+       3.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61796,7 +61796,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61804,7 +61804,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61812,7 +61812,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61828,7 +61828,7 @@
        3.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61836,7 +61836,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61844,7 +61844,7 @@
        3.0,
        3,
        3,
-       null
+       3.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61860,7 +61860,7 @@
        17.0,
        17,
        17,
-       null
+       17.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61876,7 +61876,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61892,7 +61892,7 @@
        31.0,
        30,
        30,
-       null
+       30.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61900,7 +61900,7 @@
        8.0,
        6,
        6,
-       null
+       6.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61908,7 +61908,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61916,7 +61916,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61924,7 +61924,7 @@
        10.0,
        10,
        10,
-       null
+       10.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61932,7 +61932,7 @@
        10.0,
        10,
        10,
-       null
+       10.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61948,7 +61948,7 @@
        5.0,
        6,
        6,
-       null
+       6.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61956,7 +61956,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61980,7 +61980,7 @@
        3.0,
        3,
        3,
-       null
+       3.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -61996,7 +61996,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -62004,7 +62004,7 @@
        56.0,
        60,
        60,
-       null
+       60.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -62012,7 +62012,7 @@
        5.0,
        5,
        5,
-       null
+       5.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -62028,7 +62028,7 @@
        3.0,
        3,
        3,
-       null
+       3.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -62052,7 +62052,7 @@
        21.0,
        20,
        20,
-       null
+       20.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -62060,7 +62060,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -62068,7 +62068,7 @@
        7.0,
        7,
        7,
-       null
+       7.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -62076,7 +62076,7 @@
        15.0,
        15,
        15,
-       null
+       15.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -62084,7 +62084,7 @@
        7.0,
        7,
        7,
-       null
+       7.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -62100,7 +62100,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -62116,7 +62116,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -62140,7 +62140,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -62148,7 +62148,7 @@
        110.0,
        100,
        100,
-       null
+       100.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -62172,7 +62172,7 @@
        19.0,
        19,
        19,
-       null
+       19.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -62180,7 +62180,7 @@
        75.0,
        80,
        80,
-       null
+       80.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -62196,7 +62196,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -62204,7 +62204,7 @@
        42.0,
        40,
        40,
-       null
+       40.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -62212,7 +62212,7 @@
        7.0,
        7,
        7,
-       null
+       7.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -62228,7 +62228,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -62236,7 +62236,7 @@
        19.0,
        19,
        19,
-       null
+       19.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -62252,7 +62252,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -62260,7 +62260,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -62276,7 +62276,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -62284,7 +62284,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -62324,7 +62324,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -62332,7 +62332,7 @@
        12.0,
        12,
        12,
-       null
+       12.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -62340,7 +62340,7 @@
        5.0,
        5,
        5,
-       null
+       5.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -62348,7 +62348,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -62380,7 +62380,7 @@
        6.0,
        6,
        6,
-       null
+       6.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -62388,7 +62388,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -62404,7 +62404,7 @@
        36.0,
        36,
        36,
-       null
+       36.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -62412,7 +62412,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -62428,7 +62428,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -62436,7 +62436,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -62452,7 +62452,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -62460,7 +62460,7 @@
        29.0,
        29,
        29,
-       null
+       29.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -62468,7 +62468,7 @@
        5.0,
        5,
        5,
-       null
+       5.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -62476,7 +62476,7 @@
        3.0,
        3,
        3,
-       null
+       3.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -62492,7 +62492,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -62508,7 +62508,7 @@
        12.0,
        12,
        12,
-       null
+       12.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -62516,7 +62516,7 @@
        6.0,
        6,
        6,
-       null
+       6.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -62524,7 +62524,7 @@
        8.0,
        8,
        8,
-       null
+       8.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -62532,7 +62532,7 @@
        13.0,
        13,
        13,
-       null
+       13.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -62540,7 +62540,7 @@
        42.0,
        42,
        42,
-       null
+       42.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -62556,7 +62556,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -62572,7 +62572,7 @@
        7.0,
        7,
        7,
-       null
+       7.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -62588,7 +62588,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -62604,7 +62604,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -62612,7 +62612,7 @@
        3.0,
        3,
        3,
-       null
+       3.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -62620,7 +62620,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -62636,7 +62636,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -62644,7 +62644,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -62652,7 +62652,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -62660,7 +62660,7 @@
        3.0,
        3,
        3,
-       null
+       3.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -62684,7 +62684,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -62692,7 +62692,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -62700,7 +62700,7 @@
        20.0,
        20,
        20,
-       null
+       20.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -62708,7 +62708,7 @@
        5.0,
        5,
        5,
-       null
+       5.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -62716,7 +62716,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX GRANDE-XG",
@@ -62732,7 +62732,7 @@
        5.0,
        5,
        5,
-       null
+       5.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -62740,7 +62740,7 @@
        11.0,
        10,
        10,
-       null
+       10.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -62748,7 +62748,7 @@
        13.0,
        15,
        15,
-       null
+       15.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -62756,7 +62756,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -62764,7 +62764,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -62788,7 +62788,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -62796,7 +62796,7 @@
        69.0,
        70,
        70,
-       null
+       70.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -62804,7 +62804,7 @@
        10.0,
        10,
        10,
-       null
+       10.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -62820,7 +62820,7 @@
        5.0,
        5,
        5,
-       null
+       5.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -62852,7 +62852,7 @@
        4.0,
        5,
        5,
-       null
+       5.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -62860,7 +62860,7 @@
        14.0,
        12,
        12,
-       null
+       12.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -62876,7 +62876,7 @@
        59.0,
        60,
        60,
-       null
+       60.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -62884,7 +62884,7 @@
        5.0,
        6,
        6,
-       null
+       6.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -62892,7 +62892,7 @@
        15.0,
        12,
        12,
-       null
+       12.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -62900,7 +62900,7 @@
        87.0,
        84,
        84,
-       null
+       84.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -62908,7 +62908,7 @@
        5.0,
        6,
        6,
-       null
+       6.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -62916,7 +62916,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -62940,7 +62940,7 @@
        10.0,
        10,
        10,
-       null
+       10.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -62956,7 +62956,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -62964,7 +62964,7 @@
        51.0,
        50,
        50,
-       null
+       50.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -62972,7 +62972,7 @@
        6.0,
        6,
        6,
-       null
+       6.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -62988,7 +62988,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -62996,7 +62996,7 @@
        6.0,
        6,
        6,
-       null
+       6.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63004,7 +63004,7 @@
        3.0,
        3,
        3,
-       null
+       3.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63012,7 +63012,7 @@
        7.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63036,7 +63036,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63044,7 +63044,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63052,7 +63052,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63076,7 +63076,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63084,7 +63084,7 @@
        8.0,
        8,
        8,
-       null
+       8.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63092,7 +63092,7 @@
        14.0,
        16,
        16,
-       null
+       16.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63100,7 +63100,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63108,7 +63108,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63116,7 +63116,7 @@
        31.0,
        30,
        30,
-       null
+       30.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63124,7 +63124,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63132,7 +63132,7 @@
        11.0,
        11,
        11,
-       null
+       11.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63148,7 +63148,7 @@
        5.0,
        5,
        5,
-       null
+       5.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63164,7 +63164,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63180,7 +63180,7 @@
        78.0,
        80,
        80,
-       null
+       80.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63188,7 +63188,7 @@
        12.0,
        12,
        12,
-       null
+       12.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63196,7 +63196,7 @@
        91.0,
        100,
        100,
-       null
+       100.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63212,7 +63212,7 @@
        34.0,
        40,
        40,
-       null
+       40.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63220,7 +63220,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63228,7 +63228,7 @@
        50.0,
        50,
        50,
-       null
+       50.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63236,7 +63236,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63252,7 +63252,7 @@
        6.0,
        6,
        6,
-       null
+       6.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63260,7 +63260,7 @@
        15.0,
        20,
        20,
-       null
+       20.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63268,7 +63268,7 @@
        6.0,
        6,
        6,
-       null
+       6.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63276,7 +63276,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63332,7 +63332,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63340,7 +63340,7 @@
        6.0,
        6,
        6,
-       null
+       6.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63356,7 +63356,7 @@
        10.0,
        10,
        10,
-       null
+       10.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63364,7 +63364,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63372,7 +63372,7 @@
        43.0,
        40,
        40,
-       null
+       40.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63380,7 +63380,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63388,7 +63388,7 @@
        10.0,
        8,
        8,
-       null
+       8.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63412,7 +63412,7 @@
        53.0,
        56,
        56,
-       null
+       56.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63428,7 +63428,7 @@
        55.0,
        50,
        50,
-       null
+       50.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63436,7 +63436,7 @@
        6.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63444,7 +63444,7 @@
        40.0,
        45,
        45,
-       null
+       45.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63452,7 +63452,7 @@
        9.0,
        10,
        10,
-       null
+       10.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63476,7 +63476,7 @@
        9.0,
        9,
        9,
-       null
+       9.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63484,7 +63484,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63492,7 +63492,7 @@
        26.0,
        24,
        24,
-       null
+       24.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63500,7 +63500,7 @@
        7.0,
        10,
        10,
-       null
+       10.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63508,7 +63508,7 @@
        50.0,
        50,
        50,
-       null
+       50.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63516,7 +63516,7 @@
        31.0,
        31,
        31,
-       null
+       31.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63524,7 +63524,7 @@
        18.0,
        16,
        16,
-       null
+       16.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63532,7 +63532,7 @@
        5.0,
        5,
        5,
-       null
+       5.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63556,7 +63556,7 @@
        96.0,
        80,
        80,
-       null
+       80.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63564,7 +63564,7 @@
        10.0,
        6,
        6,
-       null
+       6.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63580,7 +63580,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63588,7 +63588,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63596,7 +63596,7 @@
        33.0,
        30,
        30,
-       null
+       30.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63604,7 +63604,7 @@
        201.0,
        200,
        200,
-       null
+       200.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63620,7 +63620,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63644,7 +63644,7 @@
        3.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63652,7 +63652,7 @@
        11.0,
        11,
        11,
-       null
+       11.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63668,7 +63668,7 @@
        7.0,
        8,
        8,
-       null
+       8.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63684,7 +63684,7 @@
        179.0,
        180,
        180,
-       null
+       180.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63708,7 +63708,7 @@
        5.0,
        5,
        5,
-       null
+       5.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63716,7 +63716,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63732,7 +63732,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63740,7 +63740,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63764,7 +63764,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63788,7 +63788,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63796,7 +63796,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63820,7 +63820,7 @@
        8.0,
        8,
        8,
-       null
+       8.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63836,7 +63836,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63844,7 +63844,7 @@
        8.0,
        8,
        8,
-       null
+       8.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63852,7 +63852,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63868,7 +63868,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63876,7 +63876,7 @@
        3.0,
        3,
        3,
-       null
+       3.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63892,7 +63892,7 @@
        35.0,
        40,
        40,
-       null
+       40.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63900,7 +63900,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63908,7 +63908,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63916,7 +63916,7 @@
        7.0,
        7,
        7,
-       null
+       7.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63932,7 +63932,7 @@
        11.0,
        10,
        10,
-       null
+       10.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63948,7 +63948,7 @@
        3.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63956,7 +63956,7 @@
        6.0,
        6,
        6,
-       null
+       6.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -63996,7 +63996,7 @@
        6.0,
        6,
        6,
-       null
+       6.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64012,7 +64012,7 @@
        7.0,
        7,
        7,
-       null
+       7.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64020,7 +64020,7 @@
        3.0,
        3,
        3,
-       null
+       3.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64028,7 +64028,7 @@
        6.0,
        5,
        5,
-       null
+       5.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64044,7 +64044,7 @@
        9.0,
        6,
        6,
-       null
+       6.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64052,7 +64052,7 @@
        3.0,
        3,
        3,
-       null
+       3.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64068,7 +64068,7 @@
        16.0,
        10,
        10,
-       null
+       10.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64076,7 +64076,7 @@
        7.0,
        10,
        10,
-       null
+       10.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64084,7 +64084,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64092,7 +64092,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64132,7 +64132,7 @@
        33.0,
        32,
        32,
-       null
+       32.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64140,7 +64140,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64148,7 +64148,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64164,7 +64164,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64172,7 +64172,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64180,7 +64180,7 @@
        10.0,
        10,
        10,
-       null
+       10.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64188,7 +64188,7 @@
        6.0,
        6,
        6,
-       null
+       6.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64204,7 +64204,7 @@
        11.0,
        11,
        11,
-       null
+       11.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64212,7 +64212,7 @@
        10.0,
        10,
        10,
-       null
+       10.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64220,7 +64220,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64228,7 +64228,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64244,7 +64244,7 @@
        19.0,
        19,
        19,
-       null
+       19.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64252,7 +64252,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64260,7 +64260,7 @@
        5.0,
        5,
        5,
-       null
+       5.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64268,7 +64268,7 @@
        7.0,
        7,
        7,
-       null
+       7.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64276,7 +64276,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64284,7 +64284,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64324,7 +64324,7 @@
        15.0,
        10,
        10,
-       null
+       10.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64340,7 +64340,7 @@
        15.0,
        16,
        16,
-       null
+       16.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64396,7 +64396,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64404,7 +64404,7 @@
        11.0,
        12,
        12,
-       null
+       12.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64412,7 +64412,7 @@
        12.0,
        10,
        10,
-       null
+       10.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64428,7 +64428,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64444,7 +64444,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64476,7 +64476,7 @@
        6.0,
        6,
        6,
-       null
+       6.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64484,7 +64484,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64492,7 +64492,7 @@
        16.0,
        16,
        16,
-       null
+       16.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64508,7 +64508,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64516,7 +64516,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64532,7 +64532,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64540,7 +64540,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64548,7 +64548,7 @@
        105.0,
        100,
        100,
-       null
+       100.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64564,7 +64564,7 @@
        7.0,
        7,
        7,
-       null
+       7.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64588,7 +64588,7 @@
        13.0,
        13,
        13,
-       null
+       13.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64604,7 +64604,7 @@
        6.0,
        6,
        6,
-       null
+       6.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64612,7 +64612,7 @@
        46.0,
        40,
        40,
-       null
+       40.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64620,7 +64620,7 @@
        45.0,
        40,
        40,
-       null
+       40.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64636,7 +64636,7 @@
        59.0,
        50,
        50,
-       null
+       50.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64644,7 +64644,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64668,7 +64668,7 @@
        6.0,
        6,
        6,
-       null
+       6.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64676,7 +64676,7 @@
        19.0,
        20,
        20,
-       null
+       20.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64684,7 +64684,7 @@
        31.0,
        30,
        30,
-       null
+       30.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64692,7 +64692,7 @@
        35.0,
        30,
        30,
-       null
+       30.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64700,7 +64700,7 @@
        6.0,
        6,
        6,
-       null
+       6.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64724,7 +64724,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64740,7 +64740,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64748,7 +64748,7 @@
        8.0,
        8,
        8,
-       null
+       8.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64756,7 +64756,7 @@
        9.0,
        9,
        9,
-       null
+       9.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64772,7 +64772,7 @@
        26.0,
        26,
        26,
-       null
+       26.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64788,7 +64788,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64828,7 +64828,7 @@
        3.0,
        3,
        3,
-       null
+       3.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64836,7 +64836,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64852,7 +64852,7 @@
        6.0,
        6,
        6,
-       null
+       6.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64868,7 +64868,7 @@
        25.0,
        25,
        25,
-       null
+       25.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64892,7 +64892,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64900,7 +64900,7 @@
        101.0,
        100,
        100,
-       null
+       100.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64908,7 +64908,7 @@
        51.0,
        38,
        38,
-       null
+       38.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64924,7 +64924,7 @@
        20.0,
        20,
        20,
-       null
+       20.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64932,7 +64932,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64940,7 +64940,7 @@
        17.0,
        20,
        20,
-       null
+       20.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64980,7 +64980,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64988,7 +64988,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "EDOMEX PEQ-MED",
@@ -64996,7 +64996,7 @@
        3.0,
        3,
        3,
-       null
+       3.0
       ]
      ],
      "nota": "mandado 16-dic 08:00-08:01 por WhatsApp (grupo 120363429332657346@g.us); archivos: C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363429332657346@g.us\\1-ALESSIA-F_62_ANTICIPADO-2027_CUERNAVACA_16-12-2026_3EB07695AF2B32DEC2091F.xlsm; C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363429332657346@g.us\\1-ALESSIA-F_62_ANTICIPADO-2027_EDOMEX_GRANDE-XG_16-12-2026_3EB0D7E7ECE3F9C9A0EE24.xlsm; C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363429332657346@g.us\\1-ALESSIA-F_62_ANTICIPADO-2027_EDOMEX_PEQ-MED_16-12-2026_3EB0272050B91061CE47D7.xlsm; C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363429332657346@g.us\\1-ALESSIA-F_62_CUERNAVACA_16-12-2026_3EB00D489B9E75DC02D1AC.xlsm; C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363429332657346@g.us\\1-ALESSIA-F_62_EDOMEX_GRANDE-XG_16-12-2026_3EB03BA99E97E0A37C55DF.xlsm; C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-16\\120363429332657346@g.us\\1-ALESSIA-F_62_EDOMEX_PEQ-MED_16-12-2026_3EB03EAD6FAFA163700B3F.xlsm · 3 archivos de diciembre y 3 ANTICIPADO-2027 (entrega a finales de enero, se pagan en diciembre; que no se mezclen). Eliezer 08:02: \"Confirmo de recibido, verifico el tema de las entregas y les informo\". | 17-dic 10:17: Angel mandó en el grupo un pedido aparte \"1-ALESSIA MOTOFIX pedido final 17-12-2026.xlsm\" (\"pedido de refaccionaria\", archivo de la tienda, fuera del pedido Full 62); no se cargaron sus líneas al seguimiento. 17-dic 07:50 Eliezer mandó PED ANGEL DANIEL DIC.xlsx (detalle de las 12 proformas por hoja). | 17-dic 17:13: ver alerta ALESSIA 304938/304934."
@@ -302266,13 +302266,6 @@
    "detalle": "29-dic 11:15: EM 170671/170788 siguen sin llegada registrada a Izcalli (6 días hábiles desde la guía GLZ03314817 del 19-dic); sin mensajes de REFACOM. | 24-dic 13:15: CVC resuelto: las 15 facturas ya están en la página como pedido 62 (llegó 10:44, commit 5f8e568d), sin doble entrada del 61. Sigue fuera EM: 170671 (G-XG, $23,801.39, 19 códigos/89 pz) y 170788 (P-M, $21,370.09), guía 3 Guerras GLZ03314817 enviada 19-dic, sin llegada registrada a Izcalli. | 24-dic 11:25: Carlos Romeo registró 11:07 en Cuernavaca 'REFACOM pedido 61 · 14 facturas (166772 a 166957) · $230,534.37 · falta que el encargado la autorice': es la misma llegada del 61 que ya se registró 21-dic 12:05 y está en la página (C-REFACOM-61). Lo que llegó hoy es casi seguro el 62 CVC (guía GLZ03315139, 15 facturas 170240-170680, $215,437.09), que no está en la página y por eso la app no lo ofrece. Riesgo: doble entrada del 61. Nota PARA CHAT ENVIOS 24-dic 11:25; aviso a Angel. | 23-dic 13:25: CVC con guía 3 Guerras GLZ03315139 (2 tarimas, 23+27 cajas), enviado 22-dic. | 22-dic 13:15: Lupita 12:22: el pedido del cliente 8544 (CVC) salió hoy, sin número de guía todavía (ya se pidió 21-dic 17:56; no se repite). | 21-dic 19:13: EM con guía GLZ03314817 (en camino); CVC sin guía, pedida en el grupo 17:56. | 18-dic 11:20: 170788 EM P-M ($21,370.09, 23 códigos/241 pz; correo 18-dic 10:43). Nota PARA CHAT ENVIOS 18-dic. | 18-dic 09:15: 170680 CVC ($39,632.52, 32 códigos/434 pz; correo 17-dic 19:27). Nota PARA CHAT ENVIOS 18-dic. | 17-dic 19:13: 12 facturas más por Gmail (18:37-19:04), ninguna en la página ni llegada. CVC (11, $124,434.50; cliente 8544): 170570 $33,033.14, 170574 $12,286.69, 170579 $13,235.91, 170586 $11,573.69, 170587 $179.02, 170588 $20,311.12, 170631 $366.21, 170633 $1,271.40, 170640 $5,481.21, 170642 $11,040.24, 170644 $15,655.87; EM G-XG (cliente 11174): 170671 $23,801.39. Nota PARA CHAT ENVIOS 17-dic 19:13. | 17-dic 17:13: llegaron por Gmail 170355 ($25,254.63, 33 códigos/348 pz) y 170356 ($26,048.16, 34 códigos/322 pz), las dos CVC; nota PARA CHAT ENVIOS 17-dic 17:13. | Factura 170240 (CVC, 17-dic 12:32, $67.28; F04030275 1, F14020451 1) por Gmail; no está en la página. Primera factura del 62. Nota PARA CHAT ENVIOS 17-dic 13:15."
   },
   {
-   "pedido": "62",
-   "marca": "ALESSIA",
-   "tipo": "documento no está en la página",
-   "nivel": "media",
-   "detalle": "29-dic 13:15: 304948 ya llegó y está repartida en la página (resuelta, salvo verificar 114 cajas que Recibo CVC marcó pendientes 11:53). 304937 y 304936 ya llegaron a Cuautitlán (13:06) y siguen fuera de la página. | 29-dic 09:30: 304948 ya está en la página (C-ALESSIA-304948, por llegar); falta registrar la llegada (segunda unidad 29-dic). 304937 y 304936 siguen fuera de la página. | 28-dic 19:15: además 304948 (CVC, PED-272695) llegó parcial a Cuernavaca (1 de 2 unidades, descarga 18:48); segunda parte 29-dic; no está en la página; nota PARA CHAT ENVIOS escrita en la bitácora. | 28-dic 17:15: 304937 (EM G-XG) probablemente llegó a Izcalli 15:51 (1,251 bultos) y no está en la página: registrar llegada (lista de empaque caja 394); 304948 (CVC) primera unidad esperada 17:00-17:30; 304936 sin fecha. | 28-dic 15:15: 304948 (CVC) llega 17:00-17:30 hoy la primera unidad (Eliezer 15:09); 304937 en camino a Izcalli; 304936 sin fecha. | 28-dic 13:15: Angel 12:18 preguntó en el grupo la fecha de 304948 (CVC). Eliezer 12:22-12:45: 304948 (= PED-272695, CVC diciembre) va saliendo a Cuernavaca la primera de 2 unidades hoy; la segunda parte se entrega mañana 29-dic (picking en caja 46 de 289, almacén 400). 304937 (EM G-XG): 3 tortons en camino a Izcalli. 304936 (EM P-M) sigue en empaque; buscan fletera (ODM sin sistema, esperan a Transportes Liliana). Sin documentos nuevos. | 28-dic 11:15: Eliezer 09:36: 304937 (= PED-272872, EM G-XG diciembre, $3,020,173) sale hoy a Izcalli en 3 camionetas que entregan al mismo tiempo; puede haber una segunda vuelta tarde (piden apoyo para recibir hasta tarde); lista de empaque en la caja 394. Yuri 10:29 confirmó que es para Edo. Méx. y Eliezer avisará de las demás (304948 CVC y 304936 EM P-M) cuando terminen. Sin documentos nuevos. | 28-dic 09:15: siguen sin llegar 304948 (CVC), 304937 (EM G-XG) y 304936 (EM P-M); Eliezer 08:50: las terminan y verifican transporte, sin fecha. Anticipado: 305059/305258/305241 pedidas pronto, ALESSIA empieza el 4-ene. | 24-dic 13:15: llegó también 305146 (= 272746, CVC, 132 cajas) a Cuernavaca, registrada 12:29 por Yuri, por autorizar; 305259 autorizada en Izcalli 12:33. Las dos ya en la página (commit 7c3d2dcf). Siguen fuera, sin llegar: 304948 (CVC), 304937 (EM G-XG), 304936 (EM P-M) y las 6 del anticipado (finales de enero). | 24-dic 11:25: 305259 llegó a Izcalli 10:26; Recibo EM la registra y la sube. Nota PARA CHAT ENVIOS 24-dic 11:25. | 23-dic 19:15: Sofía (oficina) contestó 17:23 a Eliezer que está bien la entrega de 305259 mañana 24-dic (#83 resuelto en el grupo). Sigue fuera de la página hasta que llegue. | 23-dic 17:25: 305134 ya en la página (commit a4444cf6). Eliezer 16:10: no pudieron entregar hoy 305259 (PED-272897, EM G-XG) y pregunta si entregan mañana 24-dic o no laboramos (#83 de la sesión WhatsApp, para Angel). | 18-dic 09:15: cinco facturas más por Gmail (07:40-08:11), iguales código por código a su proforma, ninguna en la página ni llegada: 305259 (= 272897, EM G-XG diciembre, $656,841.70, 91 códigos/924 pz) y del ANTICIPADO-2027: 305241 (= 272955, CVC, $2,294,192.25, 319/8206), 305257 (= 272935, CVC, $5,513,052.86, 754/23222), 305258 (= 272773, EM P-M, $699,491.70, 72/2194), 305260 (= 272933, EM G-XG, $1,424,244.20, 87/2826). Ya están facturadas las 12. Nota PARA CHAT ENVIOS 18-dic. | 17-dic 19:13: cuatro facturas más por Gmail, iguales código por código a su proforma, ninguna en la página ni llegada: 305146 (= 272746, CVC, $779,998.05, 421 códigos/2928 pz), 305134 (= 272596, EM P-M, $259,035.79, 72/932); y del ANTICIPADO-2027 (entrega a finales de enero, no cuentan para diciembre): 305056 (= 272918, EM G-XG, $4,731,524.64, 196/7243) y 305059 (= 272762, EM P-M, $1,632,028.92, 128/4548). Faltan por facturar 5 de 12: 272897 (diciembre) y 272933, 272773, 272935, 272955 (anticipado). Nota PARA CHAT ENVIOS 17-dic 19:13. | Facturas CFDI 17-dic por Gmail, ninguna en la página ni llegada: 304936 (= 272591, EM P-M, $1,034,285.44, 184 códigos/3064 pz), 304937 (= 272872, EM G-XG, $3,020,174.13, 309/4879), 304948 (= 272695, CVC, $2,742,163.35, 1181/12985). Cuadran código por código con sus proformas. Faltan por facturar 9 proformas (272746, 272596, 272897, 272918, 272933, 272762, 272773, 272935, 272955). Nota PARA CHAT ENVIOS 17-dic 17:13."
-  },
-  {
    "pedido": "—",
    "marca": "ALESSIA",
    "tipo": "facturas fuera del pedido Full (refaccionaria y promo)",
@@ -302362,6 +302355,13 @@
    "tipo": "documento no está en la página",
    "nivel": "alta",
    "detalle": "29-dic 09:30: pedido ITALIKA 2605806 (CUERNAVACA por códigos; probable solicitud S-5151088 $32,617.96 pagada 18-dic), surtido completo 28-dic 20:37, 97 códigos/248 pz, llega en máximo 9 días. No está en la página. Nota PARA CHAT ENVIOS en la bitácora 29-dic 09:30; copia en C:\\FXMOTO\\muestras\\facturas\\ITALIKA\\ITALIKA_pedido_2605806_CUERNAVACA_p62.md. Sin surtir del archivo CVC: E05010053 2, F02010136 5, F04040333 3, F09020327 2; parciales E02050003 1/2, F11030138 1/2, F14040018 1/4, F17020033 1/2. EDOMEX 62 (34 códigos/46 pz) sin solicitud identificada."
+  },
+  {
+   "pedido": "62",
+   "marca": "ALESSIA",
+   "tipo": "verificar cajas de 304948 (CVC)",
+   "nivel": "media",
+   "detalle": "29-dic 13:15: la página tiene 304948 como llegada completa (568 bultos), pero el registro de Recibo CVC de la 2a unidad (Yuri 11:54) dice 269 de 271 cajas y faltan 38 (alm. 300) y 76 (alm. 400) contra la lista de empaque; la sesión WhatsApp avisó a Angel 13:10 de 114 cajas pendientes. Verificar en Recepción antes de cerrar."
   }
  ],
  "ultima_corrida": {
@@ -302370,12 +302370,12 @@
   "revisado": [
    "WhatsApp MCP desde 11:15: ALESSIA (nuestra cuenta 13:06 avisó que llegaron a Cuautitlán 304936/304937/304934 y pidió cajas de listas de empaque; Eliezer 13:10: personal de descanso, confirmará), KINGMOTO (Sofía Liu 12:01: catálogo Diciembre III #4, no es documento de pedido), Entrada CUERNA (Yuri 11:54: llegada registrada 272695 2a unidad, 269 de 271 cajas). Marfery, MRM, Refacom, Sayto, TMMP y Winmex sin mensajes nuevos.",
    "Gmail (conector) 29-dic: sin correos nuevos de proveedores.",
-   "Página (production 321fa8b8): C-ALESSIA-304948 con llegada (28-dic 17:30 y 29-dic 11:37, 568 bultos) y repartida; 304936, 304937, 304934, 2601466, 2605806, REFACOM 170671/170788 y TMMP 3731350/51 no están.",
+   "Página (production dde249c3): C-ALESSIA-304948 con llegada y repartida; E-ALESSIA-304936/304937/304934 dadas de alta (llegaron 28-dic 15:51) y repartidas; 2601466, 2605806, REFACOM 170671/170788 y TMMP 3731350/51 no están.",
    "Portal ALESSIA: no se abrió."
   ],
   "hecho": [
-   "304948/272695 marcadas llegó (en_pagina y llego true); llegó por código en lineas CUERNAVACA desde los items de la factura.",
-   "304936 y 304937: estado llegó a Cuautitlán, por subir a la página."
+   "304948/272695, 304936/272591 y 304937/272872 marcadas llegó y en página; llegó por código en lineas desde los items de cada factura.",
+   "Alerta ALESSIA 62 \"documento no está en la página\" resuelta (el chat de envíos subió 304936/304937/304934, commit dde249c3); nueva alerta media para verificar cajas de 304948."
   ],
   "no_hecho": [
    "Ningún mensaje a proveedores (nada que confirmar ni pedir; la sesión de WhatsApp ya pidió las listas de empaque).",
@@ -302383,7 +302383,7 @@
    "KINGMOTO 62 EM sin cotizar: para Angel (#75).",
    "REFACOM 62 EM 170671/170788 sin llegada registrada a Izcalli.",
    "ITALIKA 61 2601466 y 62 2605806 sin documento en la página.",
-   "Nota PARA CHAT ENVIOS: no se agregó (304936/304937 ya tienen nota; 304948 ya está)."
+   "Sin notas PARA CHAT ENVIOS nuevas (no hay documentos nuevos fuera de la página)."
   ]
  }
 }
