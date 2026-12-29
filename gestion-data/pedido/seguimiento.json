@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T15:20",
+ "actualizado": "2026-12-29T17:15",
  "reglas": "Ver SEGUIMIENTO.md",
  "pedidos": {
   "62": {
@@ -18,7 +18,7 @@
        "fecha": "2026-12-16",
        "subtotal": 2363933.15,
        "total": 2742162.45,
-       "estado": "29-dic 13:15: llegó completa según la página (C-ALESSIA-304948: 1a unidad 28-dic 17:30, 289 bultos; resto 29-dic 11:37, 568 bultos en total; repartida a C276/C277/C278, commit 321fa8b8). Recibo CVC 11:53 registró la 2a unidad con 269 de 271 cajas (alm. 300 faltan 38, alm. 400 faltan 76 contra la lista de empaque); nuestra cuenta (sesión WhatsApp) avisó a Angel 13:10 de 114 cajas pendientes: verificar contra la página | 29-dic: en la página como factura por llegar C-ALESSIA-304948 (commit 0f515607, 1,181 códigos/12,985 pz, sin llegada registrada; segunda unidad esperada 29-dic) | 28-dic 19:15: primera unidad llegó a Cuernavaca (factura 304948) | 28-dic 15:15: primera unidad llega a Cuernavaca 17:00-17:30 (Eliezer 15:09); segunda parte 29-dic | 28-dic: Eliezer dice que la están terminando y verifican transporte; sin fecha | facturada (304948, 17-dic 15:50); confirmada por Angel en el grupo 17-dic 08:00 (facturar cada una por separado; se preguntó fecha de entrega de las de diciembre)",
+       "estado": "29-dic 17:15: Recibo CVC (Yuri, 16:19, foto en MERCANCÍA ENTRADA PROVEEDOR CUERNA, C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-29\\120363319112201175@g.us\\image_222026_AC62A93CADAF8CFD8DCD1AA0986836D5.jpg) volvió a registrar la llegada de 272695/304948: 297 de 298 cajas capturadas, 5 almacenes; alm. 400: 76 de 181, faltan 132 (según la pantalla); falta que el encargado la autorice. La factura ya está en la página y repartida; el faltante de cajas contra la lista de empaque sigue por verificar (lo lleva Recibo/chat de envíos). | 29-dic 13:15: llegó completa según la página (C-ALESSIA-304948: 1a unidad 28-dic 17:30, 289 bultos; resto 29-dic 11:37, 568 bultos en total; repartida a C276/C277/C278, commit 321fa8b8). Recibo CVC 11:53 registró la 2a unidad con 269 de 271 cajas (alm. 300 faltan 38, alm. 400 faltan 76 contra la lista de empaque); nuestra cuenta (sesión WhatsApp) avisó a Angel 13:10 de 114 cajas pendientes: verificar contra la página | 29-dic: en la página como factura por llegar C-ALESSIA-304948 (commit 0f515607, 1,181 códigos/12,985 pz, sin llegada registrada; segunda unidad esperada 29-dic) | 28-dic 19:15: primera unidad llegó a Cuernavaca (factura 304948) | 28-dic 15:15: primera unidad llega a Cuernavaca 17:00-17:30 (Eliezer 15:09); segunda parte 29-dic | 28-dic: Eliezer dice que la están terminando y verifican transporte; sin fecha | facturada (304948, 17-dic 15:50); confirmada por Angel en el grupo 17-dic 08:00 (facturar cada una por separado; se preguntó fecha de entrega de las de diciembre)",
        "fuente": "WhatsApp PEDIDOS Fxmoto Alessia (Eliezer) 16-dic 22:30; NORMAL_CEDIS_$2,742,162.45_PED-272695_1-ALESSIA-F_62_CUERNAVACA_16-12-2026_3EB0DDF6B19CB82736C777.pdf",
        "en_pagina": true,
        "en_llegadas": "17-dic 05:30 como documento por llegar",
@@ -17499,7 +17499,7 @@
        "subtotal": 2363933.15,
        "total": 2742163.35,
        "proforma": "272695",
-       "estado": "29-dic 13:15: llegó completa según la página (C-ALESSIA-304948: 1a unidad 28-dic 17:30, 289 bultos; resto 29-dic 11:37, 568 bultos en total; repartida a C276/C277/C278, commit 321fa8b8). Recibo CVC 11:53 registró la 2a unidad con 269 de 271 cajas (alm. 300 faltan 38, alm. 400 faltan 76 contra la lista de empaque); nuestra cuenta (sesión WhatsApp) avisó a Angel 13:10 de 114 cajas pendientes: verificar contra la página | 29-dic: en la página como factura por llegar C-ALESSIA-304948 (commit 0f515607, 1,181 códigos/12,985 pz, sin llegada registrada; segunda unidad esperada 29-dic) | 28-dic 19:15: llegó la primera de 2 unidades a Cuernavaca (descarga casi terminada 18:48, Yuri en el grupo); segunda parte 29-dic; sin registrar en la página | 28-dic 15:15: primera unidad llega a Cuernavaca 17:00-17:30 (Eliezer 15:09); segunda parte 29-dic | 28-dic 13:15: primera de 2 unidades sale hoy a Cuernavaca; segunda parte mañana 29-dic (Eliezer 12:29) | facturada",
+       "estado": "29-dic 17:15: Recibo CVC (Yuri, 16:19, foto en MERCANCÍA ENTRADA PROVEEDOR CUERNA, C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-29\\120363319112201175@g.us\\image_222026_AC62A93CADAF8CFD8DCD1AA0986836D5.jpg) volvió a registrar la llegada de 272695/304948: 297 de 298 cajas capturadas, 5 almacenes; alm. 400: 76 de 181, faltan 132 (según la pantalla); falta que el encargado la autorice. La factura ya está en la página y repartida; el faltante de cajas contra la lista de empaque sigue por verificar (lo lleva Recibo/chat de envíos). | 29-dic 13:15: llegó completa según la página (C-ALESSIA-304948: 1a unidad 28-dic 17:30, 289 bultos; resto 29-dic 11:37, 568 bultos en total; repartida a C276/C277/C278, commit 321fa8b8). Recibo CVC 11:53 registró la 2a unidad con 269 de 271 cajas (alm. 300 faltan 38, alm. 400 faltan 76 contra la lista de empaque); nuestra cuenta (sesión WhatsApp) avisó a Angel 13:10 de 114 cajas pendientes: verificar contra la página | 29-dic: en la página como factura por llegar C-ALESSIA-304948 (commit 0f515607, 1,181 códigos/12,985 pz, sin llegada registrada; segunda unidad esperada 29-dic) | 28-dic 19:15: llegó la primera de 2 unidades a Cuernavaca (descarga casi terminada 18:48, Yuri en el grupo); segunda parte 29-dic; sin registrar en la página | 28-dic 15:15: primera unidad llega a Cuernavaca 17:00-17:30 (Eliezer 15:09); segunda parte 29-dic | 28-dic 13:15: primera de 2 unidades sale hoy a Cuernavaca; segunda parte mañana 29-dic (Eliezer 12:29) | facturada",
        "fuente": "Gmail facturacion@alessia.com.mx 17-dic 21:56 UTC (CFDI 304948 15:50, Pedido SAP 272695, \"ENVIO 1 CUERNAVACA. CALLE EUGENIO J CAÑAS 4\")",
        "en_pagina": true,
        "llego": true,
@@ -302640,19 +302640,19 @@
   }
  ],
  "ultima_corrida": {
-  "fecha": "2026-12-29T15:20",
-  "resultado": "completa (2 facturas nuevas WINMEX del 62; nada confirmado; ningún mensaje a proveedores)",
+  "fecha": "2026-12-29T17:15",
+  "resultado": "completa (sin documentos de proveedor nuevos; nada confirmado; ningún mensaje a proveedores)",
   "revisado": [
-   "WhatsApp MCP desde 13:15: ALESSIA (Eliezer 13:10 y 14:56: no puede dar la caja de las listas de empaque de 304936/304934, embarques de vacaciones; lo lleva la sesión de WhatsApp), KINGMOTO (nuestra cuenta 15:02 mandó el pedido de la refaccionaria, tienda Cuaunahuac; no es pedido de Full, no se sigue aquí), Entrada CUERNA sin nada nuevo. Marfery, MRM, Refacom, Sayto, TMMP y Winmex sin mensajes nuevos.",
-   "Gmail (conector) 29-dic: WINMEX WMO0000040389 y WMO0000040390 (pedido 62 EDOMEX). Ningún otro proveedor.",
-   "Página (production 5227eeef): sin cambios de documentos; 2601466, 2605806, REFACOM 170671/170788, TMMP 3731350/51 y las facturas WINMEX nuevas no están.",
+   "WhatsApp MCP desde 15:15: KINGMOTO (Sofía Liu 15:27 pregunta si el pedido de la refaccionaria va a la dirección de la tienda; no es pedido de Full, lo lleva la sesión de WhatsApp #85), Entrada CUERNA (Yuri 16:19: nuevo registro de llegada ALESSIA 272695/304948, 297 de 298 cajas, alm. 400 76 de 181), Entrada Edo. Méx. (Cuautitlán 16:32 encontró las listas de empaque de 304937; nuestra cuenta 16:52 pidió fotos, también de 304936/304934). ALESSIA sin mensajes después de 14:56. Marfery, MRM, Refacom, Sayto, TMMP y Winmex sin mensajes nuevos.",
+   "Gmail (conector) desde 15:20: Moto Azcapotzalco cobranza 15:19 'ENVIO COMPLEMENTOS DE PAGOS' (finanzas; no va a la página). Ningún documento de mercancía nuevo.",
+   "Página (production 8ed52206): sin cambios de documentos; siguen fuera 2601466, 2605806, REFACOM 170671/170788, TMMP 3731350/51 y las facturas WINMEX WMO0000040389/40390 (sus remisiones 66760/66813 sí están).",
    "Portal ALESSIA: no se abrió."
   ],
   "hecho": [
-   "WINMEX 62: facturas WMO0000040389/40390 leídas del XML, cotejadas contra 66760/66813 (iguales), facturado por código en lineas, originales guardados en C:\\FXMOTO\\muestras\\facturas\\WINMEX\\, nota PARA CHAT ENVIOS en la bitácora y alerta alta nueva."
+   "ALESSIA 62 CVC 272695/304948: anotado el registro de llegada de Recibo CVC 16:19 (297 de 298 cajas)."
   ],
   "no_hecho": [
-   "Ningún mensaje a proveedores (facturas por correo de mercancía ya recibida; WINMEX con tema de pagos abierto para Angel, no se escribió).",
+   "Ningún mensaje a proveedores (nada nuevo que acusar ni pedir; TMMP y KINGMOTO siguen con Angel).",
    "TMMP 62 sin confirmar: para Angel (#47).",
    "KINGMOTO 62 EM sin cotizar: para Angel (#75).",
    "REFACOM 62 EM 170671/170788 sin llegada registrada a Izcalli.",
