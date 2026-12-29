@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T09:30",
+ "actualizado": "2026-12-29T11:15",
  "reglas": "Ver SEGUIMIENTO.md",
  "pedidos": {
   "62": {
@@ -302263,7 +302263,7 @@
    "marca": "REFACOM",
    "tipo": "documento no está en la página (EDOMEX)",
    "nivel": "alta",
-   "detalle": "24-dic 13:15: CVC resuelto: las 15 facturas ya están en la página como pedido 62 (llegó 10:44, commit 5f8e568d), sin doble entrada del 61. Sigue fuera EM: 170671 (G-XG, $23,801.39, 19 códigos/89 pz) y 170788 (P-M, $21,370.09), guía 3 Guerras GLZ03314817 enviada 19-dic, sin llegada registrada a Izcalli. | 24-dic 11:25: Carlos Romeo registró 11:07 en Cuernavaca 'REFACOM pedido 61 · 14 facturas (166772 a 166957) · $230,534.37 · falta que el encargado la autorice': es la misma llegada del 61 que ya se registró 21-dic 12:05 y está en la página (C-REFACOM-61). Lo que llegó hoy es casi seguro el 62 CVC (guía GLZ03315139, 15 facturas 170240-170680, $215,437.09), que no está en la página y por eso la app no lo ofrece. Riesgo: doble entrada del 61. Nota PARA CHAT ENVIOS 24-dic 11:25; aviso a Angel. | 23-dic 13:25: CVC con guía 3 Guerras GLZ03315139 (2 tarimas, 23+27 cajas), enviado 22-dic. | 22-dic 13:15: Lupita 12:22: el pedido del cliente 8544 (CVC) salió hoy, sin número de guía todavía (ya se pidió 21-dic 17:56; no se repite). | 21-dic 19:13: EM con guía GLZ03314817 (en camino); CVC sin guía, pedida en el grupo 17:56. | 18-dic 11:20: 170788 EM P-M ($21,370.09, 23 códigos/241 pz; correo 18-dic 10:43). Nota PARA CHAT ENVIOS 18-dic. | 18-dic 09:15: 170680 CVC ($39,632.52, 32 códigos/434 pz; correo 17-dic 19:27). Nota PARA CHAT ENVIOS 18-dic. | 17-dic 19:13: 12 facturas más por Gmail (18:37-19:04), ninguna en la página ni llegada. CVC (11, $124,434.50; cliente 8544): 170570 $33,033.14, 170574 $12,286.69, 170579 $13,235.91, 170586 $11,573.69, 170587 $179.02, 170588 $20,311.12, 170631 $366.21, 170633 $1,271.40, 170640 $5,481.21, 170642 $11,040.24, 170644 $15,655.87; EM G-XG (cliente 11174): 170671 $23,801.39. Nota PARA CHAT ENVIOS 17-dic 19:13. | 17-dic 17:13: llegaron por Gmail 170355 ($25,254.63, 33 códigos/348 pz) y 170356 ($26,048.16, 34 códigos/322 pz), las dos CVC; nota PARA CHAT ENVIOS 17-dic 17:13. | Factura 170240 (CVC, 17-dic 12:32, $67.28; F04030275 1, F14020451 1) por Gmail; no está en la página. Primera factura del 62. Nota PARA CHAT ENVIOS 17-dic 13:15."
+   "detalle": "29-dic 11:15: EM 170671/170788 siguen sin llegada registrada a Izcalli (6 días hábiles desde la guía GLZ03314817 del 19-dic); sin mensajes de REFACOM. | 24-dic 13:15: CVC resuelto: las 15 facturas ya están en la página como pedido 62 (llegó 10:44, commit 5f8e568d), sin doble entrada del 61. Sigue fuera EM: 170671 (G-XG, $23,801.39, 19 códigos/89 pz) y 170788 (P-M, $21,370.09), guía 3 Guerras GLZ03314817 enviada 19-dic, sin llegada registrada a Izcalli. | 24-dic 11:25: Carlos Romeo registró 11:07 en Cuernavaca 'REFACOM pedido 61 · 14 facturas (166772 a 166957) · $230,534.37 · falta que el encargado la autorice': es la misma llegada del 61 que ya se registró 21-dic 12:05 y está en la página (C-REFACOM-61). Lo que llegó hoy es casi seguro el 62 CVC (guía GLZ03315139, 15 facturas 170240-170680, $215,437.09), que no está en la página y por eso la app no lo ofrece. Riesgo: doble entrada del 61. Nota PARA CHAT ENVIOS 24-dic 11:25; aviso a Angel. | 23-dic 13:25: CVC con guía 3 Guerras GLZ03315139 (2 tarimas, 23+27 cajas), enviado 22-dic. | 22-dic 13:15: Lupita 12:22: el pedido del cliente 8544 (CVC) salió hoy, sin número de guía todavía (ya se pidió 21-dic 17:56; no se repite). | 21-dic 19:13: EM con guía GLZ03314817 (en camino); CVC sin guía, pedida en el grupo 17:56. | 18-dic 11:20: 170788 EM P-M ($21,370.09, 23 códigos/241 pz; correo 18-dic 10:43). Nota PARA CHAT ENVIOS 18-dic. | 18-dic 09:15: 170680 CVC ($39,632.52, 32 códigos/434 pz; correo 17-dic 19:27). Nota PARA CHAT ENVIOS 18-dic. | 17-dic 19:13: 12 facturas más por Gmail (18:37-19:04), ninguna en la página ni llegada. CVC (11, $124,434.50; cliente 8544): 170570 $33,033.14, 170574 $12,286.69, 170579 $13,235.91, 170586 $11,573.69, 170587 $179.02, 170588 $20,311.12, 170631 $366.21, 170633 $1,271.40, 170640 $5,481.21, 170642 $11,040.24, 170644 $15,655.87; EM G-XG (cliente 11174): 170671 $23,801.39. Nota PARA CHAT ENVIOS 17-dic 19:13. | 17-dic 17:13: llegaron por Gmail 170355 ($25,254.63, 33 códigos/348 pz) y 170356 ($26,048.16, 34 códigos/322 pz), las dos CVC; nota PARA CHAT ENVIOS 17-dic 17:13. | Factura 170240 (CVC, 17-dic 12:32, $67.28; F04030275 1, F14020451 1) por Gmail; no está en la página. Primera factura del 62. Nota PARA CHAT ENVIOS 17-dic 13:15."
   },
   {
    "pedido": "62",
@@ -302365,27 +302365,25 @@
   }
  ],
  "ultima_corrida": {
-  "fecha": "2026-12-29T09:30",
-  "resultado": "completa (1 documento nuevo: ITALIKA pedido 2605806 CVC; nada confirmado; ningún mensaje a proveedores)",
+  "fecha": "2026-12-29T11:15",
+  "resultado": "completa (sin documentos nuevos; nada confirmado; ningún mensaje a proveedores)",
   "revisado": [
-   "WhatsApp MCP desde 19:15 del 28-dic: ALESSIA (Eliezer 21:15: HSO-021/PED-B040 ya reportados). Marfery, MRM, Refacom, Sayto, KingMoto, TMMP y Winmex sin mensajes nuevos. Entradas CUERNA y EM sin mensajes nuevos.",
-   "Gmail (conector) desde 28-dic: ITALIKA 'Información pedido 2605806' 20:37; sin otros correos de proveedores.",
-   "Página (production 01e0670b): 304948 ya está (C-ALESSIA-304948, por llegar); 304937, 304936, 2601466, 2605806, REFACOM 170671/170788 y TMMP 3731350/51 no están.",
+   "WhatsApp MCP desde 09:30: grupos PEDIDOS de ALESSIA, Marfery, MRM, Refacom, Sayto, KingMoto, TMMP y Winmex sin mensajes nuevos (último de proveedor: Eliezer 28-dic 21:15). Entradas CUERNA (último 28-dic 14:17) y EM (último 28-dic 16:48) sin mensajes nuevos.",
+   "Gmail (conector) 29-dic: sin correos de proveedores después de ITALIKA 2605806 (28-dic 20:37).",
+   "Página (production 693dfddc, sin commits nuevos): 304948 sigue por llegar (sin llegada registrada); 304937, 304936, 2601466, 2605806, REFACOM 170671/170788 y TMMP 3731350/51 no están.",
    "Portal ALESSIA: no se abrió (sin documentos nuevos anunciados).",
    "Proyecto: sin pedido 63 en BITACORA_PEDIDOS ni APROBACION_PEDIDO."
   ],
   "hecho": [
-   "ITALIKA 62: pedido 2605806 registrado con detalle por código (CUERNAVACA); lineas cotizado/facturado llenas; nota PARA CHAT ENVIOS en la bitácora; copia en muestras\\facturas\\ITALIKA.",
-   "ALESSIA 304948/272695: en_pagina true.",
-   "Alerta ITALIKA 62 'sin identificar' quitada; nueva alerta alta 'no está en la página'."
+   "Solo actualización de la corrida; alertas sin cambio de nivel."
   ],
   "no_hecho": [
-   "Ningún mensaje a proveedores (nada que confirmar ni pedir).",
+   "Ningún mensaje a proveedores (nada que confirmar ni pedir; seguimiento de entregas no está entre los mensajes permitidos).",
    "TMMP 62 sin confirmar: para Angel (#47).",
-   "KINGMOTO 62 sin cotizar; para Angel (#75).",
-   "ALESSIA 304937/304936 fuera de la página; 304948 falta registrar llegada.",
-   "REFACOM 62 EM 170671/170788 sin llegada registrada.",
-   "ITALIKA 61 2601466 sin documento en la página."
+   "KINGMOTO 62 EM sin cotizar: para Angel (#75).",
+   "ALESSIA 304937/304936 fuera de la página; 304948 falta registrar llegada (segunda unidad 29-dic).",
+   "REFACOM 62 EM 170671/170788: guía 19-dic, 6 días hábiles sin llegada registrada a Izcalli.",
+   "ITALIKA 61 2601466 y 62 2605806 sin documento en la página."
   ]
  }
 }
