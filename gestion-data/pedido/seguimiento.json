@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T19:15",
+ "actualizado": "2026-12-30T09:15",
  "reglas": "Ver SEGUIMIENTO.md",
  "pedidos": {
   "62": {
@@ -302640,22 +302640,21 @@
   }
  ],
  "ultima_corrida": {
-  "fecha": "2026-12-29T19:15",
-  "resultado": "completa (sin documentos de proveedor nuevos; nada confirmado; ningún mensaje a proveedores: fuera de horario 9-19)",
+  "fecha": "2026-12-30T09:15",
+  "resultado": "completa (sin documentos de proveedor nuevos; nada confirmado; ningún mensaje a proveedores)",
   "revisado": [
-   "WhatsApp MCP desde 17:15: ALESSIA, KINGMOTO, Marfery, MRM, Refacom, Sayto, TMMP y Winmex sin mensajes nuevos. Entrada Edo. Méx. 18:12-18:16 (Pablo): faltantes envío 338 (PRM-X001 1, FIL-038 2, de bodega) y 339 (TQCN07N 1, llegó TQCN17N de SAYTO); líquido de frenos Akron vs SAYTO otra vez. ARCHIVOS FULL CUERNA 17:51 foto de Yuri (no es documento de proveedor).",
-   "Gmail (conector) desde 17:15: ningún documento de mercancía (Masuda promociones de fin de año, no es proveedor de pedido; lo demás GitHub, bancos, promociones).",
-   "Página: production sin cambios desde 17:15 (bd3d56ce); siguen fuera 2601466, 2605806, REFACOM 170671/170788, TMMP 3731350/51 y facturas WINMEX WMO0000040389/40390.",
+   "WhatsApp MCP desde 19:15 del 29-dic: grupos PEDIDOS de ALESSIA, KINGMOTO, Marfery, MRM, Refacom, Sayto, TMMP y Winmex sin mensajes nuevos (KINGMOTO: lo último es Sofía Liu 29-dic 15:27 sobre el pedido de la refaccionaria, ya anotado, lo lleva la sesión de WhatsApp). Entradas CVC y Edo. Méx. sin llegadas de proveedor nuevas (Edo. Méx. 20:16 fue mensaje nuestro: líquido de frenos SAYTO fuera del envío 338). Grupos de envíos (MXCD05, MXRC03, ARCHIVOS FULL CUERNA): colecta, etiquetas y observaciones del envío 275, ningún documento de proveedor.",
+   "Gmail (conector) desde 17:15 del 29-dic: ningún documento de mercancía (ITALIKA Centro de Solución folio 1272948 07:26, seguimiento de una devolución, no es documento del pedido; lo demás GitHub, alarmas, Amazon, bancos).",
+   "Página (production a05e66bb): sin cambios de documentos de proveedor; siguen fuera ITALIKA 2601466 y 2605806, REFACOM 170671/170788, TMMP 3731350/51 y facturas WINMEX WMO0000040389/40390 (notas PARA CHAT ENVIOS ya escritas).",
    "Portal ALESSIA: no se abrió."
   ],
-  "hecho": [
-   "SAYTO 62: anotada en la alerta 'diferencia al recibir' la del envío 339 (TQCN07N → llegó TQCN17N)."
-  ],
+  "hecho": [],
   "no_hecho": [
-   "Ningún mensaje a proveedores (19:15, fuera de horario; nada nuevo que acusar ni pedir).",
+   "Ningún mensaje a proveedores (nada nuevo que acusar ni pedir).",
    "TMMP 62 sin confirmar: para Angel (#47).",
-   "KINGMOTO 62 EM sin cotizar: para Angel (#75/#85).",
-   "REFACOM 62 EM 170671/170788 sin llegada registrada a Izcalli."
+   "KINGMOTO 62 EM sin cotizar: para Angel (#75).",
+   "REFACOM 62 EM 170671/170788 sin llegada registrada a Izcalli (guía GLZ03314817 del 19-dic).",
+   "ITALIKA 61 2601466 y 62 2605806 sin documento en la página."
   ]
  }
 }
