@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T15:15",
+ "actualizado": "2026-12-30T17:20",
  "reglas": "Ver SEGUIMIENTO.md",
  "pedidos": {
   "62": {
@@ -302640,22 +302640,22 @@
   }
  ],
  "ultima_corrida": {
-  "fecha": "2026-12-30T15:15",
+  "fecha": "2026-12-30T17:20",
   "resultado": "completa (sin documentos de mercancía nuevos; nada confirmado; ningún mensaje a proveedores)",
   "revisado": [
-   "WhatsApp MCP desde 13:15: único mensaje de proveedor en grupos PEDIDOS = Moto Azcapotzalco (Marko 14:12) estado de cuenta al 30-dic (C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-30\\120363431497362406@g.us\\ANGEL_DANIEL_REYES_ACCCA54F2DA577BD5C53C2D971CA0A9A.pdf): 20 facturas G163809-G163950, saldo $157,735.04, sin abonos; es cobranza, no documento de mercancía; todas sus facturas de los pedidos 59-62 ya están en seguimiento (G-163947/948/949/950 del 62 incluidas). Nuestra cuenta ya le contestó 14:55 por el pago del 8-dic; pagos son de Angel (#87 en su chat). ALESSIA, KINGMOTO, MRM, Refacom, Sayto, TMMP y Winmex sin mensajes nuevos.",
-   "Gmail (conector) desde 13:15: ALESSIA facturacion@alessia.com.mx 13:55 'Envio de Complemento de Pago' documento 270869 (CFDI de pago, no de mercancía). Lo demás sin relación (bancos, GitHub, ML, SAT, ITALIKA folio 1272948 de devolución).",
-   "Página (production bbf2f6e3, DATA 357 documentos): siguen fuera ITALIKA 2601466 y 2605806, REFACOM 170671/170788, TMMP 3731350/51 y facturas WINMEX WMO0000040389/40390 (notas PARA CHAT ENVIOS ya escritas, no se repiten).",
+   "WhatsApp MCP desde 15:15: único mensaje de proveedor en grupos PEDIDOS = Moto Azcapotzalco (Marko 15:35) complemento de pago R-31113 (CFDI tipo P, XML y PDF en C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-30\\120363431497362406@g.us\\R-31113_*): pago del 8-dic $35,929.67 aplicado a G-163695 $29,044.36, G-163697 $5,258.22 y G-163696 $1,627.09 (saldo insoluto $0 en las tres). Contesta la pregunta de nuestra cuenta de las 14:55; es pago, no mercancía. La sesión de WhatsApp ya se lo avisó a Angel 15:35. ALESSIA, KINGMOTO, MRM, Refacom, Sayto, TMMP y Winmex sin mensajes nuevos.",
+   "Gmail (conector) desde 15:15: nada de proveedores (SAYTO 12:52 = complemento 246191 ya visto a las 13:15; ALESSIA 270869 ya visto). Lo demás sin relación (bancos, GitHub, ML, SAT, compras personales).",
+   "Página (production 3374e9a9; sin cambios en la página desde bbf2f6e3): siguen fuera ITALIKA 2601466 y 2605806, REFACOM 170671/170788, TMMP 3731350/51 y facturas WINMEX WMO0000040389/40390 (notas PARA CHAT ENVIOS ya escritas, no se repiten).",
    "Portal ALESSIA: no se abrió."
   ],
   "hecho": [],
   "no_hecho": [
-   "Ningún mensaje a proveedores (nada nuevo que acusar ni pedir; lo pendiente ya se pidió o es de Angel).",
+   "Ningún mensaje a proveedores (nada nuevo que acusar ni pedir; R-31113 es pago: área de Angel, #87).",
    "TMMP 62 sin confirmar: para Angel (#47).",
    "KINGMOTO 62 EM sin cotizar y pregunta de Sofía Liu sobre dirección de la refaccionaria: para Angel (#75, #85).",
    "REFACOM 62 EM 170671/170788 sin llegada registrada a Izcalli (guía GLZ03314817 del 19-dic).",
    "ITALIKA 61 2601466 y 62 2605806 sin documento en la página.",
-   "Estado de cuenta Moto Azcapotzalco y complemento de pago ALESSIA 270869 (pagos: área de Angel) no se guardaron en muestras\\facturas por no ser de mercancía."
+   "Complemento de pago R-31113 no se guardó en muestras\\facturas por no ser de mercancía."
   ]
  }
 }
