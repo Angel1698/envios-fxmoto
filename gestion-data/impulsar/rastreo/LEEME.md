@@ -15,11 +15,24 @@ Pedido por Angel el 29-dic-2026: medir cuánto sube cada competidor directo sus 
   - fx-comp-rastreo (r1_*, s1)
   - fx-comp-snap: s20261229_<sid>_<n> y d20261229 (precio directo de las 448 publicaciones iguales a las nuestras)
 
+## Ampliación 29-dic noche: 80/20 de toda la cuenta
+- Productos que hacen el 80% de la venta de 30 días (reporte stock_general del 29-dic): 1,603.
+  - Por cada uno se buscó la competencia Full en el listado; 1,305 tienen competencia.
+  - 5,820 candidatos; 4,589 con vendedor identificado; 504 vendedores.
+  - Hoja compartida, fx-comp-top80:
+    - q*: búsquedas
+    - c*: candidatos por producto
+    - s*: vendedor y precio de cada candidato al 29/30-dic (esta es la base directa)
+    - names100: nombres
+    - new57: vendedores añadidos
+- Se sumaron 57 vendedores al catálogo base (fx-comp-snap s20261229_<sid>_*): ahora son 115 vendedores y unas 39 mil publicaciones.
+- Los montos de venta del 80/20 no se suben a este repositorio, que es público. Están en la hoja privada y en el documento del proyecto.
+
 ## Cómo se repite (31-dic, 5-ene, 12-ene, 19-ene)
 1. **Catálogo por vendedor.**
    - En una pestaña de listado.mercadolibre.com.mx, por cada vendedor: `listado.mercadolibre.com.mx/_CustId_<sid>[_Desde_<n>]_NoIndex_True`.
    - Leer las tarjetas "polycard" del HTML (función polys) y guardar en fx-comp-snap con prefijo sYYYYMMDD_.
-2. **Publicaciones directas.**
+2. **Publicaciones directas** (las 448 de impulsar y los candidatos s* de fx-comp-top80).
    - En una pestaña de www.mercadolibre.com.mx: fetch de la url de cada publicación + `?pdp_filters=item_id:<id>`.
    - Sacar "price", "original_price" y seller id.
    - Guardar en fx-comp-snap con id dYYYYMMDD.
