@@ -1,0 +1,31 @@
+# Rastreo de precios de vendedores competidores
+
+Pedido por Angel el 29-dic-2026: medir cuánto sube cada competidor directo sus precios en enero 2027, para subir los nuestros quedando abajo de ellos.
+
+## Qué hay
+- `competidores_20261229.json`:
+  - `R`: publicaciones de la competencia confirmadas por foto como la misma pieza (ver5_ids "si").
+    Por cada una: nuestro MLM, url, vendedor (si ML lo muestra) y precio.
+  - `S`: id de vendedor (seller_id), nickname si aparece y precio, por publicación.
+  - 602 ubicadas en la búsqueda; 448 con vendedor identificado; 172 vendedores distintos.
+- `snap_20261229.json`: foto base del catálogo de los 58 vendedores con 2 o más publicaciones iguales a las nuestras.
+  - Lista de vendedor `_CustId_`, hasta 2,000 publicaciones por vendedor: 21,395 publicaciones.
+  - Por publicación: precio, precio anterior, Full y título.
+- Hoja compartida:
+  - fx-comp-rastreo (r1_*, s1)
+  - fx-comp-snap: s20261229_<sid>_<n> y d20261229 (precio directo de las 448 publicaciones iguales a las nuestras)
+
+## Cómo se repite (31-dic, 5-ene, 12-ene, 19-ene)
+1. **Catálogo por vendedor.**
+   - En una pestaña de listado.mercadolibre.com.mx, por cada vendedor: `listado.mercadolibre.com.mx/_CustId_<sid>[_Desde_<n>]_NoIndex_True`.
+   - Leer las tarjetas "polycard" del HTML (función polys) y guardar en fx-comp-snap con prefijo sYYYYMMDD_.
+2. **Publicaciones directas.**
+   - En una pestaña de www.mercadolibre.com.mx: fetch de la url de cada publicación + `?pdp_filters=item_id:<id>`.
+   - Sacar "price", "original_price" y seller id.
+   - Guardar en fx-comp-snap con id dYYYYMMDD.
+3. **Comparar contra la base.**
+   - Por vendedor: mediana y promedio del % de cambio, solo en publicaciones presentes en las dos fotos.
+   - Por separado: cuántas subieron, bajaron o quedaron igual.
+   - Ojo: un fin de promoción se ve como subida; revisar original_price.
+
+Limitaciones: los vendedores grandes (Promoto 14k, Aphelios 8.6k, 47138062 7k) solo traen las primeras 2,000 por relevancia. Por eso se miden aparte las 448 publicaciones directas.
