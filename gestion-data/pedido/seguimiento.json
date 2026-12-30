@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T09:15",
+ "actualizado": "2026-12-30T11:15",
  "reglas": "Ver SEGUIMIENTO.md",
  "pedidos": {
   "62": {
@@ -302640,12 +302640,12 @@
   }
  ],
  "ultima_corrida": {
-  "fecha": "2026-12-30T09:15",
+  "fecha": "2026-12-30T11:15",
   "resultado": "completa (sin documentos de proveedor nuevos; nada confirmado; ningún mensaje a proveedores)",
   "revisado": [
-   "WhatsApp MCP desde 19:15 del 29-dic: grupos PEDIDOS de ALESSIA, KINGMOTO, Marfery, MRM, Refacom, Sayto, TMMP y Winmex sin mensajes nuevos (KINGMOTO: lo último es Sofía Liu 29-dic 15:27 sobre el pedido de la refaccionaria, ya anotado, lo lleva la sesión de WhatsApp). Entradas CVC y Edo. Méx. sin llegadas de proveedor nuevas (Edo. Méx. 20:16 fue mensaje nuestro: líquido de frenos SAYTO fuera del envío 338). Grupos de envíos (MXCD05, MXRC03, ARCHIVOS FULL CUERNA): colecta, etiquetas y observaciones del envío 275, ningún documento de proveedor.",
-   "Gmail (conector) desde 17:15 del 29-dic: ningún documento de mercancía (ITALIKA Centro de Solución folio 1272948 07:26, seguimiento de una devolución, no es documento del pedido; lo demás GitHub, alarmas, Amazon, bancos).",
-   "Página (production a05e66bb): sin cambios de documentos de proveedor; siguen fuera ITALIKA 2601466 y 2605806, REFACOM 170671/170788, TMMP 3731350/51 y facturas WINMEX WMO0000040389/40390 (notas PARA CHAT ENVIOS ya escritas).",
+   "WhatsApp MCP desde 09:15: grupos PEDIDOS de ALESSIA, KINGMOTO, Marfery, MRM, Refacom, Sayto, TMMP y Winmex sin mensajes nuevos (último de proveedor: KINGMOTO Sofía Liu 29-dic 15:27; ALESSIA 29-dic 14:56). ENTRADA Y COTEJO FULL MX 09:45: solo acuse de Recibo sobre el líquido de frenos SAYTO del envío 338; sin llegadas de proveedor nuevas.",
+   "Gmail (conector) desde 09:15: ningún documento de mercancía (solo aviso Scotiabank 10:13).",
+   "Página (production f02c6d15): sin cambios desde la corrida anterior; siguen fuera ITALIKA 2601466 y 2605806, REFACOM 170671/170788, TMMP 3731350/51 y facturas WINMEX WMO0000040389/40390 (notas PARA CHAT ENVIOS ya escritas).",
    "Portal ALESSIA: no se abrió."
   ],
   "hecho": [],
