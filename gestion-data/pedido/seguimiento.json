@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T19:15",
+ "actualizado": "2026-12-31T09:15",
  "reglas": "Ver SEGUIMIENTO.md",
  "pedidos": {
   "62": {
@@ -302640,12 +302640,12 @@
   }
  ],
  "ultima_corrida": {
-  "fecha": "2026-12-30T19:15",
-  "resultado": "completa (sin documentos nuevos de proveedor; nada confirmado; ningún mensaje a proveedores: corrida después de las 19:00)",
+  "fecha": "2026-12-31T09:15",
+  "resultado": "completa (sin documentos nuevos de proveedor; nada confirmado; ningún mensaje a proveedores)",
   "revisado": [
-   "WhatsApp MCP desde 17:15: ningún mensaje nuevo en grupos PEDIDOS (último de proveedor: Moto Azcapotzalco/Marfery R-31113 a las 15:35, ya anotado). Actividad solo en grupos de envíos Full (observaciones envío 276), fuera de esta tarea.",
-   "Gmail (conector) desde 17:15: nada de proveedores (solo GitHub, OXXO, Amazon). SAYTO 12:52 y ALESSIA 270869 ya vistos.",
-   "Página: panel-67be9943a637.html sin cambios desde bbf2f6e3 (production 37196f4d); siguen fuera los mismos documentos, notas PARA CHAT ENVIOS ya escritas, no se repiten.",
+   "WhatsApp MCP desde 30-dic 19:15: ningún mensaje nuevo en grupos PEDIDOS (último de proveedor: Moto Azcapotzalco/Marfery R-31113 30-dic 15:35, ya anotado). Actividad solo en grupos de envíos Full (ligas envío 277 Cuernavaca) y chat de control con Angel, fuera de esta tarea.",
+   "Gmail (conector) desde 30-dic 19:15: nada de proveedores (solo alarmas Syscom, bancos, promociones). SAYTO 30-dic 12:52 y ALESSIA 270869 ya vistos.",
+   "Página: panel-67be9943a637.html cambió solo en e16be4ea (fecha del envío 274) y fc1946b6 (título RIN-142); siguen fuera los mismos documentos (ITALIKA 2601466 y 2605806, WINMEX WMO0000040389, TMMP 3731350/3731351, REFACOM 62 EM 170671/170788 sin llegada). Notas PARA CHAT ENVIOS ya escritas, no se repiten.",
    "Portal ALESSIA: no se abrió."
   ],
   "hecho": [],
@@ -302654,8 +302654,7 @@
    "TMMP 62 sin confirmar: para Angel (#47).",
    "KINGMOTO 62 EM sin cotizar y pregunta de Sofía Liu sobre dirección de la refaccionaria: para Angel (#75, #85).",
    "REFACOM 62 EM 170671/170788 sin llegada registrada a Izcalli (guía GLZ03314817 del 19-dic).",
-   "ITALIKA 61 2601466 y 62 2605806 sin documento en la página.",
-   "Complemento de pago R-31113 no se guardó en muestras\\facturas por no ser de mercancía."
+   "ITALIKA 61 2601466 y 62 2605806 sin documento en la página."
   ]
  }
 }
