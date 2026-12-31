@@ -1,5 +1,12 @@
 # Rastreo de precios de vendedores competidores
 
+> **IMPORTANTE (30-dic):** NO guardar fotos de precios en la hoja compartida (Apps Script fx-*).
+> Esa hoja es "ENVIOS FULL · AVANCE": llegadas, cajas, fotos y palomitas de bodega.
+> Las fotos del 29/30-dic la llenaron y Google dejó de aceptar cambios ("document grown too large").
+> Las fotos se guardan como archivo JSON descargado desde el navegador a Descargas (con permiso de Angel) y se traen con device_stage_files.
+> Base del 29/30-dic: respaldo en la PC/sesión (snap_20261229.json para 58 vendedores; los 57 restantes y fx-comp-top80 se respaldaron fuera de la hoja).
+
+
 Pedido por Angel el 29-dic-2026: medir cuánto sube cada competidor directo sus precios en enero 2027, para subir los nuestros quedando abajo de ellos.
 
 ## Qué hay
