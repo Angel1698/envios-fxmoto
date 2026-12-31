@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T13:13",
+ "actualizado": "2026-12-31T15:13",
  "reglas": "Ver SEGUIMIENTO.md",
  "pedidos": {
   "62": {
@@ -126003,7 +126003,7 @@
      ]
     },
     "TMMP": {
-     "estado": "llegó completo (23-dic 17:25): 3699991/3700026 (Izcalli 11:46-11:48) y 3699851 (Cuernavaca 12:56, 48 códigos/241 pz) en la página (commit a4444cf6); llegó por código lleno desde la página. Sin factura | 23-dic 13:25: EM 3699991/3700026 registradas en llegadas de Izcalli 11:49; Cuernavaca registró llegada TMMP 12:57 (probable 3699851). Ninguna en la página. | proforma confirmada: 3699851 (CVC), 3699991 y 3700026 (Izcalli) autorizadas 16-dic 08:00 en el grupo; esperando fecha de entrega. Ninguna en la página. | cotizado",
+     "estado": "llegó completo y facturado (31-dic 15:20): facturas R5559 (CVC = 3699851, $13,643.80), R5560 (EM = 3699991, $9,335.94) y R3213 (EM = 3700026, $451.14) por correo 31-dic, iguales a las cotizaciones; nota PARA CHAT ENVIOS para ligar el número de factura. | llegó completo (23-dic 17:25): 3699991/3700026 (Izcalli 11:46-11:48) y 3699851 (Cuernavaca 12:56, 48 códigos/241 pz) en la página (commit a4444cf6); llegó por código lleno desde la página. Sin factura | 23-dic 13:25: EM 3699991/3700026 registradas en llegadas de Izcalli 11:49; Cuernavaca registró llegada TMMP 12:57 (probable 3699851). Ninguna en la página. | proforma confirmada: 3699851 (CVC), 3699991 y 3700026 (Izcalli) autorizadas 16-dic 08:00 en el grupo; esperando fecha de entrega. Ninguna en la página. | cotizado",
      "docs": [
       {
        "tipo": "cotización",
@@ -126278,6 +126278,277 @@
         ]
        ],
        "cotejo": "cotejo 15-dic 15:20: REM375 1 pz = archivo EDOMEX. No se confirmó (pendiente #47)."
+      },
+      {
+       "tipo": "factura",
+       "numero": "R5559",
+       "archivo": "CUERNAVACA",
+       "fecha": "2026-12-31",
+       "total": 13643.8,
+       "estado": "llegó (factura de la cotización 3699851; CFDI 31-dic 13:12:48, UUID 63B6050E-45CB-4257-BCEA-A51789266F66, subtotal $16,112.16 con descuento, PPD; igual código por código a la cotización; mercancía en la página como C-TMMP-3699851 desde 23-dic)",
+       "fuente": "Gmail victor@remomotosmexico.com 31-dic 13:16-13:17 (XML+PDF); original en C:\\FXMOTO\\muestras\\facturas\\TMMP\\2026-12-31_TMMP_R5559.xml/.pdf",
+       "en_pagina": true,
+       "llego": true,
+       "items": [
+        [
+         "REM2095",
+         6.0
+        ],
+        [
+         "REM1550",
+         5.0
+        ],
+        [
+         "REM2185",
+         1.0
+        ],
+        [
+         "REM381",
+         8.0
+        ],
+        [
+         "REM2943",
+         5.0
+        ],
+        [
+         "REM2375",
+         12.0
+        ],
+        [
+         "REM3039",
+         22.0
+        ],
+        [
+         "REM3832",
+         3.0
+        ],
+        [
+         "REM2289",
+         2.0
+        ],
+        [
+         "REM401",
+         1.0
+        ],
+        [
+         "REM810",
+         6.0
+        ],
+        [
+         "REM378",
+         3.0
+        ],
+        [
+         "REM352",
+         5.0
+        ],
+        [
+         "REM3345",
+         6.0
+        ],
+        [
+         "REM2081",
+         2.0
+        ],
+        [
+         "REM295",
+         11.0
+        ],
+        [
+         "REM1719",
+         8.0
+        ],
+        [
+         "REM730",
+         2.0
+        ],
+        [
+         "REM891",
+         6.0
+        ],
+        [
+         "REM2910",
+         3.0
+        ],
+        [
+         "REM300",
+         2.0
+        ],
+        [
+         "REM1318",
+         3.0
+        ],
+        [
+         "REM2834",
+         3.0
+        ],
+        [
+         "REM1966",
+         2.0
+        ],
+        [
+         "REM3360",
+         6.0
+        ],
+        [
+         "REM3175",
+         5.0
+        ],
+        [
+         "REM2416",
+         3.0
+        ],
+        [
+         "REM1900",
+         2.0
+        ],
+        [
+         "REM4156",
+         2.0
+        ],
+        [
+         "REM2183",
+         2.0
+        ],
+        [
+         "REM169",
+         12.0
+        ],
+        [
+         "REM2383",
+         15.0
+        ],
+        [
+         "REM2899",
+         8.0
+        ],
+        [
+         "REM4535",
+         2.0
+        ],
+        [
+         "REM803",
+         1.0
+        ],
+        [
+         "REM114",
+         1.0
+        ],
+        [
+         "REM2915",
+         2.0
+        ],
+        [
+         "REM4512",
+         4.0
+        ],
+        [
+         "REM26",
+         9.0
+        ],
+        [
+         "REM2168",
+         10.0
+        ],
+        [
+         "REM296",
+         4.0
+        ],
+        [
+         "REM2833",
+         3.0
+        ],
+        [
+         "REM3728",
+         3.0
+        ],
+        [
+         "REM3729",
+         6.0
+        ],
+        [
+         "REM2436",
+         1.0
+        ],
+        [
+         "REM195",
+         1.0
+        ],
+        [
+         "REM1440",
+         5.0
+        ],
+        [
+         "REM2538",
+         7.0
+        ]
+       ]
+      },
+      {
+       "tipo": "factura",
+       "numero": "R5560",
+       "archivo": "EDOMEX",
+       "fecha": "2026-12-31",
+       "total": 9335.94,
+       "estado": "llegó (factura de la cotización 3699991; CFDI 31-dic 13:17:17, UUID D4B2AB90-E8D6-45A9-AF4F-4B8AB63264C6, subtotal $11,024.97 con descuento, PPD; igual código por código a la cotización; mercancía en la página como E-TMMP-3699991 desde 23-dic)",
+       "fuente": "Gmail victor@remomotosmexico.com 31-dic 13:16-13:17 (XML+PDF); original en C:\\FXMOTO\\muestras\\facturas\\TMMP\\2026-12-31_TMMP_R5560.xml/.pdf",
+       "en_pagina": true,
+       "llego": true,
+       "items": [
+        [
+         "REM2883",
+         19.0
+        ],
+        [
+         "REM3688",
+         1.0
+        ],
+        [
+         "REM3888",
+         12.0
+        ],
+        [
+         "REM395",
+         10.0
+        ],
+        [
+         "REM2623",
+         1.0
+        ],
+        [
+         "REM2627",
+         9.0
+        ],
+        [
+         "REM2771",
+         6.0
+        ],
+        [
+         "REM3682",
+         4.0
+        ],
+        [
+         "REM2882",
+         2.0
+        ]
+       ]
+      },
+      {
+       "tipo": "factura",
+       "numero": "R3213",
+       "archivo": "EDOMEX",
+       "fecha": "2026-12-31",
+       "total": 451.14,
+       "estado": "llegó (factura de la cotización 3700026; CFDI 31-dic 13:15:47, UUID 8304E39D-0CE5-47FD-9CBA-39E7FDDD9F43, subtotal $532.76 con descuento, PPD; igual código por código a la cotización; mercancía en la página como E-TMMP-3700026 desde 23-dic)",
+       "fuente": "Gmail victor@remomotosmexico.com 31-dic 13:16-13:17 (XML+PDF); original en C:\\FXMOTO\\muestras\\facturas\\TMMP\\2026-12-31_TMMP_R3213.xml/.pdf",
+       "en_pagina": true,
+       "llego": true,
+       "items": [
+        [
+         "REM375",
+         1.0
+        ]
+       ]
       }
      ],
      "lineas": [
@@ -126286,7 +126557,7 @@
        "REM114",
        1.0,
        1.0,
-       null,
+       1.0,
        1.0
       ],
       [
@@ -126294,7 +126565,7 @@
        "REM1318",
        3.0,
        3.0,
-       null,
+       3.0,
        3.0
       ],
       [
@@ -126302,7 +126573,7 @@
        "REM1440",
        5.0,
        5.0,
-       null,
+       5.0,
        5.0
       ],
       [
@@ -126310,7 +126581,7 @@
        "REM1550",
        5.0,
        5.0,
-       null,
+       5.0,
        5.0
       ],
       [
@@ -126318,7 +126589,7 @@
        "REM169",
        12.0,
        12.0,
-       null,
+       12.0,
        12.0
       ],
       [
@@ -126326,7 +126597,7 @@
        "REM1719",
        8.0,
        8.0,
-       null,
+       8.0,
        8.0
       ],
       [
@@ -126342,7 +126613,7 @@
        "REM1900",
        2.0,
        2.0,
-       null,
+       2.0,
        2.0
       ],
       [
@@ -126350,7 +126621,7 @@
        "REM195",
        1.0,
        1.0,
-       null,
+       1.0,
        1.0
       ],
       [
@@ -126358,7 +126629,7 @@
        "REM1966",
        2.0,
        2.0,
-       null,
+       2.0,
        2.0
       ],
       [
@@ -126366,7 +126637,7 @@
        "REM2081",
        2.0,
        2.0,
-       null,
+       2.0,
        2.0
       ],
       [
@@ -126374,7 +126645,7 @@
        "REM2095",
        6.0,
        6.0,
-       null,
+       6.0,
        6.0
       ],
       [
@@ -126382,7 +126653,7 @@
        "REM2168",
        10.0,
        10.0,
-       null,
+       10.0,
        10.0
       ],
       [
@@ -126390,7 +126661,7 @@
        "REM2183",
        2.0,
        2.0,
-       null,
+       2.0,
        2.0
       ],
       [
@@ -126398,7 +126669,7 @@
        "REM2185",
        1.0,
        1.0,
-       null,
+       1.0,
        1.0
       ],
       [
@@ -126406,7 +126677,7 @@
        "REM2289",
        2.0,
        2.0,
-       null,
+       2.0,
        2.0
       ],
       [
@@ -126414,7 +126685,7 @@
        "REM2375",
        12.0,
        12.0,
-       null,
+       12.0,
        12.0
       ],
       [
@@ -126422,7 +126693,7 @@
        "REM2383",
        15.0,
        15.0,
-       null,
+       15.0,
        15.0
       ],
       [
@@ -126430,7 +126701,7 @@
        "REM2416",
        3.0,
        3.0,
-       null,
+       3.0,
        3.0
       ],
       [
@@ -126438,7 +126709,7 @@
        "REM2436",
        1.0,
        1.0,
-       null,
+       1.0,
        1.0
       ],
       [
@@ -126446,7 +126717,7 @@
        "REM2538",
        7.0,
        7.0,
-       null,
+       7.0,
        7.0
       ],
       [
@@ -126454,7 +126725,7 @@
        "REM26",
        9.0,
        9.0,
-       null,
+       9.0,
        9.0
       ],
       [
@@ -126462,7 +126733,7 @@
        "REM2833",
        3.0,
        3.0,
-       null,
+       3.0,
        3.0
       ],
       [
@@ -126470,7 +126741,7 @@
        "REM2834",
        3.0,
        3.0,
-       null,
+       3.0,
        3.0
       ],
       [
@@ -126478,7 +126749,7 @@
        "REM2899",
        8.0,
        8.0,
-       null,
+       8.0,
        8.0
       ],
       [
@@ -126486,7 +126757,7 @@
        "REM2910",
        3.0,
        3.0,
-       null,
+       3.0,
        3.0
       ],
       [
@@ -126494,7 +126765,7 @@
        "REM2915",
        2.0,
        2.0,
-       null,
+       2.0,
        2.0
       ],
       [
@@ -126502,7 +126773,7 @@
        "REM2943",
        5.0,
        5.0,
-       null,
+       5.0,
        5.0
       ],
       [
@@ -126510,7 +126781,7 @@
        "REM295",
        11.0,
        11.0,
-       null,
+       11.0,
        11.0
       ],
       [
@@ -126518,7 +126789,7 @@
        "REM296",
        4.0,
        4.0,
-       null,
+       4.0,
        4.0
       ],
       [
@@ -126526,7 +126797,7 @@
        "REM300",
        2.0,
        2.0,
-       null,
+       2.0,
        2.0
       ],
       [
@@ -126534,7 +126805,7 @@
        "REM3039",
        22.0,
        22.0,
-       null,
+       22.0,
        22.0
       ],
       [
@@ -126542,7 +126813,7 @@
        "REM3175",
        5.0,
        5.0,
-       null,
+       5.0,
        5.0
       ],
       [
@@ -126550,7 +126821,7 @@
        "REM3345",
        6.0,
        6.0,
-       null,
+       6.0,
        6.0
       ],
       [
@@ -126558,7 +126829,7 @@
        "REM3360",
        6.0,
        6.0,
-       null,
+       6.0,
        6.0
       ],
       [
@@ -126566,7 +126837,7 @@
        "REM352",
        5.0,
        5.0,
-       null,
+       5.0,
        5.0
       ],
       [
@@ -126574,7 +126845,7 @@
        "REM3728",
        3.0,
        3.0,
-       null,
+       3.0,
        3.0
       ],
       [
@@ -126582,7 +126853,7 @@
        "REM3729",
        6.0,
        6.0,
-       null,
+       6.0,
        6.0
       ],
       [
@@ -126590,7 +126861,7 @@
        "REM378",
        3.0,
        3.0,
-       null,
+       3.0,
        3.0
       ],
       [
@@ -126598,7 +126869,7 @@
        "REM381",
        8.0,
        8.0,
-       null,
+       8.0,
        8.0
       ],
       [
@@ -126606,7 +126877,7 @@
        "REM3832",
        3.0,
        3.0,
-       null,
+       3.0,
        3.0
       ],
       [
@@ -126614,7 +126885,7 @@
        "REM401",
        1.0,
        1.0,
-       null,
+       1.0,
        1.0
       ],
       [
@@ -126622,7 +126893,7 @@
        "REM4156",
        2.0,
        2.0,
-       null,
+       2.0,
        2.0
       ],
       [
@@ -126630,7 +126901,7 @@
        "REM4512",
        4.0,
        4.0,
-       null,
+       4.0,
        4.0
       ],
       [
@@ -126638,7 +126909,7 @@
        "REM4535",
        2.0,
        2.0,
-       null,
+       2.0,
        2.0
       ],
       [
@@ -126646,7 +126917,7 @@
        "REM730",
        2.0,
        2.0,
-       null,
+       2.0,
        2.0
       ],
       [
@@ -126654,7 +126925,7 @@
        "REM803",
        1.0,
        1.0,
-       null,
+       1.0,
        1.0
       ],
       [
@@ -126662,7 +126933,7 @@
        "REM810",
        6.0,
        6.0,
-       null,
+       6.0,
        6.0
       ],
       [
@@ -126670,7 +126941,7 @@
        "REM891",
        6.0,
        6.0,
-       null,
+       6.0,
        6.0
       ],
       [
@@ -126678,7 +126949,7 @@
        "REM2623",
        1.0,
        1.0,
-       null,
+       1.0,
        1.0
       ],
       [
@@ -126686,7 +126957,7 @@
        "REM2627",
        9.0,
        9.0,
-       null,
+       9.0,
        9.0
       ],
       [
@@ -126694,7 +126965,7 @@
        "REM2771",
        6.0,
        6.0,
-       null,
+       6.0,
        6.0
       ],
       [
@@ -126702,7 +126973,7 @@
        "REM2882",
        2.0,
        2.0,
-       null,
+       2.0,
        2.0
       ],
       [
@@ -126710,7 +126981,7 @@
        "REM2883",
        19.0,
        19.0,
-       null,
+       19.0,
        19.0
       ],
       [
@@ -126718,7 +126989,7 @@
        "REM3682",
        4.0,
        4.0,
-       null,
+       4.0,
        4.0
       ],
       [
@@ -126726,7 +126997,7 @@
        "REM3688",
        1.0,
        1.0,
-       null,
+       1.0,
        1.0
       ],
       [
@@ -126734,7 +127005,7 @@
        "REM375",
        1.0,
        1.0,
-       null,
+       1.0,
        1.0
       ],
       [
@@ -126742,7 +127013,7 @@
        "REM3888",
        12.0,
        12.0,
-       null,
+       12.0,
        12.0
       ],
       [
@@ -126750,7 +127021,7 @@
        "REM395",
        10.0,
        10.0,
-       null,
+       10.0,
        10.0
       ]
      ],
@@ -302640,17 +302911,21 @@
   }
  ],
  "ultima_corrida": {
-  "fecha": "2026-12-31T13:13",
-  "resultado": "completa (sin documentos nuevos de proveedor; nada confirmado; ningún mensaje a proveedores)",
+  "fecha": "2026-12-31T15:13",
+  "resultado": "completa (3 facturas TMMP del pedido 61; nada confirmado; ningún mensaje a proveedores)",
   "revisado": [
-   "WhatsApp MCP desde 31-dic 11:13: ningún mensaje nuevo en grupos PEDIDOS (último de proveedor sigue siendo Marfery R-31113 30-dic 15:35). Actividad solo en el chat de control con Angel (13:02, pendientes #85, #87, #88 sin contestar) y ARCHIVOS FULL CUERNA.",
-   "Gmail (conector) 31-dic: REMO MOTOS (TMMP, victor@remomotosmexico.com) reenvió 13:14-13:15 las cotizaciones 3699851 y 3700026: son del pedido 61, ya llegaron el 23-dic y están en la página (correo solo con liga, sin documento nuevo). Nada de las cotizaciones 62 (3731350/3731351). Lo demás: GitHub, alarmas, bancos, Amazon, Alibaba.",
-   "Página: sin cambios de documentos desde 63457a4a (el commit 571552c6 solo toca impulsar/rastreo); siguen fuera los mismos documentos, notas PARA CHAT ENVIOS ya escritas.",
+   "WhatsApp MCP desde 31-dic 13:13: en grupos PEDIDOS solo MRM RODA 15:00 (imagen de felicitación de Año Nuevo, no es documento). Chat de control con Angel: sin respuesta a #85, #87, #88. MXCD05: SAL-4101-0775 rota (tema de envíos, no de pedidos).",
+   "Gmail (conector) 31-dic: REMO MOTOS (TMMP, victor@remomotosmexico.com) mandó 13:16-13:17 las facturas R5559, R5560 y R3213 (XML+PDF) del pedido 61; cotejadas código por código contra 3699851, 3699991 y 3700026: iguales. Nada de las cotizaciones 62 (3731350/3731351). Lo demás: GitHub, inmobiliarias, bancos, alarmas, Amazon, Alibaba.",
+   "Página (panel-67be9943a637.html): las 3 cotizaciones del 61 TMMP siguen en la página (C-TMMP-3699851, E-TMMP-3699991, E-TMMP-3700026) sin número de factura; el resto de documentos fuera de la página sin cambio.",
    "Portal ALESSIA: no se abrió."
   ],
-  "hecho": [],
+  "hecho": [
+   "Facturas TMMP R5559/R5560/R3213 registradas en pedidos.61.proveedores.TMMP (docs y columna facturado de lineas).",
+   "Originales guardados en C:\\FXMOTO\\muestras\\facturas\\TMMP\\.",
+   "Nota PARA CHAT ENVIOS en la bitácora de la PC (31/12 15:20) para ligar el número de factura."
+  ],
   "no_hecho": [
-   "Ningún mensaje a proveedores (nada nuevo que acusar ni pedir; R-31113 es pago: área de Angel, #87).",
+   "Sin acuse a TMMP: las facturas llegaron por correo y el grupo tiene abiertos #47 (62 sin confirmar) con Angel.",
    "TMMP 62 sin confirmar: para Angel (#47).",
    "KINGMOTO 62 EM sin cotizar y pregunta de Sofía Liu sobre dirección de la refaccionaria: para Angel (#75, #85).",
    "REFACOM 62 EM 170671/170788 sin llegada registrada a Izcalli (guía GLZ03314817 del 19-dic).",
