@@ -49,3 +49,7 @@ Pedido por Angel el 29-dic-2026: medir cuánto sube cada competidor directo sus 
    - Ojo: un fin de promoción se ve como subida; revisar original_price.
 
 Limitaciones: los vendedores grandes (Promoto 14k, Aphelios 8.6k, 47138062 7k) solo traen las primeras 2,000 por relevancia. Por eso se miden aparte las 448 publicaciones directas.
+
+## Resultado 31-dic y aviso para las siguientes fotos
+- 31-dic: catálogo de los 58 vendedores leído y comparado en el navegador (base bajada de este repo, sin guardar nada en la hoja). 18,917 publicaciones en ambas fotos: 96% igual, 216 subieron, 508 bajaron. Nadie ha subido precios en bloque.
+- Las 448 directas: leer el precio de la página de la publicación con el primer `"price":{"value"` NO sirve; en páginas /up/ y /p/ ese primer precio suele ser de otra opción o de otra publicación (dio "subidas" falsas de x2-x3). Usar el precio del catálogo del vendedor (polycard) para esas mismas publicaciones.
