@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T17:20",
+ "actualizado": "2026-12-30T19:15",
  "reglas": "Ver SEGUIMIENTO.md",
  "pedidos": {
   "62": {
@@ -302640,12 +302640,12 @@
   }
  ],
  "ultima_corrida": {
-  "fecha": "2026-12-30T17:20",
-  "resultado": "completa (sin documentos de mercancía nuevos; nada confirmado; ningún mensaje a proveedores)",
+  "fecha": "2026-12-30T19:15",
+  "resultado": "completa (sin documentos nuevos de proveedor; nada confirmado; ningún mensaje a proveedores: corrida después de las 19:00)",
   "revisado": [
-   "WhatsApp MCP desde 15:15: único mensaje de proveedor en grupos PEDIDOS = Moto Azcapotzalco (Marko 15:35) complemento de pago R-31113 (CFDI tipo P, XML y PDF en C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-30\\120363431497362406@g.us\\R-31113_*): pago del 8-dic $35,929.67 aplicado a G-163695 $29,044.36, G-163697 $5,258.22 y G-163696 $1,627.09 (saldo insoluto $0 en las tres). Contesta la pregunta de nuestra cuenta de las 14:55; es pago, no mercancía. La sesión de WhatsApp ya se lo avisó a Angel 15:35. ALESSIA, KINGMOTO, MRM, Refacom, Sayto, TMMP y Winmex sin mensajes nuevos.",
-   "Gmail (conector) desde 15:15: nada de proveedores (SAYTO 12:52 = complemento 246191 ya visto a las 13:15; ALESSIA 270869 ya visto). Lo demás sin relación (bancos, GitHub, ML, SAT, compras personales).",
-   "Página (production 3374e9a9; sin cambios en la página desde bbf2f6e3): siguen fuera ITALIKA 2601466 y 2605806, REFACOM 170671/170788, TMMP 3731350/51 y facturas WINMEX WMO0000040389/40390 (notas PARA CHAT ENVIOS ya escritas, no se repiten).",
+   "WhatsApp MCP desde 17:15: ningún mensaje nuevo en grupos PEDIDOS (último de proveedor: Moto Azcapotzalco/Marfery R-31113 a las 15:35, ya anotado). Actividad solo en grupos de envíos Full (observaciones envío 276), fuera de esta tarea.",
+   "Gmail (conector) desde 17:15: nada de proveedores (solo GitHub, OXXO, Amazon). SAYTO 12:52 y ALESSIA 270869 ya vistos.",
+   "Página: panel-67be9943a637.html sin cambios desde bbf2f6e3 (production 37196f4d); siguen fuera los mismos documentos, notas PARA CHAT ENVIOS ya escritas, no se repiten.",
    "Portal ALESSIA: no se abrió."
   ],
   "hecho": [],
