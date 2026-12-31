@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T09:15",
+ "actualizado": "2026-12-31T11:13",
  "reglas": "Ver SEGUIMIENTO.md",
  "pedidos": {
   "62": {
@@ -302640,12 +302640,12 @@
   }
  ],
  "ultima_corrida": {
-  "fecha": "2026-12-31T09:15",
+  "fecha": "2026-12-31T11:13",
   "resultado": "completa (sin documentos nuevos de proveedor; nada confirmado; ningún mensaje a proveedores)",
   "revisado": [
-   "WhatsApp MCP desde 30-dic 19:15: ningún mensaje nuevo en grupos PEDIDOS (último de proveedor: Moto Azcapotzalco/Marfery R-31113 30-dic 15:35, ya anotado). Actividad solo en grupos de envíos Full (ligas envío 277 Cuernavaca) y chat de control con Angel, fuera de esta tarea.",
-   "Gmail (conector) desde 30-dic 19:15: nada de proveedores (solo alarmas Syscom, bancos, promociones). SAYTO 30-dic 12:52 y ALESSIA 270869 ya vistos.",
-   "Página: panel-67be9943a637.html cambió solo en e16be4ea (fecha del envío 274) y fc1946b6 (título RIN-142); siguen fuera los mismos documentos (ITALIKA 2601466 y 2605806, WINMEX WMO0000040389, TMMP 3731350/3731351, REFACOM 62 EM 170671/170788 sin llegada). Notas PARA CHAT ENVIOS ya escritas, no se repiten.",
+   "WhatsApp MCP desde 31-dic 09:15: ningún mensaje nuevo en grupos PEDIDOS (último de proveedor sigue siendo Marfery R-31113 30-dic 15:35). Actividad solo en ARCHIVOS FULL CUERNA y chat de control con Angel.",
+   "Gmail (conector) 31-dic: nada de proveedores (GitHub, alarmas Syscom, bancos, promociones).",
+   "Página: sin commits nuevos desde 63457a4a; siguen fuera los mismos documentos, notas PARA CHAT ENVIOS ya escritas.",
    "Portal ALESSIA: no se abrió."
   ],
   "hecho": [],
