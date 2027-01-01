@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T15:13",
+ "actualizado": "2027-01-01T17:13",
  "reglas": "Ver SEGUIMIENTO.md",
  "pedidos": {
   "62": {
@@ -302905,12 +302905,12 @@
   }
  ],
  "ultima_corrida": {
-  "fecha": "2027-01-01T15:13",
+  "fecha": "2027-01-01T17:13",
   "resultado": "completa (1-ene, feriado: sin documentos nuevos de proveedor; nada confirmado; ningún mensaje a proveedores)",
   "revisado": [
-   "WhatsApp MCP desde 1-ene 13:13: ningún mensaje nuevo en grupos PEDIDOS (último de proveedor MRM RODA 31-dic 15:00 y Marfery R-31113 30-dic, complemento de pago, ya vistos). Chat de control con Angel: #85, #87, #88 siguen sin respuesta (recordatorio 15:05).",
-   "Gmail (conector) desde 1-ene 13:13: nada de proveedores (Inmuebles24, Temu, GitHub).",
-   "Página (panel-67be9943a637.html, commits 3f4f306b y 6dcac3f9 del reparto 1-ene): siguen fuera REFACOM EM 170671/170788, WINMEX WMO0000040389/40390, TMMP 3731350/3731351 e ITALIKA 2605806 (en llegadas esperadas de Cuernavaca).",
+   "WhatsApp MCP desde 1-ene 15:13: ningún mensaje nuevo en grupos PEDIDOS (último de proveedor MRM RODA 31-dic 15:00, Marfery R-31113 30-dic, KINGMOTO Sofía Liu 29-dic, ALESSIA 29-dic). Solo actividad en grupos de Full (autorización de ingreso envío 85640718) y chat de control con Angel (recordatorio 17:05 de #85, #87, #88).",
+   "Gmail (conector) desde 1-ene: nada de proveedores (Inmuebles24, Temu, GitHub, Syscom, Xepelin).",
+   "Página: sin cambios desde la corrida de 15:13 (último commit de reparto 6dcac3f9).",
    "Proyecto: sin pedido nuevo mandado (último el 62).",
    "Portal ALESSIA: no se abrió."
   ],
