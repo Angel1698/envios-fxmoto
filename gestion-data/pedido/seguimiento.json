@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T19:13",
+ "actualizado": "2027-01-01T09:13",
  "reglas": "Ver SEGUIMIENTO.md",
  "pedidos": {
   "62": {
@@ -302911,12 +302911,12 @@
   }
  ],
  "ultima_corrida": {
-  "fecha": "2026-12-31T19:13",
-  "resultado": "completa (sin documentos nuevos de proveedor; nada confirmado; ningún mensaje a proveedores: fuera de horario 9-19)",
+  "fecha": "2027-01-01T09:13",
+  "resultado": "completa (1-ene, día feriado: sin documentos nuevos de proveedor; nada confirmado; ningún mensaje a proveedores)",
   "revisado": [
-   "WhatsApp MCP desde 31-dic 17:13: ningún mensaje nuevo en grupos PEDIDOS (último MRM RODA 15:00, ya visto). Chat de control con Angel 19:03: #85, #87, #88 siguen sin respuesta.",
-   "Gmail (conector) 31-dic después de 17:13: nada de proveedores (Temu, SAT Buzón Tributario). REMO MOTOS: facturas R5559/R5560/R3213 y cotizaciones 3699851/3700026 de las 13:14-13:17, ya vistas en corridas anteriores.",
-   "Página: sin cambios revisados en esta corrida (sin documentos nuevos que cruzar).",
+   "WhatsApp MCP desde 31-dic 19:13: ningún mensaje nuevo en grupos PEDIDOS (último MRM RODA 31-dic 15:00, ya visto). Chat de control con Angel 1-ene 09:04: #85, #87, #88 siguen sin respuesta.",
+   "Gmail (conector) desde 31-dic 19:13: nada de proveedores (GitHub, Xepelin, Syscom, bancos). REMO MOTOS R5559/R5560/R3213 y 3700026 ya vistos.",
+   "Página (panel-67be9943a637.html): sin cambios desde 31-dic 01:55; siguen fuera ITALIKA 2601466/2605806, REFACOM EM 170671/170788, WINMEX WMO0000040389/40390, TMMP 3731350/3731351.",
    "Portal ALESSIA: no se abrió."
   ],
   "hecho": [
