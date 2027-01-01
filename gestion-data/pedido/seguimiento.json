@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T13:13",
+ "actualizado": "2027-01-01T15:13",
  "reglas": "Ver SEGUIMIENTO.md",
  "pedidos": {
   "62": {
@@ -302905,16 +302905,17 @@
   }
  ],
  "ultima_corrida": {
-  "fecha": "2027-01-01T13:13",
+  "fecha": "2027-01-01T15:13",
   "resultado": "completa (1-ene, feriado: sin documentos nuevos de proveedor; nada confirmado; ningún mensaje a proveedores)",
   "revisado": [
-   "WhatsApp MCP desde 1-ene 11:13: ningún mensaje nuevo en grupos PEDIDOS (último MRM RODA 31-dic 15:00, ya visto). Chat de control con Angel: #85, #87, #88 siguen sin respuesta.",
-   "Gmail (conector) desde 1-ene 11:13: nada de proveedores (GitHub, alarmas, promociones).",
-   "Página (panel-67be9943a637.html, commit 7865637c 12:38): entró ITALIKA 2601466 (pedido 61, CVC, llegó 28-dic 13:56) -> en_pagina/llegó por código actualizados, alerta cerrada. ITALIKA 2605806 ya en llegadas esperadas de Cuernavaca, sin documento en la página. Siguen fuera REFACOM EM 170671/170788, WINMEX WMO0000040389/40390, TMMP 3731350/3731351.",
+   "WhatsApp MCP desde 1-ene 13:13: ningún mensaje nuevo en grupos PEDIDOS (último de proveedor MRM RODA 31-dic 15:00 y Marfery R-31113 30-dic, complemento de pago, ya vistos). Chat de control con Angel: #85, #87, #88 siguen sin respuesta (recordatorio 15:05).",
+   "Gmail (conector) desde 1-ene 13:13: nada de proveedores (Inmuebles24, Temu, GitHub).",
+   "Página (panel-67be9943a637.html, commits 3f4f306b y 6dcac3f9 del reparto 1-ene): siguen fuera REFACOM EM 170671/170788, WINMEX WMO0000040389/40390, TMMP 3731350/3731351 e ITALIKA 2605806 (en llegadas esperadas de Cuernavaca).",
+   "Proyecto: sin pedido nuevo mandado (último el 62).",
    "Portal ALESSIA: no se abrió."
   ],
   "hecho": [
-   "ITALIKA 61 2601466: en_pagina y llegó por código desde la página (813 de 814 pz, falta F02030409 1); alerta 'documento no está en la página' del 61 cerrada."
+   "Solo marca de corrida; alertas sin cambio."
   ],
   "no_hecho": [
    "TMMP 62 (3731350/3731351) sin confirmar: para Angel (#47).",
