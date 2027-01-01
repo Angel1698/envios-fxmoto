@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T11:13",
+ "actualizado": "2027-01-01T13:13",
  "reglas": "Ver SEGUIMIENTO.md",
  "pedidos": {
   "62": {
@@ -103488,7 +103488,7 @@
      "nota": "9-dic 16:25: archivos y mensaje mandados por WhatsApp (grupo PEDIDOS del proveedor), autorizado por Angel 16:23. | 9-dic 16:34-16:35 Eliezer: recepción de pedidos hasta el 17-dic, entrega en días hábiles durante el mes; proformas \"mañana a primera hora\" (10-dic). | 10-dic 08:37-08:40 Eliezer mandó 6 proformas (CEDIS y Bodega 304 por archivo) y la tabla de pedidos PED ANGEL DANIEL-9.xlsx (pide revisarla para pasar a surtir). Cotejo: todos los códigos en su archivo, precios = lista 9-dic, direcciones correctas; piezas de más solo por redondeo a caja (69 códigos, ninguno más de una caja; mayor ESP-106 200 vs 183). No se confirmó: ALESSIA tiene abierta la alerta alta de la factura 299221. 09:2x acuse mandado en el grupo. | 10-dic 09:27 Angel autorizó en el grupo las 6 proformas (\"pueden pasar a surtir; facturar cada una por separado\"); Eliezer 09:33 \"Enterado\". 10:39 factura 302041 (= proforma 270687, EM G-XG) por correo. | 10-dic 12:06 y 12:26 por correo facturas 302131 (= proforma 270664, CVC CEDIS) y 302153 (= 270724, EM P-M Bod. 304). | 10-dic 14:18 Angel preguntó en el grupo la entrega de 302041 y la facturación de 270713; 14:26 Eliezer: por cierre anual todo queda facturado entre el 16 y 18-dic, entrega 7 a 10 días máximo después de la liberación, sin fecha exacta. | 10-dic 15:16 por correo facturas 302286 (= proforma 270676, CVC Bod. 304) y 302288 (= 270699, EM G-XG Bod. 304), idénticas a sus proformas. Solo falta facturar 270713 (EM P-M CEDIS). | 15-dic 12:08-12:10 (ENTRADA Y COTEJO EM): llegadas ALESSIA pedido 61 autorizadas por Jesica (131 cajas = 302288, 28 cajas = 302153), con \"Falta: no vino lista de empaque\"; Jesica reporta que la plataforma solo muestra ~50 fotos de cajas al revisar (tema de la página, para el chat de envíos)."
     },
     "ITALIKA": {
-     "estado": "28-dic 14:16: Carlos Romeo registró en llegadas de Cuernavaca \"ITALIKA · Otro\" (falta que el encargado la autorice; foto en MERCANCÍA ENTRADA PROVEEDOR CUERNA, C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-28\\120363319112201175@g.us\\image_201704_ACE9DFDF0C2A4901413B1C856C3EB351.jpg). No dice número: probable 2601466 (único ITALIKA en camino a Cuernavaca con detalle; también podría ser S-5151088 del 62). No se marca llegó hasta tener el documento o la página. | llegó parcial: EDOMEX 2601461 completo y en la página; falta CUERNAVACA 2601466 (813 pz). | llegó parcial: EDOMEX 2601461 llegó 19-dic 14:00 a Izcalli (24 bultos, 164 pz surtidas según ITALIKA; falta en la página); CUERNAVACA 2601466 (813 de 814 pz) por llegar. | surtido completo: EDOMEX 2601461 (15-dic, 164 de 165; falta F13010973 1) y CUERNAVACA 2601466 (16-dic 19:24, 813 de 814; falta F02030409 1), los dos en camino | EDOMEX surtido: pedido 2601461 (= S-5150558, 164 de 165 pz; falta F13010973 1) del 15-dic, en camino; CUERNAVACA S-5150557 sin aviso de surtido | enviado",
+     "estado": "1-ene 13:13: llegó completo lo surtido. CVC 2601466 ya está en la página (C-ITALIKA-2601466, llegó 28-dic 13:56, reparto 1-ene): 813 de 814 pz, falta F02030409 1; llegó por código lleno desde la página. EDOMEX 2601461 llegó 19-dic. | 28-dic 14:16: Carlos Romeo registró en llegadas de Cuernavaca \"ITALIKA · Otro\" (falta que el encargado la autorice; foto en MERCANCÍA ENTRADA PROVEEDOR CUERNA, C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-28\\120363319112201175@g.us\\image_201704_ACE9DFDF0C2A4901413B1C856C3EB351.jpg). No dice número: probable 2601466 (único ITALIKA en camino a Cuernavaca con detalle; también podría ser S-5151088 del 62). No se marca llegó hasta tener el documento o la página. | llegó parcial: EDOMEX 2601461 completo y en la página; falta CUERNAVACA 2601466 (813 pz). | llegó parcial: EDOMEX 2601461 llegó 19-dic 14:00 a Izcalli (24 bultos, 164 pz surtidas según ITALIKA; falta en la página); CUERNAVACA 2601466 (813 de 814 pz) por llegar. | surtido completo: EDOMEX 2601461 (15-dic, 164 de 165; falta F13010973 1) y CUERNAVACA 2601466 (16-dic 19:24, 813 de 814; falta F02030409 1), los dos en camino | EDOMEX surtido: pedido 2601461 (= S-5150558, 164 de 165 pz; falta F13010973 1) del 15-dic, en camino; CUERNAVACA S-5150557 sin aviso de surtido | enviado",
      "docs": [
       {
        "tipo": "solicitud",
@@ -104852,8 +104852,8 @@
          2.0
         ]
        ],
-       "en_pagina": false,
-       "llego": false
+       "en_pagina": true,
+       "llego": true
       },
       {
        "tipo": "solicitud",
@@ -105285,11 +105285,11 @@
        "archivo": "CUERNAVACA",
        "fecha": "2026-12-16",
        "total": null,
-       "estado": "29-dic: la llegada de 28-dic 14:16 no puede ser S-5151088 (su pedido 2605806 se surtió hasta 28-dic 20:37): se toma como 2601466, falta el documento o la página para marcar llegó. | 28-dic 14:16: Carlos Romeo registró en llegadas de Cuernavaca \"ITALIKA · Otro\" (falta que el encargado la autorice; foto en MERCANCÍA ENTRADA PROVEEDOR CUERNA, C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-28\\120363319112201175@g.us\\image_201704_ACE9DFDF0C2A4901413B1C856C3EB351.jpg). No dice número: probable 2601466 (único ITALIKA en camino a Cuernavaca con detalle; también podría ser S-5151088 del 62). No se marca llegó hasta tener el documento o la página. | surtido (en camino; ITALIKA dice 2 a 7 días naturales)",
+       "estado": "llegó 28-dic 13:56 a Cuernavaca (1 tarima); en la página como C-ITALIKA-2601466 (reparto 1-ene, commit 7865637c): 813 de 814 pz, falta F02030409 1 | 29-dic: la llegada de 28-dic 14:16 no puede ser S-5151088 (su pedido 2605806 se surtió hasta 28-dic 20:37): se toma como 2601466, falta el documento o la página para marcar llegó. | 28-dic 14:16: Carlos Romeo registró en llegadas de Cuernavaca \"ITALIKA · Otro\" (falta que el encargado la autorice; foto en MERCANCÍA ENTRADA PROVEEDOR CUERNA, C:\\FXMOTO\\whatsapp-mcp\\media\\2026-12-28\\120363319112201175@g.us\\image_201704_ACE9DFDF0C2A4901413B1C856C3EB351.jpg). No dice número: probable 2601466 (único ITALIKA en camino a Cuernavaca con detalle; también podría ser S-5151088 del 62). No se marca llegó hasta tener el documento o la página. | surtido (en camino; ITALIKA dice 2 a 7 días naturales)",
        "fuente": "Gmail info@italika.com.mx 16-dic 19:24 'Información pedido 2601466' (solicitud S-5150557: 295 items, 814 pedidos, 813 surtidos; falta F02030409 1). Copia en C:\\FXMOTO\\muestras\\facturas\\ITALIKA\\ITALIKA_pedido_2601466_CUERNAVACA_p61.md",
        "solicitud": "S-5150557",
-       "en_pagina": false,
-       "llego": false,
+       "en_pagina": true,
+       "llego": true,
        "items": [
         [
          "E01010102",
@@ -106467,7 +106467,8 @@
          "F17030092",
          2
         ]
-       ]
+       ],
+       "fuente_llegada": "Página de envíos C-ITALIKA-2601466 (llego \"28 dic 2026, 13:56\", recibió Alexis, autorizada con diferencias por Yuridia)"
       }
      ],
      "lineas": [
@@ -106477,7 +106478,7 @@
        3.0,
        3,
        3,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -106485,7 +106486,7 @@
        3.0,
        3,
        3,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -106493,7 +106494,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -106501,7 +106502,7 @@
        5.0,
        5,
        5,
-       null
+       5.0
       ],
       [
        "CUERNAVACA",
@@ -106509,7 +106510,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -106517,7 +106518,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -106525,7 +106526,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -106533,7 +106534,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -106541,7 +106542,7 @@
        5.0,
        5,
        5,
-       null
+       5.0
       ],
       [
        "CUERNAVACA",
@@ -106549,7 +106550,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -106557,7 +106558,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -106565,7 +106566,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -106573,7 +106574,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -106581,7 +106582,7 @@
        2.0,
        0,
        0,
-       null
+       0
       ],
       [
        "CUERNAVACA",
@@ -106589,7 +106590,7 @@
        1.0,
        0,
        0,
-       null
+       0
       ],
       [
        "CUERNAVACA",
@@ -106597,7 +106598,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -106605,7 +106606,7 @@
        10.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -106613,7 +106614,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -106621,7 +106622,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -106629,7 +106630,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -106637,7 +106638,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -106645,7 +106646,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -106653,7 +106654,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -106661,7 +106662,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -106669,7 +106670,7 @@
        10.0,
        0,
        0,
-       null
+       0
       ],
       [
        "CUERNAVACA",
@@ -106677,7 +106678,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -106685,7 +106686,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -106693,7 +106694,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -106701,7 +106702,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -106709,7 +106710,7 @@
        3.0,
        3,
        3,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -106717,7 +106718,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -106725,7 +106726,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -106733,7 +106734,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -106741,7 +106742,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -106749,7 +106750,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -106757,7 +106758,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -106765,7 +106766,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -106773,7 +106774,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -106781,7 +106782,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -106789,7 +106790,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -106797,7 +106798,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -106805,7 +106806,7 @@
        1.0,
        0,
        0,
-       null
+       0
       ],
       [
        "CUERNAVACA",
@@ -106813,7 +106814,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -106821,7 +106822,7 @@
        5.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -106829,7 +106830,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -106837,7 +106838,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -106845,7 +106846,7 @@
        1.0,
        0,
        0,
-       null
+       0
       ],
       [
        "CUERNAVACA",
@@ -106853,7 +106854,7 @@
        1.0,
        0,
        0,
-       null
+       0
       ],
       [
        "CUERNAVACA",
@@ -106861,7 +106862,7 @@
        6.0,
        6,
        6,
-       null
+       6.0
       ],
       [
        "CUERNAVACA",
@@ -106869,7 +106870,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -106877,7 +106878,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -106885,7 +106886,7 @@
        3.0,
        3,
        3,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -106893,7 +106894,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -106901,7 +106902,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -106909,7 +106910,7 @@
        1.0,
        0,
        0,
-       null
+       0
       ],
       [
        "CUERNAVACA",
@@ -106917,7 +106918,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -106925,7 +106926,7 @@
        7.0,
        7,
        7,
-       null
+       7.0
       ],
       [
        "CUERNAVACA",
@@ -106933,7 +106934,7 @@
        3.0,
        3,
        3,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -106941,7 +106942,7 @@
        5.0,
        0,
        0,
-       null
+       0
       ],
       [
        "CUERNAVACA",
@@ -106949,7 +106950,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -106957,7 +106958,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -106965,7 +106966,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -106973,7 +106974,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -106981,7 +106982,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -106989,7 +106990,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -106997,7 +106998,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -107005,7 +107006,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -107013,7 +107014,7 @@
        1.0,
        0,
        0,
-       null
+       0
       ],
       [
        "CUERNAVACA",
@@ -107021,7 +107022,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -107029,7 +107030,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -107037,7 +107038,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -107045,7 +107046,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -107053,7 +107054,7 @@
        6.0,
        6,
        6,
-       null
+       6.0
       ],
       [
        "CUERNAVACA",
@@ -107061,7 +107062,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -107069,7 +107070,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -107077,7 +107078,7 @@
        5.0,
        5,
        5,
-       null
+       5.0
       ],
       [
        "CUERNAVACA",
@@ -107085,7 +107086,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -107093,7 +107094,7 @@
        3.0,
        3,
        3,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -107101,7 +107102,7 @@
        10.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -107109,7 +107110,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -107117,7 +107118,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -107125,7 +107126,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -107133,7 +107134,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -107141,7 +107142,7 @@
        5.0,
        5,
        5,
-       null
+       5.0
       ],
       [
        "CUERNAVACA",
@@ -107149,7 +107150,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -107157,7 +107158,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -107165,7 +107166,7 @@
        3.0,
        3,
        3,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -107173,7 +107174,7 @@
        2.0,
        0,
        0,
-       null
+       0
       ],
       [
        "CUERNAVACA",
@@ -107181,7 +107182,7 @@
        2.0,
        1,
        0,
-       null
+       0.0
       ],
       [
        "CUERNAVACA",
@@ -107189,7 +107190,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -107197,7 +107198,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -107205,7 +107206,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -107213,7 +107214,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -107221,7 +107222,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -107229,7 +107230,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -107237,7 +107238,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -107245,7 +107246,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -107253,7 +107254,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -107261,7 +107262,7 @@
        3.0,
        3,
        3,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -107269,7 +107270,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -107277,7 +107278,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -107285,7 +107286,7 @@
        3.0,
        3,
        3,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -107293,7 +107294,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -107301,7 +107302,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -107309,7 +107310,7 @@
        21.0,
        0,
        0,
-       null
+       0
       ],
       [
        "CUERNAVACA",
@@ -107317,7 +107318,7 @@
        15.0,
        15,
        15,
-       null
+       15.0
       ],
       [
        "CUERNAVACA",
@@ -107325,7 +107326,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -107333,7 +107334,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -107341,7 +107342,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -107349,7 +107350,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -107357,7 +107358,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -107365,7 +107366,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -107373,7 +107374,7 @@
        4.0,
        0,
        0,
-       null
+       0
       ],
       [
        "CUERNAVACA",
@@ -107381,7 +107382,7 @@
        4.0,
        0,
        0,
-       null
+       0
       ],
       [
        "CUERNAVACA",
@@ -107389,7 +107390,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -107397,7 +107398,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -107405,7 +107406,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -107413,7 +107414,7 @@
        3.0,
        3,
        3,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -107421,7 +107422,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -107429,7 +107430,7 @@
        10.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -107437,7 +107438,7 @@
        6.0,
        6,
        6,
-       null
+       6.0
       ],
       [
        "CUERNAVACA",
@@ -107445,7 +107446,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -107453,7 +107454,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -107461,7 +107462,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -107469,7 +107470,7 @@
        5.0,
        5,
        5,
-       null
+       5.0
       ],
       [
        "CUERNAVACA",
@@ -107477,7 +107478,7 @@
        2.0,
        0,
        0,
-       null
+       0
       ],
       [
        "CUERNAVACA",
@@ -107485,7 +107486,7 @@
        2.0,
        0,
        0,
-       null
+       0
       ],
       [
        "CUERNAVACA",
@@ -107493,7 +107494,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -107501,7 +107502,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -107509,7 +107510,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -107517,7 +107518,7 @@
        4.0,
        0,
        0,
-       null
+       0
       ],
       [
        "CUERNAVACA",
@@ -107525,7 +107526,7 @@
        7.0,
        7,
        7,
-       null
+       7.0
       ],
       [
        "CUERNAVACA",
@@ -107533,7 +107534,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -107541,7 +107542,7 @@
        3.0,
        3,
        3,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -107549,7 +107550,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -107557,7 +107558,7 @@
        7.0,
        0,
        0,
-       null
+       0
       ],
       [
        "CUERNAVACA",
@@ -107565,7 +107566,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -107573,7 +107574,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -107581,7 +107582,7 @@
        4.0,
        0,
        0,
-       null
+       0
       ],
       [
        "CUERNAVACA",
@@ -107589,7 +107590,7 @@
        1.0,
        0,
        0,
-       null
+       0
       ],
       [
        "CUERNAVACA",
@@ -107597,7 +107598,7 @@
        5.0,
        5,
        5,
-       null
+       5.0
       ],
       [
        "CUERNAVACA",
@@ -107605,7 +107606,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -107613,7 +107614,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -107621,7 +107622,7 @@
        3.0,
        3,
        3,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -107629,7 +107630,7 @@
        5.0,
        0,
        0,
-       null
+       0
       ],
       [
        "CUERNAVACA",
@@ -107637,7 +107638,7 @@
        1.0,
        0,
        0,
-       null
+       0
       ],
       [
        "CUERNAVACA",
@@ -107645,7 +107646,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -107653,7 +107654,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -107661,7 +107662,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -107669,7 +107670,7 @@
        2.0,
        0,
        0,
-       null
+       0
       ],
       [
        "CUERNAVACA",
@@ -107677,7 +107678,7 @@
        2.0,
        0,
        0,
-       null
+       0
       ],
       [
        "CUERNAVACA",
@@ -107685,7 +107686,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -107693,7 +107694,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -107701,7 +107702,7 @@
        2.0,
        0,
        0,
-       null
+       0
       ],
       [
        "CUERNAVACA",
@@ -107709,7 +107710,7 @@
        4.0,
        0,
        0,
-       null
+       0
       ],
       [
        "CUERNAVACA",
@@ -107717,7 +107718,7 @@
        5.0,
        5,
        5,
-       null
+       5.0
       ],
       [
        "CUERNAVACA",
@@ -107725,7 +107726,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -107733,7 +107734,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -107741,7 +107742,7 @@
        1.0,
        0,
        0,
-       null
+       0
       ],
       [
        "CUERNAVACA",
@@ -107749,7 +107750,7 @@
        1.0,
        0,
        0,
-       null
+       0
       ],
       [
        "CUERNAVACA",
@@ -107757,7 +107758,7 @@
        3.0,
        3,
        3,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -107765,7 +107766,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -107773,7 +107774,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -107781,7 +107782,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -107789,7 +107790,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -107797,7 +107798,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -107805,7 +107806,7 @@
        5.0,
        5,
        5,
-       null
+       5.0
       ],
       [
        "CUERNAVACA",
@@ -107813,7 +107814,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -107821,7 +107822,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -107829,7 +107830,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -107837,7 +107838,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -107845,7 +107846,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -107853,7 +107854,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -107861,7 +107862,7 @@
        2.0,
        0,
        0,
-       null
+       0
       ],
       [
        "CUERNAVACA",
@@ -107869,7 +107870,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -107877,7 +107878,7 @@
        2.0,
        0,
        0,
-       null
+       0
       ],
       [
        "CUERNAVACA",
@@ -107885,7 +107886,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -107893,7 +107894,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -107901,7 +107902,7 @@
        1.0,
        0,
        0,
-       null
+       0
       ],
       [
        "CUERNAVACA",
@@ -107909,7 +107910,7 @@
        5.0,
        5,
        5,
-       null
+       5.0
       ],
       [
        "CUERNAVACA",
@@ -107917,7 +107918,7 @@
        3.0,
        3,
        3,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -107925,7 +107926,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -107933,7 +107934,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -107941,7 +107942,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -107949,7 +107950,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -107957,7 +107958,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -107965,7 +107966,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -107973,7 +107974,7 @@
        2.0,
        0,
        0,
-       null
+       0
       ],
       [
        "CUERNAVACA",
@@ -107981,7 +107982,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -107989,7 +107990,7 @@
        5.0,
        5,
        5,
-       null
+       5.0
       ],
       [
        "CUERNAVACA",
@@ -107997,7 +107998,7 @@
        5.0,
        5,
        5,
-       null
+       5.0
       ],
       [
        "CUERNAVACA",
@@ -108005,7 +108006,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -108013,7 +108014,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -108021,7 +108022,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -108029,7 +108030,7 @@
        3.0,
        3,
        3,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -108037,7 +108038,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -108045,7 +108046,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -108053,7 +108054,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -108061,7 +108062,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -108069,7 +108070,7 @@
        5.0,
        5,
        5,
-       null
+       5.0
       ],
       [
        "CUERNAVACA",
@@ -108077,7 +108078,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -108085,7 +108086,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -108093,7 +108094,7 @@
        5.0,
        5,
        5,
-       null
+       5.0
       ],
       [
        "CUERNAVACA",
@@ -108101,7 +108102,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -108109,7 +108110,7 @@
        5.0,
        5,
        5,
-       null
+       5.0
       ],
       [
        "CUERNAVACA",
@@ -108117,7 +108118,7 @@
        5.0,
        5,
        5,
-       null
+       5.0
       ],
       [
        "CUERNAVACA",
@@ -108125,7 +108126,7 @@
        5.0,
        5,
        5,
-       null
+       5.0
       ],
       [
        "CUERNAVACA",
@@ -108133,7 +108134,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -108141,7 +108142,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -108149,7 +108150,7 @@
        14.0,
        14,
        14,
-       null
+       14.0
       ],
       [
        "CUERNAVACA",
@@ -108157,7 +108158,7 @@
        20.0,
        20,
        20,
-       null
+       20.0
       ],
       [
        "CUERNAVACA",
@@ -108165,7 +108166,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -108173,7 +108174,7 @@
        6.0,
        6,
        6,
-       null
+       6.0
       ],
       [
        "CUERNAVACA",
@@ -108181,7 +108182,7 @@
        7.0,
        7,
        7,
-       null
+       7.0
       ],
       [
        "CUERNAVACA",
@@ -108189,7 +108190,7 @@
        3.0,
        3,
        3,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -108197,7 +108198,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -108205,7 +108206,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -108213,7 +108214,7 @@
        2.0,
        0,
        0,
-       null
+       0
       ],
       [
        "CUERNAVACA",
@@ -108221,7 +108222,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -108229,7 +108230,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -108237,7 +108238,7 @@
        3.0,
        3,
        3,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -108245,7 +108246,7 @@
        6.0,
        6,
        6,
-       null
+       6.0
       ],
       [
        "CUERNAVACA",
@@ -108253,7 +108254,7 @@
        3.0,
        3,
        3,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -108261,7 +108262,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -108269,7 +108270,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -108277,7 +108278,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -108285,7 +108286,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -108293,7 +108294,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -108301,7 +108302,7 @@
        5.0,
        5,
        5,
-       null
+       5.0
       ],
       [
        "CUERNAVACA",
@@ -108309,7 +108310,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -108317,7 +108318,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -108325,7 +108326,7 @@
        10.0,
        10,
        10,
-       null
+       10.0
       ],
       [
        "CUERNAVACA",
@@ -108333,7 +108334,7 @@
        7.0,
        7,
        7,
-       null
+       7.0
       ],
       [
        "CUERNAVACA",
@@ -108341,7 +108342,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -108349,7 +108350,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -108357,7 +108358,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -108365,7 +108366,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -108373,7 +108374,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -108381,7 +108382,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -108389,7 +108390,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -108397,7 +108398,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -108405,7 +108406,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -108413,7 +108414,7 @@
        6.0,
        6,
        6,
-       null
+       6.0
       ],
       [
        "CUERNAVACA",
@@ -108421,7 +108422,7 @@
        45.0,
        0,
        0,
-       null
+       0
       ],
       [
        "CUERNAVACA",
@@ -108429,7 +108430,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -108437,7 +108438,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -108445,7 +108446,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -108453,7 +108454,7 @@
        18.0,
        18,
        18,
-       null
+       18.0
       ],
       [
        "CUERNAVACA",
@@ -108461,7 +108462,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -108469,7 +108470,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -108477,7 +108478,7 @@
        6.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -108485,7 +108486,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -108493,7 +108494,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -108501,7 +108502,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -108509,7 +108510,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -108517,7 +108518,7 @@
        2.0,
        0,
        0,
-       null
+       0
       ],
       [
        "CUERNAVACA",
@@ -108525,7 +108526,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -108533,7 +108534,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -108541,7 +108542,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -108549,7 +108550,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -108557,7 +108558,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -108565,7 +108566,7 @@
        5.0,
        5,
        5,
-       null
+       5.0
       ],
       [
        "CUERNAVACA",
@@ -108573,7 +108574,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -108581,7 +108582,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -108589,7 +108590,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -108597,7 +108598,7 @@
        7.0,
        0,
        0,
-       null
+       0
       ],
       [
        "CUERNAVACA",
@@ -108605,7 +108606,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -108613,7 +108614,7 @@
        4.0,
        0,
        0,
-       null
+       0
       ],
       [
        "CUERNAVACA",
@@ -108621,7 +108622,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -108629,7 +108630,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -108637,7 +108638,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -108645,7 +108646,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -108653,7 +108654,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -108661,7 +108662,7 @@
        3.0,
        3,
        3,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -108669,7 +108670,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -108677,7 +108678,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -108685,7 +108686,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -108693,7 +108694,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -108701,7 +108702,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -108709,7 +108710,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -108717,7 +108718,7 @@
        2.0,
        0,
        0,
-       null
+       0
       ],
       [
        "CUERNAVACA",
@@ -108725,7 +108726,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -108733,7 +108734,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -108741,7 +108742,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -108749,7 +108750,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -108757,7 +108758,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -108765,7 +108766,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -108773,7 +108774,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -108781,7 +108782,7 @@
        2.0,
        0,
        0,
-       null
+       0
       ],
       [
        "CUERNAVACA",
@@ -108789,7 +108790,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -108797,7 +108798,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -108805,7 +108806,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -108813,7 +108814,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -108821,7 +108822,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -108829,7 +108830,7 @@
        5.0,
        5,
        5,
-       null
+       5.0
       ],
       [
        "CUERNAVACA",
@@ -108837,7 +108838,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -108845,7 +108846,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -108853,7 +108854,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -108861,7 +108862,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -108869,7 +108870,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -108877,7 +108878,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -108885,7 +108886,7 @@
        2.0,
        0,
        0,
-       null
+       0
       ],
       [
        "CUERNAVACA",
@@ -108893,7 +108894,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -108901,7 +108902,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -108909,7 +108910,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -108917,7 +108918,7 @@
        4.0,
        0,
        0,
-       null
+       0
       ],
       [
        "CUERNAVACA",
@@ -108925,7 +108926,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -108933,7 +108934,7 @@
        5.0,
        5,
        5,
-       null
+       5.0
       ],
       [
        "CUERNAVACA",
@@ -108941,7 +108942,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -108949,7 +108950,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -108957,7 +108958,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -108965,7 +108966,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -108973,7 +108974,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -108981,7 +108982,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -108989,7 +108990,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -108997,7 +108998,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -109005,7 +109006,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -109013,7 +109014,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -109021,7 +109022,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -109029,7 +109030,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -109037,7 +109038,7 @@
        6.0,
        6,
        6,
-       null
+       6.0
       ],
       [
        "CUERNAVACA",
@@ -109045,7 +109046,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -109053,7 +109054,7 @@
        6.0,
        6,
        6,
-       null
+       6.0
       ],
       [
        "CUERNAVACA",
@@ -109061,7 +109062,7 @@
        10.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -109069,7 +109070,7 @@
        2.0,
        0,
        0,
-       null
+       0
       ],
       [
        "CUERNAVACA",
@@ -109077,7 +109078,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -109085,7 +109086,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -109093,7 +109094,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -109101,7 +109102,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -109109,7 +109110,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -109117,7 +109118,7 @@
        7.0,
        7,
        7,
-       null
+       7.0
       ],
       [
        "CUERNAVACA",
@@ -109125,7 +109126,7 @@
        6.0,
        0,
        0,
-       null
+       0
       ],
       [
        "CUERNAVACA",
@@ -109133,7 +109134,7 @@
        4.0,
        4,
        4,
-       null
+       4.0
       ],
       [
        "CUERNAVACA",
@@ -109141,7 +109142,7 @@
        1.0,
        1,
        1,
-       null
+       1.0
       ],
       [
        "CUERNAVACA",
@@ -109149,7 +109150,7 @@
        3.0,
        3,
        3,
-       null
+       3.0
       ],
       [
        "CUERNAVACA",
@@ -109157,7 +109158,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "CUERNAVACA",
@@ -109165,7 +109166,7 @@
        2.0,
        2,
        2,
-       null
+       2.0
       ],
       [
        "EDOMEX",
@@ -302784,13 +302785,6 @@
    "detalle": "21-dic 13:13: SAYTO ya facturó las 3 sin confirmación escrita ($118,125.86 en total). Piezas de más facturadas: VFCN13 +6, VFCN18 +5 (G-XG), LQSA07 +11 (P-M, caja de 12), CICN36 +2, LUCN84 +1, MECN07 +2 (CVC). Para Angel. | 21-dic 11:17: SAYTO facturó la 292037 (309635) sin confirmación escrita, con VFCN13 20 vs 14 y VFCN18 10 vs 5. Siguen sin factura ni confirmación 292039 y 292042. | Pedidos SAYTO 292037 (EM G-XG $30,970.65), 292039 (EM P-M $24,113.42), 292042 (CVC $65,131.24), Gmail 16-dic 14:58-15:02. Todos los códigos en su archivo, precios = lista nov. Piezas de más (disponible+backorder vs pedido; sin dato de empaque): VFCN13 20 vs 14, VFCN18 10 vs 5 (G-XG); LQSA07 12 vs 1 (P-M); CICN36 44 vs 42, LUCN84 8 vs 7, MECN07 5 vs 3, LUCN61 4 vs 1 en backorder (CVC). Backorder: G-XG 19 códigos/38 pz, P-M 13/37, CVC 37/138. No se confirmaron (alertas SAYTO abiertas); para Angel."
   },
   {
-   "pedido": "61",
-   "marca": "ITALIKA",
-   "tipo": "documento no está en la página",
-   "nivel": "alta",
-   "detalle": "28-dic 15:15: posible llegada a Cuernavaca 14:16 (\"ITALIKA · Otro\", sin número, por autorizar); sigue fuera de la página. | Pedido ITALIKA 2601466 (solicitud S-5150557, CUERNAVACA, 295 items/813 surtidos de 814; correo info@italika.com.mx 16-dic 19:24) no está en la página. Llega en 2 a 7 días naturales. Nota PARA CHAT ENVIOS en la bitácora 17-dic 09:30; copia en C:\\FXMOTO\\muestras\\facturas\\ITALIKA\\ITALIKA_pedido_2601466_CUERNAVACA_p61.md."
-  },
-  {
    "pedido": "62",
    "marca": "WINMEX",
    "tipo": "códigos no surtidos",
@@ -302893,7 +302887,7 @@
    "marca": "ITALIKA",
    "tipo": "documento no está en la página",
    "nivel": "alta",
-   "detalle": "29-dic 09:30: pedido ITALIKA 2605806 (CUERNAVACA por códigos; probable solicitud S-5151088 $32,617.96 pagada 18-dic), surtido completo 28-dic 20:37, 97 códigos/248 pz, llega en máximo 9 días. No está en la página. Nota PARA CHAT ENVIOS en la bitácora 29-dic 09:30; copia en C:\\FXMOTO\\muestras\\facturas\\ITALIKA\\ITALIKA_pedido_2605806_CUERNAVACA_p62.md. Sin surtir del archivo CVC: E05010053 2, F02010136 5, F04040333 3, F09020327 2; parciales E02050003 1/2, F11030138 1/2, F14040018 1/4, F17020033 1/2. EDOMEX 62 (34 códigos/46 pz) sin solicitud identificada."
+   "detalle": "1-ene 13:13: 2605806 sigue sin documento en la página; ya está en llegadas esperadas de Cuernavaca (reparto 1-ene, commit 7865637c). | 29-dic 09:30: pedido ITALIKA 2605806 (CUERNAVACA por códigos; probable solicitud S-5151088 $32,617.96 pagada 18-dic), surtido completo 28-dic 20:37, 97 códigos/248 pz, llega en máximo 9 días. No está en la página. Nota PARA CHAT ENVIOS en la bitácora 29-dic 09:30; copia en C:\\FXMOTO\\muestras\\facturas\\ITALIKA\\ITALIKA_pedido_2605806_CUERNAVACA_p62.md. Sin surtir del archivo CVC: E05010053 2, F02010136 5, F04040333 3, F09020327 2; parciales E02050003 1/2, F11030138 1/2, F14040018 1/4, F17020033 1/2. EDOMEX 62 (34 códigos/46 pz) sin solicitud identificada."
   },
   {
    "pedido": "62",
@@ -302911,22 +302905,22 @@
   }
  ],
  "ultima_corrida": {
-  "fecha": "2027-01-01T11:13",
-  "resultado": "completa (1-ene, día feriado: sin documentos nuevos de proveedor; nada confirmado; ningún mensaje a proveedores)",
+  "fecha": "2027-01-01T13:13",
+  "resultado": "completa (1-ene, feriado: sin documentos nuevos de proveedor; nada confirmado; ningún mensaje a proveedores)",
   "revisado": [
-   "WhatsApp MCP desde 1-ene 09:13: ningún mensaje nuevo en grupos PEDIDOS (último MRM RODA 31-dic 15:00, ya visto). Chat de control con Angel 1-ene 11:04: #85, #87, #88 siguen sin respuesta.",
-   "Gmail (conector) desde 1-ene 09:13: nada de proveedores (Xepelin, Syscom, promociones).",
-   "Página (panel-67be9943a637.html): sin cambios desde 31-dic 01:55; siguen fuera ITALIKA 2601466/2605806, REFACOM EM 170671/170788, WINMEX WMO0000040389/40390, TMMP 3731350/3731351.",
+   "WhatsApp MCP desde 1-ene 11:13: ningún mensaje nuevo en grupos PEDIDOS (último MRM RODA 31-dic 15:00, ya visto). Chat de control con Angel: #85, #87, #88 siguen sin respuesta.",
+   "Gmail (conector) desde 1-ene 11:13: nada de proveedores (GitHub, alarmas, promociones).",
+   "Página (panel-67be9943a637.html, commit 7865637c 12:38): entró ITALIKA 2601466 (pedido 61, CVC, llegó 28-dic 13:56) -> en_pagina/llegó por código actualizados, alerta cerrada. ITALIKA 2605806 ya en llegadas esperadas de Cuernavaca, sin documento en la página. Siguen fuera REFACOM EM 170671/170788, WINMEX WMO0000040389/40390, TMMP 3731350/3731351.",
    "Portal ALESSIA: no se abrió."
   ],
   "hecho": [
-   "Solo se actualizó la marca de la corrida."
+   "ITALIKA 61 2601466: en_pagina y llegó por código desde la página (813 de 814 pz, falta F02030409 1); alerta 'documento no está en la página' del 61 cerrada."
   ],
   "no_hecho": [
    "TMMP 62 (3731350/3731351) sin confirmar: para Angel (#47).",
    "KINGMOTO 62 EM sin cotizar y pregunta de dirección de Sofía Liu: para Angel (#75, #85).",
    "REFACOM 62 EM 170671/170788 sin llegada registrada a Izcalli.",
-   "ITALIKA 61 2601466 y 62 2605806 sin documento en la página."
+   "ITALIKA 62 2605806 sin documento en la página (en camino, esperado en Cuernavaca)."
   ]
  }
 }
