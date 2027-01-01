@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T17:13",
+ "actualizado": "2026-12-31T19:13",
  "reglas": "Ver SEGUIMIENTO.md",
  "pedidos": {
   "62": {
@@ -302911,12 +302911,12 @@
   }
  ],
  "ultima_corrida": {
-  "fecha": "2026-12-31T17:13",
-  "resultado": "completa (sin documentos nuevos de proveedor; nada confirmado; ningún mensaje a proveedores)",
+  "fecha": "2026-12-31T19:13",
+  "resultado": "completa (sin documentos nuevos de proveedor; nada confirmado; ningún mensaje a proveedores: fuera de horario 9-19)",
   "revisado": [
-   "WhatsApp MCP desde 31-dic 15:13: ningún mensaje nuevo en grupos PEDIDOS (último MRM RODA 15:00, ya visto; Marfery R-31113 del 30-dic es complemento de pago, ya anotado). Chat de control con Angel: #85, #87, #88 siguen sin respuesta.",
-   "Gmail (conector) 31-dic después de 15:13: nada de proveedores (GitHub, PayPal/Uber, SAT, inmobiliarias, Temu). REMO MOTOS solo las facturas R5559/R5560/R3213 ya registradas.",
-   "Página (panel-67be9943a637.html): sin commits nuevos en production desde 15:16; sin cambios en documentos.",
+   "WhatsApp MCP desde 31-dic 17:13: ningún mensaje nuevo en grupos PEDIDOS (último MRM RODA 15:00, ya visto). Chat de control con Angel 19:03: #85, #87, #88 siguen sin respuesta.",
+   "Gmail (conector) 31-dic después de 17:13: nada de proveedores (Temu, SAT Buzón Tributario). REMO MOTOS: facturas R5559/R5560/R3213 y cotizaciones 3699851/3700026 de las 13:14-13:17, ya vistas en corridas anteriores.",
+   "Página: sin cambios revisados en esta corrida (sin documentos nuevos que cruzar).",
    "Portal ALESSIA: no se abrió."
   ],
   "hecho": [
