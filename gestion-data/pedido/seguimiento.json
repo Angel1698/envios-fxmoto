@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T17:13",
+ "actualizado": "2027-01-01T19:13",
  "reglas": "Ver SEGUIMIENTO.md",
  "pedidos": {
   "62": {
@@ -302905,12 +302905,11 @@
   }
  ],
  "ultima_corrida": {
-  "fecha": "2027-01-01T17:13",
-  "resultado": "completa (1-ene, feriado: sin documentos nuevos de proveedor; nada confirmado; ningún mensaje a proveedores)",
+  "fecha": "2027-01-01T19:13",
+  "resultado": "completa (1-ene, feriado, 19:13 fuera de horario para mensajes: sin documentos nuevos de proveedor; nada confirmado; ningún mensaje a proveedores)",
   "revisado": [
-   "WhatsApp MCP desde 1-ene 15:13: ningún mensaje nuevo en grupos PEDIDOS (último de proveedor MRM RODA 31-dic 15:00, Marfery R-31113 30-dic, KINGMOTO Sofía Liu 29-dic, ALESSIA 29-dic). Solo actividad en grupos de Full (autorización de ingreso envío 85640718) y chat de control con Angel (recordatorio 17:05 de #85, #87, #88).",
-   "Gmail (conector) desde 1-ene: nada de proveedores (Inmuebles24, Temu, GitHub, Syscom, Xepelin).",
-   "Página: sin cambios desde la corrida de 15:13 (último commit de reparto 6dcac3f9).",
+   "WhatsApp MCP desde 1-ene 17:13: ningún mensaje nuevo en grupos PEDIDOS (último de proveedor MRM RODA 31-dic 15:00). Solo grupo de Full (autorización de ingreso envío 85640718, 16:00) y chat de control con Angel (recordatorio 19:05 de #85, #87, #88).",
+   "Gmail (conector) desde 1-ene: nada de proveedores (Banco Azteca, Inmuebles24, Temu, GitHub, Syscom).",
    "Proyecto: sin pedido nuevo mandado (último el 62).",
    "Portal ALESSIA: no se abrió."
   ],
